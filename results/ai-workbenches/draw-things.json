@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "draw-things",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:51:28.518Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/draw-things.app",
+    "bundleId": "com.liuliu.draw-things",
+    "version": "261123.0",
+    "shortVersion": "26.1123.0",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 498491720,
+    "physicalBytes": 501559296,
+    "fileCount": 60,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Liu Liu (6HP3U6Z7P6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

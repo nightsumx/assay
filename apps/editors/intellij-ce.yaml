@@ -1,0 +1,18 @@
+id: intellij-ce
+category: editors
+name: IntelliJ IDEA CE
+developer: JetBrains
+website: https://www.jetbrains.com/idea/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: intellij-idea-ce
+  localPaths:
+    - /Applications/IntelliJ IDEA CE.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

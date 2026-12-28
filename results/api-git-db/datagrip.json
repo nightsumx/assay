@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "datagrip",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:53:19.716Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DataGrip.app",
+    "bundleId": "com.jetbrains.datagrip",
+    "version": "DB-261.24374.56",
+    "shortVersion": "2026.1.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 2710366566,
+    "physicalBytes": 2714071040,
+    "fileCount": 1750,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JetBrains s.r.o. (2ZEFAR8TH3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

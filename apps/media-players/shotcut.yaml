@@ -1,0 +1,17 @@
+id: shotcut
+category: media-players
+name: Shotcut
+developer: Meltytech
+website: https://www.shotcut.org/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: shotcut
+  localPaths:
+    - /Applications/Shotcut.app
+capabilities:
+  video-play: true
+  audio-play: false
+  transcode-cut: true
+  offline-local: true

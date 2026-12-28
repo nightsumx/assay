@@ -1,0 +1,18 @@
+id: monarch
+category: launchers-clipboard
+name: Monarch
+developer: Monarch
+website: https://monarchlauncher.com/
+pricing: one-time-buyout
+priceNote: $20 buyout
+openSource: false
+install:
+  brewCask: monarch
+  localPaths:
+    - /Applications/Monarch.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

@@ -1,0 +1,18 @@
+id: mullvad-browser
+category: browsers
+name: Mullvad Browser
+developer: Mullvad
+website: https://mullvad.net/browser
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: mullvad-browser
+  localPaths:
+    - /Applications/Mullvad Browser.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: false
+  profiles: false
+  devtools: true

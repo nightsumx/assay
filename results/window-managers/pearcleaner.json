@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "pearcleaner",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:48.224Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/pearcleaner.app",
+    "bundleId": "com.alienator88.Pearcleaner",
+    "version": "121",
+    "shortVersion": "5.4.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 14454748,
+    "physicalBytes": 14708736,
+    "fileCount": 113,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marius Lupascu (BK8443AXLU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

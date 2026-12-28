@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "elephas",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:50:58.963Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/elephas.app",
+    "bundleId": "com.kamban.elephas",
+    "version": "12.0001",
+    "shortVersion": "12.0001",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 304008143,
+    "physicalBytes": 305086464,
+    "fileCount": 402,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Selvam S (Y8TM6F3MC9)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MLXSupport.framework",
+      "MailCore.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

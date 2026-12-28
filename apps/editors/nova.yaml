@@ -1,0 +1,18 @@
+id: nova
+category: editors
+name: Nova
+developer: Panic
+website: https://nova.app/
+pricing: one-time-buyout
+priceNote: $99 (1yr updates)
+openSource: false
+install:
+  brewCask: nova
+  localPaths:
+    - /Applications/Nova.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "chromium",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:56:25.604Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/chromium.app",
+    "bundleId": "org.chromium.Chromium",
+    "version": "8246.0",
+    "shortVersion": "162.0.8246.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 402869075,
+    "physicalBytes": 403943424,
+    "fileCount": 336,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

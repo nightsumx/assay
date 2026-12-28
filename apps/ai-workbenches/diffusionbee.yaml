@@ -1,0 +1,17 @@
+id: diffusionbee
+category: ai-workbenches
+name: DiffusionBee
+developer: Divam Gupta
+website: https://diffusionbee.com/
+pricing: free-oss
+priceNote: Free (GPL)
+openSource: true
+install:
+  brewCask: diffusionbee
+  localPaths:
+    - /Applications/DiffusionBee.app
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

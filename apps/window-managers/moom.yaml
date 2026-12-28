@@ -1,0 +1,17 @@
+id: moom
+category: window-managers
+name: Moom
+developer: Many Tricks
+website: https://manytricks.com/moom/
+pricing: one-time-buyout
+priceNote: $15 buyout
+openSource: false
+install:
+  brewCask: moom
+  localPaths:
+    - /Applications/Moom.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

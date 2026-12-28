@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "affine",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:03:33.737Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/affine.app",
+    "bundleId": "pro.affine.app",
+    "version": "0.27.5",
+    "shortVersion": "0.27.5",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 439322755,
+    "physicalBytes": 439500800,
+    "fileCount": 87,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TOEVERYTHING PTE. LTD. (73YMMDVT2M)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

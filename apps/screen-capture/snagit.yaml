@@ -1,0 +1,20 @@
+id: snagit
+category: screen-capture
+name: Snagit
+developer: TechSmith
+website: https://www.techsmith.com/screen-capture.html
+pricing: subscription
+priceNote: $39/yr
+openSource: false
+install:
+  brewCask: snagit
+  localPaths:
+    - /Applications/Snagit.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: true
+  offline-ocr: true
+  desktop-pin: false
+  screen-recording: true
+  clip-trim: true

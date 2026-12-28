@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "monitorcontrol",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:51.317Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/monitorcontrol.app",
+    "bundleId": "app.monitorcontrol.MonitorControl",
+    "version": "7152",
+    "shortVersion": "4.4.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": true,
+    "logicalBytes": 40077970,
+    "physicalBytes": 40894464,
+    "fileCount": 348,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Istvan Toth (299YSU96J7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

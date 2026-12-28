@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "zed",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:59:31.625Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/zed.app",
+    "bundleId": "dev.zed.Zed",
+    "version": "20261216.153535",
+    "shortVersion": "1.33.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 200708526,
+    "physicalBytes": 209641472,
+    "fileCount": 8,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zed Industries, Inc. (MQ55VZLNZQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

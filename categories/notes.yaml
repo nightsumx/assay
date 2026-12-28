@@ -1,0 +1,26 @@
+id: notes
+name: Notes & Markdown
+tagline: Knowledge bases and Markdown editors audited for local-first ownership
+  and bloat.
+capabilities:
+  - id: local-files
+    label: Plain Local Files
+    description: Stores notes as readable local Markdown files.
+  - id: offline-full
+    label: 100% Offline
+    description: Works fully without account or cloud.
+  - id: backlinks
+    label: Bi-directional Links
+    description: Wiki-links and graph references.
+  - id: wysiwyg-md
+    label: Live Preview
+    description: Inline live Markdown rendering.
+  - id: export-pdf
+    label: PDF / HTML Export
+    description: Built-in document export.
+metrics:
+  - id: search-10k-notes-ms
+    label: 10K Notes Search
+    unit: ms
+    direction: lower-is-better
+    description: Full-text query latency across 10,000 Markdown files.

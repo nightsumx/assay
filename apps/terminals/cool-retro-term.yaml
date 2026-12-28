@@ -1,0 +1,18 @@
+id: cool-retro-term
+category: terminals
+name: Cool Retro Term
+developer: Swordfish90
+website: https://github.com/Swordfish90/cool-retro-term
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: cool-retro-term
+  localPaths:
+    - /Applications/cool-retro-term.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: false
+  ligatures: false
+  image-proto: false
+  ssh-manager: false

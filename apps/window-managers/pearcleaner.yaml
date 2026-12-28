@@ -1,0 +1,17 @@
+id: pearcleaner
+category: window-managers
+name: Pearcleaner
+developer: Alienator88
+website: https://itsalin.com/appInfo/?id=pearcleaner
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: pearcleaner
+  localPaths:
+    - /Applications/Pearcleaner.app
+capabilities:
+  window-snap: false
+  menubar-util: false
+  daemon-light: false
+  offline-local: true

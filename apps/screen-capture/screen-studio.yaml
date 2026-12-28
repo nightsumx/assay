@@ -1,0 +1,20 @@
+id: screen-studio
+category: screen-capture
+name: Screen Studio
+developer: Adam Pietrasiak
+website: https://screen.studio/
+pricing: subscription
+priceNote: $9/mo or $229
+openSource: false
+install:
+  brewCask: screen-studio
+  localPaths:
+    - /Applications/Screen Studio.app
+capabilities:
+  region-screenshot: false
+  inline-annotate: false
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: false
+  screen-recording: true
+  clip-trim: true

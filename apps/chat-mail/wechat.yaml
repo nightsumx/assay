@@ -1,0 +1,17 @@
+id: wechat
+category: chat-mail
+name: WeChat
+developer: Tencent
+website: https://mac.weixin.qq.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: wechat
+  localPaths:
+    - /Applications/WeChat.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: false
+  native-notify: false

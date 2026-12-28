@@ -1,0 +1,18 @@
+id: notion
+category: notes
+name: Notion
+developer: Notion Labs
+website: https://www.notion.com/
+pricing: freemium
+priceNote: Free / $10/mo
+openSource: false
+install:
+  brewCask: notion
+  localPaths:
+    - /Applications/Notion.app
+capabilities:
+  local-files: false
+  offline-full: false
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

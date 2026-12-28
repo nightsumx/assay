@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "filo",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:50:27.550Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Filo.app",
+    "bundleId": "dev.nightsumx.filo",
+    "version": "0.15.10",
+    "shortVersion": "0.15.10",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 407593432,
+    "physicalBytes": 426340352,
+    "fileCount": 6728,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Filo",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

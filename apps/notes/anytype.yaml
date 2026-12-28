@@ -1,0 +1,18 @@
+id: anytype
+category: notes
+name: Anytype
+developer: Any Association
+website: https://anytype.io/
+pricing: freemium
+priceNote: Free / Cloud
+openSource: true
+install:
+  brewCask: anytype
+  localPaths:
+    - /Applications/Anytype.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

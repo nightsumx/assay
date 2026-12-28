@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "iina",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:29.892Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IINA.app",
+    "bundleId": "com.colliderli.iina",
+    "version": "180",
+    "shortVersion": "1.5.0",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 203266519,
+    "physicalBytes": 205795328,
+    "fileCount": 1066,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hechen Li (67CQ77V27R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

@@ -1,0 +1,18 @@
+id: royal-tsx
+category: terminals
+name: Royal TSX
+developer: Royal Apps
+website: https://www.royalapps.com/ts/mac/features
+pricing: one-time-buyout
+priceNote: Free / €49
+openSource: false
+install:
+  brewCask: royal-tsx
+  localPaths:
+    - /Applications/Royal TSX.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: true

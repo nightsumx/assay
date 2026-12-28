@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "bartender",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:46.928Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/bartender.app",
+    "bundleId": "com.surteesstudios.Bartender",
+    "version": "700023",
+    "shortVersion": "7.3.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 100467399,
+    "physicalBytes": 105406464,
+    "fileCount": 1837,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bartender App LLC (24J875RH8J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MediaRemoteAdapter.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

@@ -1,0 +1,18 @@
+id: cmux
+category: terminals
+name: cmux
+developer: manaflow
+website: https://www.cmux.dev/
+pricing: free-oss
+priceNote: Free (OSS)
+openSource: true
+install:
+  brewCask: cmux
+  localPaths:
+    - /Applications/cmux.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: false
+  ssh-manager: false

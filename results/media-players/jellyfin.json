@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "appId": "jellyfin",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:02:40.656Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/jellyfin.app",
+    "bundleId": "tv.jellyfin.player",
+    "version": "1.12.0",
+    "shortVersion": "1.12.0",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 491392258,
+    "physicalBytes": 494206976,
+    "fileCount": 1448,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Anthony Lavado (6YC6EAV7ES)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPdf.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickTemplates2.framework",
+      "QtRemoteObjects.framework",
+      "QtSerialPort.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWebChannel.framework",
+      "QtWebEngine.framework",
+      "QtWebEngineCore.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

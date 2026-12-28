@@ -1,0 +1,17 @@
+id: rambox
+category: chat-mail
+name: Rambox
+developer: Rambox
+website: https://rambox.app/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: rambox
+  localPaths:
+    - /Applications/Rambox.app
+capabilities:
+  im-chat: true
+  email: true
+  e2ee: false
+  native-notify: true

@@ -1,0 +1,18 @@
+id: termora
+category: terminals
+name: Termora
+developer: TermoraDev
+website: https://github.com/TermoraDev/termora
+pricing: free-oss
+priceNote: Free (OSS)
+openSource: true
+install:
+  brewCask: termora
+  localPaths:
+    - /Applications/Termora.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: true

@@ -1,0 +1,22 @@
+id: ai-workbenches
+name: AI Desktop Clients
+tagline: Local AI chat, LLM runners, and multi-agent desktop workbenches.
+capabilities:
+  - id: byok
+    label: BYOK / Custom API
+    description: Bring your own OpenAI/Anthropic/local endpoint.
+  - id: local-llm
+    label: Local Models
+    description: Runs Ollama / GGUF / MLX locally.
+  - id: mcp-tools
+    label: MCP / Agent Tools
+    description: Supports MCP servers or coding agents.
+  - id: offline-local
+    label: Offline History
+    description: Local conversation storage without forced cloud.
+metrics:
+  - id: idle-ram-mb
+    label: Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Background RAM with one open chat.

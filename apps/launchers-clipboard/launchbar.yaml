@@ -1,0 +1,18 @@
+id: launchbar
+category: launchers-clipboard
+name: LaunchBar
+developer: Objective Development
+website: https://www.obdev.at/products/launchbar/index.html
+pricing: one-time-buyout
+priceNote: $35 buyout
+openSource: false
+install:
+  brewCask: launchbar
+  localPaths:
+    - /Applications/LaunchBar.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: true
+  offline-local: true
+  extensions: true

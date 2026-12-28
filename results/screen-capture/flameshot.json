@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "flameshot",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:34.409Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/flameshot.app",
+    "bundleId": "org.flameshot.Flameshot",
+    "version": "15.0.0",
+    "shortVersion": "15.0.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 92224726,
+    "physicalBytes": 92561408,
+    "fileCount": 183,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

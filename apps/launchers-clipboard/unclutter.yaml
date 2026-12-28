@@ -1,0 +1,18 @@
+id: unclutter
+category: launchers-clipboard
+name: Unclutter
+developer: Eugene Krupnov
+website: https://unclutterapp.com/
+pricing: one-time-buyout
+priceNote: $20 buyout
+openSource: false
+install:
+  brewCask: unclutter
+  localPaths:
+    - /Applications/Unclutter.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

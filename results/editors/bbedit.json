@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "bbedit",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:47.439Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/bbedit.app",
+    "bundleId": "com.barebones.bbedit",
+    "version": "451000034",
+    "shortVersion": "16.1.1",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 77079235,
+    "physicalBytes": 79257600,
+    "fileCount": 984,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Bare Bones Software, Inc. (W52GZAXT98)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CandiedYams.framework",
+      "CrashReporter.framework",
+      "Titlecase.framework",
+      "UpdateKit.framework",
+      "VNUCore.framework",
+      "VNUSwiftCore.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

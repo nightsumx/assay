@@ -1,0 +1,17 @@
+id: mindmac
+category: ai-workbenches
+name: MindMac
+developer: MindMac
+website: https://mindmac.app/
+pricing: one-time-buyout
+priceNote: Free / $35
+openSource: false
+install:
+  brewCask: mindmac
+  localPaths:
+    - /Applications/MindMac.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

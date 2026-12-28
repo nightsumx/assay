@@ -1,0 +1,20 @@
+id: dropshare
+category: screen-capture
+name: Dropshare
+developer: Timo Josten
+website: https://dropshare.app/
+pricing: one-time-buyout
+priceNote: $25 buyout
+openSource: false
+install:
+  brewCask: dropshare
+  localPaths:
+    - /Applications/Dropshare 6.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: false
+  screen-recording: true
+  clip-trim: false

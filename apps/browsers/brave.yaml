@@ -1,0 +1,18 @@
+id: brave
+category: browsers
+name: Brave
+developer: Brave Software
+website: https://brave.com/
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: brave-browser
+  localPaths:
+    - /Applications/Brave Browser.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: true
+  profiles: true
+  devtools: true

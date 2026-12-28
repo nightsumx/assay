@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "lm-studio",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T18:08:14.717Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/lm-studio.app",
+    "bundleId": "ai.elementlabs.lmstudio",
+    "version": "0.4.32+3",
+    "shortVersion": "0.4.32+3",
+    "minMacOS": "12.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2177430804,
+    "physicalBytes": 2289262592,
+    "fileCount": 44851,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Element Labs Inc (D65G88RHWN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "wezterm",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:05:34.483Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/wezterm.app",
+    "bundleId": "com.github.wez.wezterm",
+    "version": "1",
+    "shortVersion": "0.1.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 266056365,
+    "physicalBytes": 266076160,
+    "fileCount": 11,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wesley FURLONG (P4A6FU9KZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

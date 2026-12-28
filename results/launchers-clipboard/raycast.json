@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "raycast",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:17.361Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Raycast.app",
+    "bundleId": "com.raycast.macos",
+    "version": "0",
+    "shortVersion": "1.104.39",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 139778000,
+    "physicalBytes": 140546048,
+    "fileCount": 329,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Raycast Technologies Inc (SY64MV22J9)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SoulverCore.framework",
+      "SplineRuntime.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

@@ -1,0 +1,17 @@
+id: spotify
+category: media-players
+name: Spotify
+developer: Spotify
+website: https://www.spotify.com/
+pricing: freemium
+priceNote: Free / $12/mo
+openSource: false
+install:
+  brewCask: spotify
+  localPaths:
+    - /Applications/Spotify.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: false

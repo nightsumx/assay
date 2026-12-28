@@ -1,0 +1,18 @@
+id: maccy
+category: launchers-clipboard
+name: Maccy
+developer: Alex Rodionov
+website: https://maccy.app/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: maccy
+  localPaths:
+    - /Applications/Maccy.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

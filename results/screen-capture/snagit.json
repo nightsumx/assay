@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "appId": "snagit",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:59.067Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/snagit.app",
+    "bundleId": "com.TechSmith.Snagit",
+    "version": "2027.114",
+    "shortVersion": "2027.0.1",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 469203230,
+    "physicalBytes": 479977472,
+    "fileCount": 4715,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: TechSmith Corporation (7TQL462TU8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AudioBackgroundRemover.framework",
+      "CocoaAsyncSocket.framework",
+      "CocoaHTTPServer.framework",
+      "ComputerVision.framework",
+      "CppDependencies.framework",
+      "DeprecatedAPIHack.framework",
+      "GIFMaker.framework",
+      "GTL.framework",
+      "RecorderKitShared.framework",
+      "ShortcutRecorder.framework",
+      "SnagitCommon.framework",
+      "SnagitCrossPlatform.framework",
+      "Sparkle.framework",
+      "TSC2Bridge.framework",
+      "TSCAIEngine.framework",
+      "TSCAccount.framework",
+      "TSCActivationKit.framework",
+      "TSCCloud.framework",
+      "TSCConnectServer.framework",
+      "TSCLicensing.framework",
+      "TSCMetaDataBridge.framework",
+      "TSCRecorderKit.framework",
+      "TSCRegionSelection.framework",
+      "TSCScreenDrawKit.framework",
+      "TSCSharing.framework",
+      "TSCStorage.framework",
+      "TSCWebcam.framework",
+      "TechSmithKit.framework",
+      "VirtualDeviceKit.framework",
+      "XPCRecorderInterface.framework",
+      "XPCRecorderShared.framework",
+      "ZIPFoundation_-14A6248D789D2CE9_PackageProduct.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

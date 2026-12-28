@@ -1,0 +1,18 @@
+id: craft
+category: notes
+name: Craft
+developer: Craft Docs
+website: https://www.craft.do/
+pricing: freemium
+priceNote: Free / $8/mo
+openSource: false
+install:
+  brewCask: craft
+  localPaths:
+    - /Applications/Craft.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

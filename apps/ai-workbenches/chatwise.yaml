@@ -1,0 +1,16 @@
+id: chatwise
+category: ai-workbenches
+name: ChatWise
+developer: EGOIST
+website: https://chatwise.app
+pricing: one-time-buyout
+priceNote: Free / Pro buyout
+openSource: false
+install:
+  localPaths:
+    - /Applications/ChatWise.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

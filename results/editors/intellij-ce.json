@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "intellij-ce",
+  "category": "editors",
+  "measuredAt": "2026-12-28T18:01:06.555Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/intellij-ce.app",
+    "bundleId": "com.jetbrains.intellij.ce",
+    "version": "IC-252.28238.7",
+    "shortVersion": "2025.2.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 3699744310,
+    "physicalBytes": 3704901632,
+    "fileCount": 2333,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JetBrains s.r.o. (2ZEFAR8TH3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

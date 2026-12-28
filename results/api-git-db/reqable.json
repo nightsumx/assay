@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "appId": "reqable",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:53:20.280Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Reqable.app",
+    "bundleId": "com.reqable.macosx",
+    "version": "193",
+    "shortVersion": "3.0.40",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 86778896,
+    "physicalBytes": 87478272,
+    "fileCount": 411,
+    "arch": "arm64",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shanghai Reqable Technology Co., Ltd. (DXY5A5J7C4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "AppAuth.framework",
+      "FlutterMacOS.framework",
+      "GTMAppAuth.framework",
+      "GTMSessionFetcher.framework",
+      "GoogleSignIn.framework",
+      "ObjectBox.framework",
+      "Sparkle.framework",
+      "auto_updater.framework",
+      "desktop_drop.framework",
+      "desktop_multi_window.framework",
+      "device_info_plus.framework",
+      "file_selector_macos.framework",
+      "flutter_avif_macos.framework",
+      "flutter_web_auth.framework",
+      "in_app_review.framework",
+      "menubar.framework",
+      "objectbox_flutter_libs.framework",
+      "package_info_plus.framework",
+      "path_provider_foundation.framework",
+      "platform_device_id.framework",
+      "platform_device_id_macos.framework",
+      "prebuilt.framework",
+      "reqable_appdump.framework",
+      "reqable_flugin.framework",
+      "reqable_sproxy.framework",
+      "share_plus.framework",
+      "shared_preferences_foundation.framework",
+      "sign_in_with_apple.framework",
+      "sqflite.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "window_size.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

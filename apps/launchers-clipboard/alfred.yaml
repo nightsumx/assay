@@ -1,0 +1,18 @@
+id: alfred
+category: launchers-clipboard
+name: Alfred
+developer: Running with Crayons
+website: https://www.alfredapp.com/
+pricing: one-time-buyout
+priceNote: Free / £34
+openSource: false
+install:
+  brewCask: alfred
+  localPaths:
+    - /Applications/Alfred 6.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: true
+  offline-local: true
+  extensions: true

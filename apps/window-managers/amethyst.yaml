@@ -1,0 +1,17 @@
+id: amethyst
+category: window-managers
+name: Amethyst
+developer: Ian Ynda-Hummel
+website: https://ianyh.com/amethyst/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: amethyst
+  localPaths:
+    - /Applications/Amethyst.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

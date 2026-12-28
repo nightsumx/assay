@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "mullvad-browser",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T18:09:23.239Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/mullvad-browser.app",
+    "bundleId": "net.mullvad.mullvadbrowser",
+    "version": "15326.12.7",
+    "shortVersion": "16.0.4",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 447975992,
+    "physicalBytes": 453369856,
+    "fileCount": 221,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The Tor Project, Inc (MADPSAYN6T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ChannelPrefs.framework",
+      "UpdateSettings.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

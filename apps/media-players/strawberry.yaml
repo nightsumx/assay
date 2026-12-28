@@ -1,0 +1,17 @@
+id: strawberry
+category: media-players
+name: Strawberry
+developer: Jonas Kvinge
+website: https://strawberrybrowser.com/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: strawberry
+  localPaths:
+    - /Applications/Strawberry.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

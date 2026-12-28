@@ -1,0 +1,20 @@
+id: snipaste
+category: screen-capture
+name: Snipaste
+developer: Liule
+website: https://www.snipaste.com/
+pricing: freemium
+priceNote: Free / Pro buyout
+openSource: false
+install:
+  brewCask: snipaste
+  localPaths:
+    - /Applications/Snipaste.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: true
+  screen-recording: false
+  clip-trim: false

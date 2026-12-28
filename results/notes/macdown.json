@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "macdown",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:03:25.367Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/macdown.app",
+    "bundleId": "com.uranusjr.macdown",
+    "version": "1008",
+    "shortVersion": "0.7.2",
+    "minMacOS": "10.8",
+    "isAgentDaemon": false,
+    "logicalBytes": 20563143,
+    "physicalBytes": 23154688,
+    "fileCount": 1117,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": false,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

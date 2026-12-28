@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "sequel-ace",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:53:44.150Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/sequel-ace.app",
+    "bundleId": "com.sequel-ace.sequel-ace",
+    "version": "20117",
+    "shortVersion": "6.1.0",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 59657555,
+    "physicalBytes": 60473344,
+    "fileCount": 330,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Moballo, LLC (NKQ4HJ66PX)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "QueryKit.framework",
+      "SPMySQL.framework",
+      "ShortcutRecorder.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

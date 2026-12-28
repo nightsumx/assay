@@ -1,0 +1,18 @@
+id: wave
+category: terminals
+name: Wave Terminal
+developer: Command Line Inc
+website: https://www.waveterm.dev/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: wave
+  localPaths:
+    - /Applications/Wave.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: true
+  image-proto: false
+  ssh-manager: true

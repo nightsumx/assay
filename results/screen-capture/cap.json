@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "cap",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:40.068Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/cap.app",
+    "bundleId": "so.cap.desktop",
+    "version": "0.7.1",
+    "shortVersion": "0.7.1",
+    "minMacOS": "12.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 240742519,
+    "physicalBytes": 241487872,
+    "fileCount": 363,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Richard McIlroy (47B7FCLL43)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Spacedrive.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

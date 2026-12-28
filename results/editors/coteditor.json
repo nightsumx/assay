@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "coteditor",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:54.587Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/coteditor.app",
+    "bundleId": "com.coteditor.CotEditor",
+    "version": "843",
+    "shortVersion": "7.0.9",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 126087607,
+    "physicalBytes": 130310144,
+    "fileCount": 1738,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Mineko IMANISHI (HT3Z3A72WZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

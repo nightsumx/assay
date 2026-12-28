@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "logseq",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:04:14.364Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/logseq.app",
+    "bundleId": "com.logseq.logseq",
+    "version": "2.0.4",
+    "shortVersion": "2.0.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 542705026,
+    "physicalBytes": 543641600,
+    "fileCount": 295,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Logseq Inc. (K378MFWK59)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

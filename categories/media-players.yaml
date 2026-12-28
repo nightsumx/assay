@@ -1,0 +1,23 @@
+id: media-players
+name: Media Players & Editors
+tagline: Video/audio players and lightweight media utilities weighed for native
+  efficiency.
+capabilities:
+  - id: video-play
+    label: Video Playback
+    description: Hardware-accelerated local video playback.
+  - id: audio-play
+    label: Audio / Music
+    description: Music library or streaming playback.
+  - id: transcode-cut
+    label: Trim / Convert
+    description: Lossless cut, transcode, or audio edit.
+  - id: offline-local
+    label: 100% Offline
+    description: Works without account or streaming cloud.
+metrics:
+  - id: playback-ram-mb
+    label: Playback RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory during 1080p playback.

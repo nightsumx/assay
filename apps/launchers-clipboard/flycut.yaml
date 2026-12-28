@@ -1,0 +1,18 @@
+id: flycut
+category: launchers-clipboard
+name: Flycut
+developer: Flycut
+website: https://github.com/TermiT/Flycut
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: flycut
+  localPaths:
+    - /Applications/Flycut.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

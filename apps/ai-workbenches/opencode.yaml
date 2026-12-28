@@ -1,0 +1,17 @@
+id: opencode
+category: ai-workbenches
+name: OpenCode
+developer: Anomaly
+website: https://opencode.ai/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: opencode-desktop
+  localPaths:
+    - /Applications/OpenCode.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

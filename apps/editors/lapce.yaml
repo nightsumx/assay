@@ -1,0 +1,18 @@
+id: lapce
+category: editors
+name: Lapce
+developer: Lapce
+website: https://lapce.dev/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: lapce
+  localPaths:
+    - /Applications/Lapce.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

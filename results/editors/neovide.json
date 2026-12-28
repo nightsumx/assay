@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "neovide",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:45.035Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/neovide.app",
+    "bundleId": "com.neovide.neovide",
+    "version": "20230908.235224",
+    "shortVersion": "0.17.7",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 23934171,
+    "physicalBytes": 23941120,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit/Swift + embedded Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ALEXSANDE FALCUCCI DOS SANTOS (X8CNW77992)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

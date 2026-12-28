@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "whatsapp",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:58:00.729Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/WhatsApp.app",
+    "bundleId": "net.whatsapp.WhatsApp",
+    "version": "1141578147",
+    "shortVersion": "26.49.75",
+    "minMacOS": "12.1",
+    "isAgentDaemon": false,
+    "logicalBytes": 958268814,
+    "physicalBytes": 752017408,
+    "fileCount": 1681,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Apple Mac OS Application Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "PsiphonTunnel.framework",
+      "SharedModules.framework",
+      "Sparkle.framework",
+      "WAAppKitBridge.framework",
+      "WAAppKitBridgeServiceHost.framework",
+      "WAExecuTorch.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

@@ -1,0 +1,16 @@
+id: filo
+category: ai-workbenches
+name: Filo
+developer: nightsumx
+website: https://filoapp.dev
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  localPaths:
+    - /Applications/Filo.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

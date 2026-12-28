@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-terminal",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:45.959Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/System/Applications/Utilities/Terminal.app",
+    "bundleId": "com.apple.Terminal",
+    "version": "455.1",
+    "shortVersion": "2.14",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 6956717,
+    "physicalBytes": 3428352,
+    "fileCount": 125,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

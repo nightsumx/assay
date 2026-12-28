@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "quicksilver",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:21.846Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/quicksilver.app",
+    "bundleId": "com.blacktree.Quicksilver",
+    "version": "4054",
+    "shortVersion": "2.6.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": true,
+    "logicalBytes": 16805724,
+    "physicalBytes": 19300352,
+    "fileCount": 962,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rob McBroom (ATVCND8EAP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "FMDB.framework",
+      "PermissionsKit.framework",
+      "QSCore.framework",
+      "QSEffects.framework",
+      "QSFoundation.framework",
+      "QSInterface.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

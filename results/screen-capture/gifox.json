@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "gifox",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:46.057Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/gifox.app",
+    "bundleId": "com.gifox.gifox2",
+    "version": "021100.00",
+    "shortVersion": "2.11.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 60917688,
+    "physicalBytes": 61935616,
+    "fileCount": 464,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitwild Ltd (XMV2TR3XRX)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

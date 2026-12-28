@@ -1,0 +1,17 @@
+id: divvy
+category: window-managers
+name: Divvy
+developer: Mizage
+website: https://mizage.com/divvy/
+pricing: one-time-buyout
+priceNote: $14 buyout
+openSource: false
+install:
+  brewCask: divvy
+  localPaths:
+    - /Applications/Divvy.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

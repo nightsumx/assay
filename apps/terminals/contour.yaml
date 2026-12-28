@@ -1,0 +1,18 @@
+id: contour
+category: terminals
+name: Contour
+developer: Christian Parpart
+website: https://github.com/contour-terminal/contour/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: contour
+  localPaths:
+    - /Applications/contour.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: false
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

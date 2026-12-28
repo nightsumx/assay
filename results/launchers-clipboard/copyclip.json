@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "copyclip",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:14.278Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/copyclip.app",
+    "bundleId": "com.fiplab.copyclip2",
+    "version": "39.94.6",
+    "shortVersion": "3.994.6",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12941739,
+    "physicalBytes": 13426688,
+    "fileCount": 236,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: FIPLAB Ltd (VM4H2VWS56)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Dragon.framework",
+      "Paddle.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

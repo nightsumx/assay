@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "yaak",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:54:19.524Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/yaak.app",
+    "bundleId": "app.yaak.desktop",
+    "version": "2026.9.1",
+    "shortVersion": "2026.9.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 206461118,
+    "physicalBytes": 220213248,
+    "fileCount": 136,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Gregory Schier (7PU3P6ELJ8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

@@ -1,0 +1,17 @@
+id: bartender
+category: window-managers
+name: Bartender
+developer: Applause Group
+website: https://www.macbartender.com/
+pricing: one-time-buyout
+priceNote: $20 buyout
+openSource: false
+install:
+  brewCask: bartender
+  localPaths:
+    - /Applications/Bartender 7.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

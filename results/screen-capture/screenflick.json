@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "screenflick",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:47.269Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/screenflick.app",
+    "bundleId": "com.araeliumgroup.screenflick",
+    "version": "303010",
+    "shortVersion": "3.3.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 51234067,
+    "physicalBytes": 52006912,
+    "fileCount": 374,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Seth Willits (28488A87JB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AraeliumAppKit.framework",
+      "AraeliumFeedback.framework",
+      "AraeliumFoundation.framework",
+      "AraeliumUpdate.framework",
+      "Peertalk.framework",
+      "VPX.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

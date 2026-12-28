@@ -1,0 +1,17 @@
+id: whatsapp
+category: chat-mail
+name: WhatsApp
+developer: Meta
+website: https://www.whatsapp.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: whatsapp
+  localPaths:
+    - /Applications/WhatsApp.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: true
+  native-notify: false

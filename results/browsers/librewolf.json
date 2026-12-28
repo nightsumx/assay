@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "librewolf",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:56:51.666Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/librewolf.app",
+    "bundleId": "net.librewolf.librewolf",
+    "version": "16226.12.15",
+    "shortVersion": "162.0.1",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 463252806,
+    "physicalBytes": 497975296,
+    "fileCount": 97,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Calibour Limited (2S5C46ZFKS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ChannelPrefs.framework",
+      "UpdateSettings.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "brave",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T18:09:37.476Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/brave.app",
+    "bundleId": "com.brave.Browser",
+    "version": "201.68",
+    "shortVersion": "159.1.101.68",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 646379800,
+    "physicalBytes": 659898368,
+    "fileCount": 1065,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Brave Browser Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Brave Software, Inc. (KL8N8XSYF4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Brave Browser Framework.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

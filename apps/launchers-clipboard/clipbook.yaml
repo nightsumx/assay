@@ -1,0 +1,18 @@
+id: clipbook
+category: launchers-clipboard
+name: ClipBook
+developer: Ikhtiyor
+website: https://clipbook.app/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: clipbook
+  localPaths:
+    - /Applications/ClipBook.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

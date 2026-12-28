@@ -1,0 +1,18 @@
+id: coteditor
+category: editors
+name: CotEditor
+developer: 1024jp
+website: https://coteditor.com/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: coteditor
+  localPaths:
+    - /Applications/CotEditor.app
+capabilities:
+  lsp: false
+  multi-cursor: true
+  git-builtin: false
+  terminal-builtin: false
+  extensions: false

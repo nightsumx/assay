@@ -1,0 +1,17 @@
+id: jellyfin
+category: media-players
+name: Jellyfin Media Player
+developer: Jellyfin
+website: https://jellyfin.org/
+pricing: free-oss
+priceNote: Free (GPL-2.0)
+openSource: true
+install:
+  brewCask: jellyfin-media-player
+  localPaths:
+    - /Applications/Jellyfin Media Player.app
+capabilities:
+  video-play: true
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

@@ -1,0 +1,17 @@
+id: foobar2000
+category: media-players
+name: foobar2000
+developer: Peter Pawlowski
+website: https://www.foobar2000.org/mac
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: foobar2000
+  localPaths:
+    - /Applications/foobar2000.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

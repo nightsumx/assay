@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "termora",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:05:14.282Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/termora.app",
+    "bundleId": "app.termora",
+    "version": "1.0.17",
+    "shortVersion": "1.0.17",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 91600623,
+    "physicalBytes": 92094464,
+    "fileCount": 244,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Chunyun Ma (BL3HBBJHGK)",
+    "staticTelemetrySdks": [
+      "Mixpanel"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

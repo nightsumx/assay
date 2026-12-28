@@ -1,0 +1,17 @@
+id: claude
+category: ai-workbenches
+name: Claude
+developer: Anthropic
+website: https://claude.com/download
+pricing: freemium
+priceNote: Free / $20/mo
+openSource: false
+install:
+  brewCask: claude
+  localPaths:
+    - /Applications/Claude.app
+capabilities:
+  byok: false
+  local-llm: false
+  mcp-tools: true
+  offline-local: false

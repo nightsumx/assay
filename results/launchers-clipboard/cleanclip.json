@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "cleanclip",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:16.265Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/cleanclip.app",
+    "bundleId": "com.antiless.cleanclip.mac",
+    "version": "2040701",
+    "shortVersion": "2.4.7",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 40673384,
+    "physicalBytes": 41009152,
+    "fileCount": 143,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Nanjing Zuimeijia Technology Co., Ltd. (JDZMWLF652)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "Lottie.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

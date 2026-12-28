@@ -1,0 +1,18 @@
+id: neovide
+category: editors
+name: Neovide
+developer: Neovide
+website: https://github.com/neovide/neovide
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: neovide-app
+  localPaths:
+    - /Applications/Neovide.app
+capabilities:
+  lsp: true
+  multi-cursor: false
+  git-builtin: false
+  terminal-builtin: true
+  extensions: true

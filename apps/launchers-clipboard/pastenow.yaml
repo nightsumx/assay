@@ -1,0 +1,18 @@
+id: pastenow
+category: launchers-clipboard
+name: PasteNow
+developer: Geng
+website: https://pastenow.app/
+pricing: one-time-buyout
+priceNote: $8 buyout
+openSource: false
+install:
+  brewCask: pastenow
+  localPaths:
+    - /Applications/PasteNow.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

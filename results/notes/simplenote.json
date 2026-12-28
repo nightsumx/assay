@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "simplenote",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:04:26.861Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/simplenote.app",
+    "bundleId": "com.automattic.simplenote",
+    "version": "2.27.3",
+    "shortVersion": "2.27.3",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 647274243,
+    "physicalBytes": 647725056,
+    "fileCount": 206,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Automattic, Inc. (PZYM8XX95Q)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

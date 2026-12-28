@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "elmedia-player",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:56.798Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/elmedia-player.app",
+    "bundleId": "com.Eltima.ElmediaPlayer",
+    "version": "3472",
+    "shortVersion": "8.24",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 287739583,
+    "physicalBytes": 288641024,
+    "fileCount": 450,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Appstatico.framework",
+      "FMDB.framework",
+      "FeedbackReporter.framework",
+      "FlashInApp.framework",
+      "OpenCast.framework",
+      "Sparkle.framework",
+      "UniversalDetector.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

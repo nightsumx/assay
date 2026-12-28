@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "amethyst",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:40.013Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/amethyst.app",
+    "bundleId": "com.amethyst.Amethyst",
+    "version": "131",
+    "shortVersion": "0.25.1",
+    "minMacOS": "12",
+    "isAgentDaemon": true,
+    "logicalBytes": 21470235,
+    "physicalBytes": 21729280,
+    "fileCount": 107,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ian Ynda-Hummel (82P2XLB4UH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

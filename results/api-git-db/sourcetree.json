@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "sourcetree",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:53:48.374Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/sourcetree.app",
+    "bundleId": "com.torusknot.SourceTreeNotMAS",
+    "version": "326",
+    "shortVersion": "4.2.21",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 173424012,
+    "physicalBytes": 179916800,
+    "fileCount": 3308,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Atlassian Pty Ltd (UPXU4CQZ5P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "CocoaLumberjackSwift.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

@@ -1,0 +1,17 @@
+id: movist-pro
+category: media-players
+name: Movist Pro
+developer: Movist
+website: https://movistprime.com/
+pricing: one-time-buyout
+priceNote: $8 buyout
+openSource: false
+install:
+  brewCask: movist-pro
+  localPaths:
+    - /Applications/Movist Pro.app
+capabilities:
+  video-play: true
+  audio-play: false
+  transcode-cut: false
+  offline-local: true

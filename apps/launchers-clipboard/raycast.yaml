@@ -1,0 +1,18 @@
+id: raycast
+category: launchers-clipboard
+name: Raycast
+developer: Raycast
+website: https://raycast.com/
+pricing: freemium
+priceNote: Free / $8/mo
+openSource: false
+install:
+  brewCask: raycast
+  localPaths:
+    - /Applications/Raycast.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: true
+  offline-local: true
+  extensions: true

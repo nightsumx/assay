@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "popclip",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:20.504Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/popclip.app",
+    "bundleId": "com.pilotmoon.popclip",
+    "version": "6285",
+    "shortVersion": "2026.11",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 11885328,
+    "physicalBytes": 12406784,
+    "fileCount": 208,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nicholas Moore (6W6K75YWQ9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

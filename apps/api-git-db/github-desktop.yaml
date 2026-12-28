@@ -1,0 +1,17 @@
+id: github-desktop
+category: api-git-db
+name: GitHub Desktop
+developer: GitHub
+website: https://desktop.github.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: github
+  localPaths:
+    - /Applications/GitHub Desktop.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: true

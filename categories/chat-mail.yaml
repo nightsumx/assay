@@ -1,0 +1,22 @@
+id: chat-mail
+name: Chat & Mail
+tagline: Daily messaging and email clients exposed for resident RAM tax and telemetry.
+capabilities:
+  - id: im-chat
+    label: Instant Messaging
+    description: Real-time text, voice, or team chat.
+  - id: email
+    label: Email Client
+    description: IMAP/Gmail/Exchange inbox client.
+  - id: e2ee
+    label: E2E Encryption
+    description: End-to-end encrypted messaging or PGP.
+  - id: native-notify
+    label: Multi-Account
+    description: Multiple workspaces or accounts.
+metrics:
+  - id: idle-ram-mb
+    label: Resident RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory consumed while sitting in background.

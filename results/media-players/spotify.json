@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "spotify",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:02:35.357Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/spotify.app",
+    "bundleId": "com.spotify.client",
+    "version": "1.3.14.3042",
+    "shortVersion": "1.3.14.3042",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 458152633,
+    "physicalBytes": 466911232,
+    "fileCount": 447,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Spotify (2FNC3A47ZF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

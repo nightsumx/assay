@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "obs",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:53.500Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OBS.app",
+    "bundleId": "com.obsproject.obs-studio",
+    "version": "24742303888",
+    "shortVersion": "32.1.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 451008121,
+    "physicalBytes": 457437184,
+    "fileCount": 2316,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wizards of OBS LLC (2MMRE5MTB8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "Sparkle.framework",
+      "Syphon.framework",
+      "libobs.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

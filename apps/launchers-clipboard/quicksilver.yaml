@@ -1,0 +1,18 @@
+id: quicksilver
+category: launchers-clipboard
+name: Quicksilver
+developer: Quicksilver
+website: https://qsapp.com/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: quicksilver
+  localPaths:
+    - /Applications/Quicksilver.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: true

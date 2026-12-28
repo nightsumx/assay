@@ -1,0 +1,17 @@
+id: swinsian
+category: media-players
+name: Swinsian
+developer: Swinsian
+website: https://swinsian.com/
+pricing: one-time-buyout
+priceNote: $25 buyout
+openSource: false
+install:
+  brewCask: swinsian
+  localPaths:
+    - /Applications/Swinsian.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

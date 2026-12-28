@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "royal-tsx",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:11:50.443Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/royal-tsx.app",
+    "bundleId": "com.lemonmojo.RoyalTSX.App",
+    "version": "26.0.1001.0",
+    "shortVersion": "26.0.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 240872852,
+    "physicalBytes": 244989952,
+    "fileCount": 1865,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Royal Apps GmbH (VXP8K9EDP6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Fragaria.framework",
+      "RoyalSDKKit.framework",
+      "RoyalTSXNativeUI.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

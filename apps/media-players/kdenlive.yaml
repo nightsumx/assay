@@ -1,0 +1,17 @@
+id: kdenlive
+category: media-players
+name: Kdenlive
+developer: KDE
+website: https://kdenlive.org/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: kdenlive
+  localPaths:
+    - /Applications/kdenlive.app
+capabilities:
+  video-play: true
+  audio-play: false
+  transcode-cut: true
+  offline-local: true

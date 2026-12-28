@@ -1,0 +1,17 @@
+id: discord
+category: chat-mail
+name: Discord
+developer: Discord
+website: https://discord.com/
+pricing: freemium
+priceNote: Free / Nitro
+openSource: false
+install:
+  brewCask: discord
+  localPaths:
+    - /Applications/Discord.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: false
+  native-notify: true

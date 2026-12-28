@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "charles",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:54:19.601Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/charles.app",
+    "bundleId": "com.xk72.Charles",
+    "version": "5.2.4",
+    "shortVersion": "5.2.4",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 131074728,
+    "physicalBytes": 133595136,
+    "fileCount": 124,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: XK72 Limited (9A5PCU4FSD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

@@ -1,0 +1,17 @@
+id: lunar
+category: window-managers
+name: Lunar
+developer: Alin Panaitiu
+website: https://lunar.fyi/
+pricing: freemium
+priceNote: Free / $23
+openSource: false
+install:
+  brewCask: lunar
+  localPaths:
+    - /Applications/Lunar.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

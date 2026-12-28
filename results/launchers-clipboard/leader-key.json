@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "leader-key",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:16.540Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/leader-key.app",
+    "bundleId": "com.brnbw.Leader-Key",
+    "version": "155",
+    "shortVersion": "1.17.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 8660084,
+    "physicalBytes": 9031680,
+    "fileCount": 138,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mikkel Malmberg (DDB8SQMXS9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

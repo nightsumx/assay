@@ -1,0 +1,18 @@
+id: copyclip
+category: launchers-clipboard
+name: CopyClip
+developer: FIPLAB
+website: https://fiplab.com/apps/copyclip-for-mac
+pricing: freemium
+priceNote: Free / Plus
+openSource: false
+install:
+  brewCask: copyclip
+  localPaths:
+    - /Applications/CopyClip 2.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

@@ -1,0 +1,18 @@
+id: logseq
+category: notes
+name: Logseq
+developer: Logseq
+website: https://github.com/logseq/logseq
+pricing: free-oss
+priceNote: Free (AGPL)
+openSource: true
+install:
+  brewCask: logseq
+  localPaths:
+    - /Applications/Logseq.app
+capabilities:
+  local-files: true
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: false

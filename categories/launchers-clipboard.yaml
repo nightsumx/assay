@@ -1,0 +1,25 @@
+id: launchers-clipboard
+name: Launchers & Clipboard
+tagline: Always-resident macOS launchers, clipboard managers, and shortcut helpers.
+capabilities:
+  - id: app-launcher
+    label: App Launcher
+    description: Instant fuzzy app and file search.
+  - id: clipboard-history
+    label: Clipboard History
+    description: Persistent searchable copy history.
+  - id: snippets
+    label: Text Snippets
+    description: Expandable text templates.
+  - id: offline-local
+    label: Local-Only
+    description: Zero required account or cloud sync.
+  - id: extensions
+    label: Scripts / Plugins
+    description: Custom workflow or script actions.
+metrics:
+  - id: hotkey-popup-ms
+    label: Popup Latency
+    unit: ms
+    direction: lower-is-better
+    description: Hotkey press to interactive command bar.

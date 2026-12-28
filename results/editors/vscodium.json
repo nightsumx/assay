@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "vscodium",
+  "category": "editors",
+  "measuredAt": "2026-12-28T18:00:08.143Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/vscodium.app",
+    "bundleId": "com.vscodium",
+    "version": "1.143.17232",
+    "shortVersion": "1.143.17232",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 599782331,
+    "physicalBytes": 607379456,
+    "fileCount": 2705,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Baptiste Augrain (VC39D2VNQ7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "wechat",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:58:00.315Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/WeChat.app",
+    "bundleId": "com.tencent.xinWeChat",
+    "version": "270861",
+    "shortVersion": "4.2.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1565326146,
+    "physicalBytes": 1566507008,
+    "fileCount": 615,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tencent Mobile International Limited (5A4RE8SF68)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ConfSDKdyn.framework",
+      "MultiMediaDyn.framework",
+      "ProtobufLite.framework",
+      "Sparkle.framework",
+      "TXFFmpeg.framework",
+      "TXLiteAVSDK_TRTC_Mac.framework",
+      "TXSoundTouch.framework",
+      "WeChatAppEx Framework.framework",
+      "andromeda.framework",
+      "ilink2.framework",
+      "ilink_stream.framework",
+      "ilink_wrapper.framework",
+      "mmcronet.framework",
+      "owl.framework",
+      "roam_migration.framework",
+      "roam_server.framework",
+      "usb.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

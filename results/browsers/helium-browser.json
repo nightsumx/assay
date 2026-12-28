@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "helium-browser",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T18:09:20.585Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/helium-browser.app",
+    "bundleId": "net.imput.helium",
+    "version": "0.23.4.1",
+    "shortVersion": "0.23.4.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 342604651,
+    "physicalBytes": 351526912,
+    "fileCount": 374,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Helium Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: imput LLC (S4Q33XPHB4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Helium Framework.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

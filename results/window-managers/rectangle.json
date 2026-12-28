@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "rectangle",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:48.985Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/rectangle.app",
+    "bundleId": "com.knollsoft.Rectangle",
+    "version": "114",
+    "shortVersion": "2.0.7",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12455009,
+    "physicalBytes": 12763136,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ryan Hanson (XSYZ3E4B7D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

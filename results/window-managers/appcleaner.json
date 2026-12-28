@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "appcleaner",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:42.448Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/appcleaner.app",
+    "bundleId": "net.freemacsoft.AppCleaner",
+    "version": "4485",
+    "shortVersion": "3.7.0",
+    "minMacOS": "15.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 7588246,
+    "physicalBytes": 7852032,
+    "fileCount": 136,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Julien Ramseier (X85ZX835W9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

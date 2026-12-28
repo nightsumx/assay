@@ -1,0 +1,26 @@
+id: browsers
+name: Browsers
+tagline: Desktop web browsers evaluated on engine bloat, telemetry SDKs, and
+  idle RAM tax.
+capabilities:
+  - id: extensions
+    label: Extensions
+    description: WebExtension / Safari extension ecosystem.
+  - id: adblock-builtin
+    label: Built-in Blocker
+    description: Native tracker/ad blocking out of the box.
+  - id: vertical-tabs
+    label: Vertical Tabs
+    description: Native sidebar/vertical tab management.
+  - id: profiles
+    label: Profiles
+    description: Isolated cookie/session profiles.
+  - id: devtools
+    label: DevTools
+    description: Full web inspector & profiler.
+metrics:
+  - id: tabs-20-ram-mb
+    label: 20-Tab RAM
+    unit: MB
+    direction: lower-is-better
+    description: Total multi-process footprint with 20 standard tabs.

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "markedit",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:03:04.912Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/markedit.app",
+    "bundleId": "app.cyan.markedit",
+    "version": "99",
+    "shortVersion": "1.38.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 9703954,
+    "physicalBytes": 9797632,
+    "fileCount": 39,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: YING ZHONG (TCKG8FBVG6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

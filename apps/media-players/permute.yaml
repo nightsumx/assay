@@ -1,0 +1,17 @@
+id: permute
+category: media-players
+name: Permute
+developer: Charlie Monroe
+website: https://software.charliemonroe.net/permute/
+pricing: one-time-buyout
+priceNote: $15 buyout
+openSource: false
+install:
+  brewCask: permute
+  localPaths:
+    - /Applications/Permute 4.app
+capabilities:
+  video-play: false
+  audio-play: false
+  transcode-cut: true
+  offline-local: true

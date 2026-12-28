@@ -1,0 +1,17 @@
+id: hiddenbar
+category: window-managers
+name: Hidden Bar
+developer: Dwarves Foundation
+website: https://github.com/consolelabs/hidden/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: hiddenbar
+  localPaths:
+    - /Applications/Hidden Bar.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

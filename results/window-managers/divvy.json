@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "divvy",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:38.639Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/divvy.app",
+    "bundleId": "com.mizage.direct.Divvy",
+    "version": "581",
+    "shortVersion": "1.5.1",
+    "minMacOS": "10.6.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 4410429,
+    "physicalBytes": 4685824,
+    "fileCount": 127,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mizage, LLC",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BGHUDAppKit.framework",
+      "CMCrashReporter.framework",
+      "Mizage.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "WindowMover.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

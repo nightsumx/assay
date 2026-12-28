@@ -1,0 +1,17 @@
+id: tiles
+category: window-managers
+name: Tiles
+developer: SemPliFica
+website: https://www.sempliva.com/tiles/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: tiles
+  localPaths:
+    - /Applications/Tiles.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

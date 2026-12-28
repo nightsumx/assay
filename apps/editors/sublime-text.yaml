@@ -1,0 +1,18 @@
+id: sublime-text
+category: editors
+name: Sublime Text
+developer: Sublime HQ
+website: https://www.sublimetext.com/
+pricing: one-time-buyout
+priceNote: $99 (3yr updates)
+openSource: false
+install:
+  brewCask: sublime-text
+  localPaths:
+    - /Applications/Sublime Text.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: false
+  extensions: true

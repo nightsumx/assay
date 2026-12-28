@@ -1,0 +1,17 @@
+id: fork
+category: api-git-db
+name: Fork
+developer: Dan Pristupov
+website: https://fork.dev/
+pricing: one-time-buyout
+priceNote: $59.99 buyout
+openSource: false
+install:
+  brewCask: fork
+  localPaths:
+    - /Applications/Fork.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: true

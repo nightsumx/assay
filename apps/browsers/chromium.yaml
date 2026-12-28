@@ -1,0 +1,18 @@
+id: chromium
+category: browsers
+name: Chromium
+developer: Chromium
+website: https://www.chromium.org/Home
+pricing: free-oss
+priceNote: Free (BSD)
+openSource: true
+install:
+  brewCask: chromium
+  localPaths:
+    - /Applications/Chromium.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: false
+  profiles: true
+  devtools: true

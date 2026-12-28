@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "unclutter",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:23.353Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/unclutter.app",
+    "bundleId": "com.softwareambience.Unclutter",
+    "version": "2.3.00000",
+    "shortVersion": "2.3.0d",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 41760250,
+    "physicalBytes": 43950080,
+    "fileCount": 874,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Eugene Krupnov (GH83R9Y33Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

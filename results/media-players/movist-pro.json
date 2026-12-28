@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "movist-pro",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:49.712Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/movist-pro.app",
+    "bundleId": "com.movist.MovistPro",
+    "version": "278",
+    "shortVersion": "2.21.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 129518628,
+    "physicalBytes": 130183168,
+    "fileCount": 297,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Chul Joo (4DPU7P994A)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AMSMB2.framework",
+      "CompactLangDet.framework",
+      "NMSSH.framework",
+      "NetworkServer.framework",
+      "Paddle.framework",
+      "Sparkle.framework",
+      "Util.framework",
+      "XADMaster.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

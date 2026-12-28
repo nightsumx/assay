@@ -1,0 +1,18 @@
+id: leader-key
+category: launchers-clipboard
+name: Leader Key
+developer: Mikkel Malmberg
+website: https://github.com/mikker/LeaderKey
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: leader-key
+  localPaths:
+    - /Applications/Leader Key.app
+capabilities:
+  app-launcher: true
+  clipboard-history: false
+  snippets: false
+  offline-local: true
+  extensions: false

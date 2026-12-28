@@ -1,0 +1,18 @@
+id: warp
+category: terminals
+name: Warp
+developer: Warp
+website: https://www.warp.dev/terminal
+pricing: freemium
+priceNote: Free / Team
+openSource: false
+install:
+  brewCask: warp
+  localPaths:
+    - /Applications/Warp.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: false
+  ssh-manager: false

@@ -1,0 +1,17 @@
+id: postman
+category: api-git-db
+name: Postman
+developer: Postman
+website: https://www.postman.com/
+pricing: freemium
+priceNote: Free / $14/mo
+openSource: false
+install:
+  brewCask: postman
+  localPaths:
+    - /Applications/Postman.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: false

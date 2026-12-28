@@ -1,0 +1,17 @@
+id: mailmate
+category: chat-mail
+name: MailMate
+developer: Freron
+website: https://freron.com/
+pricing: one-time-buyout
+priceNote: $50 buyout
+openSource: false
+install:
+  brewCask: mailmate
+  localPaths:
+    - /Applications/MailMate.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: true
+  native-notify: true

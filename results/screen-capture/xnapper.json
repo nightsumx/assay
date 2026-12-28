@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "xnapper",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:48.672Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/xnapper.app",
+    "bundleId": "com.devuap.beautyshotapp",
+    "version": "77",
+    "shortVersion": "1.18.5",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 14813322,
+    "physicalBytes": 15302656,
+    "fileCount": 242,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 10xCompany, LLC (3RHLEVB62Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

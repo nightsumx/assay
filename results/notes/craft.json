@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "craft",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:03:42.535Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/craft.app",
+    "bundleId": "com.lukilabs.lukiapp",
+    "version": "2859",
+    "shortVersion": "3.7.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 522285519,
+    "physicalBytes": 530497536,
+    "fileCount": 1231,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Craft Docs Limited (LVV532B7S8)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

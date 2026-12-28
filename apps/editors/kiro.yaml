@@ -1,0 +1,18 @@
+id: kiro
+category: editors
+name: Kiro
+developer: AWS
+website: https://kiro.dev/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: kiro
+  localPaths:
+    - /Applications/Kiro.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

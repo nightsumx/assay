@@ -1,0 +1,17 @@
+id: slack
+category: chat-mail
+name: Slack
+developer: Salesforce
+website: https://slack.com/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: slack
+  localPaths:
+    - /Applications/Slack.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: false
+  native-notify: true

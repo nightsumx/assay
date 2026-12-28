@@ -1,0 +1,17 @@
+id: reqable
+category: api-git-db
+name: Reqable
+developer: Reqable
+website: https://reqable.com/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: reqable
+  localPaths:
+    - /Applications/Reqable.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

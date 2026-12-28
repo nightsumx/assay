@@ -1,0 +1,17 @@
+id: boltai
+category: ai-workbenches
+name: BoltAI
+developer: Daniel Nguyen
+website: https://boltai.com/
+pricing: one-time-buyout
+priceNote: $47 buyout
+openSource: false
+install:
+  brewCask: boltai
+  localPaths:
+    - /Applications/BoltAI.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

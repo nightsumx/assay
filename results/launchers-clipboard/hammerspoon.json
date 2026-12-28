@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "hammerspoon",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:17.647Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/hammerspoon.app",
+    "bundleId": "org.hammerspoon.Hammerspoon",
+    "version": "6936",
+    "shortVersion": "1.1.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 41421198,
+    "physicalBytes": 42344448,
+    "fileCount": 405,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Chris Jones (VQCYSNZB89)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LuaSkin.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

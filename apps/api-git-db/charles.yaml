@@ -1,0 +1,17 @@
+id: charles
+category: api-git-db
+name: Charles Proxy
+developer: XK72
+website: https://www.charlesproxy.com/
+pricing: one-time-buyout
+priceNote: $50 buyout
+openSource: false
+install:
+  brewCask: charles
+  localPaths:
+    - /Applications/Charles.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

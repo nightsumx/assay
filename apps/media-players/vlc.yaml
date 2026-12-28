@@ -1,0 +1,17 @@
+id: vlc
+category: media-players
+name: VLC
+developer: VideoLAN
+website: https://www.videolan.org/vlc/
+pricing: free-oss
+priceNote: Free (GPL-2.0)
+openSource: true
+install:
+  brewCask: vlc
+  localPaths:
+    - /Applications/VLC.app
+capabilities:
+  video-play: true
+  audio-play: true
+  transcode-cut: true
+  offline-local: true

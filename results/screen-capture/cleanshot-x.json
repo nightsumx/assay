@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "cleanshot-x",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:37.894Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/cleanshot-x.app",
+    "bundleId": "pl.maketheweb.cleanshotx",
+    "version": "5.0.5",
+    "shortVersion": "5.0.5",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 69788050,
+    "physicalBytes": 70184960,
+    "fileCount": 183,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Make The Web Oślizło & Magiera s.c. (AFJU4P8ZV4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LetsMove.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

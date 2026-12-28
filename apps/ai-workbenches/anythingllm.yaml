@@ -1,0 +1,17 @@
+id: anythingllm
+category: ai-workbenches
+name: AnythingLLM
+developer: Mintplex Labs
+website: https://anythingllm.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: anythingllm
+  localPaths:
+    - /Applications/AnythingLLM.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

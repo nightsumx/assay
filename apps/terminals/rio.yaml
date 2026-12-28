@@ -1,0 +1,18 @@
+id: rio
+category: terminals
+name: Rio
+developer: Raphael Amorim
+website: https://github.com/raphamorim/rio/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: rio
+  localPaths:
+    - /Applications/rio.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

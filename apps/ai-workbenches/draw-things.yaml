@@ -1,0 +1,17 @@
+id: draw-things
+category: ai-workbenches
+name: Draw Things
+developer: Liu Liu
+website: https://drawthings.ai
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: draw-things
+  localPaths:
+    - /Applications/Draw Things.app
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

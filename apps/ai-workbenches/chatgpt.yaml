@@ -1,0 +1,17 @@
+id: chatgpt
+category: ai-workbenches
+name: ChatGPT
+developer: OpenAI
+website: https://chatgpt.com/
+pricing: freemium
+priceNote: Free / $20/mo
+openSource: false
+install:
+  brewCask: chatgpt
+  localPaths:
+    - /Applications/ChatGPT.app
+capabilities:
+  byok: false
+  local-llm: false
+  mcp-tools: true
+  offline-local: false

@@ -1,0 +1,18 @@
+id: vscodium
+category: editors
+name: VSCodium
+developer: VSCodium
+website: https://github.com/VSCodium/vscodium
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: vscodium
+  localPaths:
+    - /Applications/VSCodium.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

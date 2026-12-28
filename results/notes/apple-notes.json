@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-notes",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:02:44.796Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/System/Applications/Notes.app",
+    "bundleId": "com.apple.Notes",
+    "version": "2998.63.0.1",
+    "shortVersion": "4.12.7",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 30550530,
+    "physicalBytes": 15904768,
+    "fileCount": 297,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

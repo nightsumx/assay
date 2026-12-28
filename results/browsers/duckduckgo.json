@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "duckduckgo",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:56:20.176Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/duckduckgo.app",
+    "bundleId": "com.duckduckgo.macos.browser",
+    "version": "907",
+    "shortVersion": "1.220.0",
+    "minMacOS": "12.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 409506370,
+    "physicalBytes": 425615360,
+    "fileCount": 1996,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Duck Duck Go, Inc. (HKE973VLUW)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Mixpanel"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BloomFilter.framework",
+      "GRDB.framework",
+      "Lottie.framework",
+      "OpenSSL.framework",
+      "Sparkle.framework",
+      "WireGuard.framework",
+      "llama.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

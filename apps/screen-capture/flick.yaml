@@ -1,0 +1,20 @@
+id: flick
+category: screen-capture
+name: Flick
+developer: nightsumx
+website: https://flick.flowsrun.com
+pricing: one-time-buyout
+priceNote: Free / Pro buyout
+openSource: false
+install:
+  localPaths:
+    - /Users/sum/Developer/flick/build/Flick.app
+    - /Applications/Flick.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: true
+  offline-ocr: true
+  desktop-pin: true
+  screen-recording: true
+  clip-trim: true

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "emacs",
+  "category": "editors",
+  "measuredAt": "2026-12-28T18:10:56.023Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/emacs.app",
+    "bundleId": "org.gnu.Emacs",
+    "version": "9.0",
+    "shortVersion": "31.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 510291286,
+    "physicalBytes": 525533184,
+    "fileCount": 6840,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit/Swift + embedded Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Galvanix (5BRAQAFB8B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

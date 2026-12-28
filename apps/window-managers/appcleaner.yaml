@@ -1,0 +1,17 @@
+id: appcleaner
+category: window-managers
+name: AppCleaner
+developer: FreeMacSoft
+website: https://freemacsoft.net/appcleaner/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: appcleaner
+  localPaths:
+    - /Applications/AppCleaner.app
+capabilities:
+  window-snap: false
+  menubar-util: false
+  daemon-light: false
+  offline-local: true

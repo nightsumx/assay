@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "pastenow",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:20.120Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/pastenow.app",
+    "bundleId": "app.pastenow.PasteNow",
+    "version": "945",
+    "shortVersion": "2.47",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 27041259,
+    "physicalBytes": 27533312,
+    "fileCount": 225,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hangzhou Tulading Technology Co., Ltd. (KAQ3M6FSM7)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CloudSyncCoreData_22198C900A89DEA8_PackageProduct.framework",
+      "PasteNowKit.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

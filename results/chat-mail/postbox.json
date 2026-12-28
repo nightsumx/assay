@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "postbox",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:57:55.513Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/postbox.app",
+    "bundleId": "com.postbox-inc.postbox",
+    "version": "7.0.65",
+    "shortVersion": "7.0.65",
+    "minMacOS": "10.9.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 106642039,
+    "physicalBytes": 108707840,
+    "fileCount": 155,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Postbox, Inc. (A9QD7F9VSC)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Crashlytics.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

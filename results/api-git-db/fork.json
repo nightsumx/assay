@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "fork",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T18:08:40.903Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/fork.app",
+    "bundleId": "com.DanPristupov.Fork",
+    "version": "2.70.2",
+    "shortVersion": "2.70.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 110959610,
+    "physicalBytes": 112177152,
+    "fileCount": 671,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Danil Pristupov (Q6M7LEEA66)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

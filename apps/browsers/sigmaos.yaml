@@ -1,0 +1,18 @@
+id: sigmaos
+category: browsers
+name: SigmaOS
+developer: SigmaOS
+website: https://sigmaos.com/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: sigmaos
+  localPaths:
+    - /Applications/SigmaOS.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: true
+  profiles: true
+  devtools: true

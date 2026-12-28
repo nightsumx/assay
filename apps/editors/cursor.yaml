@@ -1,0 +1,17 @@
+id: cursor
+category: editors
+name: Cursor
+developer: Anysphere
+website: https://cursor.com
+pricing: freemium
+priceNote: Free / $20/mo
+openSource: false
+install:
+  localPaths:
+    - /Applications/Cursor.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

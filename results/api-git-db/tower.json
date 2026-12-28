@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "tower",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:55:37.513Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/tower.app",
+    "bundleId": "com.fournova.Tower3",
+    "version": "573",
+    "shortVersion": "18.6",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 171026687,
+    "physicalBytes": 173756416,
+    "fileCount": 1276,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: fournova Software GmbH (UN97WY764J)",
+    "staticTelemetrySdks": [
+      "Mixpanel",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AzureDevOpsAPI.framework",
+      "BeanstalkAPI.framework",
+      "BitbucketAPI.framework",
+      "CustomServiceAPI.framework",
+      "FNAppKit.framework",
+      "FNFoundation.framework",
+      "FNGit.framework",
+      "FNMarkdown.framework",
+      "GitHubAPI.framework",
+      "GitLabAPI.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "StashAPI.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

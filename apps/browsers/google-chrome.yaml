@@ -1,0 +1,18 @@
+id: google-chrome
+category: browsers
+name: Google Chrome
+developer: Google
+website: https://www.google.com/chrome/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: google-chrome
+  localPaths:
+    - /Applications/Google Chrome.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: false
+  profiles: true
+  devtools: true

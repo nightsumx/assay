@@ -1,0 +1,17 @@
+id: gitkraken
+category: api-git-db
+name: GitKraken
+developer: GitKraken
+website: https://www.gitkraken.com/
+pricing: freemium
+priceNote: Free / $5/mo
+openSource: false
+install:
+  brewCask: gitkraken
+  localPaths:
+    - /Applications/GitKraken.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: false

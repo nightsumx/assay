@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "discord",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:57:41.632Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/discord.app",
+    "bundleId": "com.hnc.Discord",
+    "version": "0.0.429",
+    "shortVersion": "0.0.429",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 17804196,
+    "physicalBytes": 17870848,
+    "fileCount": 38,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Discord, Inc. (53Q6R32WPB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

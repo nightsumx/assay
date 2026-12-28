@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "swish",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:49.097Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/swish.app",
+    "bundleId": "co.highlyopinionated.swish",
+    "version": "81",
+    "shortVersion": "1.13.4",
+    "minMacOS": "12",
+    "isAgentDaemon": true,
+    "logicalBytes": 11683240,
+    "physicalBytes": 12386304,
+    "fileCount": 295,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christian Renninger (P699HX7P5T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

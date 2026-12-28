@@ -1,0 +1,18 @@
+id: ghostty
+category: terminals
+name: Ghostty
+developer: Mitchell Hashimoto
+website: https://ghostty.org/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: ghostty
+  localPaths:
+    - /Applications/Ghostty.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

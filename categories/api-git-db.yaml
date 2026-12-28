@@ -1,0 +1,23 @@
+id: api-git-db
+name: API, Git & DB Tools
+tagline: Developer clients for HTTP/API testing, Git GUIs, database browsers,
+  and containers.
+capabilities:
+  - id: http-client
+    label: HTTP / Proxy
+    description: REST/GraphQL requests or HTTP traffic inspection.
+  - id: git-gui
+    label: Git GUI
+    description: Visual commit graph, hunk staging, merge.
+  - id: db-client
+    label: DB Browser
+    description: SQL/NoSQL query & table editor.
+  - id: offline-local
+    label: Local-Only
+    description: No mandatory cloud login to use.
+metrics:
+  - id: cold-start-ms
+    label: Cold Start
+    unit: ms
+    direction: lower-is-better
+    description: App launch to ready process.

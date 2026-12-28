@@ -1,0 +1,17 @@
+id: sublime-merge
+category: api-git-db
+name: Sublime Merge
+developer: Sublime HQ
+website: https://www.sublimemerge.com/
+pricing: one-time-buyout
+priceNote: $99 (3yr updates)
+openSource: false
+install:
+  brewCask: sublime-merge
+  localPaths:
+    - /Applications/Sublime Merge.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: true

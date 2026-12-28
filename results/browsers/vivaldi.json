@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "vivaldi",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:57:22.628Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/vivaldi.app",
+    "bundleId": "com.vivaldi.Vivaldi",
+    "version": "8.3.4191.64",
+    "shortVersion": "8.3.4191.64",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 743165242,
+    "physicalBytes": 746872832,
+    "fileCount": 1440,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Vivaldi Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vivaldi Technologies AS (4XF3XNRN6Y)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "Vivaldi Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

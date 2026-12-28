@@ -1,0 +1,18 @@
+id: markedit
+category: notes
+name: MarkEdit
+developer: Cyan
+website: https://github.com/MarkEdit-app/MarkEdit
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: markedit
+  localPaths:
+    - /Applications/MarkEdit.app
+capabilities:
+  local-files: true
+  offline-full: true
+  backlinks: false
+  wysiwyg-md: false
+  export-pdf: false

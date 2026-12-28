@@ -1,0 +1,17 @@
+id: macwhisper
+category: ai-workbenches
+name: MacWhisper
+developer: Jordi Bruin
+website: https://goodsnooze.gumroad.com/l/macwhisper
+pricing: freemium
+priceNote: Free / €49
+openSource: false
+install:
+  brewCask: macwhisper
+  localPaths:
+    - /Applications/MacWhisper.app
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

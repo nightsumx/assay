@@ -1,0 +1,18 @@
+id: bbedit
+category: editors
+name: BBEdit
+developer: Bare Bones
+website: https://www.barebones.com/products/bbedit/
+pricing: freemium
+priceNote: Free / $60
+openSource: false
+install:
+  brewCask: bbedit
+  localPaths:
+    - /Applications/BBEdit.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: false
+  extensions: false

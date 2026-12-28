@@ -1,0 +1,18 @@
+id: iterm2
+category: terminals
+name: iTerm2
+developer: George Nachman
+website: https://iterm2.com/
+pricing: free-oss
+priceNote: Free (GPL-2.0)
+openSource: true
+install:
+  brewCask: iterm2
+  localPaths:
+    - /Applications/iTerm.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

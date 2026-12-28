@@ -1,0 +1,17 @@
+id: mimestream
+category: chat-mail
+name: Mimestream
+developer: Mimestream
+website: https://mimestream.com/
+pricing: subscription
+priceNote: $50/yr
+openSource: false
+install:
+  brewCask: mimestream
+  localPaths:
+    - /Applications/Mimestream.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: false
+  native-notify: true

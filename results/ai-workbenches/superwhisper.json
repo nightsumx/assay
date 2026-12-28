@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "superwhisper",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:51:43.373Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/superwhisper.app",
+    "bundleId": "com.superduper.superwhisper",
+    "version": "3.9.1",
+    "shortVersion": "3.9.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 88831438,
+    "physicalBytes": 89804800,
+    "fileCount": 469,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SuperUltra, Inc. (XDP69BYUP9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ArgmaxSDK.framework",
+      "Cmlx.framework",
+      "MediaRemoteAdapter.framework",
+      "OpusOgg.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "WhisperNative.framework",
+      "libggml-base.framework",
+      "libggml-blas.framework",
+      "libggml-cpu.framework",
+      "libggml-metal.framework",
+      "libggml.framework",
+      "libllama-common.framework",
+      "libllama.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

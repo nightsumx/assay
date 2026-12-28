@@ -1,0 +1,17 @@
+id: mp3tag
+category: media-players
+name: Mp3tag
+developer: Florian Heidenreich
+website: https://mp3tag.app/
+pricing: one-time-buyout
+priceNote: $25 buyout
+openSource: false
+install:
+  brewCask: mp3tag
+  localPaths:
+    - /Applications/Mp3tag.app
+capabilities:
+  video-play: false
+  audio-play: false
+  transcode-cut: false
+  offline-local: true

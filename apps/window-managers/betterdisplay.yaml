@@ -1,0 +1,17 @@
+id: betterdisplay
+category: window-managers
+name: BetterDisplay
+developer: waydabber
+website: https://betterdisplay.pro/
+pricing: freemium
+priceNote: Free / $20
+openSource: false
+install:
+  brewCask: betterdisplay
+  localPaths:
+    - /Applications/BetterDisplay.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

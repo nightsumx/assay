@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "chatgpt",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:50:25.291Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ChatGPT.app",
+    "bundleId": "com.openai.codex",
+    "version": "48034",
+    "shortVersion": "26.1218.51550",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1646216546,
+    "physicalBytes": 1656115200,
+    "fileCount": 3646,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Codex Framework.framework",
+      "LiveKitWebRTC.framework",
+      "OpenAIXPlat.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

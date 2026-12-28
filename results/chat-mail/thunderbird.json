@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "thunderbird",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T18:09:54.954Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/thunderbird.app",
+    "bundleId": "org.mozilla.thunderbird",
+    "version": "16226.12.3",
+    "shortVersion": "162.0",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 581412536,
+    "physicalBytes": 588873728,
+    "fileCount": 109,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mozilla Corporation (43AQ936H96)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ChannelPrefs.framework",
+      "UpdateSettings.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

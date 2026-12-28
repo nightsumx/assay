@@ -1,0 +1,17 @@
+id: signal
+category: chat-mail
+name: Signal
+developer: Signal Foundation
+website: https://signal.org/
+pricing: free-oss
+priceNote: Free (AGPL)
+openSource: true
+install:
+  brewCask: signal
+  localPaths:
+    - /Applications/Signal.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: true
+  native-notify: false

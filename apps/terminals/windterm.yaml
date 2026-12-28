@@ -1,0 +1,18 @@
+id: windterm
+category: terminals
+name: WindTerm
+developer: KingToolbox
+website: https://github.com/kingToolbox/WindTerm
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: windterm
+  localPaths:
+    - /Applications/WindTerm.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: true

@@ -1,0 +1,18 @@
+id: fsnotes
+category: notes
+name: FSNotes
+developer: Oleksandr Hlushchenko
+website: https://fsnot.es/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: fsnotes
+  localPaths:
+    - /Applications/FSNotes.app
+capabilities:
+  local-files: true
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

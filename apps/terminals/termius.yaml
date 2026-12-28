@@ -1,0 +1,18 @@
+id: termius
+category: terminals
+name: Termius
+developer: Termius
+website: https://www.termius.com/
+pricing: freemium
+priceNote: Free / $10/mo
+openSource: false
+install:
+  brewCask: termius
+  localPaths:
+    - /Applications/Termius.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: true

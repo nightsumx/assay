@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "stats",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:59.545Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/stats.app",
+    "bundleId": "eu.exelban.Stats",
+    "version": "863",
+    "shortVersion": "3.1.6",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 22530494,
+    "physicalBytes": 22876160,
+    "fileCount": 193,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Serhiy Mytrovtsiy (RP2S87B72W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Battery.framework",
+      "Bluetooth.framework",
+      "CPU.framework",
+      "Clock.framework",
+      "Disk.framework",
+      "GPU.framework",
+      "Kit.framework",
+      "Net.framework",
+      "RAM.framework",
+      "Remote.framework",
+      "Sensors.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

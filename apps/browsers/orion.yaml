@@ -1,0 +1,18 @@
+id: orion
+category: browsers
+name: Orion
+developer: Kagi
+website: https://browser.kagi.com/
+pricing: freemium
+priceNote: Free / Kagi+
+openSource: false
+install:
+  brewCask: orion
+  localPaths:
+    - /Applications/Orion.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: true
+  profiles: true
+  devtools: true

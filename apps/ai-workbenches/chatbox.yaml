@@ -1,0 +1,17 @@
+id: chatbox
+category: ai-workbenches
+name: Chatbox
+developer: Benn Huang
+website: https://chatboxai.app/en
+pricing: freemium
+priceNote: OSS / Plus
+openSource: true
+install:
+  brewCask: chatbox
+  localPaths:
+    - /Applications/Chatbox.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "nova",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:57.043Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/nova.app",
+    "bundleId": "com.panic.Nova",
+    "version": "810813",
+    "shortVersion": "14.1",
+    "minMacOS": "15.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 233655530,
+    "physicalBytes": 237707264,
+    "fileCount": 1730,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Panic, Inc. (VE8FC488U5)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Dynamis.framework",
+      "FTPKit.framework",
+      "FaceKit.framework",
+      "Markdown.framework",
+      "NovaFoundation.framework",
+      "PanicAppKit.framework",
+      "PanicCore.framework",
+      "PanicFileAppKit.framework",
+      "PanicGit.framework",
+      "PanicGitService.framework",
+      "PanicSSHKit.framework",
+      "PanicSwift.framework",
+      "PanicSyncAppKit.framework",
+      "PromptKit.framework",
+      "Sparkle.framework",
+      "SyncKit.framework",
+      "SyntaxKit.framework",
+      "Transistor.framework",
+      "UniversalDetector.framework",
+      "ZipZap.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

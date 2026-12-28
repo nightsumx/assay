@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "foobar2000",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:38.862Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/foobar2000.app",
+    "bundleId": "com.foobar2000.mac",
+    "version": "2",
+    "shortVersion": "2.26.5",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 28727515,
+    "physicalBytes": 29073408,
+    "fileCount": 173,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Illustrate Limited (9UF72C5LAW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "espanso",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:19.231Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/espanso.app",
+    "bundleId": "com.federicoterzi.espanso",
+    "version": "2.4.1",
+    "shortVersion": "2.4.1",
+    "minMacOS": null,
+    "isAgentDaemon": true,
+    "logicalBytes": 39528058,
+    "physicalBytes": 39542784,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit/Swift + embedded Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Auca Coyan Maillot (6424323YUH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

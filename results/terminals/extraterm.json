@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "extraterm",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:05:05.112Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/extraterm.app",
+    "bundleId": "com.extraterm.extraterm",
+    "version": "0.81.4",
+    "shortVersion": "0.81.4",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 149631228,
+    "physicalBytes": 172630016,
+    "fileCount": 6782,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": false,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtWidgets.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

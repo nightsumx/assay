@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "floorp",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:56:50.114Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/floorp.app",
+    "bundleId": "app.floorp.Floorp",
+    "version": "1226.12.17",
+    "shortVersion": "12.21.6@162.0.1",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 604307733,
+    "physicalBytes": 605130752,
+    "fileCount": 107,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ryousuke Asano (DV2U35YBHT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ChannelPrefs.framework",
+      "UpdateSettings.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

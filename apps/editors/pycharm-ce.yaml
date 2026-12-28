@@ -1,0 +1,18 @@
+id: pycharm-ce
+category: editors
+name: PyCharm CE
+developer: JetBrains
+website: https://www.jetbrains.com/pycharm/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: pycharm-ce
+  localPaths:
+    - /Applications/PyCharm CE.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

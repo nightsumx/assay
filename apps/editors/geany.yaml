@@ -1,0 +1,18 @@
+id: geany
+category: editors
+name: Geany
+developer: Geany
+website: https://www.geany.org/
+pricing: free-oss
+priceNote: Free (GPL-2.0)
+openSource: true
+install:
+  brewCask: geany
+  localPaths:
+    - /Applications/Geany.app
+capabilities:
+  lsp: false
+  multi-cursor: false
+  git-builtin: false
+  terminal-builtin: true
+  extensions: true

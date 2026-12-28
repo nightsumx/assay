@@ -1,0 +1,17 @@
+id: loop
+category: window-managers
+name: Loop
+developer: MrKai77
+website: https://github.com/MrKai77/Loop
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: loop
+  localPaths:
+    - /Applications/Loop.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

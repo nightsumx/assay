@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "proxyman",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:53:21.232Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Proxyman.app",
+    "bundleId": "com.proxyman.NSProxy",
+    "version": "60900",
+    "shortVersion": "6.9.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 114392132,
+    "physicalBytes": 121958400,
+    "fileCount": 2621,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TablePlus Inc (3X57WP8E8V)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HexFiend.framework",
+      "ProtobufCore.framework",
+      "ProxymanCore.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

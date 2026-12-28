@@ -1,0 +1,91 @@
+import { readdir, readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { parse as parseYaml } from 'yaml';
+import type { AppSpec, AssayReport, CategorySpec } from '../schema/types.ts';
+
+export async function loadCategories(repoRoot: string): Promise<CategorySpec[]> {
+  const dir = join(repoRoot, 'categories');
+  const files = (await readdir(dir)).filter((f) => f.endsWith('.yaml') || f.endsWith('.yml')).sort();
+  const out: CategorySpec[] = [];
+  for (const file of files) {
+    const raw = await readFile(join(dir, file), 'utf8');
+    const parsed = parseYaml(raw) as CategorySpec;
+    if (!parsed?.id || !parsed?.name || !Array.isArray(parsed.capabilities)) {
+      throw new Error(`Invalid category YAML: ${file}`);
+    }
+    out.push(parsed);
+  }
+  return out;
+}
+
+export async function loadAppsForCategory(repoRoot: string, categoryId: string): Promise<AppSpec[]> {
+  const dir = join(repoRoot, 'apps', categoryId);
+  let files: string[];
+  try {
+    files = (await readdir(dir)).filter((f) => f.endsWith('.yaml') || f.endsWith('.yml')).sort();
+  } catch {
+    return [];
+  }
+  const out: AppSpec[] = [];
+  for (const file of files) {
+    const raw = await readFile(join(dir, file), 'utf8');
+    const parsed = parseYaml(raw) as AppSpec;
+    if (!parsed?.id || parsed.category !== categoryId || !parsed?.name) {
+      throw new Error(`Invalid app YAML: apps/${categoryId}/${file}`);
+    }
+    out.push(parsed);
+  }
+  return out;
+}
+
+export async function loadReportsForCategory(repoRoot: string, categoryId: string): Promise<Map<string, AssayReport>> {
+  const dir = join(repoRoot, 'results', categoryId);
+  const map = new Map<string, AssayReport>();
+  let files: string[];
+  try {
+    files = (await readdir(dir)).filter((f) => f.endsWith('.json')).sort();
+  } catch {
+    return map;
+  }
+  for (const file of files) {
+    const raw = await readFile(join(dir, file), 'utf8');
+    const report = JSON.parse(raw) as AssayReport;
+    if (report?.appId) {
+      map.set(report.appId, report);
+    }
+  }
+  return map;
+}
+
+export async function validateRegistry(repoRoot: string): Promise<{ categories: number; apps: number; errors: string[] }> {
+  const errors: string[] = [];
+  const categories = await loadCategories(repoRoot);
+  let appCount = 0;
+
+  for (const cat of categories) {
+    const capIds = new Set(cat.capabilities.map((c) => c.id));
+    const apps = await loadAppsForCategory(repoRoot, cat.id);
+    appCount += apps.length;
+    const seenIds = new Set<string>();
+
+    for (const app of apps) {
+      if (seenIds.has(app.id)) {
+        errors.push(`Duplicate app id '${app.id}' in category '${cat.id}'`);
+      }
+      seenIds.add(app.id);
+
+      for (const capId of capIds) {
+        if (typeof app.capabilities?.[capId] !== 'boolean') {
+          errors.push(`App '${app.id}' missing boolean capability '${capId}'`);
+        }
+      }
+      for (const extraCap of Object.keys(app.capabilities ?? {})) {
+        if (!capIds.has(extraCap)) {
+          errors.push(`App '${app.id}' has unknown capability '${extraCap}'`);
+        }
+      }
+    }
+  }
+
+  return { categories: categories.length, apps: appCount, errors };
+}

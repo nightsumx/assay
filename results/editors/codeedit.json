@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "codeedit",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:52.290Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/codeedit.app",
+    "bundleId": "app.codeedit.CodeEdit",
+    "version": "47",
+    "shortVersion": "0.3.6",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 235549156,
+    "physicalBytes": 236302336,
+    "fileCount": 293,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Austin Condiff (9VS2VKC5LQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CodeEditKit.framework",
+      "CodeLanguages_Container.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

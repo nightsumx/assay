@@ -1,0 +1,15 @@
+id: gpt4all
+category: ai-workbenches
+name: GPT4All
+developer: Nomic AI
+website: https://www.nomic.ai/gpt4all/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: gpt4all
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

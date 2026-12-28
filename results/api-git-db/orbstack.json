@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "orbstack",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T18:08:55.502Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/orbstack.app",
+    "bundleId": "dev.kdrag0n.MacVirt",
+    "version": "25458",
+    "shortVersion": "2.3.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1072278168,
+    "physicalBytes": 588509184,
+    "fileCount": 146,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Orbital Labs, LLC (U.S.) (HUAQ24HBR6)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

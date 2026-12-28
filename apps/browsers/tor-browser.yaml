@@ -1,0 +1,18 @@
+id: tor-browser
+category: browsers
+name: Tor Browser
+developer: Tor Project
+website: https://www.torproject.org/
+pricing: free-oss
+priceNote: Free (OSS)
+openSource: true
+install:
+  brewCask: tor-browser
+  localPaths:
+    - /Applications/Tor Browser.app
+capabilities:
+  extensions: false
+  adblock-builtin: true
+  vertical-tabs: false
+  profiles: false
+  devtools: true

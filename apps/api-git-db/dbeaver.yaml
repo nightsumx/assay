@@ -1,0 +1,17 @@
+id: dbeaver
+category: api-git-db
+name: DBeaver CE
+developer: DBeaver
+website: https://dbeaver.io/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: dbeaver-community
+  localPaths:
+    - /Applications/DBeaver.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: true
+  offline-local: true

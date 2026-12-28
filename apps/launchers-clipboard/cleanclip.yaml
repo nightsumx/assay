@@ -1,0 +1,18 @@
+id: cleanclip
+category: launchers-clipboard
+name: CleanClip
+developer: CleanClip
+website: https://cleanclip.cc/
+pricing: one-time-buyout
+priceNote: Free / Buyout
+openSource: false
+install:
+  brewCask: cleanclip
+  localPaths:
+    - /Applications/CleanClip.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

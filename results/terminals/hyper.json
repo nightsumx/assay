@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "hyper",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:05:07.024Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/hyper.app",
+    "bundleId": "co.zeit.hyper",
+    "version": "3.4.1",
+    "shortVersion": "3.4.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 240316997,
+    "physicalBytes": 240939008,
+    "fileCount": 282,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vercel, Inc (JW6Y669B67)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

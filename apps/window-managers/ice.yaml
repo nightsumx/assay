@@ -1,0 +1,17 @@
+id: ice
+category: window-managers
+name: Ice
+developer: Jordan Baird
+website: https://icemenubar.app/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: jordanbaird-ice
+  localPaths:
+    - /Applications/Ice.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

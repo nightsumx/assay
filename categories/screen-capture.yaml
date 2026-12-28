@@ -1,0 +1,36 @@
+id: screen-capture
+name: Screen Capture
+tagline: macOS screenshot, scrolling capture, OCR, and screen recording tools.
+capabilities:
+  - id: region-screenshot
+    label: Region Capture
+    description: Area capture directly to clipboard.
+  - id: inline-annotate
+    label: Annotation
+    description: Shapes, arrows, mosaic redaction, text.
+  - id: scrolling-capture
+    label: Scrolling Capture
+    description: Stitch tall views into one long image.
+  - id: offline-ocr
+    label: Offline OCR
+    description: Local text extraction without cloud upload.
+  - id: desktop-pin
+    label: Desktop Pin
+    description: Always-on-top floating capture pin.
+  - id: screen-recording
+    label: Video / GIF
+    description: Region recording to MP4 or GIF.
+  - id: clip-trim
+    label: Clip Trim
+    description: Built-in trim before sharing.
+metrics:
+  - id: hotkey-to-overlay-ms
+    label: Hotkey Latency
+    unit: ms
+    direction: lower-is-better
+    description: Hotkey trigger to selection overlay first frame.
+  - id: clip-10s-mp4-kb
+    label: 10s UI Clip Size
+    unit: KB
+    direction: lower-is-better
+    description: Encoded MP4 size for a 10s 1080p UI workflow.

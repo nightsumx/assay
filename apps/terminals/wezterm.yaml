@@ -1,0 +1,18 @@
+id: wezterm
+category: terminals
+name: WezTerm
+developer: Wez Furlong
+website: https://wezterm.org/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: wezterm
+  localPaths:
+    - /Applications/WezTerm.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: true

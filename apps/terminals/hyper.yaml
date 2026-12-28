@@ -1,0 +1,18 @@
+id: hyper
+category: terminals
+name: Hyper
+developer: Vercel
+website: https://hyper.is/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: hyper
+  localPaths:
+    - /Applications/Hyper.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: true
+  image-proto: false
+  ssh-manager: false

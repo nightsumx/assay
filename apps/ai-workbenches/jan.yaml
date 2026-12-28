@@ -1,0 +1,17 @@
+id: jan
+category: ai-workbenches
+name: Jan
+developer: Menlo Research
+website: https://jan.ai/
+pricing: free-oss
+priceNote: Free (AGPL)
+openSource: true
+install:
+  brewCask: jan
+  localPaths:
+    - /Applications/Jan.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

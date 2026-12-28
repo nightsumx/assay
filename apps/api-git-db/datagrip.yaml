@@ -1,0 +1,17 @@
+id: datagrip
+category: api-git-db
+name: DataGrip
+developer: JetBrains
+website: https://www.jetbrains.com/datagrip/
+pricing: subscription
+priceNote: $99/yr
+openSource: false
+install:
+  brewCask: datagrip
+  localPaths:
+    - /Applications/DataGrip.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: true
+  offline-local: true

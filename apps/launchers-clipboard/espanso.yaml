@@ -1,0 +1,18 @@
+id: espanso
+category: launchers-clipboard
+name: Espanso
+developer: Federico Terzi
+website: https://espanso.org/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: espanso
+  localPaths:
+    - /Applications/Espanso.app
+capabilities:
+  app-launcher: false
+  clipboard-history: false
+  snippets: true
+  offline-local: true
+  extensions: true

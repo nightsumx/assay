@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "launchbar",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:11:02.425Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/launchbar.app",
+    "bundleId": "at.obdev.LaunchBar",
+    "version": "6297",
+    "shortVersion": "6.24",
+    "minMacOS": "12.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 28651455,
+    "physicalBytes": 32149504,
+    "fileCount": 1242,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective Development Software GmbH (MLZF7K7B5R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

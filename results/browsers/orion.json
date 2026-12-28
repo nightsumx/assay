@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "orion",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:57:01.593Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/orion.app",
+    "bundleId": "com.kagi.kagimacOS",
+    "version": "155",
+    "shortVersion": "1.1.6",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 610712172,
+    "physicalBytes": 614354944,
+    "fileCount": 1439,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kagi Inc. (TFVG979488)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "JavaScriptCore.framework",
+      "Sparkle.framework",
+      "WebCore.framework",
+      "WebGPU.framework",
+      "WebInspectorUI.framework",
+      "WebKit.framework",
+      "WebKitLegacy.framework",
+      "ZIPFoundation.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

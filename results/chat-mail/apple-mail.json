@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-mail",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:57:38.650Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/System/Applications/Mail.app",
+    "bundleId": "com.apple.mail",
+    "version": "3826.700.81.1.4",
+    "shortVersion": "16.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 31445793,
+    "physicalBytes": 18108416,
+    "fileCount": 385,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

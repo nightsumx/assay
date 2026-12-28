@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "aldente",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:42.199Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/aldente.app",
+    "bundleId": "com.apphousekitchen.aldente-pro",
+    "version": "131",
+    "shortVersion": "1.40.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 30759826,
+    "physicalBytes": 31436800,
+    "fileCount": 280,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AppHouseKitchen GmbH (3WVC84GB99)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "SQLCipher.framework",
+      "SQLite.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

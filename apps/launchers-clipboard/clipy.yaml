@@ -1,0 +1,18 @@
+id: clipy
+category: launchers-clipboard
+name: Clipy
+developer: Econal
+website: https://clipy-app.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: clipy
+  localPaths:
+    - /Applications/Clipy.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: true
+  offline-local: true
+  extensions: false

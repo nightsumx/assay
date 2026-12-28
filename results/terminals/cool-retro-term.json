@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "cool-retro-term",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:55.326Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/cool-retro-term.app",
+    "bundleId": "com.yourcompany.cool-retro-term",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 54979520,
+    "physicalBytes": 57540608,
+    "fileCount": 1312,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": false,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickTemplates2.framework",
+      "QtRemoteObjects.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

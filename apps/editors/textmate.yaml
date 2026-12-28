@@ -1,0 +1,18 @@
+id: textmate
+category: editors
+name: TextMate
+developer: MacroMates
+website: https://macromates.com/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: textmate
+  localPaths:
+    - /Applications/TextMate.app
+capabilities:
+  lsp: false
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: false
+  extensions: true

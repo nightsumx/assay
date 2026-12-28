@@ -1,0 +1,17 @@
+id: iina
+category: media-players
+name: IINA
+developer: Collider LI
+website: https://iina.io/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: iina
+  localPaths:
+    - /Applications/IINA.app
+capabilities:
+  video-play: true
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

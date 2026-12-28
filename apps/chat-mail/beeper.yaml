@@ -1,0 +1,17 @@
+id: beeper
+category: chat-mail
+name: Beeper
+developer: Automattic
+website: https://www.beeper.com/
+pricing: freemium
+priceNote: Free / Plus
+openSource: false
+install:
+  brewCask: beeper
+  localPaths:
+    - /Applications/Beeper Desktop.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: true
+  native-notify: true

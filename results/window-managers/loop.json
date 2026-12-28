@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "loop",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:49.470Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/loop.app",
+    "bundleId": "com.MrKai77.Loop",
+    "version": "1693",
+    "shortVersion": "1.4.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 30193158,
+    "physicalBytes": 30343168,
+    "fileCount": 52,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kai Azim (5F967GYF84)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

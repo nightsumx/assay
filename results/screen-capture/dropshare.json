@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "dropshare",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:52.450Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/dropshare.app",
+    "bundleId": "net.mkswap.Dropshare5",
+    "version": "6335",
+    "shortVersion": "6.18",
+    "minMacOS": "12.3",
+    "isAgentDaemon": true,
+    "logicalBytes": 117348713,
+    "physicalBytes": 119595008,
+    "fileCount": 1020,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Timo Josten (JM595RRAB5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Ensembles.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

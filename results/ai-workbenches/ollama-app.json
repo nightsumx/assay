@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "ollama-app",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:52:28.861Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/ollama-app.app",
+    "bundleId": "com.electron.ollama",
+    "version": "0.40.26",
+    "shortVersion": "0.40.26",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 765246396,
+    "physicalBytes": 765382656,
+    "fileCount": 78,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Infra Technologies, Inc (3MU9H2V9Y9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

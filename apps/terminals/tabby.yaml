@@ -1,0 +1,18 @@
+id: tabby
+category: terminals
+name: Tabby
+developer: Eugeny
+website: https://eugeny.github.io/tabby/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: tabby
+  localPaths:
+    - /Applications/Tabby.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: true
+  image-proto: false
+  ssh-manager: true

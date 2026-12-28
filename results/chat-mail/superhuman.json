@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "superhuman",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:58:12.678Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/superhuman.app",
+    "bundleId": "com.superhuman.electron",
+    "version": "1045.0.13",
+    "shortVersion": "1045.0.13",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 323599000,
+    "physicalBytes": 324571136,
+    "fileCount": 300,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: SUPERHUMAN LABS INC. (6XHFYUTQGX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

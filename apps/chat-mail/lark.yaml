@@ -1,0 +1,18 @@
+id: lark
+category: chat-mail
+name: Lark
+developer: Lark Technologies
+website: https://www.larksuite.com/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: lark
+  localPaths:
+    - /Applications/LarkSuite.app
+    - /Applications/Lark.app
+capabilities:
+  im-chat: true
+  email: true
+  e2ee: false
+  native-notify: true

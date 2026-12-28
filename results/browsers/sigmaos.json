@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "sigmaos",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:56:17.065Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/sigmaos.app",
+    "bundleId": "com.sigmaos.sigmaos.macos",
+    "version": "1.19.0.4",
+    "shortVersion": "1.19.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 47014764,
+    "physicalBytes": 47566848,
+    "fileCount": 231,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Sigma os software ltd (R4ZAXU7N3C)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "A1Kit.framework",
+      "Model.framework",
+      "RDCld2_1B79F85D550D21_PackageProduct.framework",
+      "Sparkle.framework",
+      "Utilities.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "fsnotes",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:02:55.266Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/fsnotes.app",
+    "bundleId": "co.fluder.FSNotes",
+    "version": "751",
+    "shortVersion": "7.6.5",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 39508380,
+    "physicalBytes": 39997440,
+    "fileCount": 210,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Oleksandr Hlushchenko (866P6MTE92)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

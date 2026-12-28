@@ -1,0 +1,18 @@
+id: appflowy
+category: notes
+name: AppFlowy
+developer: AppFlowy
+website: https://www.appflowy.io/
+pricing: free-oss
+priceNote: Free (AGPL)
+openSource: true
+install:
+  brewCask: appflowy
+  localPaths:
+    - /Applications/AppFlowy.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: false
+  wysiwyg-md: true
+  export-pdf: true

@@ -1,0 +1,17 @@
+id: superhuman
+category: chat-mail
+name: Superhuman
+developer: Superhuman
+website: https://superhuman.com/
+pricing: subscription
+priceNote: $30/mo
+openSource: false
+install:
+  brewCask: superhuman
+  localPaths:
+    - /Applications/Superhuman.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: false
+  native-notify: true

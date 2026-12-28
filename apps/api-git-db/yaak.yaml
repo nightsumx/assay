@@ -1,0 +1,17 @@
+id: yaak
+category: api-git-db
+name: Yaak
+developer: Gregory Schier
+website: https://yaak.app/
+pricing: freemium
+priceNote: Free personal / $50/yr
+openSource: true
+install:
+  brewCask: yaak
+  localPaths:
+    - /Applications/Yaak.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

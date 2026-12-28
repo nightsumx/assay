@@ -1,0 +1,17 @@
+id: elephas
+category: ai-workbenches
+name: Elephas
+developer: Kamban
+website: https://elephas.app/
+pricing: subscription
+priceNote: $9/mo
+openSource: false
+install:
+  brewCask: elephas
+  localPaths:
+    - /Applications/Elephas.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

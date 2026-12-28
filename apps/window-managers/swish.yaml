@@ -1,0 +1,17 @@
+id: swish
+category: window-managers
+name: Swish
+developer: Highly Opinionated
+website: https://highlyopinionated.co/swish/
+pricing: one-time-buyout
+priceNote: $16 buyout
+openSource: false
+install:
+  brewCask: swish
+  localPaths:
+    - /Applications/Swish.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

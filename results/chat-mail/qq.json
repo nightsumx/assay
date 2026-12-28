@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "qq",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:57:39.100Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/QQ.app",
+    "bundleId": "com.tencent.qq",
+    "version": "36250",
+    "shortVersion": "6.9.20",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 816664415,
+    "physicalBytes": 545234944,
+    "fileCount": 838,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Apple Mac OS Application Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "ClipBoard.framework",
+      "CocoaLumberjack.framework",
+      "JTRecordSDK.framework",
+      "JietuFramework.framework",
+      "MASShortcut.framework",
+      "QQNT.framework",
+      "ScreenCaptureAgent.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

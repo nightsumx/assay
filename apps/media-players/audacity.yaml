@@ -1,0 +1,17 @@
+id: audacity
+category: media-players
+name: Audacity
+developer: Muse Group
+website: https://www.audacityteam.org/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: audacity
+  localPaths:
+    - /Applications/Audacity 4.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: true
+  offline-local: true

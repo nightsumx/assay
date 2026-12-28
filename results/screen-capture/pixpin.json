@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "pixpin",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:35.234Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/pixpin.app",
+    "bundleId": "com.depthpicture.PixPin",
+    "version": "9090",
+    "shortVersion": "3.7.4.8",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 338323870,
+    "physicalBytes": 338661376,
+    "fileCount": 194,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Shenzhen Shendu Tujing Technology Co., Ltd. (N6RUM69A6S)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

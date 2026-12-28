@@ -1,0 +1,18 @@
+id: hammerspoon
+category: launchers-clipboard
+name: Hammerspoon
+developer: Hammerspoon
+website: https://www.hammerspoon.org/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: hammerspoon
+  localPaths:
+    - /Applications/Hammerspoon.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: true

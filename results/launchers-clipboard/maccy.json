@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "maccy",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:18.747Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/maccy.app",
+    "bundleId": "org.p0deje.Maccy",
+    "version": "63",
+    "shortVersion": "2.8.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 10550318,
+    "physicalBytes": 11530240,
+    "fileCount": 397,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Alexey Rodionov (MN3X4648SC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

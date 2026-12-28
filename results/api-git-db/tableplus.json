@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "appId": "tableplus",
+  "category": "api-git-db",
+  "measuredAt": "2026-12-28T17:54:23.257Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/tableplus.app",
+    "bundleId": "com.tinyapp.TablePlus",
+    "version": "870",
+    "shortVersion": "27.6.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 501620892,
+    "physicalBytes": 502378496,
+    "fileCount": 463,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TablePlus Inc (3X57WP8E8V)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Athena.framework",
+      "BigQuery.framework",
+      "Cassandra.framework",
+      "ClickHouse.framework",
+      "CloudflareD1.framework",
+      "DuDB.framework",
+      "DynamoDB.framework",
+      "ElasticSearch.framework",
+      "HTTPClickHouse.framework",
+      "InfluxDB.framework",
+      "MariaDB.framework",
+      "MicrosoftSQLServer.framework",
+      "Mongo.framework",
+      "MongoLegacy.framework",
+      "MySQL57.framework",
+      "MySQL97.framework",
+      "Oracle.framework",
+      "PostgreSQL.framework",
+      "Redis.framework",
+      "SQL.framework",
+      "SQLite.framework",
+      "SSH011.framework",
+      "SSH012.framework",
+      "SSH095.framework",
+      "SSHProtocol.framework",
+      "Sentry.framework",
+      "Snowflake.framework",
+      "Sparkle.framework",
+      "TBLibSQL.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold-start-ms": null
+  }
+}

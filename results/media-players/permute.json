@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "permute",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:11:17.295Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/permute.app",
+    "bundleId": null,
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 189662675,
+    "physicalBytes": 195694592,
+    "fileCount": 2546,
+    "arch": "unknown",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Charlie Monroe Software, s.r.o. (D43XN356JM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CMCore.framework",
+      "CMCoreMacros_-1ABA238822B21876_PackageProduct.framework",
+      "CMCoreUI.framework",
+      "CMLicensing.framework",
+      "ExternalTask.framework",
+      "PermuteKit.framework",
+      "PermuteUIKit.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

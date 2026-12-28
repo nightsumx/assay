@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "ice",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:40.779Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/ice.app",
+    "bundleId": "com.jordanbaird.Ice",
+    "version": "1117",
+    "shortVersion": "0.11.12",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 7886424,
+    "physicalBytes": 8237056,
+    "fileCount": 135,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jordan Baird (K2ATHQPJDP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

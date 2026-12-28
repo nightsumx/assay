@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "kitty",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:11:50.179Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/kitty.app",
+    "bundleId": "net.kovidgoyal.kitty",
+    "version": "0.51.1",
+    "shortVersion": "0.51.1",
+    "minMacOS": "12.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 257172482,
+    "physicalBytes": 258772992,
+    "fileCount": 709,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kovid Goyal (NTY7FVCEKP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "flick",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:34.110Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Users/sum/Developer/flick/build/Flick.app",
+    "bundleId": "app.flick.mac",
+    "version": "1",
+    "shortVersion": "0.1.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 4031168,
+    "physicalBytes": 4038656,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Flick Dev",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

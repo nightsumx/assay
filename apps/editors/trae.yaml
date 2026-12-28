@@ -1,0 +1,18 @@
+id: trae
+category: editors
+name: Trae
+developer: ByteDance
+website: https://www.trae.ai/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: trae
+  localPaths:
+    - /Applications/Trae.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

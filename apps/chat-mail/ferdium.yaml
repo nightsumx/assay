@@ -1,0 +1,17 @@
+id: ferdium
+category: chat-mail
+name: Ferdium
+developer: Ferdium
+website: https://ferdium.org/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: ferdium
+  localPaths:
+    - /Applications/Ferdium.app
+capabilities:
+  im-chat: true
+  email: true
+  e2ee: false
+  native-notify: true

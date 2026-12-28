@@ -1,0 +1,18 @@
+id: pulsar
+category: editors
+name: Pulsar
+developer: Pulsar Edit
+website: https://pulsar-edit.dev/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: pulsar
+  localPaths:
+    - /Applications/Pulsar.app
+capabilities:
+  lsp: false
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: false
+  extensions: true

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "microsoft-edge",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:57:37.818Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/microsoft-edge.app",
+    "bundleId": "com.microsoft.edgemac",
+    "version": "159.0.4402.72",
+    "shortVersion": "159.0.4402.72",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1004975609,
+    "physicalBytes": 1025691648,
+    "fileCount": 637,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Microsoft Edge Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Microsoft Edge Framework.framework",
+      "OneAuth.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

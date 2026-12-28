@@ -1,0 +1,18 @@
+id: heptabase
+category: notes
+name: Heptabase
+developer: Heptabase
+website: https://heptabase.com/
+pricing: subscription
+priceNote: $12/mo
+openSource: false
+install:
+  brewCask: heptabase
+  localPaths:
+    - /Applications/Heptabase.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

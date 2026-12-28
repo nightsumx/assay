@@ -1,0 +1,17 @@
+id: cherry-studio
+category: ai-workbenches
+name: Cherry Studio
+developer: CherryHQ
+website: https://www.cherry-ai.com/
+pricing: free-oss
+priceNote: Free (AGPL)
+openSource: true
+install:
+  brewCask: cherry-studio
+  localPaths:
+    - /Applications/Cherry Studio.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

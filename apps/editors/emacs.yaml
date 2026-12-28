@@ -1,0 +1,18 @@
+id: emacs
+category: editors
+name: GNU Emacs
+developer: GNU
+website: https://emacsformacosx.com/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: emacs-app
+  localPaths:
+    - /Applications/Emacs.app
+capabilities:
+  lsp: true
+  multi-cursor: false
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

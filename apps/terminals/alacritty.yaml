@@ -1,0 +1,18 @@
+id: alacritty
+category: terminals
+name: Alacritty
+developer: Alacritty
+website: https://github.com/alacritty/alacritty/
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: alacritty
+  localPaths:
+    - /Applications/Alacritty.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: false
+  ligatures: false
+  image-proto: false
+  ssh-manager: false

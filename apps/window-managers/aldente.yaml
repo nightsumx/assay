@@ -1,0 +1,17 @@
+id: aldente
+category: window-managers
+name: AlDente
+developer: AppHouseKitchen
+website: https://apphousekitchen.com/
+pricing: freemium
+priceNote: Free / $27
+openSource: false
+install:
+  brewCask: aldente
+  localPaths:
+    - /Applications/AlDente.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

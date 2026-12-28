@@ -1,0 +1,18 @@
+id: vscode
+category: editors
+name: VS Code
+developer: Microsoft
+website: https://code.visualstudio.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: visual-studio-code
+  localPaths:
+    - /Applications/Visual Studio Code.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "warp",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:59.942Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Warp.app",
+    "bundleId": "dev.warp.Warp-Stable",
+    "version": "20240926.162135",
+    "shortVersion": "0.1.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 249218479,
+    "physicalBytes": 249122816,
+    "fileCount": 68,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Denver Technologies, Inc (2BBY89MBSN)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Sentry.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

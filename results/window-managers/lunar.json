@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "lunar",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:47.558Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/lunar.app",
+    "bundleId": "fyi.lunar.Lunar",
+    "version": "6.11.3",
+    "shortVersion": "6.11.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 39933772,
+    "physicalBytes": 40202240,
+    "fileCount": 140,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE LOW-TECH GUYS SRL (RDDXV84A73)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "WAYWindow.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

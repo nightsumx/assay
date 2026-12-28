@@ -1,0 +1,18 @@
+id: capacities
+category: notes
+name: Capacities
+developer: Capacities
+website: https://capacities.io/
+pricing: freemium
+priceNote: Free / $10/mo
+openSource: false
+install:
+  brewCask: capacities
+  localPaths:
+    - /Applications/Capacities.app
+capabilities:
+  local-files: false
+  offline-full: false
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

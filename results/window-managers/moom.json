@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "moom",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:47.570Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/moom.app",
+    "bundleId": "com.manytricks.Moom",
+    "version": "4180",
+    "shortVersion": "4.6.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 13915832,
+    "physicalBytes": 14385152,
+    "fileCount": 218,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Many Tricks (METK467GW2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

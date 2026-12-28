@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "mailmate",
+  "category": "chat-mail",
+  "measuredAt": "2026-12-28T17:57:45.406Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/mailmate.app",
+    "bundleId": "com.freron.MailMate",
+    "version": "5673",
+    "shortVersion": "1.13.2",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 18912310,
+    "physicalBytes": 19677184,
+    "fileCount": 326,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Freron Software (VP8UL4YCJC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

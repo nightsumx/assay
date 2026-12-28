@@ -1,0 +1,17 @@
+id: notion-calendar
+category: chat-mail
+name: Notion Calendar
+developer: Notion
+website: https://www.notion.com/product/calendar
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: notion-calendar
+  localPaths:
+    - /Applications/Notion Calendar.app
+capabilities:
+  im-chat: false
+  email: false
+  e2ee: false
+  native-notify: true

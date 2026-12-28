@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "rio",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:11:43.889Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/rio.app",
+    "bundleId": "com.raphaelamorim.rio",
+    "version": "0.6.0.20261226113743",
+    "shortVersion": "0.6.0",
+    "minMacOS": "10.15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 44613062,
+    "physicalBytes": 44621824,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hugo Amorim (V3V92VA6SS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

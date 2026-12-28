@@ -1,0 +1,17 @@
+id: stats
+category: window-managers
+name: Stats
+developer: Serhiy Mytrovtsiy
+website: https://github.com/exelban/stats
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: stats
+  localPaths:
+    - /Applications/Stats.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

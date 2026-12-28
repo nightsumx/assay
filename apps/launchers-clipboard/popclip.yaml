@@ -1,0 +1,18 @@
+id: popclip
+category: launchers-clipboard
+name: PopClip
+developer: Pilotmoon
+website: https://www.popclip.app/
+pricing: one-time-buyout
+priceNote: $24 buyout
+openSource: false
+install:
+  brewCask: popclip
+  localPaths:
+    - /Applications/PopClip.app
+capabilities:
+  app-launcher: false
+  clipboard-history: false
+  snippets: false
+  offline-local: true
+  extensions: true

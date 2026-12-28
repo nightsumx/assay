@@ -1,0 +1,17 @@
+id: monitorcontrol
+category: window-managers
+name: MonitorControl
+developer: MonitorControl
+website: https://github.com/MonitorControl/MonitorControl
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: monitorcontrol
+  localPaths:
+    - /Applications/MonitorControl.app
+capabilities:
+  window-snap: false
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

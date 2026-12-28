@@ -1,0 +1,17 @@
+id: telegram
+category: chat-mail
+name: Telegram
+developer: Telegram
+website: https://macos.telegram.org/
+pricing: free-oss
+priceNote: Free (GPL)
+openSource: true
+install:
+  brewCask: telegram
+  localPaths:
+    - /Applications/Telegram.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: true
+  native-notify: true

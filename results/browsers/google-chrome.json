@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "google-chrome",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:55:40.943Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Google Chrome.app",
+    "bundleId": "com.google.Chrome",
+    "version": "8154.113",
+    "shortVersion": "159.0.8154.113",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1575230481,
+    "physicalBytes": 1585926144,
+    "fileCount": 706,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Google Chrome Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Google LLC (EQHXZ8M8AV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Google Chrome Framework.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

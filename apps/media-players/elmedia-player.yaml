@@ -1,0 +1,17 @@
+id: elmedia-player
+category: media-players
+name: Elmedia Player
+developer: Electronic Team
+website: https://www.electronic.us/products/elmedia/
+pricing: freemium
+priceNote: Free / $20
+openSource: false
+install:
+  brewCask: elmedia-player
+  localPaths:
+    - /Applications/Elmedia Player.app
+capabilities:
+  video-play: true
+  audio-play: true
+  transcode-cut: false
+  offline-local: true

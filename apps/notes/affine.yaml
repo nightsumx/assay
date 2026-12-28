@@ -1,0 +1,18 @@
+id: affine
+category: notes
+name: AFFiNE
+developer: ToEverything
+website: https://affine.pro/
+pricing: freemium
+priceNote: OSS / Pro
+openSource: true
+install:
+  brewCask: affine
+  localPaths:
+    - /Applications/AFFiNE.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

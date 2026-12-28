@@ -1,0 +1,17 @@
+id: qq
+category: chat-mail
+name: QQ
+developer: Tencent
+website: https://im.qq.com/index/#/macos
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: qq
+  localPaths:
+    - /Applications/QQ.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: false
+  native-notify: true

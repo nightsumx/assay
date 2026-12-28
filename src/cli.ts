@@ -1,0 +1,402 @@
+#!/usr/bin/env bun
+import { existsSync } from 'node:fs';
+import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import pc from 'picocolors';
+import { inspectAppBundle } from './probes/bundle.ts';
+import { fetchAndExtractCaskApp } from './probes/fetch.ts';
+import { emptyRuntimeAudit } from './probes/runtime.ts';
+import { EphemeralMacVmSession } from './probes/vm.ts';
+import {
+  loadAppsForCategory,
+  loadCategories,
+  loadReportsForCategory,
+  validateRegistry,
+} from './registry/loader.ts';
+import type { AppSpec, AssayReport, CategorySpec, RuntimeStack, StaticBundleAudit } from './schema/types.ts';
+import { computeParetoFrontier } from './scoring/pareto.ts';
+import { buildStaticSite } from './site/generate.ts';
+
+const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const CACHE_ROOT = '/tmp/assay-cache';
+const CACHE_APPS_DIR = join(CACHE_ROOT, 'apps');
+
+function fmtSize(bytes: number): string {
+  const mb = bytes / (1024 * 1024);
+  if (mb >= 1024) return `${(mb / 1024).toFixed(2)} GB`;
+  if (mb >= 10) return `${mb.toFixed(1)} MB`;
+  return `${mb.toFixed(2)} MB`;
+}
+
+function fmtStack(stack: RuntimeStack): string {
+  switch (stack) {
+    case 'native-swift-objc': return pc.green('Native Swift/AppKit');
+    case 'native-rust': return pc.green('Native Rust');
+    case 'tauri': return pc.cyan('Tauri');
+    case 'qt': return pc.yellow('Qt / C++');
+    case 'electron': return pc.red('Electron');
+    case 'chromium-cef': return pc.red('Chromium CEF');
+    case 'jvm': return pc.red('JVM');
+    case 'flutter': return pc.yellow('Flutter');
+    case 'catalyst': return pc.yellow('Catalyst');
+    default: return pc.dim('Unknown');
+  }
+}
+
+async function hostMacOSVersion(): Promise<string> {
+  const proc = Bun.spawn(['sw_vers', '-productVersion'], { stdout: 'pipe' });
+  const text = await new Response(proc.stdout).text();
+  await proc.exited;
+  return text.trim() || 'unknown';
+}
+
+async function runPool<T, R>(items: T[], concurrency: number, fn: (item: T) => Promise<R>): Promise<R[]> {
+  const results = new Array<R>(items.length);
+  let cursor = 0;
+  const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (true) {
+      const idx = cursor++;
+      if (idx >= items.length) break;
+      results[idx] = await fn(items[idx]!);
+    }
+  });
+  await Promise.all(workers);
+  return results;
+}
+
+async function stageAppForVm(appId: string, hostPath: string): Promise<string> {
+  if (hostPath.startsWith('/System/') || hostPath.startsWith('/Applications/')) {
+    return hostPath;
+  }
+  if (hostPath.startsWith(`${CACHE_APPS_DIR}/`)) {
+    const strip = Bun.spawn(['xattr', '-dr', 'com.apple.quarantine', hostPath], { stdout: 'ignore', stderr: 'ignore' });
+    await strip.exited;
+    return hostPath;
+  }
+  await mkdir(CACHE_APPS_DIR, { recursive: true });
+  const staged = join(CACHE_APPS_DIR, `${appId}.app`);
+  await rm(staged, { recursive: true, force: true });
+  const proc = Bun.spawn(['ditto', hostPath, staged], { stdout: 'ignore', stderr: 'ignore' });
+  await proc.exited;
+  const strip = Bun.spawn(['xattr', '-dr', 'com.apple.quarantine', staged], { stdout: 'ignore', stderr: 'ignore' });
+  await strip.exited;
+  return staged;
+}
+
+async function cmdInspect(appPath: string, asJson: boolean): Promise<void> {
+  const resolved = resolve(appPath);
+  if (!existsSync(resolved)) {
+    console.error(`${pc.bold(pc.red('Not found'))} ${pc.yellow(resolved)}`);
+    process.exit(1);
+  }
+  const audit = await inspectAppBundle(resolved);
+  if (asJson) {
+    console.log(JSON.stringify(audit, null, 2));
+    return;
+  }
+
+  const name = resolved.split('/').pop() ?? resolved;
+  const ver = audit.shortVersion ?? audit.version ?? '—';
+  const telSummary = audit.staticTelemetrySdks.length === 0
+    ? pc.green('0 static telemetry SDKs')
+    : pc.red(`${audit.staticTelemetrySdks.length} detected (${audit.staticTelemetrySdks.join(', ')})`);
+
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.bold(name)} ${pc.dim(`v${ver}`)}`);
+  console.log(`  Bundle ID      ${audit.bundleId ?? pc.dim('none')}`);
+  console.log(`  Disk weight    ${pc.green(fmtSize(audit.logicalBytes))} ${pc.dim(`(${audit.fileCount.toLocaleString()} files, physical ${fmtSize(audit.physicalBytes)})`)}`);
+  console.log(`  Stack          ${fmtStack(audit.runtimeStack)} ${audit.stackEvidence.length ? pc.dim(`[${audit.stackEvidence.join(', ')}]`) : ''}`);
+  console.log(`  Architecture   ${audit.arch} ${pc.dim(`(min macOS ${audit.minMacOS ?? '—'}, daemon=${audit.isAgentDaemon})`)}`);
+  console.log(`  Signing        ${audit.codeSigned ? pc.green('Signed') : pc.yellow('Unsigned')} ${pc.dim(`hardened=${audit.hardenedRuntime} sandbox=${audit.sandboxed}`)}`);
+  if (audit.signerAuthority) {
+    console.log(`  Authority      ${pc.dim(audit.signerAuthority)}`);
+  }
+  console.log(`  Telemetry      ${telSummary}`);
+  if (audit.autoUpdaters.length > 0) {
+    console.log(`  Auto-updater   ${pc.dim(audit.autoUpdaters.join(', '))}`);
+  }
+}
+
+async function cmdValidate(): Promise<void> {
+  const res = await validateRegistry(REPO_ROOT);
+  if (res.errors.length > 0) {
+    console.error(`${pc.bold(pc.red('Registry invalid'))}`);
+    for (const err of res.errors) {
+      console.error(`  ✗ ${err}`);
+    }
+    process.exit(1);
+  }
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Validated ${res.categories} categories, ${res.apps} apps`);
+}
+
+async function runCategory(
+  category: CategorySpec,
+  opts: {
+    fetchCasks: boolean;
+    useVm: boolean;
+    force: boolean;
+    concurrency: number;
+    sharedVms?: EphemeralMacVmSession[];
+    cleanCacheAfter: boolean;
+  }
+): Promise<void> {
+  const apps = await loadAppsForCategory(REPO_ROOT, category.id);
+  const existingReports = await loadReportsForCategory(REPO_ROOT, category.id);
+  const outDir = join(REPO_ROOT, 'results', category.id);
+  await mkdir(outDir, { recursive: true });
+  const macVer = await hostMacOSVersion();
+
+  console.log(`${pc.bold(pc.magenta('assay'))} ${category.name} (${apps.length} apps, fetch=${opts.fetchCasks}, vm=${opts.useVm})`);
+
+  interface PreparedApp {
+    app: AppSpec;
+    appPath: string;
+    bundle: StaticBundleAudit;
+    isCachedExtract: boolean;
+  }
+
+  const prepared: PreparedApp[] = [];
+  const toRun = apps.filter((app) => {
+    if (opts.force) return true;
+    const prev = existingReports.get(app.id);
+    if (!prev) return true;
+    if (opts.useVm && !prev.runtime.measuredInVm) return true;
+    return false;
+  });
+
+  if (toRun.length === 0) {
+    console.log(`  ${pc.dim('All apps already measured (use --force to re-run)')}`);
+    return;
+  }
+
+  // Phase 1: Parallel fetch + static X-ray on host (saturates M4 Max cores, zero host app mutation).
+  await runPool(toRun, opts.concurrency, async (app) => {
+    const localPath = (app.install.localPaths ?? []).find((p) => existsSync(p));
+    let targetPath: string | null = localPath ?? null;
+    let isCachedExtract = false;
+
+    if (!targetPath && opts.fetchCasks && app.install.brewCask) {
+      try {
+        targetPath = await fetchAndExtractCaskApp(app.id, app.install.brewCask, CACHE_ROOT);
+        isCachedExtract = true;
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        console.log(`  ${pc.yellow('✗')} ${app.name.padEnd(20)} ${pc.dim(msg.slice(0, 80))}`);
+        return;
+      }
+    }
+
+    if (!targetPath) {
+      console.log(`  ${pc.dim('○')} ${app.name.padEnd(20)} ${pc.dim('not available locally')}`);
+      return;
+    }
+
+    try {
+      const bundle = await inspectAppBundle(targetPath);
+      const vmReadyPath = opts.useVm ? await stageAppForVm(app.id, targetPath) : targetPath;
+      prepared.push({ app, appPath: vmReadyPath, bundle, isCachedExtract });
+
+      // Always persist the real static X-ray immediately so an interrupted VM run
+      // never discards already-computed bundle audits.
+      const prev = existingReports.get(app.id);
+      if (!opts.useVm || !prev || opts.force) {
+        const report: AssayReport = {
+          schemaVersion: 1,
+          appId: app.id,
+          category: category.id,
+          measuredAt: new Date().toISOString(),
+          hostArch: process.arch,
+          hostMacOS: macVer,
+          mode: 'local-static',
+          bundle,
+          runtime: emptyRuntimeAudit(),
+          categoryMetrics: Object.fromEntries(category.metrics.map((m) => [m.id, null])),
+        };
+        await writeFile(join(outDir, `${app.id}.json`), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+      }
+
+      if (!opts.useVm) {
+        const tel = bundle.staticTelemetrySdks.length === 0
+          ? pc.green('0 SDKs')
+          : pc.red(`${bundle.staticTelemetrySdks.length} SDKs`);
+        console.log(
+          `  ${pc.green('✓')} ${app.name.padEnd(20)} ${fmtSize(bundle.logicalBytes).padStart(9)}  ${fmtStack(bundle.runtimeStack).padEnd(22)} ${tel}`
+        );
+      }
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      console.log(`  ${pc.yellow('✗')} ${app.name.padEnd(20)} ${pc.dim(msg.slice(0, 80))}`);
+    }
+  });
+
+  // Phase 2: Ephemeral Tart VM runtime probes (reuses shared VM pool across categories).
+  if (opts.useVm && prepared.length > 0 && opts.sharedVms && opts.sharedVms.length > 0) {
+    let cursor = 0;
+    await Promise.all(
+      opts.sharedVms.map(async (vm) => {
+        while (true) {
+          const idx = cursor++;
+          if (idx >= prepared.length) break;
+          const item = prepared[idx]!;
+          try {
+            const runtime = await vm.measureRuntime(item.appPath);
+            const report: AssayReport = {
+              schemaVersion: 1,
+              appId: item.app.id,
+              category: category.id,
+              measuredAt: new Date().toISOString(),
+              hostArch: vm.vmArch,
+              hostMacOS: vm.vmMacOS,
+              mode: 'vm-full',
+              bundle: item.bundle,
+              runtime,
+              categoryMetrics: Object.fromEntries(category.metrics.map((m) => [m.id, null])),
+            };
+            await writeFile(join(outDir, `${item.app.id}.json`), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+            const ramBytes = runtime.idleFootprintBytes ?? runtime.idleRssBytes;
+            const ramStr = ramBytes != null ? fmtSize(ramBytes).padStart(9) : pc.dim('        —');
+            const domCount = runtime.outboundDomains?.length ?? 0;
+            const tel = item.bundle.staticTelemetrySdks.length === 0
+              ? pc.green('0 SDKs')
+              : pc.red(`${item.bundle.staticTelemetrySdks.length} SDKs`);
+            const net = domCount === 0 ? pc.green('0 net') : pc.yellow(`${domCount} net`);
+            console.log(
+              `  ${pc.green('✓')} ${item.app.name.padEnd(20)} ${fmtSize(item.bundle.logicalBytes).padStart(9)}  ${ramStr}  ${fmtStack(item.bundle.runtimeStack).padEnd(22)} ${tel} · ${net}`
+            );
+          } catch (err) {
+            const msg = err instanceof Error ? err.message.split('\n')[0] : String(err);
+            console.log(
+              `  ${pc.yellow('~')} ${item.app.name.padEnd(20)} ${fmtSize(item.bundle.logicalBytes).padStart(9)}  ${pc.dim(`static-only (${msg?.slice(0, 48)})`)}`
+            );
+          }
+        }
+      })
+    );
+  }
+
+  if (opts.cleanCacheAfter) {
+    // Remove only children inside CACHE_APPS_DIR so the VirtioFS directory inode
+    // stays valid for the shared running VM pool across categories.
+    const entries = await readdir(CACHE_APPS_DIR).catch(() => [] as string[]);
+    await Promise.all(entries.map((e) => rm(join(CACHE_APPS_DIR, e), { recursive: true, force: true }).catch(() => {})));
+  }
+
+  const reports = await loadReportsForCategory(REPO_ROOT, category.id);
+  const pareto = computeParetoFrontier(category, apps, reports);
+  const winners = pareto.filter((p) => p.isParetoOptimal).map((p) => p.name);
+  console.log(`  ${pc.dim(`Measured ${reports.size}/${apps.length} · Pareto:`)} ${pc.green(winners.join(', ') || 'none')}`);
+}
+
+async function cmdRun(target: string, flags: Set<string>): Promise<void> {
+  const categories = await loadCategories(REPO_ROOT);
+  const selected = target === 'all'
+    ? categories
+    : categories.filter((c) => c.id === target);
+
+  if (selected.length === 0) {
+    console.error(`${pc.bold(pc.red('Unknown category'))} ${target}`);
+    process.exit(1);
+  }
+
+  const useVm = flags.has('--vm');
+  const fetchCasks = flags.has('--fetch') || useVm;
+  const force = flags.has('--force');
+  const vmCount = flags.has('--vm2') ? 2 : 1;
+
+  // Boot the ephemeral Tart VM pool ONCE and reuse across all selected categories
+  // so multi-category runs pay the macOS boot cost only once.
+  const allVms: EphemeralMacVmSession[] = [];
+  const activeVms: EphemeralMacVmSession[] = [];
+  if (useVm) {
+    await mkdir(CACHE_APPS_DIR, { recursive: true });
+    for (let i = 0; i < Math.min(2, Math.max(1, vmCount)); i++) {
+      allVms.push(
+        new EphemeralMacVmSession({
+          baseVm: 'mac-test',
+          settleSeconds: 8,
+          cacheAppsDir: CACHE_APPS_DIR,
+          slotId: `v${i + 1}`,
+          slotIndex: i,
+        })
+      );
+    }
+    console.log(`${pc.bold(pc.magenta('assay'))} ${pc.dim(`Booting ${allVms.length} throwaway Tart VM(s)...`)}`);
+    const startResults = await Promise.allSettled(
+      allVms.map(async (vm, idx) => {
+        if (idx > 0) await Bun.sleep(idx * 4000);
+        await vm.start();
+        return vm;
+      })
+    );
+    for (const res of startResults) {
+      if (res.status === 'fulfilled') {
+        activeVms.push(res.value);
+      } else {
+        const msg = res.reason instanceof Error ? res.reason.message : String(res.reason);
+        console.log(`  ${pc.yellow('!')} ${pc.dim(`VM slot failed to boot (${msg.slice(0, 80)})`)}`);
+      }
+    }
+    if (activeVms.length === 0) {
+      await Promise.all(allVms.map((vm) => vm.close()));
+      throw new Error('All ephemeral Tart VMs failed to boot');
+    }
+    console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} ${activeVms.length} VM(s) ready`);
+  }
+
+  try {
+    for (const cat of selected) {
+      await runCategory(cat, {
+        fetchCasks,
+        useVm,
+        force,
+        concurrency: 10,
+        sharedVms: activeVms,
+        cleanCacheAfter: target === 'all',
+      });
+    }
+  } finally {
+    if (allVms.length > 0) {
+      console.log(`${pc.bold(pc.magenta('assay'))} ${pc.dim(`Tearing down ${allVms.length} throwaway Tart VM(s)...`)}`);
+      await Promise.all(allVms.map((vm) => vm.close()));
+    }
+  }
+}
+
+async function cmdBuildSite(): Promise<void> {
+  const out = await buildStaticSite(REPO_ROOT);
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Built static leaderboard`);
+  console.log(`  ✓ ${out.htmlPath}  ${fmtSize(out.htmlBytes)}`);
+  console.log(`  ✓ ${out.dataPath}  ${out.measuredApps} measured / ${out.totalApps} total apps`);
+}
+
+function printHelp(): void {
+  console.log(`${pc.bold(pc.magenta('assay'))} — empirical software purity & bloat benchmark engine`);
+  console.log(`  assay inspect <path.app> [--json]            Read-only X-ray on any macOS .app`);
+  console.log(`  assay validate                               Validate all category & app YAML specs`);
+  console.log(`  assay run <category|all> [--fetch] [--vm]    Run static (+ optional Tart VM) assay`);
+  console.log(`  assay build-site                             Generate static leaderboard into dist/`);
+}
+
+const args = process.argv.slice(2);
+const cmd = args[0];
+const flags = new Set(args.filter((a) => a.startsWith('--')));
+
+if (!cmd || cmd === '-h' || cmd === '--help') {
+  printHelp();
+} else if (cmd === 'inspect') {
+  const target = args[1];
+  if (!target) { printHelp(); process.exit(1); }
+  await cmdInspect(target, flags.has('--json'));
+} else if (cmd === 'validate') {
+  await cmdValidate();
+} else if (cmd === 'run') {
+  const target = args[1];
+  if (!target) { printHelp(); process.exit(1); }
+  await cmdRun(target, flags);
+} else if (cmd === 'build-site') {
+  await cmdBuildSite();
+} else {
+  console.error(`${pc.bold(pc.red('Unknown command'))} ${cmd}`);
+  printHelp();
+  process.exit(1);
+}

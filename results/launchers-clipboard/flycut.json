@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "flycut",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:13.768Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/flycut.app",
+    "bundleId": "com.generalarcade.flycut",
+    "version": "9",
+    "shortVersion": "1.9.6",
+    "minMacOS": "10.10",
+    "isAgentDaemon": true,
+    "logicalBytes": 1990404,
+    "physicalBytes": 2076672,
+    "fileCount": 36,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: General Arcade (Pte. Ltd.) (S8JLSG5ES7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MJCloudKitUserDefaultsSync.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

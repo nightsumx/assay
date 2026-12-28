@@ -1,0 +1,18 @@
+id: zen
+category: browsers
+name: Zen Browser
+developer: Zen Team
+website: https://zen-browser.app/
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: zen
+  localPaths:
+    - /Applications/Zen.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: true
+  profiles: true
+  devtools: true

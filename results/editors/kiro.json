@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "kiro",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:59:42.079Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/kiro.app",
+    "bundleId": "dev.kiro.desktop",
+    "version": "1.7.76",
+    "shortVersion": "1.7.76",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 956673643,
+    "physicalBytes": 972701696,
+    "fileCount": 6127,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AMZN Mobile LLC (94KV3E626L)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

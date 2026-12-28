@@ -1,0 +1,17 @@
+id: orbstack
+category: api-git-db
+name: OrbStack
+developer: OrbStack
+website: https://orbstack.dev/
+pricing: freemium
+priceNote: Free personal / $8/mo
+openSource: false
+install:
+  brewCask: orbstack
+  localPaths:
+    - /Applications/OrbStack.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: false
+  offline-local: true

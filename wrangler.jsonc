@@ -1,0 +1,15 @@
+{
+  "name": "assay-www",
+  "account_id": "90a866fd8bf964c3ae839061a40e3e7e",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "assay.flowsrun.com",
+      "custom_domain": true
+    }
+  ],
+  "workers_dev": false
+}

@@ -1,0 +1,20 @@
+id: flameshot
+category: screen-capture
+name: Flameshot
+developer: Flameshot
+website: https://flameshot.org/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: flameshot
+  localPaths:
+    - /Applications/Flameshot.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: true
+  screen-recording: false
+  clip-trim: false

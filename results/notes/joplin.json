@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "joplin",
+  "category": "notes",
+  "measuredAt": "2026-12-28T18:03:37.435Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/joplin.app",
+    "bundleId": "net.cozic.joplin-desktop",
+    "version": "3.7.27",
+    "shortVersion": "3.7.27",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 614000616,
+    "physicalBytes": 615129088,
+    "fileCount": 379,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Laurent Cozic (A9BXAFS6CT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search-10k-notes-ms": null
+  }
+}

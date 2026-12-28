@@ -1,0 +1,18 @@
+id: zed
+category: editors
+name: Zed
+developer: Zed Industries
+website: https://zed.dev/
+pricing: free-oss
+priceNote: Free (GPL/Apache)
+openSource: true
+install:
+  brewCask: zed
+  localPaths:
+    - /Applications/Zed.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

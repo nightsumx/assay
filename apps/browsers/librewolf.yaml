@@ -1,0 +1,18 @@
+id: librewolf
+category: browsers
+name: LibreWolf
+developer: LibreWolf
+website: https://librewolf.net/
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: librewolf
+  localPaths:
+    - /Applications/LibreWolf.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: false
+  profiles: true
+  devtools: true

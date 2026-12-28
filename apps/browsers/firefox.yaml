@@ -1,0 +1,18 @@
+id: firefox
+category: browsers
+name: Firefox
+developer: Mozilla
+website: https://www.mozilla.org/firefox/
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: firefox
+  localPaths:
+    - /Applications/Firefox.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: true
+  profiles: true
+  devtools: true

@@ -1,0 +1,18 @@
+id: yoink
+category: launchers-clipboard
+name: Yoink
+developer: Eternal Storms
+website: https://eternalstorms.at/yoink/mac/
+pricing: one-time-buyout
+priceNote: $9 buyout
+openSource: false
+install:
+  brewCask: yoink
+  localPaths:
+    - /Applications/Yoink.app
+capabilities:
+  app-launcher: false
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

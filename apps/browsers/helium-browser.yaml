@@ -1,0 +1,18 @@
+id: helium-browser
+category: browsers
+name: Helium
+developer: imput
+website: https://helium.computer/
+pricing: free-oss
+priceNote: Free (GPL)
+openSource: true
+install:
+  brewCask: helium-browser
+  localPaths:
+    - /Applications/Helium.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: false
+  profiles: true
+  devtools: true

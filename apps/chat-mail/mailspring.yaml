@@ -1,0 +1,17 @@
+id: mailspring
+category: chat-mail
+name: Mailspring
+developer: Foundry 376
+website: https://getmailspring.com/
+pricing: freemium
+priceNote: Free / $8/mo
+openSource: true
+install:
+  brewCask: mailspring
+  localPaths:
+    - /Applications/Mailspring.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: false
+  native-notify: true

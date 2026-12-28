@@ -1,0 +1,17 @@
+id: sequel-ace
+category: api-git-db
+name: Sequel Ace
+developer: Sequel Ace
+website: https://github.com/Sequel-Ace/Sequel-Ace
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: sequel-ace
+  localPaths:
+    - /Applications/Sequel Ace.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: true
+  offline-local: true

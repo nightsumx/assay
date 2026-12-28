@@ -1,0 +1,17 @@
+id: proxyman
+category: api-git-db
+name: Proxyman
+developer: Proxyman
+website: https://proxyman.com/
+pricing: freemium
+priceNote: Free / $69
+openSource: false
+install:
+  brewCask: proxyman
+  localPaths:
+    - /Applications/Proxyman.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

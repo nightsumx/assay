@@ -1,0 +1,18 @@
+id: extraterm
+category: terminals
+name: Extraterm
+developer: Simon Edwards
+website: https://extraterm.org/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: extraterm
+  localPaths:
+    - /Applications/ExtratermQt.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

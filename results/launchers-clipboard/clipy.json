@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "clipy",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:17.138Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/clipy.app",
+    "bundleId": "com.clipy-app.Clipy",
+    "version": "2.0.0",
+    "shortVersion": "2.0.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 40217599,
+    "physicalBytes": 40685568,
+    "fileCount": 187,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shunsuke Furubayashi (BBCHAJ584H)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Mixpanel",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

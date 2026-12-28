@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "alacritty",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:50.743Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/alacritty.app",
+    "bundleId": "org.alacritty",
+    "version": "1",
+    "shortVersion": "0.17.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 14643059,
+    "physicalBytes": 14671872,
+    "fileCount": 13,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit/Swift + embedded Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

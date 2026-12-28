@@ -1,0 +1,17 @@
+id: apple-terminal
+category: terminals
+name: Apple Terminal
+developer: Apple
+website: https://support.apple.com/guide/terminal/welcome/mac
+pricing: built-in
+priceNote: Built-in macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Utilities/Terminal.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: false

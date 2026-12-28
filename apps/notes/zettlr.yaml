@@ -1,0 +1,18 @@
+id: zettlr
+category: notes
+name: Zettlr
+developer: Hendrik Erz
+website: https://www.zettlr.com/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: zettlr
+  localPaths:
+    - /Applications/Zettlr.app
+capabilities:
+  local-files: true
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

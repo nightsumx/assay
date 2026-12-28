@@ -1,0 +1,18 @@
+id: vivaldi
+category: browsers
+name: Vivaldi
+developer: Vivaldi
+website: https://vivaldi.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: vivaldi
+  localPaths:
+    - /Applications/Vivaldi.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: true
+  profiles: true
+  devtools: true

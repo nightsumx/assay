@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "hiddenbar",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:39.224Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/hiddenbar.app",
+    "bundleId": "com.dwarvesv.minimalbar",
+    "version": "27",
+    "shortVersion": "1.15.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 7643116,
+    "physicalBytes": 7827456,
+    "fileCount": 97,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dwarves Foundation Company Limited (W777S7V8TN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

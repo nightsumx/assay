@@ -1,0 +1,17 @@
+id: msty
+category: ai-workbenches
+name: Msty
+developer: Msty
+website: https://msty.app/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: msty
+  localPaths:
+    - /Applications/Msty.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

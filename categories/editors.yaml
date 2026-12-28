@@ -1,0 +1,26 @@
+id: editors
+name: Code Editors
+tagline: Native vs Electron vs JVM code editors and IDEs measured on real disk
+  weight and RAM.
+capabilities:
+  - id: lsp
+    label: LSP / IntelliSense
+    description: Language Server diagnostics and completions.
+  - id: multi-cursor
+    label: Multi-Cursor
+    description: Multiple simultaneous selections.
+  - id: git-builtin
+    label: Built-in Git
+    description: Diff gutter, staging, commit UI.
+  - id: terminal-builtin
+    label: Integrated Terminal
+    description: Built-in shell panel.
+  - id: extensions
+    label: Plugin Ecosystem
+    description: Third-party extensions or plugins.
+metrics:
+  - id: open-100mb-file-ms
+    label: Open 100MB File
+    unit: ms
+    direction: lower-is-better
+    description: Time to open and render a 100MB minified file.

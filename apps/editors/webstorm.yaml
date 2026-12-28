@@ -1,0 +1,18 @@
+id: webstorm
+category: editors
+name: WebStorm
+developer: JetBrains
+website: https://www.jetbrains.com/webstorm/
+pricing: freemium
+priceNote: Free non-comm / Sub
+openSource: false
+install:
+  brewCask: webstorm
+  localPaths:
+    - /Applications/WebStorm.app
+capabilities:
+  lsp: true
+  multi-cursor: true
+  git-builtin: true
+  terminal-builtin: true
+  extensions: true

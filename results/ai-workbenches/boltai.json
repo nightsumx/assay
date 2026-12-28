@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "boltai",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:50:52.107Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/boltai.app",
+    "bundleId": "co.podzim.boltai-mobile",
+    "version": "309",
+    "shortVersion": "3.2.2",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 198153429,
+    "physicalBytes": 199008256,
+    "fileCount": 362,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Podzim LLC (6D5N473QP3)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

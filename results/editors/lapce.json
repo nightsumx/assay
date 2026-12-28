@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "lapce",
+  "category": "editors",
+  "measuredAt": "2026-12-28T17:58:53.973Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/lapce.app",
+    "bundleId": "io.lapce",
+    "version": "1",
+    "shortVersion": "0.4.6",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 94653054,
+    "physicalBytes": 94662656,
+    "fileCount": 4,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dongdong Zhou (CYSGAZFR8D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open-100mb-file-ms": null
+  }
+}

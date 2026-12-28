@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "shottr",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:40.512Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/shottr.app",
+    "bundleId": "cc.ffitch.shottr",
+    "version": "154",
+    "shortVersion": "1.10.0",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 7266713,
+    "physicalBytes": 7376896,
+    "fileCount": 42,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Max Kovalenko (2Y683PRQWN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

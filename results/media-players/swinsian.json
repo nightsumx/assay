@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "swinsian",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:02:07.820Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/swinsian.app",
+    "bundleId": "com.swinsian.Swinsian",
+    "version": "655",
+    "shortVersion": "3.1.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 61812918,
+    "physicalBytes": 62730240,
+    "fileCount": 399,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: James Burton (L3F8JS4ERD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CrashReporter.framework",
+      "PEGKit.framework",
+      "RegexKitLite.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

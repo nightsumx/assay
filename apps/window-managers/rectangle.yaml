@@ -1,0 +1,17 @@
+id: rectangle
+category: window-managers
+name: Rectangle
+developer: Ryan Hanson
+website: https://rectangleapp.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: rectangle
+  localPaths:
+    - /Applications/Rectangle.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

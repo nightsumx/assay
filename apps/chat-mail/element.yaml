@@ -1,0 +1,17 @@
+id: element
+category: chat-mail
+name: Element
+developer: New Vector
+website: https://element.io/get-started
+pricing: free-oss
+priceNote: Free (Apache)
+openSource: true
+install:
+  brewCask: element
+  localPaths:
+    - /Applications/Element.app
+capabilities:
+  im-chat: true
+  email: false
+  e2ee: true
+  native-notify: true

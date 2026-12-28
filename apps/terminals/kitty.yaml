@@ -1,0 +1,18 @@
+id: kitty
+category: terminals
+name: Kitty
+developer: Kovid Goyal
+website: https://github.com/kovidgoyal/kitty
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: kitty
+  localPaths:
+    - /Applications/kitty.app
+capabilities:
+  gpu-accel: true
+  splits-tabs: true
+  ligatures: true
+  image-proto: true
+  ssh-manager: false

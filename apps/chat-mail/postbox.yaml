@@ -1,0 +1,17 @@
+id: postbox
+category: chat-mail
+name: Postbox
+developer: eM Client
+website: https://www.postbox-inc.com/
+pricing: one-time-buyout
+priceNote: Legacy buyout
+openSource: false
+install:
+  brewCask: postbox
+  localPaths:
+    - /Applications/Postbox.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: false
+  native-notify: true

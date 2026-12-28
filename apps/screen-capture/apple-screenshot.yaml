@@ -1,0 +1,19 @@
+id: apple-screenshot
+category: screen-capture
+name: Apple Screenshot
+developer: Apple
+website: https://support.apple.com/guide/mac-help/take-a-screenshot-mh26782/mac
+pricing: built-in
+priceNote: Built-in macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Utilities/Screenshot.app
+capabilities:
+  region-screenshot: true
+  inline-annotate: true
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: false
+  screen-recording: true
+  clip-trim: true

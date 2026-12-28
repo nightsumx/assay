@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "gpt4all",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:51:45.437Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/gpt4all.app",
+    "bundleId": "com.yourcompany.installerbase",
+    "version": "4.8.1",
+    "shortVersion": "4.8.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 339268210,
+    "physicalBytes": 339283968,
+    "fileCount": 6,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nomic, Inc (PA) (6P9A8WD2QJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

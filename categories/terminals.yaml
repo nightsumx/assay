@@ -1,0 +1,26 @@
+id: terminals
+name: Terminals
+tagline: macOS terminal emulators compared on GPU rendering, binary weight, and
+  idle footprint.
+capabilities:
+  - id: gpu-accel
+    label: GPU Rendered
+    description: Metal / OpenGL accelerated glyph rendering.
+  - id: splits-tabs
+    label: Splits & Tabs
+    description: Native split panes and tabs without tmux.
+  - id: ligatures
+    label: Ligatures
+    description: Programming font ligatures & TrueColor.
+  - id: image-proto
+    label: Inline Images
+    description: Kitty / Sixel / iTerm2 image protocol.
+  - id: ssh-manager
+    label: SSH Manager
+    description: Built-in remote host vault / SFTP.
+metrics:
+  - id: scroll-100k-lines-ms
+    label: 100K Line Cat
+    unit: ms
+    direction: lower-is-better
+    description: Time to flush 100,000 lines of UTF-8 text.

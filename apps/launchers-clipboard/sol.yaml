@@ -1,0 +1,18 @@
+id: sol
+category: launchers-clipboard
+name: Sol
+developer: Oscar Franco
+website: https://github.com/ospfranco/sol
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: sol
+  localPaths:
+    - /Applications/Sol.app
+capabilities:
+  app-launcher: true
+  clipboard-history: true
+  snippets: false
+  offline-local: true
+  extensions: false

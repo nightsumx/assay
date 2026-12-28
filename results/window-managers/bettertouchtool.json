@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "bettertouchtool",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:52.003Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/bettertouchtool.app",
+    "bundleId": "com.hegenberg.BetterTouchTool",
+    "version": "2026122204",
+    "shortVersion": "6.1253",
+    "minMacOS": "12",
+    "isAgentDaemon": true,
+    "logicalBytes": 272189491,
+    "physicalBytes": 281411584,
+    "fileCount": 3362,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: folivora.AI GmbH (DAFVSXZ82P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BTTPluginSupport.framework",
+      "Ensembles.framework",
+      "HexFiend.framework",
+      "LetsMove.framework",
+      "MIKMIDI.framework",
+      "SoulverCore.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

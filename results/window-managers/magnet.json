@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "magnet",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:39.819Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Magnet.app",
+    "bundleId": "com.crowdcafe.windowmagnet",
+    "version": "122",
+    "shortVersion": "2.12.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 8674689,
+    "physicalBytes": 5574656,
+    "fileCount": 217,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Apple Mac OS Application Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "EventToolbox.framework",
+      "MASShortcut.framework",
+      "MASValidator.framework",
+      "MagnetAccessibility.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

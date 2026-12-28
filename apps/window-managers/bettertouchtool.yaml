@@ -1,0 +1,17 @@
+id: bettertouchtool
+category: window-managers
+name: BetterTouchTool
+developer: folivora.ai
+website: https://folivora.ai/
+pricing: one-time-buyout
+priceNote: $12 / $24 lifetime
+openSource: false
+install:
+  brewCask: bettertouchtool
+  localPaths:
+    - /Applications/BetterTouchTool.app
+capabilities:
+  window-snap: true
+  menubar-util: true
+  daemon-light: true
+  offline-local: true

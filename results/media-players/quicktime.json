@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "quicktime",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:38.937Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/System/Applications/QuickTime Player.app",
+    "bundleId": "com.apple.QuickTimePlayerX",
+    "version": "1216.2",
+    "shortVersion": "10.5",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 6624092,
+    "physicalBytes": 4108288,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

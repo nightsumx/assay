@@ -1,0 +1,18 @@
+id: waterfox
+category: browsers
+name: Waterfox
+developer: Waterfox
+website: https://www.waterfox.net/
+pricing: free-oss
+priceNote: Free (MPL)
+openSource: true
+install:
+  brewCask: waterfox
+  localPaths:
+    - /Applications/Waterfox.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: true
+  profiles: true
+  devtools: true

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "macwhisper",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:51:13.587Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/macwhisper.app",
+    "bundleId": "com.goodsnooze.MacWhisper",
+    "version": "1640",
+    "shortVersion": "16.4",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 298713358,
+    "physicalBytes": 300310528,
+    "fileCount": 697,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jordi Bruin (8Q7TMPA46J)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ArgmaxOSSDynamic.framework",
+      "ArgmaxSDK.framework",
+      "CTranscribe.framework",
+      "RecordKit.framework",
+      "Sparkle.framework",
+      "YbridOgg.framework",
+      "YbridOpus.framework",
+      "whisper.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

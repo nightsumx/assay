@@ -1,0 +1,17 @@
+id: plex
+category: media-players
+name: Plex
+developer: Plex
+website: https://www.plex.tv/
+pricing: freemium
+priceNote: Free / Plex Pass
+openSource: false
+install:
+  brewCask: plex
+  localPaths:
+    - /Applications/Plex.app
+capabilities:
+  video-play: true
+  audio-play: true
+  transcode-cut: false
+  offline-local: false

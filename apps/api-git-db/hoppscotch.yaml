@@ -1,0 +1,17 @@
+id: hoppscotch
+category: api-git-db
+name: Hoppscotch
+developer: Hoppscotch
+website: https://hoppscotch.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: hoppscotch
+  localPaths:
+    - /Applications/Hoppscotch.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

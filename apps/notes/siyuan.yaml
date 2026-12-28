@@ -1,0 +1,18 @@
+id: siyuan
+category: notes
+name: SiYuan
+developer: b3log
+website: https://github.com/siyuan-note/siyuan
+pricing: freemium
+priceNote: OSS / Sync buyout
+openSource: true
+install:
+  brewCask: siyuan
+  localPaths:
+    - /Applications/SiYuan.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

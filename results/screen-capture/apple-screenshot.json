@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-screenshot",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:34.248Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/System/Applications/Utilities/Screenshot.app",
+    "bundleId": "com.apple.screenshot.launcher",
+    "version": "61",
+    "shortVersion": "1.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": true,
+    "logicalBytes": 454902,
+    "physicalBytes": 339968,
+    "fileCount": 8,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Foundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

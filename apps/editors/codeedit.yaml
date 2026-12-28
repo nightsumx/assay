@@ -1,0 +1,18 @@
+id: codeedit
+category: editors
+name: CodeEdit
+developer: CodeEdit
+website: https://www.codeedit.app/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: codeedit
+  localPaths:
+    - /Applications/CodeEdit.app
+capabilities:
+  lsp: true
+  multi-cursor: false
+  git-builtin: true
+  terminal-builtin: true
+  extensions: false

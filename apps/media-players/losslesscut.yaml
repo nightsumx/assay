@@ -1,0 +1,17 @@
+id: losslesscut
+category: media-players
+name: LosslessCut
+developer: Mikael Finstad
+website: https://losslesscut.app/
+pricing: free-oss
+priceNote: Free (GPL-2.0)
+openSource: true
+install:
+  brewCask: losslesscut
+  localPaths:
+    - /Applications/LosslessCut.app
+capabilities:
+  video-play: true
+  audio-play: false
+  transcode-cut: true
+  offline-local: true

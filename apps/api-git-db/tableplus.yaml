@@ -1,0 +1,17 @@
+id: tableplus
+category: api-git-db
+name: TablePlus
+developer: TablePlus
+website: https://tableplus.com/
+pricing: one-time-buyout
+priceNote: Free / $99
+openSource: false
+install:
+  brewCask: tableplus
+  localPaths:
+    - /Applications/TablePlus.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: true
+  offline-local: true

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "arc",
+  "category": "browsers",
+  "measuredAt": "2026-12-28T17:55:40.794Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Arc.app",
+    "bundleId": "company.thebrowser.Browser",
+    "version": "49250",
+    "shortVersion": "1.40.1",
+    "minMacOS": "12.1.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 767482905,
+    "physicalBytes": 761425920,
+    "fileCount": 829,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The Browser Company of New York Inc. (S6N382Y83G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ArcCore.framework",
+      "Lottie.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tabs-20-ram-mb": null
+  }
+}

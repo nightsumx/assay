@@ -1,0 +1,17 @@
+id: bruno
+category: api-git-db
+name: Bruno
+developer: Bruno
+website: https://www.usebruno.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: bruno
+  localPaths:
+    - /Applications/Bruno.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

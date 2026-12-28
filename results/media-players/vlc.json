@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "vlc",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:12:37.623Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/vlc.app",
+    "bundleId": "org.videolan.vlc",
+    "version": "3.0.24",
+    "shortVersion": "3.0.24",
+    "minMacOS": "10.7.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 150870307,
+    "physicalBytes": 154292224,
+    "fileCount": 1417,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: VideoLAN (75GAHG3SZQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Breakpad.framework",
+      "Growl.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

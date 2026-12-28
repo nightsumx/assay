@@ -1,0 +1,17 @@
+id: alt-tab
+category: window-managers
+name: AltTab
+developer: Louis Pontoise
+website: https://alt-tab.app/
+pricing: free-oss
+priceNote: Free (GPL-3.0)
+openSource: true
+install:
+  brewCask: alt-tab
+  localPaths:
+    - /Applications/AltTab.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

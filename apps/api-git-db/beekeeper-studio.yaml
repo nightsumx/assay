@@ -1,0 +1,17 @@
+id: beekeeper-studio
+category: api-git-db
+name: Beekeeper Studio
+developer: Beekeeper
+website: https://www.beekeeperstudio.io/
+pricing: freemium
+priceNote: OSS / Pro
+openSource: true
+install:
+  brewCask: beekeeper-studio
+  localPaths:
+    - /Applications/Beekeeper Studio.app
+capabilities:
+  http-client: false
+  git-gui: false
+  db-client: true
+  offline-local: true

@@ -1,0 +1,19 @@
+id: screenflare
+category: screen-capture
+name: Screenflare
+developer: Screenflare
+website: https://screenflare.app
+pricing: one-time-buyout
+priceNote: One-time license
+openSource: false
+install:
+  localPaths:
+    - /Applications/Screenflare.app
+capabilities:
+  region-screenshot: false
+  inline-annotate: false
+  scrolling-capture: false
+  offline-ocr: false
+  desktop-pin: false
+  screen-recording: true
+  clip-trim: true

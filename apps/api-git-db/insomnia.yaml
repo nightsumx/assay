@@ -1,0 +1,17 @@
+id: insomnia
+category: api-git-db
+name: Insomnia
+developer: Kong
+website: https://insomnia.rest/
+pricing: freemium
+priceNote: Free / Pro
+openSource: true
+install:
+  brewCask: insomnia
+  localPaths:
+    - /Applications/Insomnia.app
+capabilities:
+  http-client: true
+  git-gui: false
+  db-client: false
+  offline-local: true

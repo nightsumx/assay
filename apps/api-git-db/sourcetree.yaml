@@ -1,0 +1,17 @@
+id: sourcetree
+category: api-git-db
+name: Sourcetree
+developer: Atlassian
+website: https://www.sourcetreeapp.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: sourcetree
+  localPaths:
+    - /Applications/Sourcetree.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: true

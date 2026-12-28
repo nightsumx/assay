@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "betterdisplay",
+  "category": "window-managers",
+  "measuredAt": "2026-12-28T18:05:41.684Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/betterdisplay.app",
+    "bundleId": "pro.betterdisplay.BetterDisplay",
+    "version": "50131",
+    "shortVersion": "4.3.7",
+    "minMacOS": "13.2",
+    "isAgentDaemon": true,
+    "logicalBytes": 60165412,
+    "physicalBytes": 60645376,
+    "fileCount": 219,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Istvan Toth (299YSU96J7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

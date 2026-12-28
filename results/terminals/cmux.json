@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "cmux",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:46.156Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/cmux.app",
+    "bundleId": "com.cmuxterm.app",
+    "version": "90",
+    "shortVersion": "0.64.10",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 177444938,
+    "physicalBytes": 179462144,
+    "fileCount": 620,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Manaflow, Inc. (7WLXT3NR37)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

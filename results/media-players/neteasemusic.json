@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "neteasemusic",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:01:30.234Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/NeteaseMusic.app",
+    "bundleId": "com.netease.163music",
+    "version": "3480",
+    "shortVersion": "3.1.15",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 370000973,
+    "physicalBytes": 370769920,
+    "fileCount": 415,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hangzhou Netease Cloud Music Technology Co., Ltd. (43B53CMF9D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AudioCodec.framework",
+      "Chromium Embedded Framework.framework",
+      "FLAC.framework",
+      "MAC.framework",
+      "NetworkStrategy.framework",
+      "Sparkle.framework",
+      "WowNetPylon.framework",
+      "nertc_sdk_Mac.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

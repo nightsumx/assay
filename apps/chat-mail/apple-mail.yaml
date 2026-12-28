@@ -1,0 +1,16 @@
+id: apple-mail
+category: chat-mail
+name: Apple Mail
+developer: Apple
+website: https://support.apple.com/guide/mail/welcome/mac
+pricing: built-in
+priceNote: Built-in macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Mail.app
+capabilities:
+  im-chat: false
+  email: true
+  e2ee: false
+  native-notify: true

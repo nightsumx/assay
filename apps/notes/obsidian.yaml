@@ -1,0 +1,18 @@
+id: obsidian
+category: notes
+name: Obsidian
+developer: Obsidian
+website: https://obsidian.md/
+pricing: freemium
+priceNote: Free / Sync $4/mo
+openSource: false
+install:
+  brewCask: obsidian
+  localPaths:
+    - /Applications/Obsidian.app
+capabilities:
+  local-files: true
+  offline-full: true
+  backlinks: true
+  wysiwyg-md: true
+  export-pdf: true

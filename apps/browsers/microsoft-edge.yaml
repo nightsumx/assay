@@ -1,0 +1,18 @@
+id: microsoft-edge
+category: browsers
+name: Microsoft Edge
+developer: Microsoft
+website: https://www.microsoft.com/en-us/edge?form=
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: microsoft-edge
+  localPaths:
+    - /Applications/Microsoft Edge.app
+capabilities:
+  extensions: true
+  adblock-builtin: false
+  vertical-tabs: true
+  profiles: true
+  devtools: true

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "paste",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:20.912Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/paste.app",
+    "bundleId": "com.wiheads.paste-direct",
+    "version": "29959954",
+    "shortVersion": "7.2.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 61662459,
+    "physicalBytes": 61960192,
+    "fileCount": 167,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Paste Team (4788TTJ39Y)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

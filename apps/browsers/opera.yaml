@@ -1,0 +1,18 @@
+id: opera
+category: browsers
+name: Opera
+developer: Opera
+website: https://www.opera.com/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: opera
+  localPaths:
+    - /Applications/Opera.app
+capabilities:
+  extensions: true
+  adblock-builtin: true
+  vertical-tabs: false
+  profiles: true
+  devtools: true

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "opencode",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:51:48.112Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/opencode.app",
+    "bundleId": "ai.opencode.desktop",
+    "version": "20607",
+    "shortVersion": "2.6.7",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 354884657,
+    "physicalBytes": 363749376,
+    "fileCount": 72,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Anomaly Innovations, Inc. (5NZ4Q7NXJ4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

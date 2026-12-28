@@ -1,0 +1,17 @@
+id: yesplaymusic
+category: media-players
+name: YesPlayMusic
+developer: qier222
+website: https://github.com/qier222/YesPlayMusic
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: yesplaymusic
+  localPaths:
+    - /Applications/YesPlayMusic.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: false

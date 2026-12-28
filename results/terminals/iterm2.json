@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "iterm2",
+  "category": "terminals",
+  "measuredAt": "2026-12-28T18:04:46.402Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iTerm.app",
+    "bundleId": "com.googlecode.iterm2",
+    "version": "3.7.10",
+    "shortVersion": "3.7.10",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 286342922,
+    "physicalBytes": 297168896,
+    "fileCount": 4024,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: GEORGE NACHMAN (H7V7XYVQ7D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BetterFontPicker.framework",
+      "ColorPicker.framework",
+      "CoreParse.framework",
+      "Highlightr.framework",
+      "NMSSH.framework",
+      "SearchableComboListView.framework",
+      "Sparkle.framework",
+      "SwiftyMarkdown.framework",
+      "iTermSwiftPackages.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll-100k-lines-ms": null
+  }
+}

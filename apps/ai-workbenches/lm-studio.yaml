@@ -1,0 +1,17 @@
+id: lm-studio
+category: ai-workbenches
+name: LM Studio
+developer: Element Labs
+website: https://lmstudio.ai/
+pricing: free-closed
+priceNote: Free
+openSource: false
+install:
+  brewCask: lm-studio
+  localPaths:
+    - /Applications/LM Studio.app
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: true
+  offline-local: true

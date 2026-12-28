@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "sol",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:22.454Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/sol.app",
+    "bundleId": "com.ospfranco.sol",
+    "version": "574",
+    "shortVersion": "2.1.365",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 38659629,
+    "physicalBytes": 39370752,
+    "fileCount": 255,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Oscar Franco (24CMR7378R)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "hermes.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

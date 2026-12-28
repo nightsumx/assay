@@ -1,0 +1,17 @@
+id: ollama-app
+category: ai-workbenches
+name: Ollama
+developer: Ollama
+website: https://ollama.com/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: ollama-app
+  localPaths:
+    - /Applications/Ollama.app
+capabilities:
+  byok: false
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

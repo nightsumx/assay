@@ -1,0 +1,17 @@
+id: superwhisper
+category: ai-workbenches
+name: Superwhisper
+developer: Neil S.
+website: https://superwhisper.com/
+pricing: freemium
+priceNote: Free / $8/mo
+openSource: false
+install:
+  brewCask: superwhisper
+  localPaths:
+    - /Applications/superwhisper.app
+capabilities:
+  byok: true
+  local-llm: true
+  mcp-tools: false
+  offline-local: true

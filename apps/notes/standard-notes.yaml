@@ -1,0 +1,18 @@
+id: standard-notes
+category: notes
+name: Standard Notes
+developer: Proton
+website: https://standardnotes.com/
+pricing: freemium
+priceNote: Free / $90/yr
+openSource: true
+install:
+  brewCask: standard-notes
+  localPaths:
+    - /Applications/Standard Notes.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: false
+  wysiwyg-md: true
+  export-pdf: true

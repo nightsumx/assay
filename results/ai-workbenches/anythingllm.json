@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "anythingllm",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T18:08:19.721Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/anythingllm.app",
+    "bundleId": "com.anythingllm",
+    "version": "1.21.0",
+    "shortVersion": "1.21.0",
+    "minMacOS": "13.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 1678537960,
+    "physicalBytes": 1882451968,
+    "fileCount": 68550,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Timothy Carambat (35S2NMU3G4)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}

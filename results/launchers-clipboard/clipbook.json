@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "clipbook",
+  "category": "launchers-clipboard",
+  "measuredAt": "2026-12-28T18:01:13.950Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/clipbook.app",
+    "bundleId": "com.ikryanov.clipbook.v2",
+    "version": "272",
+    "shortVersion": "2.7.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 13020136,
+    "physicalBytes": 13189120,
+    "fileCount": 82,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vladimir Ikryanov (96B3X7S47C)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-popup-ms": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "screen-studio",
+  "category": "screen-capture",
+  "measuredAt": "2026-12-28T17:48:48.646Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Screen Studio.app",
+    "bundleId": "com.timpler.screenstudio",
+    "version": "3.7.3-4475",
+    "shortVersion": "3.7.3-4475",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 672331752,
+    "physicalBytes": 673427456,
+    "fileCount": 341,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adam Pietrasiak (SXF593CX2N)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "hotkey-to-overlay-ms": null,
+    "clip-10s-mp4-kb": null
+  }
+}

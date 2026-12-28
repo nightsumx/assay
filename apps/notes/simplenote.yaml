@@ -1,0 +1,18 @@
+id: simplenote
+category: notes
+name: Simplenote
+developer: Automattic
+website: https://github.com/Automattic/simplenote-electron
+pricing: free-oss
+priceNote: Free (GPL)
+openSource: true
+install:
+  brewCask: simplenote
+  localPaths:
+    - /Applications/Simplenote.app
+capabilities:
+  local-files: false
+  offline-full: true
+  backlinks: false
+  wysiwyg-md: false
+  export-pdf: false

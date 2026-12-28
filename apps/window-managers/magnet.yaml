@@ -1,0 +1,16 @@
+id: magnet
+category: window-managers
+name: Magnet
+developer: CrowdCafe
+website: https://magnet.crowdcafe.com
+pricing: one-time-buyout
+priceNote: $5 buyout
+openSource: false
+install:
+  localPaths:
+    - /Applications/Magnet.app
+capabilities:
+  window-snap: true
+  menubar-util: false
+  daemon-light: true
+  offline-local: true

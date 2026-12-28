@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "strawberry",
+  "category": "media-players",
+  "measuredAt": "2026-12-28T18:02:24.722Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/strawberry.app",
+    "bundleId": "com.mirror-browser",
+    "version": "1.1.8",
+    "shortVersion": "1.1.8",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 532969498,
+    "physicalBytes": 535195648,
+    "fileCount": 790,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: charles maddock (Z895KMMM67)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback-ram-mb": null
+  }
+}

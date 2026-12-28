@@ -1,0 +1,17 @@
+id: tower
+category: api-git-db
+name: Tower
+developer: fournova
+website: https://www.git-tower.com/
+pricing: subscription
+priceNote: $69/yr
+openSource: false
+install:
+  brewCask: tower
+  localPaths:
+    - /Applications/Tower.app
+capabilities:
+  http-client: false
+  git-gui: true
+  db-client: false
+  offline-local: true

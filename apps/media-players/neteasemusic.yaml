@@ -1,0 +1,17 @@
+id: neteasemusic
+category: media-players
+name: NetEase Music
+developer: NetEase
+website: https://music.163.com/
+pricing: freemium
+priceNote: Free / VIP
+openSource: false
+install:
+  brewCask: neteasemusic
+  localPaths:
+    - /Applications/NeteaseMusic.app
+capabilities:
+  video-play: false
+  audio-play: true
+  transcode-cut: false
+  offline-local: false

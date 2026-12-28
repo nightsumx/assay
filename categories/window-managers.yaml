@@ -1,0 +1,22 @@
+id: window-managers
+name: Window & System Utils
+tagline: Background macOS window managers, menu bar utilities, and system monitors.
+capabilities:
+  - id: window-snap
+    label: Window Tiling/Snap
+    description: Keyboard or drag window positioning.
+  - id: menubar-util
+    label: Menu Bar / Display
+    description: Menu bar hiding, monitor, or battery control.
+  - id: daemon-light
+    label: Agent Daemon
+    description: Runs quietly without Dock clutter.
+  - id: offline-local
+    label: 100% Offline
+    description: No account or cloud backend required.
+metrics:
+  - id: idle-ram-mb
+    label: Daemon Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Resident background memory tax.

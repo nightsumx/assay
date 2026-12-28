@@ -1,0 +1,18 @@
+id: electerm
+category: terminals
+name: Electerm
+developer: ZHAO Xudong
+website: https://electerm.org/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: electerm
+  localPaths:
+    - /Applications/electerm.app
+capabilities:
+  gpu-accel: false
+  splits-tabs: true
+  ligatures: false
+  image-proto: false
+  ssh-manager: true

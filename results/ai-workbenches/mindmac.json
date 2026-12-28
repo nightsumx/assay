@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "mindmac",
+  "category": "ai-workbenches",
+  "measuredAt": "2026-12-28T17:50:50.256Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/tmp/assay-cache/apps/mindmac.app",
+    "bundleId": "app.mindmac.macos",
+    "version": "97",
+    "shortVersion": "1.9.28",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 64597946,
+    "physicalBytes": 65675264,
+    "fileCount": 389,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Minh Hoang Nguyen (KRMVUJ3G59)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle-ram-mb": null
+  }
+}
