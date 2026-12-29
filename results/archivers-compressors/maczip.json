@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "maczip",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T16:42:22.697Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacZip.app (cask:maczip)",
+    "bundleId": "com.jinghaoshe.ezip",
+    "version": "50",
+    "shortVersion": "2.4",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 34771561,
+    "physicalBytes": 35528704,
+    "fileCount": 316,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Wenda Tian (6JAT6A85B6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "KeychainSwift.framework",
+      "SDWebImage.framework",
+      "Vita7.framework",
+      "Vitar.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

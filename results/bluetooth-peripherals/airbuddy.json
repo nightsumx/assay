@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "appId": "airbuddy",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T16:50:36.508Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirBuddy.app (cask:airbuddy)",
+    "bundleId": "codes.rambo.AirBuddy",
+    "version": "1133",
+    "shortVersion": "3.2",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 86454116,
+    "physicalBytes": 87683072,
+    "fileCount": 547,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Buddy Software LTDA (8C7439RJLG)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AirAudio.framework",
+      "AirClassic.framework",
+      "AirCore.framework",
+      "AirFoundation.framework",
+      "AirIMD.framework",
+      "AirIMDClient.framework",
+      "AirNowPlaying.framework",
+      "AirSoftwareUpdate.framework",
+      "AirStats.framework",
+      "AirUI.framework",
+      "AppFeedbackCore.framework",
+      "AppFeedbackUI.framework",
+      "OrderedCollections_1222128174265B56_PackageProduct.framework",
+      "Paddle.framework",
+      "Sparkle.framework",
+      "XPCKitty.framework"
+    ],
+    "loginItems": [
+      "AirBuddyHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

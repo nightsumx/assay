@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "clickcharts",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T16:51:51.770Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ClickCharts.app (cask:clickcharts)",
+    "bundleId": "com.nchsoftware.clickcharts",
+    "version": "9.50",
+    "shortVersion": "9.50",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 14769012,
+    "physicalBytes": 15843328,
+    "fileCount": 410,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NCH Software (7EH48C9K78)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

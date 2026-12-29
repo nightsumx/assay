@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "aw-edid-editor",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T16:51:00.136Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AW EDID Editor.app (cask:aw-edid-editor)",
+    "bundleId": "com.analogway.AW-EDID-EDITOR",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 55525657,
+    "physicalBytes": 55607296,
+    "fileCount": 54,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Analog Way (4KBG94DEE6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "firebird-emu",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T16:51:49.656Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/firebird.app (cask:firebird-emu)",
+    "bundleId": "com.yourcompany.firebird-emu",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 44449021,
+    "physicalBytes": 45776896,
+    "fileCount": 616,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adrien Bertrand (Z3B7V95FNU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtRemoteObjects.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "classicftp",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T16:51:16.583Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ClassicFTP.app (cask:classicftp)",
+    "bundleId": "com.nchsoftware.classicftp",
+    "version": "5.00",
+    "shortVersion": "5.00",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 3749985,
+    "physicalBytes": 3923968,
+    "fileCount": 86,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NCH Software (7EH48C9K78)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

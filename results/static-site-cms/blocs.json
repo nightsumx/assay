@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "blocs",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T16:53:16.886Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blocs.app (cask:blocs)",
+    "bundleId": "com.cazoobi.Blocs-7",
+    "version": "105",
+    "shortVersion": "7.0.4",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 238302680,
+    "physicalBytes": 260272128,
+    "fileCount": 7091,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Norman Sheeran (255YEE2W68)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "IJSVG.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

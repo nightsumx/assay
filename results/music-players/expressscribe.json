@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "expressscribe",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T16:52:05.462Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Express Scribe Transcription Software.app (cask:expressscribe)",
+    "bundleId": "com.nchsoftware.expressscribefree",
+    "version": "15.10",
+    "shortVersion": "15.10",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 4682899,
+    "physicalBytes": 4960256,
+    "fileCount": 146,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NCH Software (7EH48C9K78)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

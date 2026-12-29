@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "drivedx",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T16:44:15.326Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DriveDX.app (cask:drivedx)",
+    "bundleId": "com.binaryfruit.DriveDx",
+    "version": "760",
+    "shortVersion": "1.12.1",
+    "minMacOS": "10.9.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 70076670,
+    "physicalBytes": 70807552,
+    "fileCount": 313,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtSql.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kirill Luzanov (4ZNF85T75D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtSql.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DriveDxLoginItemHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

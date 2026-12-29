@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "honto",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T16:45:40.254Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/honto view app.app (cask:honto)",
+    "bundleId": "jp.co.dnp.hontoformac",
+    "version": "20251014",
+    "shortVersion": "6.73.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 8216038,
+    "physicalBytes": 8572928,
+    "fileCount": 151,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: 2DFACTO, INC. (3Q7J8FUT27)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

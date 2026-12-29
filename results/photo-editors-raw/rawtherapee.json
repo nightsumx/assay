@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "rawtherapee",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T16:52:36.812Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/RawTherapee.app (cask:rawtherapee)",
+    "bundleId": "com.rawtherapee.rawtherapee5",
+    "version": "5.13",
+    "shortVersion": "5.13",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 368920377,
+    "physicalBytes": 376553472,
+    "fileCount": 3647,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Richard Barber (5SJ86G6Q2R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

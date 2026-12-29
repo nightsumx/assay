@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { mkdir, rm, stat, writeFile } from 'node:fs/promises';
+import { mkdir, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
 
 export function appIconKey(app: { id: string; install?: { brewCask?: string } }): string {
@@ -161,22 +161,33 @@ async function runCmd(cmd: string[], timeoutMs = 15_000): Promise<number> {
  */
 export async function encodeIconWebp(inputPath: string, outWebpPath: string): Promise<boolean> {
   await mkdir(dirname(outWebpPath), { recursive: true });
-  const cwebpCode = await runCmd(['cwebp', '-quiet', '-q', '82', '-m', '5', '-resize', '64', '64', inputPath, '-o', outWebpPath]);
-  if (cwebpCode === 0 && existsSync(outWebpPath)) {
-    const st = await stat(outWebpPath).catch(() => null);
-    if (st && st.size > 120) return true;
+  // Write to a sibling temp file and atomically rename so a failed upgrade never deletes an existing icon.
+  const tmpOut = `${outWebpPath}.${process.pid}.${Math.random().toString(36).slice(2, 6)}.tmp`;
+  try {
+    const cwebpCode = await runCmd(['cwebp', '-quiet', '-q', '82', '-m', '5', '-resize', '64', '64', inputPath, '-o', tmpOut]);
+    if (cwebpCode === 0 && existsSync(tmpOut)) {
+      const st = await stat(tmpOut).catch(() => null);
+      if (st && st.size > 120) {
+        await rename(tmpOut, outWebpPath);
+        return true;
+      }
+    }
+    const ffCode = await runCmd([
+      'ffmpeg', '-y', '-v', 'error', '-i', inputPath,
+      '-vf', 'scale=64:64:flags=lanczos',
+      '-c:v', 'libwebp', '-q:v', '82', tmpOut,
+    ]);
+    if (ffCode === 0 && existsSync(tmpOut)) {
+      const st = await stat(tmpOut).catch(() => null);
+      if (st && st.size > 120) {
+        await rename(tmpOut, outWebpPath);
+        return true;
+      }
+    }
+    return false;
+  } finally {
+    await rm(tmpOut, { force: true }).catch(() => {});
   }
-  const ffCode = await runCmd([
-    'ffmpeg', '-y', '-v', 'error', '-i', inputPath,
-    '-vf', 'scale=64:64:flags=lanczos',
-    '-c:v', 'libwebp', '-q:v', '82', outWebpPath,
-  ]);
-  if (ffCode === 0 && existsSync(outWebpPath)) {
-    const st = await stat(outWebpPath).catch(() => null);
-    if (st && st.size > 120) return true;
-  }
-  await rm(outWebpPath, { force: true }).catch(() => {});
-  return false;
 }
 
 /**

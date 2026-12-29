@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "apache-directory-studio",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T16:50:49.675Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Apache Directory Studio.app (cask:apache-directory-studio)",
+    "bundleId": "org.apache.directory.studio.product",
+    "version": "2.0.0.v20210717-M17",
+    "shortVersion": "2.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 152967181,
+    "physicalBytes": 154931200,
+    "fileCount": 877,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The Apache Software Foundation (2GLGAFWEQD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

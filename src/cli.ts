@@ -555,15 +555,15 @@ async function cmdExtractIcons(flags: Set<string>): Promise<void> {
         console.log(`  ${pc.green('✓')} ${key} ${pc.dim('(native .app)')}`);
         return;
       }
-      if (allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath))) {
+      if (!existsSync(outPath) && allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath))) {
         siteOk++;
         console.log(`  ${pc.cyan('✓')} ${key} ${pc.dim('(site fallback)')}`);
         return;
       }
       failed++;
-      console.log(`  ${pc.dim('○')} ${key} ${pc.dim('no icon')}`);
+      console.log(`  ${pc.dim('○')} ${key} ${pc.dim(existsSync(outPath) ? 'kept existing icon' : 'no icon')}`);
     } catch (err) {
-      if (allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath).catch(() => false))) {
+      if (!existsSync(outPath) && allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath).catch(() => false))) {
         siteOk++;
         console.log(`  ${pc.cyan('✓')} ${key} ${pc.dim('(site fallback after cask error)')}`);
         return;

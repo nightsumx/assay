@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 interface BrewCaskEntry {
@@ -43,9 +43,16 @@ async function runCmd(
   }
 }
 
+const CASK_CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+
 export async function loadBrewCaskIndex(): Promise<Map<string, BrewCaskEntry>> {
   if (cachedIndex) return cachedIndex;
-  if (!existsSync(CASK_CACHE_PATH)) {
+  let needFetch = !existsSync(CASK_CACHE_PATH);
+  if (!needFetch) {
+    const st = await stat(CASK_CACHE_PATH).catch(() => null);
+    if (!st || Date.now() - st.mtimeMs > CASK_CACHE_TTL_MS) needFetch = true;
+  }
+  if (needFetch) {
     const res = await fetch('https://formulae.brew.sh/api/cask.json', {
       signal: AbortSignal.timeout(45_000),
     });
@@ -65,8 +72,38 @@ export function resolveArm64Url(entry: BrewCaskEntry): string | null {
   return entry.url ?? null;
 }
 
-async function findFirstAppBundle(rootDir: string, depth = 0): Promise<string | null> {
+async function findFirstFileWithExt(rootDir: string, exts: string[], depth = 0): Promise<string | null> {
   if (depth > 3) return null;
+  let entries;
+  try {
+    entries = await readdir(rootDir, { withFileTypes: true });
+  } catch {
+    return null;
+  }
+  for (const e of entries) {
+    if (e.isFile() && !e.name.startsWith('._')) {
+      const lower = e.name.toLowerCase();
+      if (exts.some((ext) => lower.endsWith(ext))) return join(rootDir, e.name);
+    }
+  }
+  for (const e of entries) {
+    if (e.isDirectory() && !e.name.startsWith('.') && e.name !== '__MACOSX' && !e.name.endsWith('.app')) {
+      const nested = await findFirstFileWithExt(join(rootDir, e.name), exts, depth + 1);
+      if (nested) return nested;
+    }
+  }
+  return null;
+}
+
+function normalizeDownloadUrl(rawUrl: string): string {
+  // Apache closer.lua returns an HTML mirror selector unless action=download is set.
+  if (rawUrl.includes('apache.org/dyn/closer.lua') && !rawUrl.includes('action=download')) {
+    return `${rawUrl}${rawUrl.includes('?') ? '&' : '?'}action=download`;
+  }
+  return rawUrl;
+}
+async function findFirstAppBundle(rootDir: string, depth = 0): Promise<string | null> {
+  if (depth > 4) return null;
   let entries;
   try {
     entries = await readdir(rootDir, { withFileTypes: true });
@@ -105,8 +142,9 @@ export async function withCaskAppBundle<T>(
   const index = await loadBrewCaskIndex();
   const entry = index.get(brewCask);
   if (!entry) throw new Error(`Unknown Homebrew cask '${brewCask}'`);
-  const url = resolveArm64Url(entry);
-  if (!url) throw new Error(`No download URL for cask '${brewCask}'`);
+  const rawUrl = resolveArm64Url(entry);
+  if (!rawUrl) throw new Error(`No download URL for cask '${brewCask}'`);
+  const url = normalizeDownloadUrl(rawUrl);
 
   await mkdir(dlDir, { recursive: true });
   await mkdir(workDir, { recursive: true });
@@ -117,50 +155,63 @@ export async function withCaskAppBundle<T>(
     ? '.dmg'
     : lower.endsWith('.zip')
       ? '.zip'
-      : lower.endsWith('.tar.gz') || lower.endsWith('.tgz')
-        ? '.tar.gz'
-        : lower.endsWith('.tar.xz')
-          ? '.tar.xz'
-          : lower.endsWith('.tar.bz2') || lower.endsWith('.tbz2')
-            ? '.tar.bz2'
-            : lower.endsWith('.pkg')
-              ? '.pkg'
-              : '.bin';
+      : lower.endsWith('.7z')
+        ? '.7z'
+        : lower.endsWith('.tar.gz') || lower.endsWith('.tgz')
+          ? '.tar.gz'
+          : lower.endsWith('.tar.xz')
+            ? '.tar.xz'
+            : lower.endsWith('.tar.bz2') || lower.endsWith('.tbz2')
+              ? '.tar.bz2'
+              : lower.endsWith('.pkg')
+                ? '.pkg'
+                : '.bin';
   const archivePath = join(dlDir, `${appId}-${nonce}${ext}`);
 
   try {
-    const dlRes = await runCmd(
-      [
-        'curl', '-fsSL',
-        '--retry', '3',
-        '--retry-all-errors',
-        '--retry-delay', '3',
-        '--connect-timeout', '15',
-        '--speed-limit', '15000',
-        '--speed-time', '30',
-        '--max-time', '240',
-        '-A', 'Homebrew/4.4.0 (Macintosh; arm64 Mac OS X 15.0)',
-        url, '-o', archivePath,
-      ],
-      260_000
-    );
+    const curlDownload = (userAgent: string) =>
+      runCmd(
+        [
+          'curl', '-fsSL',
+          '--retry', '2',
+          '--retry-all-errors',
+          '--retry-delay', '2',
+          '--connect-timeout', '15',
+          '--speed-limit', '15000',
+          '--speed-time', '25',
+          '--max-time', '150',
+          '-A', userAgent,
+          url, '-o', archivePath,
+        ],
+        165_000
+      );
+
+    let dlRes = await curlDownload('Homebrew/4.4.0 (Macintosh; arm64 Mac OS X 15.0)');
+    if (dlRes.exitCode !== 0 && dlRes.stderr.includes('403')) {
+      dlRes = await curlDownload('Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15');
+    }
     if (dlRes.exitCode !== 0) {
       throw new Error(`download failed (${dlRes.exitCode}): ${dlRes.stderr.trim().slice(0, 120)}`);
     }
 
     let extractedApp: string | null = null;
-    let mountedPoint: string | null = null;
+    const mountedPoints: string[] = [];
 
     try {
       // Honor explicit `.dmg` extension first because compressed UDIF DMGs often report
       // `xz compressed`, `gzip compressed`, or `bzip2 compressed` under `file -b`.
       const fileRes = await runCmd(['file', '-b', archivePath], 10_000);
       const desc = fileRes.stdout.toLowerCase();
+      if (desc.includes('html document') || desc.includes('xml ') || desc.includes('ascii text')) {
+        throw new Error(`downloaded non-archive (${desc.trim().slice(0, 60)})`);
+      }
       let actualExt = ext;
       if (ext === '.dmg') {
         actualExt = '.dmg';
       } else if (desc.includes('zip archive')) {
         actualExt = '.zip';
+      } else if (desc.includes('7-zip archive')) {
+        actualExt = '.7z';
       } else if (desc.includes('xar archive')) {
         actualExt = '.pkg';
       } else if (desc.includes('tar archive')) {
@@ -175,24 +226,55 @@ export async function withCaskAppBundle<T>(
         actualExt = '.dmg';
       }
 
-      const tryAttachDmg = async (): Promise<string | null> => {
-        mountedPoint = join(workDir, 'mnt');
-        await mkdir(mountedPoint, { recursive: true });
+      const tryAttachDmg = async (dmgPath: string, suffix = ''): Promise<string | null> => {
+        const mnt = join(workDir, `mnt${suffix}`);
+        await mkdir(mnt, { recursive: true });
         // Pipe "Y\n" so DMGs with EULA prompts accept non-interactively instead of hanging.
         const attach = await runCmd(
-          ['hdiutil', 'attach', '-nobrowse', '-readonly', '-noverify', '-mountpoint', mountedPoint, archivePath],
+          ['hdiutil', 'attach', '-nobrowse', '-readonly', '-noverify', '-mountpoint', mnt, dmgPath],
           90_000,
           'Y\nY\n'
         );
         if (attach.exitCode !== 0) {
           throw new Error(`hdiutil attach failed: ${attach.stderr.trim().slice(0, 120)}`);
         }
-        return findFirstAppBundle(mountedPoint);
+        mountedPoints.push(mnt);
+        const app = await findFirstAppBundle(mnt);
+        if (app) return app;
+        const innerPkg = await findFirstFileWithExt(mnt, ['.pkg']);
+        if (innerPkg) return tryExpandPkg(innerPkg, `${suffix}-pkg`);
+        return null;
+      };
+
+      const tryExpandPkg = async (pkgPath: string, suffix = ''): Promise<string | null> => {
+        const expandDir = join(workDir, `pkg${suffix}`);
+        const pkgRes = await runCmd(['pkgutil', '--expand-full', pkgPath, expandDir], 120_000);
+        if (pkgRes.exitCode !== 0) {
+          throw new Error(`pkg expand failed: ${pkgRes.stderr.trim().slice(0, 120)}`);
+        }
+        return findFirstAppBundle(expandDir);
+      };
+
+      const resolveAppFromDir = async (dir: string): Promise<string | null> => {
+        const direct = await findFirstAppBundle(dir);
+        if (direct) return direct;
+        // Many macOS casks wrap a `.dmg` or `.pkg` installer inside a `.zip` / `.tar.*` archive.
+        const nestedDmg = await findFirstFileWithExt(dir, ['.dmg']);
+        if (nestedDmg) {
+          const fromDmg = await tryAttachDmg(nestedDmg, '-nested').catch(() => null);
+          if (fromDmg) return fromDmg;
+        }
+        const nestedPkg = await findFirstFileWithExt(dir, ['.pkg']);
+        if (nestedPkg) {
+          const fromPkg = await tryExpandPkg(nestedPkg, '-nested').catch(() => null);
+          if (fromPkg) return fromPkg;
+        }
+        return null;
       };
 
       if (actualExt === '.dmg') {
         try {
-          extractedApp = await tryAttachDmg();
+          extractedApp = await tryAttachDmg(archivePath);
         } catch (dmgErr) {
           // Some extensionless compressed archives are tarballs rather than UDIF DMGs.
           if (desc.includes('bzip2') || desc.includes('gzip') || desc.includes('xz')) {
@@ -200,7 +282,7 @@ export async function withCaskAppBundle<T>(
             await mkdir(extractDir, { recursive: true });
             const tarRes = await runCmd(['tar', '-xf', archivePath, '-C', extractDir], 90_000);
             if (tarRes.exitCode === 0) {
-              extractedApp = await findFirstAppBundle(extractDir);
+              extractedApp = await resolveAppFromDir(extractDir);
             } else {
               throw dmgErr;
             }
@@ -211,28 +293,26 @@ export async function withCaskAppBundle<T>(
       } else if (actualExt === '.zip') {
         const extractDir = join(workDir, 'ext');
         await mkdir(extractDir, { recursive: true });
-        const unz = await runCmd(['ditto', '-x', '-k', archivePath, extractDir], 90_000);
+        let unz = await runCmd(['ditto', '-x', '-k', archivePath, extractDir], 90_000);
+        if (unz.exitCode !== 0) {
+          unz = await runCmd(['tar', '-xf', archivePath, '-C', extractDir], 90_000);
+        }
         if (unz.exitCode !== 0) {
           throw new Error(`zip extract failed: ${unz.stderr.trim().slice(0, 120)}`);
         }
-        extractedApp = await findFirstAppBundle(extractDir);
-      } else if (actualExt === '.tar.gz' || actualExt === '.tar.xz' || actualExt === '.tar.bz2') {
+        extractedApp = await resolveAppFromDir(extractDir);
+      } else if (actualExt === '.7z' || actualExt === '.tar.gz' || actualExt === '.tar.xz' || actualExt === '.tar.bz2') {
         const extractDir = join(workDir, 'ext');
         await mkdir(extractDir, { recursive: true });
         const tarRes = await runCmd(['tar', '-xf', archivePath, '-C', extractDir], 90_000);
         if (tarRes.exitCode === 0) {
-          extractedApp = await findFirstAppBundle(extractDir);
+          extractedApp = await resolveAppFromDir(extractDir);
         }
-        if (!extractedApp) {
-          extractedApp = await tryAttachDmg();
+        if (!extractedApp && actualExt !== '.7z') {
+          extractedApp = await tryAttachDmg(archivePath);
         }
       } else if (actualExt === '.pkg') {
-        const expandDir = join(workDir, 'pkg');
-        const pkgRes = await runCmd(['pkgutil', '--expand-full', archivePath, expandDir], 120_000);
-        if (pkgRes.exitCode !== 0) {
-          throw new Error(`pkg expand failed: ${pkgRes.stderr.trim().slice(0, 120)}`);
-        }
-        extractedApp = await findFirstAppBundle(expandDir);
+        extractedApp = await tryExpandPkg(archivePath);
       }
 
       if (!extractedApp) {
@@ -241,8 +321,8 @@ export async function withCaskAppBundle<T>(
 
       return await fn(extractedApp);
     } finally {
-      if (mountedPoint) {
-        await runCmd(['hdiutil', 'detach', '-force', mountedPoint], 20_000).catch(() => {});
+      for (const mnt of mountedPoints.reverse()) {
+        await runCmd(['hdiutil', 'detach', '-force', mnt], 20_000).catch(() => {});
       }
     }
   } finally {

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "vallum",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T16:51:18.893Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vallum.app (cask:vallum)",
+    "bundleId": "it.murus.Vallum",
+    "version": "261",
+    "shortVersion": "6.0.1",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 27423175,
+    "physicalBytes": 29032448,
+    "fileCount": 685,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Davide Feroldi (RNLG254GCK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "VallumLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}
