@@ -25,7 +25,7 @@ concurrency:
 jobs:
   xray:
     name: Shard ${{ matrix.shard }}/10
-    runs-on: macos-14
+    runs-on: macos-latest
     timeout-minutes: 55
     strategy:
       fail-fast: false
