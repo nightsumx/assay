@@ -1,0 +1,52 @@
+name: Extract macOS App Icons
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/extract-icons.yml'
+
+concurrency:
+  group: extract-icons-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  icons:
+    name: Icons Shard ${{ matrix.shard }}/10
+    runs-on: macos-26
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Ensure cwebp is installed
+        run: which cwebp || brew install webp
+
+      - run: bun install
+
+      - name: Pass 1 — Extract native .app 64x64 WebP icons (shard ${{ matrix.shard }}/10)
+        run: bun run assay extract-icons --shard=${{ matrix.shard }}/10 --concurrency=10
+
+      - name: Pass 2 — Retry any transient download failures
+        run: bun run assay extract-icons --shard=${{ matrix.shard }}/10 --concurrency=4
+
+      - name: Collect shard icons
+        run: |
+          mkdir -p /tmp/shard-icons
+          cp -f assets/icons/*.webp /tmp/shard-icons/ 2>/dev/null || true
+          echo "Shard ${{ matrix.shard }} collected $(ls /tmp/shard-icons/*.webp 2>/dev/null | wc -l) icons"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: icons-shard-${{ matrix.shard }}
+          path: /tmp/shard-icons
+          retention-days: 7

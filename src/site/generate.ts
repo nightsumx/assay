@@ -1,5 +1,7 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { cp, mkdir, readdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { appIconKey } from '../probes/icon.ts';
 import {
   loadAppsForCategory,
   loadCategories,
@@ -26,6 +28,7 @@ export interface SiteIndexRow {
   catName: string;
   name: string;
   dev: string;
+  icon: string | null;
   ver: string;
   mb: number;
   bytes: number;
@@ -235,9 +238,11 @@ function buildHtmlShell(meta: {
   .rail-list { overflow-y: auto; padding: 6px 8px 12px; flex: 1; scrollbar-width: thin; scrollbar-color: var(--grid) transparent; }
   .dom-group { margin-bottom: 8px; }
   .dom-title {
+    display: flex; align-items: center; gap: 6px;
     font-size: 10.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
     color: var(--muted); padding: 8px 8px 4px;
   }
+  .dom-ico { width: 13px; height: 13px; flex: 0 0 auto; opacity: 0.78; }
   .cat-btn {
     width: 100%; appearance: none; border: none; background: transparent; color: var(--text-2);
     display: flex; align-items: center; justify-content: space-between; gap: 6px;
@@ -296,10 +301,25 @@ function buildHtmlShell(meta: {
   .data-row:focus { outline: none; background: var(--hover); }
   .data-row.open { background: var(--surface-2); }
 
-  .col-app { display: flex; align-items: center; gap: 9px; }
-  .dot { width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; }
-  .dot-good { background: var(--good); box-shadow: 0 0 0 3px var(--good-bg); }
-  .dot-dim { background: var(--grid); }
+  .col-app { display: flex; align-items: center; gap: 10px; }
+  .app-ico-wrap { position: relative; width: 24px; height: 24px; flex: 0 0 24px; }
+  .app-ico {
+    width: 24px; height: 24px; border-radius: 6px; object-fit: cover; display: block;
+    box-shadow: 0 0 0 0.5px rgba(15, 23, 42, 0.10), 0 1px 2px rgba(15, 23, 42, 0.06);
+  }
+  :root[data-theme="dark"] .app-ico {
+    box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.12), 0 1px 2px rgba(0, 0, 0, 0.35);
+  }
+  .app-mono {
+    width: 24px; height: 24px; border-radius: 6px; display: inline-flex;
+    align-items: center; justify-content: center; font-size: 10.5px; font-weight: 680;
+    letter-spacing: -0.02em; user-select: none;
+    box-shadow: inset 0 0 0 0.5px rgba(15, 23, 42, 0.08);
+  }
+  .pareto-pip {
+    position: absolute; right: -2px; bottom: -2px; width: 8px; height: 8px;
+    border-radius: 50%; background: var(--good); box-shadow: 0 0 0 1.8px var(--surface);
+  }
   .app-title { font-weight: 580; color: var(--text); }
   .ver { font-size: 11.5px; color: var(--muted); }
   .cat-tag {
@@ -317,9 +337,10 @@ function buildHtmlShell(meta: {
 
   /* Fresh low-saturation stack & telemetry pills */
   .pill {
-    display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 6px;
+    display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 6px;
     font-size: 11.5px; font-weight: 520; line-height: 1.45;
   }
+  .pill-ico { width: 12px; height: 12px; flex: 0 0 auto; display: block; }
   .pill-good { background: var(--good-bg); color: var(--good); }
   .pill-sky { background: var(--sky-bg); color: var(--sky); }
   .pill-warn { background: var(--warn-bg); color: var(--warn); }
@@ -337,6 +358,10 @@ function buildHtmlShell(meta: {
   /* Inline X-Ray expansion */
   .detail-row td { padding: 0; white-space: normal; background: var(--surface-2); }
   .xray { padding: 16px 20px 16px 32px; }
+  .xray-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .xray-head .app-ico, .xray-head .app-mono { width: 36px; height: 36px; border-radius: 9px; font-size: 14px; }
+  .xray-head-title { font-weight: 650; font-size: 14.5px; color: var(--text); display: flex; align-items: center; gap: 8px; }
+  .xray-head-sub { font-size: 12px; color: var(--muted); margin-top: 1px; }
   .xray-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 20px; }
   .xray-grid .span-3 { grid-column: span 3; }
   .xk { display: block; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
@@ -483,6 +508,75 @@ const STACK_INFO = {
   'unknown': ['—', 'muted'],
 };
 
+const STACK_SVGS = {
+  // Swift bird / native speed wing
+  'native-swift-objc': '<svg class="pill-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.8 11.4c.7-1.6.4-3.7-.7-5.5-.6-1-1.5-2-2.6-2.8.8 1.4 1 3 .4 4.3-.4.8-1.1 1.4-2 1.8C7.1 8 5.2 6.3 3.7 4.4c1 1.8 2.2 3.5 3.6 4.8-1.5-.6-3.1-1.6-4.5-2.9.8 1.5 2 2.8 3.5 3.7-1.3.2-2.7 0-4-.6 1.5 1.7 3.8 2.7 6.3 2.5 1.8-.1 3.3-.9 4.4-2 .5.4 1.1.9 1.3 1.7.3-.6.1-1.4-.5-2.2z"/></svg>',
+  // Rust precision gear
+  'native-rust': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.8v1.7M8 12.5v1.7M1.8 8h1.7M12.5 8h1.7M3.6 3.6l1.2 1.2M11.2 11.2l1.2 1.2M12.4 3.6l-1.2 1.2M4.8 11.2l-1.2 1.2"/></svg>',
+  // Electron atom orbit
+  'electron': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="8" cy="8" r="1.4" fill="currentColor" stroke="none"/><ellipse cx="8" cy="8" rx="6.2" ry="2.5"/><ellipse cx="8" cy="8" rx="6.2" ry="2.5" transform="rotate(60 8 8)"/><ellipse cx="8" cy="8" rx="6.2" ry="2.5" transform="rotate(120 8 8)"/></svg>',
+  // Tauri dual-ring orbital
+  'tauri': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" aria-hidden="true"><path d="M3.2 6.6A5.2 5.2 0 0 1 11.6 3.7"/><path d="M12.8 9.4A5.2 5.2 0 0 1 4.4 12.3"/><circle cx="6.2" cy="6.2" r="1.3" fill="currentColor" stroke="none"/><circle cx="9.8" cy="9.8" r="1.3" fill="currentColor" stroke="none"/></svg>',
+  // Qt geometric cube frame
+  'qt': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.2 2.4h9.4v9.4l-2 1.8H2.4V4.2l1.8-1.8z"/><circle cx="7.4" cy="7.6" r="2.2"/><path d="M8.9 9.1l1.7 1.7"/></svg>',
+  // Chromium aperture wheel
+  'chromium-cef': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="2.4"/><path d="M8 5.6h5.5M5.9 9.2L3.2 4.5M10.1 9.2l-2.7 4.7"/></svg>',
+  // Gecko flame/fox curl
+  'gecko': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.4 2.2c2.8 1.2 4.8 3.6 4.8 6.4a5.2 5.2 0 1 1-9.6-2.7c.4 1.3 1.4 2 2.5 2-.7-1.6 0-3.7 2.3-5.7z"/></svg>',
+  // JVM coffee cup
+  'jvm': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5h7.6v4.2a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V6.5z"/><path d="M10.6 7.5h1.5a1.5 1.5 0 0 1 0 3h-1.5"/><path d="M5.5 4.2c0-.9.8-1.1.8-2M8 4.2c0-.9.8-1.1.8-2"/></svg>',
+  // Flutter layered chevrons
+  'flutter': '<svg class="pill-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.4 1.8L3.2 8l1.9 1.9 8.1-8.1H9.4zm0 5.6L6 10.8l3.4 3.4h3.8l-3.4-3.4 3.4-3.4H9.4z"/></svg>',
+  // Catalyst Mac + iPad dual screens
+  'catalyst': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.8" y="3" width="8.6" height="7" rx="1.2"/><path d="M4.6 12.6h3.2"/><rect x="9.6" y="6.4" width="4.6" height="6.6" rx="1"/></svg>',
+  // .NET connected diamond nodes
+  'dotnet': '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><polygon points="8,2 14,8 8,14 2,8"/><circle cx="8" cy="8" r="1.5" fill="currentColor" stroke="none"/></svg>',
+  'unknown': '',
+};
+
+const TEL_CLEAN_SVG = '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2l5 2v3.8c0 3.2-2.1 5.4-5 6.4-2.9-1-5-3.2-5-6.4V4l5-2z"/><path d="M5.7 8.1l1.6 1.6 3.1-3.2"/></svg>';
+const TEL_WARN_SVG = '<svg class="pill-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="1.5" fill="currentColor" stroke="none"/><path d="M4.9 4.9a4.4 4.4 0 0 0 0 6.2M11.1 4.9a4.4 4.4 0 0 1 0 6.2M2.8 2.8a7.4 7.4 0 0 0 0 10.4M13.2 2.8a7.4 7.4 0 0 1 0 10.4"/></svg>';
+
+const DOMAIN_SVGS = {
+  'Capture & Desktop': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 5.5V3.5a1 1 0 0 1 1-1h2M10.5 2.5h2a1 1 0 0 1 1 1v2M13.5 10.5v2a1 1 0 0 1-1 1h-2M5.5 13.5h-2a1 1 0 0 1-1-1v-2"/><circle cx="8" cy="8" r="2"/></svg>',
+  'Browsers & Web': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="5.8"/><ellipse cx="8" cy="8" rx="2.6" ry="5.8"/><path d="M2.4 8h11.2"/></svg>',
+  'Dev & Code': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5L2 8l3.5 3.5M10.5 4.5L14 8l-3.5 3.5M9 3.2L7 12.8"/></svg>',
+  'AI & Data': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.4 4.1L13.5 7.5 9.4 8.9 8 13l-1.4-4.1L2.5 7.5l4.1-1.4L8 2z"/></svg>',
+  'Writing & Knowledge': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2.5h7.5L13 5v8.5H3V2.5z"/><path d="M5.5 7.5h5M5.5 10h3.5"/></svg>',
+  'Communication & Work': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11H2.5V3.5z"/></svg>',
+  'Media & Audio': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5.8"/><polygon points="6.6,5.5 11,8 6.6,10.5" fill="currentColor" stroke="none"/></svg>',
+  'Photo & Design': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2.2" y="2.8" width="11.6" height="10.4" rx="1.6"/><circle cx="6" cy="6.2" r="1.1"/><path d="M2.6 11.4l3.2-3 2.4 2.2 2-1.8 3.2 2.6"/></svg>',
+  'Security & Network': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7" width="9" height="6.5" rx="1.4"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>',
+  'System & Lifestyle': '<svg class="dom-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 5h11M2.5 11h11"/><circle cx="5.5" cy="5" r="1.5" fill="var(--surface)"/><circle cx="10.5" cy="11" r="1.5" fill="var(--surface)"/></svg>',
+};
+
+const MONO_PALETTE = [
+  ['#ecfdf5', '#047857'], ['#f0f9ff', '#0369a1'], ['#eef2ff', '#4338ca'],
+  ['#fdf2f8', '#be185d'], ['#fff7ed', '#c2410c'], ['#f0fdfa', '#0f766e'],
+  ['#fefce8', '#a16207'], ['#f5f3ff', '#6d28d9'],
+];
+
+function monogramHtml(name, id) {
+  let h = 0;
+  const s = String(id || name || 'a');
+  for (let i = 0; i < s.length; i++) h = ((h << 5) - h + s.charCodeAt(i)) | 0;
+  const [bg, fg] = MONO_PALETTE[Math.abs(h) % MONO_PALETTE.length];
+  const words = String(name || '?').trim().split(/\\s+/);
+  const letters = words.length >= 2 ? (words[0][0] + words[1][0]).toUpperCase() : String(name || '?').slice(0, 2).toUpperCase();
+  return '<span class="app-mono" style="background:' + bg + ';color:' + fg + '">' + esc(letters) + '</span>';
+}
+
+function appIconHtml(iconKey, name, id, pareto, dominatedBy) {
+  const pip = pareto
+    ? '<span class="pareto-pip" title="Pareto optimal"></span>'
+    : '';
+  const inner = iconKey
+    ? '<img class="app-ico" src="./icons/' + encodeURIComponent(iconKey) + '.webp" width="24" height="24" loading="lazy" decoding="async" alt="" onerror="this.outerHTML=this.dataset.fb" data-fb="' + esc(monogramHtml(name, id)) + '"/>'
+    : monogramHtml(name, id);
+  const tip = pareto ? 'Pareto optimal' : (dominatedBy && dominatedBy.length ? 'Dominated by ' + dominatedBy.join(', ') : '');
+  return '<span class="app-ico-wrap" title="' + esc(tip) + '">' + inner + pip + '</span>';
+}
+
 function esc(s) {
   return String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
@@ -582,7 +676,7 @@ function renderRail() {
   }
   let html = '';
   for (const [dom, cats] of byDom) {
-    html += '<div class="dom-group"><div class="dom-title">' + esc(dom) + '</div>';
+    html += '<div class="dom-group"><div class="dom-title">' + (DOMAIN_SVGS[dom] || '') + '<span>' + esc(dom) + '</span></div>';
     for (const c of cats) {
       const cnt = (term || state.flt !== 'all') ? (matchCounts.get(c.id) || 0) : c.measured;
       html += '<button class="cat-btn ' + (c.id === state.cat && !term ? 'on' : '') + '" data-cat="' + esc(c.id) + '">'
@@ -655,10 +749,10 @@ async function loadCategoryDetail(catId) {
   return data;
 }
 
-function renderXrayHtml(detail, appId) {
+function renderXrayHtml(detail, appId, iconKey) {
   const entry = detail.apps[appId];
   if (!entry) return '<div class="xray muted">No X-Ray report found.</div>';
-  const r = entry.report, b = r.bundle, rt = r.runtime, a = entry.app;
+  const r = entry.report, b = r.bundle, rt = r.runtime, a = entry.app, p = entry.pareto;
   const caps = detail.category.capabilities.map(c =>
     '<span class="cap-chip ' + (a.capabilities[c.id] ? 'on' : 'off') + '">' + (a.capabilities[c.id] ? '✓ ' : '· ') + esc(c.label) + '</span>'
   ).join('');
@@ -673,7 +767,19 @@ function renderXrayHtml(detail, appId) {
       ? '0 outbound connections'
       : rt.outboundDomains.length + ' (' + rt.outboundDomains.slice(0, 6).join(', ') + (rt.outboundDomains.length > 6 ? '…' : '') + ')';
   const daemons = [].concat(b.loginItems || [], b.privilegedHelpers || []);
+  const headIco = iconKey
+    ? '<img class="app-ico" src="./icons/' + encodeURIComponent(iconKey) + '.webp" width="36" height="36" decoding="async" alt="" onerror="this.outerHTML=this.dataset.fb" data-fb="' + esc(monogramHtml(a.name, a.id)) + '"/>'
+    : monogramHtml(a.name, a.id);
+  const [stLabel, stTone] = STACK_INFO[b.runtimeStack] || ['—', 'muted'];
   return '<div class="xray">'
+    + '<div class="xray-head">'
+    + headIco
+    + '<div><div class="xray-head-title">' + esc(a.name)
+    + (b.shortVersion ? '<span class="ver mono">v' + esc(b.shortVersion) + '</span>' : '')
+    + '<span class="pill pill-' + stTone + '">' + (STACK_SVGS[b.runtimeStack] || '') + esc(stLabel) + '</span>'
+    + (p && p.isParetoOptimal ? '<span class="pill pill-good">● Pareto pick</span>' : '')
+    + '</div><div class="xray-head-sub">' + esc(a.developer) + ' · ' + esc(a.priceNote) + '</div></div>'
+    + '</div>'
     + '<div class="xray-grid">'
     + '<div><span class="xk">Bundle ID</span><span class="xv mono">' + esc(b.bundleId || '—') + '</span></div>'
     + '<div><span class="xk">Files / Arch / Min macOS</span><span class="xv mono">' + b.fileCount.toLocaleString() + ' files · ' + esc(b.arch) + ' · macOS ' + esc(b.minMacOS || '—') + '</span></div>'
@@ -724,20 +830,21 @@ function renderTable() {
   tbody.innerHTML = shown.map(r => {
     const key = r.cat + ':' + r.id;
     const [stLabel, stTone] = STACK_INFO[r.stack] || ['—', 'muted'];
+    const stIcon = STACK_SVGS[r.stack] || '';
     const telHtml = r.tel.length === 0
-      ? '<span class="pill pill-good">0 SDKs</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' net</span>' : '')
-      : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + r.tel.length + ' (' + esc(r.tel[0]) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span>';
+      ? '<span class="pill pill-good">' + TEL_CLEAN_SVG + '0 SDKs</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' net</span>' : '')
+      : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + r.tel.length + ' (' + esc(r.tel[0]) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span>';
     const cmd = r.brew ? 'brew install --cask ' + r.brew : '';
     const isOpen = state.openKey === key;
-    return '<tr class="data-row ' + (isOpen ? 'open' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '">'
+    return '<tr class="data-row ' + (isOpen ? 'open' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '" data-icon="' + esc(r.icon || '') + '">'
       + '<td><div class="col-app">'
-      + '<span class="dot ' + (r.pareto ? 'dot-good' : 'dot-dim') + '" title="' + (r.pareto ? 'Pareto optimal' : 'Dominated by ' + esc(r.dominatedBy.join(', '))) + '"></span>'
+      + appIconHtml(r.icon, r.name, r.id, r.pareto, r.dominatedBy)
       + '<span class="app-title">' + esc(r.name) + '</span>'
       + (r.ver ? '<span class="ver mono">' + esc(r.ver) + '</span>' : '')
       + (isGlobalSearch ? '<span class="cat-tag">' + esc(r.catName) + '</span>' : '')
       + '</div></td>'
       + '<td class="num mono"><div class="disk-cell">' + diskBar(r.mb) + '<span>' + fmtMB(r.mb) + '</span></div></td>'
-      + '<td><span class="pill pill-' + stTone + '">' + esc(stLabel) + '</span></td>'
+      + '<td><span class="pill pill-' + stTone + '">' + stIcon + esc(stLabel) + '</span></td>'
       + '<td>' + telHtml + '</td>'
       + '<td class="num mono">' + (r.ram != null ? fmtMB(r.ram) : '<span class="muted">—</span>') + '</td>'
       + '<td class="num mono">' + r.caps + '/' + r.capsTotal + '</td>'
@@ -751,7 +858,7 @@ function renderTable() {
 
   tbody.querySelectorAll('.data-row').forEach(row => {
     const toggle = async () => {
-      const key = row.dataset.key, catId = row.dataset.cat, appId = row.dataset.id;
+      const key = row.dataset.key, catId = row.dataset.cat, appId = row.dataset.id, iconKey = row.dataset.icon || '';
       const det = tbody.querySelector('.detail-row[data-detail="' + CSS.escape(key) + '"]');
       if (!det) return;
       if (!det.hidden) {
@@ -768,7 +875,7 @@ function renderTable() {
       det.firstElementChild.innerHTML = '<div class="xray muted">Loading X-Ray...</div>';
       try {
         const detail = await loadCategoryDetail(catId);
-        if (state.openKey === key) det.firstElementChild.innerHTML = renderXrayHtml(detail, appId);
+        if (state.openKey === key) det.firstElementChild.innerHTML = renderXrayHtml(detail, appId, iconKey);
       } catch (e) {
         det.firstElementChild.innerHTML = '<div class="xray muted">Failed to load X-Ray data.</div>';
       }
@@ -875,7 +982,19 @@ export async function buildStaticSite(repoRoot: string): Promise<{
   const categories = sortCategoriesByDomain(await loadCategories(repoRoot));
   const distDir = join(repoRoot, 'dist');
   const catOutDir = join(distDir, 'cat');
+  const srcIconsDir = join(repoRoot, 'assets', 'icons');
+  const distIconsDir = join(distDir, 'icons');
   await mkdir(catOutDir, { recursive: true });
+  await mkdir(distIconsDir, { recursive: true });
+
+  const availableIcons = new Set<string>();
+  if (existsSync(srcIconsDir)) {
+    const files = await readdir(srcIconsDir);
+    for (const f of files) {
+      if (f.endsWith('.webp')) availableIcons.add(f.slice(0, -5));
+    }
+    await cp(srcIconsDir, distIconsDir, { recursive: true, force: true });
+  }
 
   const indexCategories: SiteIndexCategory[] = [];
   const indexRows: SiteIndexRow[] = [];
@@ -911,12 +1030,14 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       if (isClean) { cleanApps++; catClean++; }
       if (r.runtime.measuredInVm) { vmMeasuredApps++; catVm++; }
 
+      const iconKey = appIconKey(app);
       indexRows.push({
         id: app.id,
         cat: cat.id,
         catName: cat.name,
         name: app.name,
         dev: app.developer,
+        icon: availableIcons.has(iconKey) ? iconKey : null,
         ver: r.bundle.shortVersion ?? r.bundle.version ?? '',
         mb: Number((r.bundle.logicalBytes / (1024 * 1024)).toFixed(2)),
         bytes: r.bundle.logicalBytes,

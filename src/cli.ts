@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import pc from 'picocolors';
 import { inspectAppBundle } from './probes/bundle.ts';
 import { fetchAndExtractCaskApp, withCaskAppBundle } from './probes/fetch.ts';
+import { appIconKey, extractAppIconWebp } from './probes/icon.ts';
 import { emptyRuntimeAudit } from './probes/runtime.ts';
 import { EphemeralMacVmSession } from './probes/vm.ts';
 import {
@@ -19,6 +20,7 @@ import { computeParetoFrontier } from './scoring/pareto.ts';
 import { buildStaticSite } from './site/generate.ts';
 
 const REPO_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const ICONS_DIR = join(REPO_ROOT, 'assets', 'icons');
 const CACHE_ROOT = '/tmp/assay-cache';
 const CACHE_APPS_DIR = join(CACHE_ROOT, 'apps');
 
@@ -232,6 +234,10 @@ async function runCategory(
           app.install.brewCask,
           async (extractedPath) => {
             const audit = await inspectAppBundle(extractedPath);
+            const iconOut = join(ICONS_DIR, `${appIconKey(app)}.webp`);
+            if (!existsSync(iconOut)) {
+              await extractAppIconWebp(extractedPath, iconOut).catch(() => {});
+            }
             // Store logical cache label rather than ephemeral temp mount path.
             return { ...audit, appPath: `/Applications/${app.name}.app (cask:${app.install.brewCask})` };
           },
@@ -247,6 +253,10 @@ async function runCategory(
           return;
         }
         bundle = await inspectAppBundle(targetPath);
+        const iconOut = join(ICONS_DIR, `${appIconKey(app)}.webp`);
+        if (!existsSync(iconOut)) {
+          await extractAppIconWebp(targetPath, iconOut).catch(() => {});
+        }
         vmReadyPath = opts.useVm ? await stageAppForVm(app.id, targetPath) : targetPath;
         prepared.push({ app, appPath: vmReadyPath, bundle, isCachedExtract: !localPath });
       }
@@ -455,6 +465,75 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
   }
 }
 
+async function cmdExtractIcons(flags: Set<string>): Promise<void> {
+  const categories = await loadCategories(REPO_ROOT);
+  const localOnly = flags.has('--local-only');
+  const force = flags.has('--force');
+  const concArg = Array.from(flags).find((f) => f.startsWith('--concurrency='));
+  const concurrency = Math.max(1, Math.min(16, Number(concArg?.slice('--concurrency='.length) ?? '6') || 6));
+  let filtered = categories;
+  const shardArg = Array.from(flags).find((f) => f.startsWith('--shard='));
+  if (shardArg) {
+    const [idxStr, totalStr] = shardArg.slice('--shard='.length).split('/');
+    const shardIdx = Number(idxStr);
+    const shardTotal = Number(totalStr);
+    if (!Number.isInteger(shardIdx) || !Number.isInteger(shardTotal) || shardTotal < 1 || shardIdx < 0 || shardIdx >= shardTotal) {
+      console.error(`${pc.bold(pc.red('Invalid --shard'))} ${shardArg}`);
+      process.exit(1);
+    }
+    filtered = filtered.filter((_, i) => i % shardTotal === shardIdx);
+  }
+
+  await mkdir(ICONS_DIR, { recursive: true });
+  const unique = new Map<string, AppSpec>();
+  for (const cat of filtered) {
+    const apps = await loadAppsForCategory(REPO_ROOT, cat.id);
+    for (const app of apps) {
+      const key = appIconKey(app);
+      if (!unique.has(key)) unique.set(key, app);
+    }
+  }
+
+  const todo = [...unique.entries()].filter(([key, app]) => {
+    if (!force && existsSync(join(ICONS_DIR, `${key}.webp`))) return false;
+    if (localOnly) return (app.install.localPaths ?? []).some((p) => existsSync(p));
+    return true;
+  });
+
+  console.log(`${pc.bold(pc.magenta('assay'))} extract-icons (${todo.length} pending / ${unique.size} unique, localOnly=${localOnly}, concurrency=${concurrency})`);
+  let ok = 0;
+  let failed = 0;
+  await runPool(todo, concurrency, async ([key, app]) => {
+    const outPath = join(ICONS_DIR, `${key}.webp`);
+    const localPath = (app.install.localPaths ?? []).find((p) => existsSync(p));
+    try {
+      let extracted = false;
+      if (localPath) {
+        extracted = await extractAppIconWebp(localPath, outPath);
+      } else if (!localOnly && app.install.brewCask) {
+        extracted = await withCaskAppBundle(
+          app.id,
+          app.install.brewCask,
+          async (appPath) => extractAppIconWebp(appPath, outPath),
+          CACHE_ROOT
+        );
+      }
+      if (extracted) {
+        ok++;
+        console.log(`  ${pc.green('✓')} ${key}`);
+      } else {
+        failed++;
+        console.log(`  ${pc.dim('○')} ${key} ${pc.dim('no native icon')}`);
+      }
+    } catch (err) {
+      failed++;
+      const msg = err instanceof Error ? err.message : String(err);
+      console.log(`  ${pc.yellow('✗')} ${key} ${pc.dim(msg.slice(0, 72))}`);
+    }
+  });
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Extracted ${ok} icons (${failed} skipped/failed)`);
+}
+
 async function cmdBuildSite(): Promise<void> {
   const out = await buildStaticSite(REPO_ROOT);
   console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Built static leaderboard`);
@@ -467,6 +546,7 @@ function printHelp(): void {
   console.log(`  assay inspect <path.app> [--json]            Read-only X-ray on any macOS .app`);
   console.log(`  assay validate                               Validate all category & app YAML specs`);
   console.log(`  assay run <category|all> [--fetch] [--vm]    Run static (+ optional Tart VM) assay`);
+  console.log(`  assay extract-icons [--shard=I/N] [--local-only]  Extract native 64x64 WebP app icons`);
   console.log(`  assay build-site                             Generate static leaderboard into dist/`);
 }
 
@@ -486,6 +566,8 @@ if (!cmd || cmd === '-h' || cmd === '--help') {
   const target = args[1];
   if (!target) { printHelp(); process.exit(1); }
   await cmdRun(target, flags);
+} else if (cmd === 'extract-icons') {
+  await cmdExtractIcons(flags);
 } else if (cmd === 'build-site') {
   await cmdBuildSite();
 } else {
