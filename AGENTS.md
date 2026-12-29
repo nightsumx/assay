@@ -1,33 +1,52 @@
-# Assay — Product Contract & Agent Instructions (Sum Style)
+# Assay — Product Contract & Agent Instructions
 
-## 1. Essence & Single Atomic Trunk
-- **Essence**: **5 秒选出同类最轻、最干净、最好用的软件，1 秒装好。**
-- **Single Atomic Trunk**: `Search / Pick Category → Compare Hard Physical Metrics → Inline X-Ray Drill-Down → 1-Click Install`. Everything else (Pareto plot, pending queue, methodology) stays secondary / on-demand — never steal above-the-fold attention with marketing copy or decorative chrome.
-- **80/20 Architecture**:
-  - **80% Universal Engine**: One automated probe pipeline measures every app on identical hardware metrics: disk weight (logical/physical bytes + file count), runtime stack (`Native Swift/AppKit/Rust` vs `Electron/Chromium/Qt/Tauri/JVM`), CPU architecture, signing/hardened/sandbox status, static telemetry SDK scan (strictly separated from auto-updaters like `Sparkle`/`Squirrel`), plus ephemeral Tart VM runtime probes (cold start ms, idle `phys_footprint` RAM, idle wakeups, live outbound domains).
-  - **20% Category Model**: Each category adds only 1–2 decisive domain metrics + an objective binary capability matrix (Yes/No — never subjective star ratings) + mathematical Pareto dominance.
-- **Rollout Discipline (Needle First)**: Wave 1 = 1 category (`screen-capture`) beaten to perfection → Wave 2 = 5 core macOS categories → Wave 3 = open community PR flywheel to scale toward Top 100.
+## 1. Essence & Two-Layer Architecture
+- **Essence**: **Empirical Ground-Truth Engine + Domain-Expert Rubrics + Grounded AI Software Recall** — 5 秒看穿 macOS 软件真实包体积、技术栈、遥测与锁死风险，1 句话召回最适合你的软件，1 秒装好。
+- **Live Site**: `https://assay.flowsrun.com` (Cloudflare Workers Assets, `wrangler.jsonc`).
+- **Layer 1 — Automated Physical Ground Truth (100 Categories / 2,000 Apps)**:
+  - **Static `.app` X-Ray (`src/probes/bundle.ts`)**: Logical/physical disk size, file count, runtime stack (`native-swift-objc`, `native-rust`, `tauri`, `qt`, `electron`, `chromium-cef`, `gecko`, `jvm`, `dotnet`, `flutter`, `catalyst`), CPU architecture, signing/hardened/sandbox status, and static telemetry SDK scan (strictly separated from auto-updaters like `Sparkle`/`Squirrel`).
+  - **Native Icon Pipeline (`src/probes/icon.ts`)**: Tier-1 extracts real 64×64 WebP icons directly from `.app` bundles (`.icns` / `Assets.car` / non-generic `NSWorkspace`), writing via temp file + atomic `rename()` so failed upgrades never delete existing icons; Tier-2 falls back to official site / GitHub avatars only when native extraction is unavailable.
+  - **Archive Fetcher (`src/probes/fetch.ts`)**: Zero-copy mount/extract over Homebrew cask URLs with 6h cask index TTL, nested `.dmg`/`.pkg` inside `.zip`/`.tar.*`, `.7z` (`bsdtar`), Apache `closer.lua` direct download rewrite, and 403 Safari UA fallback.
+  - **Dynamic VM Probes (`src/probes/vm.ts`)**: Cold start latency, idle `phys_footprint` RAM, idle wakeups, and live outbound domains measured exclusively inside throwaway APFS-cloned Tart macOS VMs (`assay-ephem-*`).
+- **Layer 2 — Domain-Expert Rubrics, Lock-in Risk & Unified AI Recall**:
+  - **Deep-Audited Flagship Categories (`deepBenchmarked: true`)**: Currently `notes`, `screen-capture`, and `ai-coding-agents` (20/20 apps each). Each adds 5 verifiable enum expert dimensions (`expertDimensions` on category YAML, `expert.rubric` on app YAML) + deterministic structural lock-in assessment (`src/scoring/lockin.ts`: computed purely from `storageFormat`, `exportPortability`, `accountRequired`, `fundingModel`, `pricing`, and `openSource` — never subjective stars or fabricated probabilities).
+  - **Unified Grounded Recall (`src/recall/engine.ts`, `src/mcp/server.ts`)**: Feeds the exact same verified truth records to both humans (Web **Ask Assay** bar with bilingual ZH/EN constraint parsing, pass/partial/fail evidence cards, `Copy Pure Context for AI`, and optional browser-local `BYOK LLM`) and external AI agents (`assay ask`, zero-dep stdio MCP server `assay mcp`, `dist/kb-expert.json`, `dist/llms.txt`).
 
-## 2. Sum Style UI & Copy Guardrails
-- **Flat, borderless, background-tinted zones**: Partition via subtle surface contrast, not card borders or pill clutter.
-- **Dark obsidian default + identical-layout light mode**: Switch colors only, never layout. WebStorm-grade restraint and high information density.
-- **Zero visual noise**: No blue focus outlines on inputs; no loud red-filled error/warning pills (use restrained text tones); no high-saturation bright blue link walls; icons and text strictly vertically aligned.
-- **Collapsed by default, drill down in-place**: Main table gives scannable single-line metrics; clicking a row expands its full X-Ray audit inline without modal popups or context switches.
-- **Reader-first copy**: Short sentences, direct facts ("what / why / how"), zero self-congratulatory hype or AI filler.
+## 2. Sum Style UI & Engineering Guardrails
+- **Fresh light mode default + identical-layout dark toggle**: Crisp high-density light surface by default, switching palette only in dark mode. Flat, borderless, background-tinted zones; no marketing hero bloat or pill clutter.
+- **Collapsed by default, inline X-Ray**: Main table stays scannable in a single line; clicking a row expands full X-Ray + Expert Audit + Lock-in Risk inline (no modal popups).
+- **Tight static payload**: `tests/registry.test.ts` guards `dist/index.html` size (`< 100 KB`) and parses inline JS via `new Function` to catch syntax regressions at test time.
+- **Zero fabricated data / zero paid rankings**: Every number in `results/` must come from real probe execution with timestamp and host/VM metadata. Unmeasured metrics stay `null`. Dead upstream casks stay unmeasured rather than faked.
+- **Strict schema enforcement**: Every app in a `deepBenchmarked: true` category must pass `bun run assay validate` with valid enum rubric values and complete `expert.lockIn`.
+- **Process, VM & focus safety**:
+  - Host static scans (`--local-static`) are 100% read-only. Never mutate or kill user desktop apps.
+  - Ephemeral Tart VMs (`assay-ephem-*`) must always be stopped and deleted on exit.
+  - Test timeout is locked in `bunfig.toml` (`60000ms`); all external commands enforce explicit timeouts.
+  - Never use `pkill`, `killall`, `kill -1`, or `kill 0`. Keep any browser checks strictly headless (`--headless=new`).
 
-## 3. Anti-Gaming, Honesty & Process Safety
-- **Zero fabricated data**: Every number in `results/` must come from a real probe execution with timestamp and host/VM metadata. Unmeasured metrics remain `null`.
-- **Zero paid rankings / zero opaque scores**: Show raw physical numbers and exact Pareto dominance.
-- **Hard timeouts everywhere**: Test suite timeout is locked in `bunfig.toml` (`60000ms`), and every external VM/SSH/process command enforces explicit timeout bounds.
-- **Never kill user desktop apps**: Host mode (`--local-static`) is 100% read-only. Live launch / memory / network probes run exclusively inside throwaway APFS-cloned Tart VMs (`--vm`). Never use `pkill`, `killall`, `kill -1`, or `kill 0`.
+## 3. Codebase Map
+- `categories/*.yaml` & `apps/<category>/*.yaml`: Source-of-truth specs for 100 categories and 2,000 apps.
+- `results/<category>/<app>.json`: Real static + optional Tart VM probe reports.
+- `assets/icons/*.webp`: Verified 64×64 WebP app icons copied into `dist/icons/`.
+- `src/schema/types.ts` & `src/registry/loader.ts`: Core types, YAML loader, strict validator.
+- `src/probes/`: `bundle.ts` (static X-Ray), `fetch.ts` (cask archive extraction), `icon.ts` (native + site icon pipeline), `vm.ts` (ephemeral Tart VM), `runtime.ts`.
+- `src/scoring/`: `pareto.ts` (mathematical Pareto dominance), `lockin.ts` (deterministic lock-in risk).
+- `src/recall/engine.ts` & `src/mcp/server.ts`: Bilingual constraint recall engine + JSON-RPC 2.0 stdio MCP server.
+- `src/site/generate.ts`: Static site + `index.json` + `cat/<id>.json` + `kb-expert.json` + `llms.txt` emitter.
+- `src/cli.ts`: Unified CLI entrypoint (`inspect`, `validate`, `run`, `extract-icons`, `ask`, `mcp`, `build-site`).
+- `.github/workflows/`: `xray-sweep.yml` (10-shard macOS static sweep), `extract-icons.yml` (10-shard native icon sweep).
+- `tests/`: `bundle.test.ts`, `pareto.test.ts`, `registry.test.ts`, `recall.test.ts`.
 
-## 4. Commands
+## 4. Build, Verify & Deploy Commands
 ```bash
-bun run typecheck                             # Strict TypeScript check
-bun test                                      # Unit + real bundle X-ray tests
-bun run assay inspect /Applications/Foo.app   # Read-only .app X-ray
-bun run assay validate                        # Validate all category & app YAML specs
-bun run assay run screen-capture --local-static
-bun run assay run screen-capture --vm         # Throwaway Tart macOS VM benchmark
-bun run assay build-site                      # Emit static site into dist/
+bun run typecheck                                        # Strict TypeScript check
+bun test                                                 # Full test suite (Pareto, bundle, registry, recall, MCP)
+bun run assay validate                                   # Strict schema + deepBenchmarked rubric validation
+bun run assay inspect /Applications/Foo.app [--json]     # Read-only .app X-Ray (+ optional --icon-out=<file.webp>)
+bun run assay run <category|all> [--fetch] [--vm]        # Static (+ optional Tart VM) assay + icons
+bun run assay extract-icons [--shard=I/N] [--force]      # Harvest/upgrade native .app + Tier-2 site icons
+bun run assay ask "<query>" [--cat=<id>] [--json|--prompt]  # Grounded AI constraint recall
+bun run assay mcp                                        # Run stdio MCP server
+bun run assay build-site                                 # Emit static site + AI feeds into dist/
+bunx wrangler deploy                                     # Deploy dist/ to https://assay.flowsrun.com
 ```
