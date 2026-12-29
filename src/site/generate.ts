@@ -410,9 +410,9 @@ function buildHtmlShell(meta: {
   .rail-foot a { color: var(--comment); text-decoration: none; }
   .rail-foot a:hover { color: var(--fg); }
 
-  /* Main Content Canvas (Filo SettingsView centered column) */
+  /* Main Content Canvas: flush-left beside sidebar so wide viewports never leave a gulf */
   .main { flex: 1; min-width: 0; background: var(--bg-main); }
-  .main-in { max-width: 1200px; margin: 0 auto; padding: 22px 28px 64px; }
+  .main-in { max-width: 1680px; margin: 0; padding: 20px 24px 64px 20px; }
 
   /* Page Header (Filo SettingsPage header + aside controls) */
   .page-head {
