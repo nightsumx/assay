@@ -1,0 +1,15 @@
+id: app-cleaner
+category: app-uninstallers-cleaners
+name: Nektony App Cleaner & Uninstaller
+developer: Nektony
+website: https://nektony.com/mac-app-cleaner
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: app-cleaner
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

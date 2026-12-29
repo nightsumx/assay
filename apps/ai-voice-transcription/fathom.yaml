@@ -1,0 +1,15 @@
+id: fathom
+category: ai-voice-transcription
+name: Fathom
+developer: Fathom
+website: https://fathom.video/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fathom
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: coherence-x
+category: web-apps-wrappers
+name: Coherence X
+developer: Bzgapps
+website: https://bzgapps.com/coherence
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: coherence-x
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

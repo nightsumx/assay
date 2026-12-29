@@ -1,0 +1,15 @@
+id: fellow
+category: video-meetings
+name: Fellow
+developer: Fellow
+website: https://fellow.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fellow
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

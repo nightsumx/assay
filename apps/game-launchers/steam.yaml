@@ -1,0 +1,15 @@
+id: steam
+category: game-launchers
+name: Steam
+developer: Store
+website: https://store.steampowered.com/about/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: steam
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

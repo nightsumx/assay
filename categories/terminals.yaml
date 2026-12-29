@@ -24,3 +24,4 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to flush 100,000 lines of UTF-8 text.
+domain: Dev & Code

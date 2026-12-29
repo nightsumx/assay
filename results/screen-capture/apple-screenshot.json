@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "apple-screenshot",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:34.248Z",
+  "measuredAt": "2026-12-29T03:22:58.012Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/System/Applications/Utilities/Screenshot.app",
     "bundleId": "com.apple.screenshot.launcher",
@@ -19,7 +19,7 @@
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
-      "Foundation"
+      "Cocoa / CoreFoundation"
     ],
     "codeSigned": true,
     "hardenedRuntime": false,
@@ -27,18 +27,20 @@
     "signerAuthority": "Software Signing",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
     "coldStartMs": null,
     "idleFootprintBytes": null,
     "idleRssBytes": null,
     "idleCpuPercent": null,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

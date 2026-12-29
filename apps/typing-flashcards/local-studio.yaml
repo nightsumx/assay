@@ -1,0 +1,15 @@
+id: local-studio
+category: typing-flashcards
+name: Local Studio
+developer: Localstudio
+website: https://localstudio.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: local-studio
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

@@ -1,0 +1,15 @@
+id: bike
+category: pkm-outliners
+name: Bike
+developer: Hogbaysoftware
+website: https://www.hogbaysoftware.com/bike/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bike
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

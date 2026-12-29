@@ -1,0 +1,15 @@
+id: musicbrainz-picard
+category: metadata-taggers
+name: MusicBrainz Picard
+developer: Picard
+website: https://picard.musicbrainz.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: musicbrainz-picard
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

@@ -1,0 +1,15 @@
+id: heaven
+category: electronics-cad
+name: Heaven Benchmark
+developer: Benchmark
+website: https://benchmark.unigine.com/heaven
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: heaven
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

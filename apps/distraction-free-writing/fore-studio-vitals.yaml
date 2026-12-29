@@ -1,0 +1,15 @@
+id: fore-studio-vitals
+category: distraction-free-writing
+name: Vitals
+developer: Vitalsmac
+website: https://vitalsmac.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fore-studio-vitals
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

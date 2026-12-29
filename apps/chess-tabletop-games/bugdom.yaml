@@ -1,0 +1,15 @@
+id: bugdom
+category: chess-tabletop-games
+name: Bugdom
+developer: Jorio
+website: https://jorio.itch.io/bugdom
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bugdom
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

@@ -1,0 +1,15 @@
+id: lifesize
+category: video-meetings
+name: lifesize
+developer: Lifesize
+website: https://www.lifesize.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lifesize
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

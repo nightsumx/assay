@@ -1,0 +1,15 @@
+id: eddie
+category: vpn-clients
+name: Air VPN
+developer: Eddie
+website: https://eddie.website/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: eddie
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

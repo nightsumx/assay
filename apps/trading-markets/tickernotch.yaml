@@ -1,0 +1,15 @@
+id: tickernotch
+category: trading-markets
+name: TickerNotch
+developer: Bitvibelabs
+website: https://bitvibelabs.com/tickernotch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tickernotch
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

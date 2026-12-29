@@ -1,0 +1,15 @@
+id: codespace
+category: automation-macros
+name: Codespace
+developer: Codespace
+website: https://codespace.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: codespace
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

@@ -1,0 +1,23 @@
+id: research-citations
+name: Research & LaTeX
+domain: AI & Data
+tagline: Reference managers, BibTeX libraries, and native LaTeX editors.
+capabilities:
+  - id: bibtex_sync
+    label: BibTeX / CSL
+    description: Auto-syncs citation keys cleanly
+  - id: pdf_annotate
+    label: PDF Annotation
+    description: Extracts highlights linked to page/DOI
+  - id: live_preview
+    label: Live PDF Sync
+    description: SyncTeX forward/inverse jump
+  - id: offline_local
+    label: Offline Library
+    description: Full local PDF & citation database
+metrics:
+  - id: search_10k_ms
+    label: 10k Papers Search
+    unit: ms
+    direction: lower-is-better
+    description: Full-text query across 10k PDFs

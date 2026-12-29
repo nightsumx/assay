@@ -1,0 +1,15 @@
+id: mochi-diffusion
+category: ai-image-video
+name: Mochi Diffusion
+developer: godly-devotion
+website: https://github.com/godly-devotion/MochiDiffusion
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mochi-diffusion
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

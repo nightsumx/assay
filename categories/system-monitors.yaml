@@ -1,0 +1,23 @@
+id: system-monitors
+name: System & Battery Monitors
+domain: System & Lifestyle
+tagline: CPU/GPU/RAM sensors, battery charge limiters, and fan controllers.
+capabilities:
+  - id: apple_silicon
+    label: Apple Silicon Sensors
+    description: Reads M-series P/E cores, GPU & wattage
+  - id: charge_limit
+    label: Battery / Fan Control
+    description: Charge limit or thermal fan curves
+  - id: menubar_live
+    label: Menu Bar Graphs
+    description: Real-time sparklines in menu bar
+  - id: low_overhead
+    label: Low Sensor CPU
+    description: < 1% CPU polling overhead
+metrics:
+  - id: poll_cpu_pct
+    label: Polling CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU used by monitor itself

@@ -1,0 +1,15 @@
+id: mos
+category: keyboard-mouse-tools
+name: Mos
+developer: Mos
+website: https://mos.caldis.me/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mos
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

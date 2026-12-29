@@ -1,0 +1,23 @@
+id: api-network-debug
+name: API & Proxy Debuggers
+domain: Dev & Code
+tagline: REST, GraphQL, gRPC, WebSocket clients and MITM HTTP debuggers.
+capabilities:
+  - id: git_friendly
+    label: Local Files / Git
+    description: Stores collections as plain files without forced cloud
+  - id: grpc_ws
+    label: gRPC / WS / GQL
+    description: Supports modern protocols beyond REST
+  - id: tls_mitm
+    label: HTTPS Intercept
+    description: Decrypts local HTTPS traffic
+  - id: no_login
+    label: No Forced Login
+    description: Usable immediately without account
+metrics:
+  - id: req_overhead_ms
+    label: Request Overhead
+    unit: ms
+    direction: lower-is-better
+    description: Client overhead on localhost echo

@@ -1,0 +1,15 @@
+id: roon
+category: music-players
+name: Roon
+developer: Roonlabs
+website: https://roonlabs.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: roon
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

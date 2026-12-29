@@ -1,0 +1,15 @@
+id: keyclu
+category: keyboard-mouse-tools
+name: KeyClu
+developer: Sergii
+website: https://sergii.tatarenkov.name/apps/keyclu/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keyclu
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

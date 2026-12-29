@@ -1,0 +1,15 @@
+id: acorn
+category: photo-editors-raw
+name: Acorn
+developer: Flyingmeat
+website: https://flyingmeat.com/acorn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: acorn
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

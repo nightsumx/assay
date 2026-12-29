@@ -1,0 +1,23 @@
+id: video-meetings
+name: Video Meetings & VoIP
+domain: Communication & Work
+tagline: Video conferencing, team calls, SIP phones, and meeting helpers.
+capabilities:
+  - id: hw_video
+    label: Hardware Video
+    description: VideoToolbox H.264/HEVC acceleration
+  - id: screen_share
+    label: 60fps Screen Share
+    description: Crisp HiDPI screen sharing
+  - id: noise_cancel
+    label: Noise Suppression
+    description: Built-in background noise removal
+  - id: no_daemon
+    label: No Stealth Daemon
+    description: Clean exit with zero leftover helper
+metrics:
+  - id: call_cpu_pct
+    label: 1080p Call CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU usage during 1080p video call

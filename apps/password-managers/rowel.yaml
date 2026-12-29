@@ -1,0 +1,15 @@
+id: rowel
+category: password-managers
+name: Rowel
+developer: Rowel
+website: https://rowel.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rowel
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

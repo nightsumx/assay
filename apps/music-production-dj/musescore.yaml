@@ -1,0 +1,15 @@
+id: musescore
+category: music-production-dj
+name: MuseScore
+developer: Musescore
+website: https://musescore.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: musescore
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: true
+  offline_local: true

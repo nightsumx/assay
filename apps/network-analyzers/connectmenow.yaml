@@ -1,0 +1,15 @@
+id: connectmenow
+category: network-analyzers
+name: ConnectMeNow
+developer: Tweaking4all
+website: https://www.tweaking4all.com/os-tips-and-tricks/macosx-tips-and-tricks/connectmenow-v4/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: connectmenow
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

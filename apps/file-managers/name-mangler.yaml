@@ -1,0 +1,15 @@
+id: name-mangler
+category: file-managers
+name: Name Mangler
+developer: Manytricks
+website: https://manytricks.com/namemangler/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: name-mangler
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

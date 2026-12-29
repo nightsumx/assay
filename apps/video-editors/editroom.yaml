@@ -1,0 +1,15 @@
+id: editroom
+category: video-editors
+name: Editroom
+developer: Robbietilton
+website: https://robbietilton.com/editroom
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: editroom
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

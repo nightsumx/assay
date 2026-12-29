@@ -1,0 +1,15 @@
+id: grandtotal
+category: crm-business
+name: GrandTotal
+developer: Mediaatelier
+website: https://www.mediaatelier.com/GrandTotal/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: grandtotal
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

@@ -1,0 +1,15 @@
+id: dashcam-viewer
+category: gis-mapping
+name: Dashcam Viewer
+developer: Dashcamviewer
+website: https://dashcamviewer.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dashcam-viewer
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

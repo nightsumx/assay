@@ -1,0 +1,15 @@
+id: tunnelblick
+category: vpn-clients
+name: Tunnelblick
+developer: Tunnelblick
+website: https://www.tunnelblick.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tunnelblick
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

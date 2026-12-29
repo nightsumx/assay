@@ -1,0 +1,15 @@
+id: biscotti
+category: video-meetings
+name: Biscotti
+developer: Biscottiapp
+website: https://biscottiapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: biscotti
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: true
+  no_daemon: true

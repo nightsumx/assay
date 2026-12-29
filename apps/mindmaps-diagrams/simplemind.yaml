@@ -1,0 +1,15 @@
+id: simplemind
+category: mindmaps-diagrams
+name: SimpleMind
+developer: Simpleapps
+website: https://simpleapps.eu/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: simplemind
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

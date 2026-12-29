@@ -1,0 +1,15 @@
+id: privadovpn
+category: vpn-clients
+name: PrivadoVPN
+developer: Privadovpn
+website: https://privadovpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: privadovpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

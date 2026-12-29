@@ -1,0 +1,15 @@
+id: devkinsta
+category: static-site-cms
+name: DevKinsta
+developer: Devkinsta
+website: https://devkinsta.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: devkinsta
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

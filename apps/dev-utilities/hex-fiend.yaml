@@ -1,0 +1,15 @@
+id: hex-fiend
+category: dev-utilities
+name: Hex Fiend
+developer: Hexfiend
+website: https://hexfiend.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hex-fiend
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

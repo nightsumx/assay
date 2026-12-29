@@ -1,0 +1,23 @@
+id: game-launchers
+name: Game Launchers & Mods
+domain: System & Lifestyle
+tagline: Game libraries, stores, Minecraft launchers, and mod managers.
+capabilities:
+  - id: multi_store
+    label: Unified Library
+    description: Manages Steam, Epic, GOG, or modpacks
+  - id: rosetta_wine
+    label: GPTK / Wine
+    description: Launches Windows or iOS games seamlessly
+  - id: offline_play
+    label: Offline Launch
+    description: Starts installed games without internet
+  - id: low_idle_ram
+    label: Clean Exit
+    description: No permanent background store bloat
+metrics:
+  - id: idle_ram_mb
+    label: Launcher Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory held while game is running

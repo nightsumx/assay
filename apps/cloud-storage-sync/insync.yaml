@@ -1,0 +1,15 @@
+id: insync
+category: cloud-storage-sync
+name: Insync
+developer: Insynchq
+website: https://www.insynchq.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: insync
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

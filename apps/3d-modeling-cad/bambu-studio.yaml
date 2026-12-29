@@ -1,0 +1,15 @@
+id: bambu-studio
+category: 3d-modeling-cad
+name: Bambu Studio
+developer: Bambulab
+website: https://bambulab.com/en/download/studio
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bambu-studio
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

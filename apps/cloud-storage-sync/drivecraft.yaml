@@ -1,0 +1,15 @@
+id: drivecraft
+category: cloud-storage-sync
+name: DriveCraft
+developer: Drivecraft
+website: https://drivecraft.fabrizioballiano.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: drivecraft
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: true
+  selective_sync: true

@@ -1,0 +1,15 @@
+id: palmier-pro
+category: video-editors
+name: Palmier Pro
+developer: Palmier
+website: https://www.palmier.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: palmier-pro
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

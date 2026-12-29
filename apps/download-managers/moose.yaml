@@ -1,0 +1,15 @@
+id: moose
+category: download-managers
+name: moose
+developer: Moose
+website: https://moose.riteshkr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: moose
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

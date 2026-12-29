@@ -1,0 +1,15 @@
+id: nifty
+category: project-kanban
+name: Nifty
+developer: Niftypm
+website: https://niftypm.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nifty
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

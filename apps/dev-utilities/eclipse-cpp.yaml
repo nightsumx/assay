@@ -1,0 +1,15 @@
+id: eclipse-cpp
+category: dev-utilities
+name: Eclipse IDE for C/C++ Developers
+developer: Eclipse
+website: https://eclipse.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: eclipse-cpp
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

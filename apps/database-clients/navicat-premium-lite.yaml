@@ -1,0 +1,15 @@
+id: navicat-premium-lite
+category: database-clients
+name: Navicat Premium Lite
+developer: Navicat
+website: https://www.navicat.com/products/navicat-premium-lite
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: navicat-premium-lite
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

@@ -1,0 +1,15 @@
+id: fing
+category: firewalls-privacy
+name: Fing Desktop
+developer: Fing
+website: https://www.fing.com/desktop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fing
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

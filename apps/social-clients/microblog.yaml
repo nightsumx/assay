@@ -1,0 +1,15 @@
+id: microblog
+category: social-clients
+name: Micro.blog
+developer: Help
+website: https://help.micro.blog/t/micro-blog-for-mac/45
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: microblog
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: xnconvert
+category: image-optimizers
+name: XnSoft XnConvert
+developer: Xnview
+website: https://www.xnview.com/en/xnconvert/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: xnconvert
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

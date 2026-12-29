@@ -1,0 +1,15 @@
+id: cyd
+category: social-clients
+name: Cyd
+developer: Cyd
+website: https://cyd.social/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cyd
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

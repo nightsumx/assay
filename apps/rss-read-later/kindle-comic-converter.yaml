@@ -1,0 +1,15 @@
+id: kindle-comic-converter
+category: rss-read-later
+name: Kindle Comic Converter
+developer: ciromattia
+website: https://github.com/ciromattia/kcc
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kindle-comic-converter
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

@@ -1,0 +1,15 @@
+id: folx
+category: download-managers
+name: Folx
+developer: Mac
+website: https://mac.eltima.com/download-manager.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: folx
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

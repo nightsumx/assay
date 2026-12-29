@@ -1,0 +1,15 @@
+id: museeks
+category: music-players
+name: Museeks
+developer: Museeks
+website: https://museeks.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: museeks
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

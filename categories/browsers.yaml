@@ -24,3 +24,4 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Total multi-process footprint with 20 standard tabs.
+domain: Browsers & Web

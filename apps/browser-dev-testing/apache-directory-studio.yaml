@@ -1,0 +1,15 @@
+id: apache-directory-studio
+category: browser-dev-testing
+name: Apache Directory Studio
+developer: Directory
+website: https://directory.apache.org/studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: apache-directory-studio
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

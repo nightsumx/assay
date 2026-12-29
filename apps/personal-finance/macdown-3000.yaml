@@ -1,0 +1,15 @@
+id: macdown-3000
+category: personal-finance
+name: MacDown 3000
+developer: Macdown
+website: https://macdown.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macdown-3000
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

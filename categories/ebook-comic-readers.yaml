@@ -1,0 +1,23 @@
+id: ebook-comic-readers
+name: E-Books & Comics
+domain: Writing & Knowledge
+tagline: EPUB/Kindle readers, e-book library managers, and CBZ/CBR comic viewers.
+capabilities:
+  - id: multi_format
+    label: EPUB / PDF / CBZ
+    description: Reads standard DRM-free formats
+  - id: library_meta
+    label: Library & Tags
+    description: Organizes authors, series, and metadata
+  - id: notes_export
+    label: Highlight Export
+    description: Exports reading notes to Markdown
+  - id: offline_local
+    label: 100% Local
+    description: No DRM lock-in
+metrics:
+  - id: page_turn_ms
+    label: Page Turn Latency
+    unit: ms
+    direction: lower-is-better
+    description: EPUB reflow and turn latency

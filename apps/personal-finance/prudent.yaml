@@ -1,0 +1,15 @@
+id: prudent
+category: personal-finance
+name: Prudent
+developer: Prudent
+website: https://prudent.me/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: prudent
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

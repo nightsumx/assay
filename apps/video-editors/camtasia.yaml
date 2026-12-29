@@ -1,0 +1,15 @@
+id: camtasia
+category: video-editors
+name: Camtasia
+developer: Techsmith
+website: https://www.techsmith.com/video-editor.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: camtasia
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

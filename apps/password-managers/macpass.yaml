@@ -1,0 +1,15 @@
+id: macpass
+category: password-managers
+name: MacPass
+developer: Macpass
+website: https://macpass.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macpass
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

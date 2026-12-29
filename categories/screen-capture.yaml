@@ -34,3 +34,4 @@ metrics:
     unit: KB
     direction: lower-is-better
     description: Encoded MP4 size for a 10s 1080p UI workflow.
+domain: Capture & Desktop

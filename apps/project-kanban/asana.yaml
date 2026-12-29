@@ -1,0 +1,15 @@
+id: asana
+category: project-kanban
+name: Asana
+developer: Asana
+website: https://asana.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: asana
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

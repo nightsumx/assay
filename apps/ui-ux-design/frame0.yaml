@@ -1,0 +1,15 @@
+id: frame0
+category: ui-ux-design
+name: Frame0
+developer: Frame0
+website: https://frame0.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: frame0
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

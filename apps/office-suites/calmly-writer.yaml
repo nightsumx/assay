@@ -1,0 +1,15 @@
+id: calmly-writer
+category: office-suites
+name: Calmly Writer
+developer: Calmlywriter
+website: https://calmlywriter.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: calmly-writer
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

@@ -1,0 +1,15 @@
+id: neon-vision-editor
+category: ai-image-video
+name: Neon Vision Editor
+developer: h3pdesign
+website: https://github.com/h3pdesign/Neon-Vision-Editor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: neon-vision-editor
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: hotovo-aider-desk
+category: mindmaps-diagrams
+name: AiderDesk
+developer: hotovo
+website: https://github.com/hotovo/aider-desk
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hotovo-aider-desk
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: true

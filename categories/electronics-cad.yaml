@@ -1,0 +1,23 @@
+id: electronics-cad
+name: Electronics & PCB CAD
+domain: AI & Data
+tagline: PCB layout, circuit simulators, logic analyzers, and FPGA tools.
+capabilities:
+  - id: schematic_pcb
+    label: Schematic + PCB
+    description: End-to-end schematic to Gerber export
+  - id: simulation
+    label: SPICE / Logic Sim
+    description: Simulates analog or digital circuits
+  - id: gerber_3d
+    label: 3D Board View
+    description: Inspects PCB assembly in 3D
+  - id: offline_local
+    label: 100% Local Files
+    description: Open plain-text project files
+metrics:
+  - id: drc_ms
+    label: DRC Check Time
+    unit: ms
+    direction: lower-is-better
+    description: Design rule check speed on 4-layer board

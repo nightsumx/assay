@@ -1,0 +1,15 @@
+id: browser-actions
+category: keyboard-mouse-tools
+name: Browser Actions
+developer: Actions
+website: https://actions.work/browser-actions/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: browser-actions
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

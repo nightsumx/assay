@@ -1,0 +1,15 @@
+id: keybase
+category: encryption-2fa
+name: Keybase
+developer: Keybase
+website: https://keybase.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keybase
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

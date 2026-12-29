@@ -1,0 +1,15 @@
+id: emeetlink
+category: crm-business
+name: EMEETLINK
+developer: Emeet
+website: https://emeet.com/pages/software-service-downloads
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: emeetlink
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

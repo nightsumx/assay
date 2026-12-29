@@ -1,0 +1,15 @@
+id: tg-pro
+category: system-monitors
+name: TG Pro
+developer: Tunabellysoftware
+website: https://www.tunabellysoftware.com/tgpro/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tg-pro
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

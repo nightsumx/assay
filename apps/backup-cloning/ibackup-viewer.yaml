@@ -1,0 +1,15 @@
+id: ibackup-viewer
+category: backup-cloning
+name: iBackup Viewer
+developer: Imactools
+website: https://www.imactools.com/iphonebackupviewer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ibackup-viewer
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

@@ -1,0 +1,15 @@
+id: notational-velocity
+category: journaling-habits
+name: Notational Velocity
+developer: Notational
+website: https://notational.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: notational-velocity
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

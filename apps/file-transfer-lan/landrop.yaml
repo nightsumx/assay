@@ -1,0 +1,15 @@
+id: landrop
+category: file-transfer-lan
+name: LANDrop
+developer: Landrop
+website: https://landrop.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: landrop
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

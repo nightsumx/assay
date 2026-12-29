@@ -1,0 +1,15 @@
+id: axure-rp
+category: dev-utilities
+name: Axure RP
+developer: Axure
+website: https://www.axure.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: axure-rp
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

@@ -1,0 +1,15 @@
+id: slite
+category: team-messaging
+name: Slite
+developer: Slite
+website: https://slite.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: slite
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

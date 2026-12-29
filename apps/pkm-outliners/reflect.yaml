@@ -1,0 +1,15 @@
+id: reflect
+category: pkm-outliners
+name: Reflect Notes
+developer: Reflect
+website: https://reflect.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: reflect
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

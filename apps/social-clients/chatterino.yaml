@@ -1,0 +1,15 @@
+id: chatterino
+category: social-clients
+name: Chatterino
+developer: Chatterino
+website: https://chatterino.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chatterino
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

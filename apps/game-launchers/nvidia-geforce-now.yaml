@@ -1,0 +1,15 @@
+id: nvidia-geforce-now
+category: game-launchers
+name: NVIDIA GeForce NOW
+developer: Nvidia
+website: https://www.nvidia.com/en-us/geforce-now/download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nvidia-geforce-now
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

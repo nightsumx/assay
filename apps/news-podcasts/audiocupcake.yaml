@@ -1,0 +1,15 @@
+id: audiocupcake
+category: news-podcasts
+name: AudioCupcake
+developer: Audiocupcake
+website: https://www.audiocupcake.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: audiocupcake
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

@@ -1,0 +1,15 @@
+id: jami
+category: team-messaging
+name: Jami
+developer: Jami
+website: https://jami.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: jami
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

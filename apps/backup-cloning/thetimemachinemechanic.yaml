@@ -1,0 +1,15 @@
+id: thetimemachinemechanic
+category: backup-cloning
+name: The Time Machine Mechanic
+developer: Eclecticlight
+website: https://eclecticlight.co/consolation-t2m2-and-log-utilities/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: thetimemachinemechanic
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

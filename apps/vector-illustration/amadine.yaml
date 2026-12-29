@@ -1,0 +1,15 @@
+id: amadine
+category: vector-illustration
+name: Amadine
+developer: Amadine
+website: https://amadine.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: amadine
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

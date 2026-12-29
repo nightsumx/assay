@@ -1,0 +1,15 @@
+id: babeledit
+category: translation-dictionaries
+name: BabelEdit
+developer: Codeandweb
+website: https://www.codeandweb.com/babeledit
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: babeledit
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

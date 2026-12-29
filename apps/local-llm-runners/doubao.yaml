@@ -1,0 +1,15 @@
+id: doubao
+category: local-llm-runners
+name: doubao
+developer: Doubao
+website: https://www.doubao.com/chat/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: doubao
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

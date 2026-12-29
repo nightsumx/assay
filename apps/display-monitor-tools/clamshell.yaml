@@ -1,0 +1,15 @@
+id: clamshell
+category: display-monitor-tools
+name: Clamshell
+developer: Clamshell
+website: https://clamshell.dev/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clamshell
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

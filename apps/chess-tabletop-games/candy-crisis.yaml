@@ -1,0 +1,15 @@
+id: candy-crisis
+category: chess-tabletop-games
+name: Candy Crisis
+developer: Candycrisis
+website: https://candycrisis.sourceforge.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: candy-crisis
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

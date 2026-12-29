@@ -1,0 +1,15 @@
+id: kdocs
+category: office-suites
+name: 金山文档
+developer: Kdocs
+website: https://www.kdocs.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kdocs
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

@@ -1,0 +1,15 @@
+id: cemu
+category: math-statistics
+name: CEmu
+developer: Ce-programming
+website: https://ce-programming.github.io/CEmu/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cemu
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

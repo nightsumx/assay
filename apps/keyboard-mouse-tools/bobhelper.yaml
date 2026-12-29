@@ -1,0 +1,15 @@
+id: bobhelper
+category: keyboard-mouse-tools
+name: BobHelper
+developer: Bobtranslate
+website: https://bobtranslate.com/guide/advance/bobhelper.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bobhelper
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

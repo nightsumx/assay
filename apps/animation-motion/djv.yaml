@@ -1,0 +1,15 @@
+id: djv
+category: animation-motion
+name: DJV
+developer: Grizzlypeak3d
+website: https://grizzlypeak3d.github.io/DJV/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: djv
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

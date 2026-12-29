@@ -1,0 +1,15 @@
+id: hol-guard
+category: firewalls-privacy
+name: HOL Guard
+developer: Hol
+website: https://hol.org/guard
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hol-guard
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

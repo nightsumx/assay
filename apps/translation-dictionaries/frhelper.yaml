@@ -1,0 +1,15 @@
+id: frhelper
+category: translation-dictionaries
+name: Frhelper
+developer: Eudic
+website: https://www.eudic.net/v4/fr/app/frhelper
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: frhelper
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

@@ -1,0 +1,15 @@
+id: glyphs
+category: color-typography
+name: Glyphs
+developer: Glyphsapp
+website: https://glyphsapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: glyphs
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

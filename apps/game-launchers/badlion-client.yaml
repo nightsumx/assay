@@ -1,0 +1,15 @@
+id: badlion-client
+category: game-launchers
+name: Badlion Client
+developer: Badlion
+website: https://www.badlion.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: badlion-client
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

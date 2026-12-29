@@ -1,0 +1,15 @@
+id: fotokasten
+category: photo-editors-raw
+name: Fotokasten
+developer: Fotokasten
+website: https://www.fotokasten.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fotokasten
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

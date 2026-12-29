@@ -1,0 +1,15 @@
+id: nextdns-app
+category: encryption-2fa
+name: NextDNS
+developer: Nextdns
+website: https://nextdns.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nextdns-app
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: vmpal
+category: virtualization-vms
+name: VMPal
+developer: Vmpal
+website: https://vmpal.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vmpal
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

@@ -1,0 +1,15 @@
+id: copilot-for-xcode
+category: dev-utilities
+name: Copilot for Xcode
+developer: intitni
+website: https://github.com/intitni/CopilotForXcode
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: copilot-for-xcode
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

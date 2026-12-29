@@ -1,0 +1,15 @@
+id: athas
+category: proxy-clash-tools
+name: Athas
+developer: Athas
+website: https://athas.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: athas
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

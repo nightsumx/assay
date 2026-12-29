@@ -1,0 +1,15 @@
+id: clash-mi
+category: proxy-clash-tools
+name: Clash Mi
+developer: KaringX
+website: https://github.com/KaringX/clashmi
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clash-mi
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

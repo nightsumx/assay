@@ -1,0 +1,15 @@
+id: mailbird
+category: email-clients
+name: Mailbird
+developer: Getmailbird
+website: https://www.getmailbird.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mailbird
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

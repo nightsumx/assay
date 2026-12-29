@@ -1,0 +1,15 @@
+id: asset-catalog-tinkerer
+category: icon-asset-tools
+name: Asset Catalog Tinkerer
+developer: insidegui
+website: https://github.com/insidegui/AssetCatalogTinkerer
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: asset-catalog-tinkerer
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

@@ -1,0 +1,23 @@
+id: static-site-cms
+name: Blogging & Site Builders
+domain: Browsers & Web
+tagline: Desktop static site generators, blog editors, and visual web builders.
+capabilities:
+  - id: static_export
+    label: Static Export
+    description: Outputs clean HTML/CSS/JS
+  - id: git_deploy
+    label: Direct Deploy
+    description: Pushes to Git, S3, or Cloudflare
+  - id: offline_edit
+    label: Offline Authoring
+    description: Drafts posts locally without internet
+  - id: media_opt
+    label: Image Pipeline
+    description: Auto-optimizes web assets
+metrics:
+  - id: build_100_ms
+    label: 100-Page Build
+    unit: ms
+    direction: lower-is-better
+    description: Full site export duration

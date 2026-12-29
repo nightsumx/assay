@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "shottr",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:40.512Z",
+  "measuredAt": "2026-12-29T03:24:17.342Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/shottr.app",
     "bundleId": "cc.ffitch.shottr",
@@ -28,18 +28,22 @@
     "signerAuthority": "Developer ID Application: Max Kovalenko (2Y683PRQWN)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 152,
+    "idleFootprintBytes": 55574528,
+    "idleRssBytes": 238469120,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

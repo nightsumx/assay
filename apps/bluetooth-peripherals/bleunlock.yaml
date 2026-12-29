@@ -1,0 +1,15 @@
+id: bleunlock
+category: bluetooth-peripherals
+name: BLEUnlock
+developer: ts1
+website: https://github.com/ts1/BLEUnlock
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bleunlock
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

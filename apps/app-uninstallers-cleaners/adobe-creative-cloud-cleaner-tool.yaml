@@ -1,0 +1,15 @@
+id: adobe-creative-cloud-cleaner-tool
+category: app-uninstallers-cleaners
+name: Adobe Creative Cloud Cleaner Tool
+developer: Helpx
+website: https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: adobe-creative-cloud-cleaner-tool
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

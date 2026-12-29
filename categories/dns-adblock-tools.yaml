@@ -1,0 +1,23 @@
+id: dns-adblock-tools
+name: DNS, Hosts & Ad Block
+domain: Security & Network
+tagline: System-wide ad blockers, DoH/DoT DNS clients, and /etc/hosts managers.
+capabilities:
+  - id: doh_dot
+    label: DoH / DoT
+    description: Encrypted DNS queries system-wide
+  - id: custom_lists
+    label: Custom Blocklists
+    description: Supports OISD, HaGeZi, or custom rules
+  - id: hosts_switch
+    label: Profile Switching
+    description: 1-click switch between dev/prod profiles
+  - id: low_overhead
+    label: Zero Browsing Lag
+    description: Sub-2ms local rule lookup
+metrics:
+  - id: dns_lookup_ms
+    label: DNS Lookup Overhead
+    unit: ms
+    direction: lower-is-better
+    description: Added local resolver latency

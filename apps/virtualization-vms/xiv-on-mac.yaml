@@ -1,0 +1,15 @@
+id: xiv-on-mac
+category: virtualization-vms
+name: XIV on Mac
+developer: Xivmac
+website: https://www.xivmac.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: xiv-on-mac
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

@@ -1,0 +1,15 @@
+id: p4v
+category: git-clients
+name: Perforce Helix Visual Client
+developer: Perforce
+website: https://www.perforce.com/products/helix-core-apps/helix-visual-client-p4v
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: p4v
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

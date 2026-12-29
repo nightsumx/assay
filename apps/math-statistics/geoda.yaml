@@ -1,0 +1,15 @@
+id: geoda
+category: math-statistics
+name: GeoDa
+developer: Geodacenter
+website: https://geodacenter.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: geoda
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

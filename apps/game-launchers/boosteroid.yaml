@@ -1,0 +1,15 @@
+id: boosteroid
+category: game-launchers
+name: Boosteroid
+developer: Boosteroid
+website: https://boosteroid.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: boosteroid
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

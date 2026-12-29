@@ -1,0 +1,15 @@
+id: choragus
+category: bluetooth-peripherals
+name: Choragus
+developer: scottwaters
+website: https://github.com/scottwaters/Choragus
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: choragus
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

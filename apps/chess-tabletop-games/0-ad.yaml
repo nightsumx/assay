@@ -1,0 +1,15 @@
+id: 0-ad
+category: chess-tabletop-games
+name: 0 A.D.
+developer: Play0ad
+website: https://play0ad.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 0-ad
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

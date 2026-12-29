@@ -1,0 +1,15 @@
+id: base
+category: bookmark-tab-managers
+name: Menial Base
+developer: Menial
+website: https://menial.co.uk/base/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: base
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: false
+  offline_local: true

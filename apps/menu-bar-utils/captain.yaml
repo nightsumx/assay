@@ -1,0 +1,15 @@
+id: captain
+category: menu-bar-utils
+name: Captain
+developer: Getcaptain
+website: https://getcaptain.co/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: captain
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

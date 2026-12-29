@@ -1,0 +1,15 @@
+id: sigil
+category: ebook-comic-readers
+name: Sigil
+developer: Sigil-ebook
+website: https://sigil-ebook.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sigil
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: roam-research
+category: pkm-outliners
+name: Roam Research
+developer: Roamresearch
+website: https://roamresearch.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: roam-research
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

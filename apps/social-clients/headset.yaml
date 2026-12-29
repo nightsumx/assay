@@ -1,0 +1,15 @@
+id: headset
+category: social-clients
+name: Headset
+developer: Headsetapp
+website: https://headsetapp.co/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: headset
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

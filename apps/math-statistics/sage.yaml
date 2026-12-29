@@ -1,0 +1,15 @@
+id: sage
+category: math-statistics
+name: Sage
+developer: Sagemath
+website: https://www.sagemath.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sage
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

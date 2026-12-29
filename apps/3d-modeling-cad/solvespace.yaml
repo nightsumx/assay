@@ -1,0 +1,15 @@
+id: solvespace
+category: 3d-modeling-cad
+name: SolveSpace
+developer: Solvespace
+website: https://solvespace.com/index.pl/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: solvespace
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: claudebar
+category: display-monitor-tools
+name: ClaudeBar
+developer: tddworks
+website: https://github.com/tddworks/ClaudeBar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: claudebar
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

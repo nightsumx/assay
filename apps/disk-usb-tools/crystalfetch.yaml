@@ -1,0 +1,15 @@
+id: crystalfetch
+category: disk-usb-tools
+name: Crystalfetch
+developer: TuringSoftware
+website: https://github.com/TuringSoftware/CrystalFetch
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: crystalfetch
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: true
+  offline_local: true

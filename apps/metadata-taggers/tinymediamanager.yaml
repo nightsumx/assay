@@ -1,0 +1,15 @@
+id: tinymediamanager
+category: metadata-taggers
+name: tinyMediaManager
+developer: Tinymediamanager
+website: https://www.tinymediamanager.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tinymediamanager
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

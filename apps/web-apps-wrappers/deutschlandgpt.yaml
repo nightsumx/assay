@@ -1,0 +1,15 @@
+id: deutschlandgpt
+category: web-apps-wrappers
+name: DeutschlandGPT
+developer: Deutschlandgpt
+website: https://www.deutschlandgpt.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deutschlandgpt
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

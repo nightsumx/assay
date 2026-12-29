@@ -1,0 +1,15 @@
+id: android-performance-analyzer
+category: mobile-cross-dev
+name: Android Performance Analyzer
+developer: Developer
+website: https://developer.android.com/android-performance-analyzer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: android-performance-analyzer
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

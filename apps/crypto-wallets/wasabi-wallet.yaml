@@ -1,0 +1,15 @@
+id: wasabi-wallet
+category: crypto-wallets
+name: Wasabi Wallet
+developer: zkSNACKs
+website: https://github.com/zkSNACKs/WalletWasabi/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: wasabi-wallet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

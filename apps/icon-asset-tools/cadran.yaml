@@ -1,0 +1,15 @@
+id: cadran
+category: icon-asset-tools
+name: Cadran
+developer: Cadranapp
+website: https://cadranapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cadran
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

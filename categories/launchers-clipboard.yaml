@@ -23,3 +23,4 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Hotkey press to interactive command bar.
+domain: Capture & Desktop

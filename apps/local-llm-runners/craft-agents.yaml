@@ -1,0 +1,15 @@
+id: craft-agents
+category: local-llm-runners
+name: Craft Agents
+developer: Agents
+website: https://agents.craft.do/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: craft-agents
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

@@ -1,0 +1,15 @@
+id: fujifilm-x-raw-studio
+category: photo-editors-raw
+name: FUJIFILM X RAW STUDIO
+developer: Fujifilm-x
+website: https://fujifilm-x.com/global/products/software/x-raw-studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fujifilm-x-raw-studio
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

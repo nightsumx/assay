@@ -1,0 +1,15 @@
+id: pictogram
+category: icon-asset-tools
+name: Pictogram
+developer: Pictogramapp
+website: https://pictogramapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pictogram
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

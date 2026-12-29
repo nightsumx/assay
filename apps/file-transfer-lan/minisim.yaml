@@ -1,0 +1,15 @@
+id: minisim
+category: file-transfer-lan
+name: MiniSim
+developer: Minisim
+website: https://www.minisim.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: minisim
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

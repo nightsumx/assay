@@ -1,0 +1,15 @@
+id: ondesoft-audiobook-converter
+category: news-podcasts
+name: OndeSoft Audible Audiobook Converter
+developer: Ondesoft
+website: https://www.ondesoft.com/audible-audiobook-converter.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ondesoft-audiobook-converter
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

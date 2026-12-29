@@ -1,0 +1,15 @@
+id: homerow
+category: automation-macros
+name: Homerow
+developer: Homerow
+website: https://www.homerow.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: homerow
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

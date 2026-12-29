@@ -1,0 +1,15 @@
+id: nani
+category: translation-dictionaries
+name: Nani Translate
+developer: Nani
+website: https://nani.now/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nani
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

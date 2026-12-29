@@ -1,0 +1,23 @@
+id: image-optimizers
+name: Image Optimizers & Batch
+domain: Photo & Design
+tagline: Lossy/lossless PNG/JPEG/WebP/AVIF compressors and batch converters.
+capabilities:
+  - id: modern_codecs
+    label: PNG / WebP / AVIF
+    description: Supports lossless and perceptual lossy codecs
+  - id: batch_drop
+    label: Drag & Batch
+    description: Compress folders or clipboard automatically
+  - id: strip_meta
+    label: Strip EXIF/ICC
+    description: Removes bloat metadata safely
+  - id: offline_local
+    label: 100% Local
+    description: Zero cloud upload limits
+metrics:
+  - id: png_ratio_pct
+    label: PNG Savings
+    unit: "%"
+    direction: higher-is-better
+    description: Average size reduction on UI screenshots

@@ -1,0 +1,15 @@
+id: pictureview
+category: image-viewers
+name: Picture View
+developer: Wl879
+website: https://wl879.github.io/apps/picview/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pictureview
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

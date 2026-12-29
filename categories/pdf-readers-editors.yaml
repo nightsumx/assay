@@ -1,0 +1,23 @@
+id: pdf-readers-editors
+name: PDF Readers & Editors
+domain: Writing & Knowledge
+tagline: Fast PDF viewers, annotators, form fillers, and page editors.
+capabilities:
+  - id: fast_render
+    label: Instant Render
+    description: Smooth scroll on 1,000-page PDFs
+  - id: annotate_sign
+    label: Annotate & Sign
+    description: Highlights, notes, and vector signatures
+  - id: merge_split
+    label: Merge / Split
+    description: Reorder, split, and compress pages
+  - id: ocr_text
+    label: OCR / Text Copy
+    description: Selectable text extraction
+metrics:
+  - id: open_500p_ms
+    label: 500-Page PDF Open
+    unit: ms
+    direction: lower-is-better
+    description: Time to render page 1 of 500p PDF

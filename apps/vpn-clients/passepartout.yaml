@@ -1,0 +1,15 @@
+id: passepartout
+category: vpn-clients
+name: Passepartout
+developer: Partout
+website: https://partout.io/passepartout/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: passepartout
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

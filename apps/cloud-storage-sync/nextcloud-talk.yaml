@@ -1,0 +1,15 @@
+id: nextcloud-talk
+category: cloud-storage-sync
+name: Nextcloud Talk Desktop
+developer: Nextcloud
+website: https://nextcloud.com/talk/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nextcloud-talk
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: true
+  selective_sync: true

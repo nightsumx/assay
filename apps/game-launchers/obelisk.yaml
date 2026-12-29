@@ -1,0 +1,15 @@
+id: obelisk
+category: game-launchers
+name: Obelisk
+developer: Zagrios
+website: https://github.com/Zagrios/Obelisk
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: obelisk
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: true

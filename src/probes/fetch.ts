@@ -88,22 +88,19 @@ async function findFirstAppBundle(rootDir: string, depth = 0): Promise<string | 
 }
 
 /**
- * Downloads a macOS Homebrew cask archive and extracts its `.app` bundle into `cacheAppsDir/<appId>.app`
- * completely read-only relative to `/Applications` (never installs into host `/Applications`).
+ * Downloads a macOS Homebrew cask archive, mounts/extracts its `.app` bundle into an isolated
+ * temp location, invokes `fn(extractedAppPath)` in-place (zero `ditto` copy overhead),
+ * and guarantees full unmount + cleanup in `finally`.
  */
-export async function fetchAndExtractCaskApp(
+export async function withCaskAppBundle<T>(
   appId: string,
   brewCask: string,
+  fn: (appPath: string) => Promise<T>,
   cacheRoot = '/tmp/assay-cache'
-): Promise<string> {
-  const appsDir = join(cacheRoot, 'apps');
+): Promise<T> {
   const dlDir = join(cacheRoot, 'dl');
-  const workDir = join(cacheRoot, 'work', `${appId}-${Date.now()}`);
-  const targetApp = join(appsDir, `${appId}.app`);
-
-  if (existsSync(join(targetApp, 'Contents', 'Info.plist'))) {
-    return targetApp;
-  }
+  const nonce = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+  const workDir = join(cacheRoot, 'work', `${appId}-${nonce}`);
 
   const index = await loadBrewCaskIndex();
   const entry = index.get(brewCask);
@@ -111,7 +108,6 @@ export async function fetchAndExtractCaskApp(
   const url = resolveArm64Url(entry);
   if (!url) throw new Error(`No download URL for cask '${brewCask}'`);
 
-  await mkdir(appsDir, { recursive: true });
   await mkdir(dlDir, { recursive: true });
   await mkdir(workDir, { recursive: true });
 
@@ -130,12 +126,23 @@ export async function fetchAndExtractCaskApp(
             : lower.endsWith('.pkg')
               ? '.pkg'
               : '.bin';
-  const archivePath = join(dlDir, `${appId}${ext}`);
+  const archivePath = join(dlDir, `${appId}-${nonce}${ext}`);
 
   try {
     const dlRes = await runCmd(
-      ['curl', '-fsSL', '--retry', '2', '--connect-timeout', '15', '--max-time', '150', '-A', 'Homebrew/4.4.0 (Macintosh; arm64 Mac OS X 15.0)', url, '-o', archivePath],
-      165_000
+      [
+        'curl', '-fsSL',
+        '--retry', '3',
+        '--retry-all-errors',
+        '--retry-delay', '3',
+        '--connect-timeout', '15',
+        '--speed-limit', '15000',
+        '--speed-time', '30',
+        '--max-time', '240',
+        '-A', 'Homebrew/4.4.0 (Macintosh; arm64 Mac OS X 15.0)',
+        url, '-o', archivePath,
+      ],
+      260_000
     );
     if (dlRes.exitCode !== 0) {
       throw new Error(`download failed (${dlRes.exitCode}): ${dlRes.stderr.trim().slice(0, 120)}`);
@@ -232,14 +239,7 @@ export async function fetchAndExtractCaskApp(
         throw new Error(`No .app bundle found inside ${actualExt}`);
       }
 
-      await rm(targetApp, { recursive: true, force: true });
-      const copyRes = await runCmd(['ditto', extractedApp, targetApp], 180_000);
-      if (copyRes.exitCode !== 0) {
-        throw new Error(`ditto copy failed: ${copyRes.stderr.trim().slice(0, 120)}`);
-      }
-      // Strip quarantine on the host cache copy so VirtioFS read-only mounts launch cleanly inside VMs.
-      await runCmd(['xattr', '-dr', 'com.apple.quarantine', targetApp], 15_000).catch(() => {});
-      return targetApp;
+      return await fn(extractedApp);
     } finally {
       if (mountedPoint) {
         await runCmd(['hdiutil', 'detach', '-force', mountedPoint], 20_000).catch(() => {});
@@ -249,4 +249,37 @@ export async function fetchAndExtractCaskApp(
     await rm(archivePath, { force: true }).catch(() => {});
     await rm(workDir, { recursive: true, force: true }).catch(() => {});
   }
+}
+
+/**
+ * Downloads and copies a cask `.app` bundle into `cacheAppsDir/<appId>.app` for VirtioFS VM runs.
+ */
+export async function fetchAndExtractCaskApp(
+  appId: string,
+  brewCask: string,
+  cacheRoot = '/tmp/assay-cache'
+): Promise<string> {
+  const appsDir = join(cacheRoot, 'apps');
+  const targetApp = join(appsDir, `${appId}.app`);
+
+  if (existsSync(join(targetApp, 'Contents', 'Info.plist'))) {
+    return targetApp;
+  }
+
+  await mkdir(appsDir, { recursive: true });
+  return withCaskAppBundle(
+    appId,
+    brewCask,
+    async (extractedApp) => {
+      await rm(targetApp, { recursive: true, force: true });
+      const copyRes = await runCmd(['ditto', extractedApp, targetApp], 180_000);
+      if (copyRes.exitCode !== 0) {
+        throw new Error(`ditto copy failed: ${copyRes.stderr.trim().slice(0, 120)}`);
+      }
+      // Strip quarantine on the host cache copy so VirtioFS read-only mounts launch cleanly inside VMs.
+      await runCmd(['xattr', '-dr', 'com.apple.quarantine', targetApp], 15_000).catch(() => {});
+      return targetApp;
+    },
+    cacheRoot
+  );
 }

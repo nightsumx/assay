@@ -1,0 +1,15 @@
+id: halloy
+category: team-messaging
+name: Halloy
+developer: Halloy
+website: https://halloy.chat/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: halloy
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

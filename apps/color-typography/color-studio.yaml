@@ -1,0 +1,15 @@
+id: color-studio
+category: color-typography
+name: Color Studio
+developer: bernaferrari
+website: https://github.com/bernaferrari/color-studio
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: color-studio
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: true
+  offline_local: true

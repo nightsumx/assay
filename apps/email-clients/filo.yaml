@@ -1,0 +1,15 @@
+id: filo
+category: email-clients
+name: FiloMail
+developer: Filomail
+website: https://www.filomail.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: filo
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

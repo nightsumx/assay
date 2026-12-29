@@ -1,0 +1,15 @@
+id: ibettercharge
+category: system-monitors
+name: iBetterCharge
+developer: Softorino
+website: https://softorino.com/ibettercharge/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ibettercharge
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

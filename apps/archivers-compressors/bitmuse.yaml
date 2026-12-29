@@ -1,0 +1,15 @@
+id: bitmuse
+category: archivers-compressors
+name: BitMuse
+developer: Bitmuse
+website: https://bitmuse.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bitmuse
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

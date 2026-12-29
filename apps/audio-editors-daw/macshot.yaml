@@ -1,0 +1,15 @@
+id: macshot
+category: audio-editors-daw
+name: macshot
+developer: sw33tLie
+website: https://github.com/sw33tLie/macshot
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macshot
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: true
+  offline_local: true

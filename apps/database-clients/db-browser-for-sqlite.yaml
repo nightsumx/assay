@@ -1,0 +1,15 @@
+id: db-browser-for-sqlite
+category: database-clients
+name: DB Browser for SQLite
+developer: Sqlitebrowser
+website: https://sqlitebrowser.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: db-browser-for-sqlite
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: true
+  export_csv: true

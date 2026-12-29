@@ -1,0 +1,15 @@
+id: commandpost
+category: automation-macros
+name: CommandPost
+developer: Commandpost
+website: https://commandpost.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: commandpost
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

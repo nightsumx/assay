@@ -1,0 +1,15 @@
+id: calibre
+category: ebook-comic-readers
+name: calibre
+developer: Calibre-ebook
+website: https://calibre-ebook.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: calibre
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

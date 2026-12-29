@@ -1,0 +1,15 @@
+id: tldraw
+category: mindmaps-diagrams
+name: tldraw office
+developer: tldraw
+website: https://github.com/tldraw/tldraw-office
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tldraw
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: true

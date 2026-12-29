@@ -1,0 +1,15 @@
+id: proton-mail
+category: email-clients
+name: Proton Mail
+developer: Proton
+website: https://proton.me/mail
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proton-mail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

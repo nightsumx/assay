@@ -1,0 +1,15 @@
+id: paperweight
+category: email-clients
+name: Paperweight
+developer: Paperweight
+website: https://www.paperweight.email/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: paperweight
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: true
+  pgp_smime: true

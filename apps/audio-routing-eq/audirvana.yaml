@@ -1,0 +1,15 @@
+id: audirvana
+category: audio-routing-eq
+name: Audirvana
+developer: Audirvana
+website: https://audirvana.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: audirvana
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

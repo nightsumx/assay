@@ -1,0 +1,15 @@
+id: linearmouse
+category: keyboard-mouse-tools
+name: LinearMouse
+developer: Linearmouse
+website: https://linearmouse.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: linearmouse
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

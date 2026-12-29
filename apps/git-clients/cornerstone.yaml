@@ -1,0 +1,15 @@
+id: cornerstone
+category: git-clients
+name: Cornerstone
+developer: Cornerstone
+website: https://cornerstone.assembla.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cornerstone
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

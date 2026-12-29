@@ -1,0 +1,23 @@
+id: backup-cloning
+name: Backup & Cloning
+domain: Security & Network
+tagline: Incremental encrypted backup, APFS cloning, and Time Machine managers.
+capabilities:
+  - id: dedup_enc
+    label: Dedup + Encrypt
+    description: Content-addressed encrypted snapshots
+  - id: apfs_snap
+    label: APFS Snapshots
+    description: Instant local snapshots before backup
+  - id: verify_restore
+    label: Integrity Verify
+    description: Automated checksum verification
+  - id: multi_dest
+    label: Local + S3/B2
+    description: Backs up to USB, NAS, and object storage
+metrics:
+  - id: inc_backup_s
+    label: Incremental Run
+    unit: s
+    direction: lower-is-better
+    description: Time to scan & upload 100 MB diff

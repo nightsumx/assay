@@ -1,0 +1,15 @@
+id: socialstream
+category: social-clients
+name: Social Stream
+developer: Socialstream
+website: https://socialstream.ninja/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: socialstream
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

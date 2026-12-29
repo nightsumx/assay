@@ -1,0 +1,15 @@
+id: wifi-explorer
+category: network-analyzers
+name: WiFi Explorer
+developer: Intuitibits
+website: https://www.intuitibits.com/products/wifi-explorer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wifi-explorer
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: qctools
+category: dns-adblock-tools
+name: QCTools
+developer: Mediaarea
+website: https://mediaarea.net/QCTools
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qctools
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: false
+  low_overhead: false

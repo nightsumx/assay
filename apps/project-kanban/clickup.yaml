@@ -1,0 +1,15 @@
+id: clickup
+category: project-kanban
+name: ClickUp
+developer: Clickup
+website: https://clickup.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clickup
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

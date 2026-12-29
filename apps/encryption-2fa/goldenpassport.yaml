@@ -1,0 +1,15 @@
+id: goldenpassport
+category: encryption-2fa
+name: GoldenPassport
+developer: thatscode
+website: https://github.com/thatscode/GoldenPassport
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: goldenpassport
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: vox
+category: music-players
+name: VOX
+developer: Vox
+website: https://vox.rocks/mac-music-player
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vox
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

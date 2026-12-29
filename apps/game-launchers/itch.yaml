@@ -1,0 +1,15 @@
+id: itch
+category: game-launchers
+name: itch
+developer: Itch
+website: https://itch.io/app
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: itch
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: true

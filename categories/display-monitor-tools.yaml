@@ -1,0 +1,23 @@
+id: display-monitor-tools
+name: Displays & Wallpapers
+domain: Capture & Desktop
+tagline: External display brightness, HiDPI scaling, color temperature, and wallpapers.
+capabilities:
+  - id: ddc_control
+    label: DDC/CI Control
+    description: Controls external display brightness/volume
+  - id: hidpi
+    label: HiDPI / Scaling
+    description: Custom resolutions or virtual displays
+  - id: menubar_ui
+    label: Menu Bar UI
+    description: Quick popover adjustment
+  - id: offline_local
+    label: Offline Local
+    description: Works without internet
+metrics:
+  - id: gpu_overhead_pct
+    label: Idle GPU
+    unit: "%"
+    direction: lower-is-better
+    description: Idle GPU utilization

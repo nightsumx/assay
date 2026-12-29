@@ -1,0 +1,15 @@
+id: mac-mouse-fix
+category: keyboard-mouse-tools
+name: Mac Mouse Fix
+developer: Macmousefix
+website: https://macmousefix.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mac-mouse-fix
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: motty
+category: file-transfer-lan
+name: Motty
+developer: Motty
+website: https://motty.page/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: motty
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

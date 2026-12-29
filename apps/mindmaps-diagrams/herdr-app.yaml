@@ -1,0 +1,15 @@
+id: herdr-app
+category: mindmaps-diagrams
+name: Herdr
+developer: Herdr
+website: https://herdr.dev/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: herdr-app
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

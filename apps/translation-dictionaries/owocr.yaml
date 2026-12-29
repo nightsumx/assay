@@ -1,0 +1,15 @@
+id: owocr
+category: translation-dictionaries
+name: OwOCR
+developer: AuroraWright
+website: https://github.com/AuroraWright/owocr/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: owocr
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: true
+  menubar_agent: true

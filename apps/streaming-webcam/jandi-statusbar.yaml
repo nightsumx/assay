@@ -1,0 +1,15 @@
+id: jandi-statusbar
+category: streaming-webcam
+name: jandi
+developer: techinpark
+website: https://github.com/techinpark/Jandi
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jandi-statusbar
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: true
+  uvc_ctrl: true

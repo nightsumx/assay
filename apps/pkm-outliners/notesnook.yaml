@@ -1,0 +1,15 @@
+id: notesnook
+category: pkm-outliners
+name: Notesnook
+developer: Notesnook
+website: https://notesnook.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: notesnook
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

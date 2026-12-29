@@ -1,0 +1,15 @@
+id: opendisk
+category: streaming-webcam
+name: OpenDisk
+developer: Opendisk
+website: https://opendisk.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: opendisk
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: true
+  uvc_ctrl: true

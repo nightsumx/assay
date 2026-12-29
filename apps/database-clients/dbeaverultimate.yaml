@@ -1,0 +1,15 @@
+id: dbeaverultimate
+category: database-clients
+name: DBeaver Ultimate Edition
+developer: Dbeaver
+website: https://dbeaver.com/dbeaver-ultimate/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dbeaverultimate
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

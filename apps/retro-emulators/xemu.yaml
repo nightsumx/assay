@@ -1,0 +1,15 @@
+id: xemu
+category: retro-emulators
+name: Xemu
+developer: Xemu
+website: https://xemu.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: xemu
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

@@ -1,0 +1,15 @@
+id: rapidapi
+category: api-network-debug
+name: RapidAPI
+developer: Paw
+website: https://paw.cloud/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rapidapi
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

@@ -1,0 +1,15 @@
+id: keycastr
+category: keyboard-mouse-tools
+name: KeyCastr
+developer: keycastr
+website: https://github.com/keycastr/keycastr
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keycastr
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

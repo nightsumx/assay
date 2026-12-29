@@ -1,0 +1,15 @@
+id: quickbooks
+category: crm-business
+name: QuickBooks Desktop
+developer: Quickbooks
+website: https://quickbooks.intuit.com/desktop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: quickbooks
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

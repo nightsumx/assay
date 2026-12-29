@@ -1,0 +1,15 @@
+id: daisydisk
+category: app-uninstallers-cleaners
+name: DaisyDisk
+developer: Daisydiskapp
+website: https://daisydiskapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: daisydisk
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

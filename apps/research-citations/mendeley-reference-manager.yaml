@@ -1,0 +1,15 @@
+id: mendeley-reference-manager
+category: research-citations
+name: Mendeley Reference Manager
+developer: Mendeley
+website: https://www.mendeley.com/download-reference-manager/macOS/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mendeley-reference-manager
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

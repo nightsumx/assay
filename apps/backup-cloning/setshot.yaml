@@ -1,0 +1,15 @@
+id: setshot
+category: backup-cloning
+name: SetShot
+developer: Tidbits
+website: https://tidbits.com/setshot/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: setshot
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

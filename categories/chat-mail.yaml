@@ -20,3 +20,4 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory consumed while sitting in background.
+domain: Communication & Work

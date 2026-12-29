@@ -1,0 +1,15 @@
+id: twake
+category: social-clients
+name: Twake Desktop
+developer: Twake
+website: https://twake.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: twake
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

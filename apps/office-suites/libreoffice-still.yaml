@@ -1,0 +1,15 @@
+id: libreoffice-still
+category: office-suites
+name: LibreOffice Still
+developer: Libreoffice
+website: https://www.libreoffice.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: libreoffice-still
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

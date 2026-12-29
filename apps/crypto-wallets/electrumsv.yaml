@@ -1,0 +1,15 @@
+id: electrumsv
+category: crypto-wallets
+name: ElectrumSV
+developer: Electrumsv
+website: https://electrumsv.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: electrumsv
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

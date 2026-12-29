@@ -1,0 +1,15 @@
+id: jellybox
+category: music-players
+name: JellyBox
+developer: Jellybox
+website: https://jellybox.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jellybox
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

@@ -1,0 +1,15 @@
+id: moneydance
+category: personal-finance
+name: Moneydance
+developer: Infinitekind
+website: https://infinitekind.com/moneydance
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: moneydance
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

@@ -1,0 +1,15 @@
+id: feed-the-beast
+category: rss-read-later
+name: Feed the Beast
+developer: Feed-the-beast
+website: https://www.feed-the-beast.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: feed-the-beast
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

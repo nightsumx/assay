@@ -1,0 +1,15 @@
+id: deepchat
+category: local-llm-runners
+name: DeepChat
+developer: Deepchat
+website: https://deepchat.thinkinai.xyz/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: deepchat
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

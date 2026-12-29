@@ -1,0 +1,15 @@
+id: desktime
+category: time-tracking-focus
+name: DeskTime
+developer: Desktime
+website: https://desktime.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: desktime
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

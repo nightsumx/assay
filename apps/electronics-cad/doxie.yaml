@@ -1,0 +1,15 @@
+id: doxie
+category: electronics-cad
+name: Doxie
+developer: Getdoxie
+website: https://www.getdoxie.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: doxie
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

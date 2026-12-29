@@ -1,0 +1,15 @@
+id: proton-pass
+category: password-managers
+name: Proton Pass
+developer: Proton
+website: https://proton.me/pass
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proton-pass
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

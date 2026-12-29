@@ -1,0 +1,15 @@
+id: firebird-emu
+category: math-statistics
+name: firebird
+developer: nspire-emus
+website: https://github.com/nspire-emus/firebird
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: firebird-emu
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

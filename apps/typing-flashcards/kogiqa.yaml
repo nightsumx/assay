@@ -1,0 +1,15 @@
+id: kogiqa
+category: typing-flashcards
+name: kogiQA
+developer: Kogiqa
+website: https://kogiQA.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kogiqa
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

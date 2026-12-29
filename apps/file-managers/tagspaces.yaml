@@ -1,0 +1,15 @@
+id: tagspaces
+category: file-managers
+name: TagSpaces
+developer: Tagspaces
+website: https://www.tagspaces.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tagspaces
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: true
+  keyboard_nav: true

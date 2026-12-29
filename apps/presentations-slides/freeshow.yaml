@@ -1,0 +1,15 @@
+id: freeshow
+category: presentations-slides
+name: FreeShow
+developer: Freeshow
+website: https://freeshow.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: freeshow
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: true
+  offline_local: true

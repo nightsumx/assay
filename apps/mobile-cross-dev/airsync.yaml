@@ -1,0 +1,15 @@
+id: airsync
+category: mobile-cross-dev
+name: AirSync
+developer: sameerasw
+website: https://github.com/sameerasw/airsync-mac
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: airsync
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

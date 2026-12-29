@@ -1,0 +1,15 @@
+id: meta
+category: metadata-taggers
+name: Meta
+developer: Nightbirdsevolve
+website: https://www.nightbirdsevolve.com/meta/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: meta
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

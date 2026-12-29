@@ -1,0 +1,15 @@
+id: crossover
+category: virtualization-vms
+name: CrossOver
+developer: Codeweavers
+website: https://www.codeweavers.com/products/crossover-mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: crossover
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

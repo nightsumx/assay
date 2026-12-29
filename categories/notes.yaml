@@ -24,3 +24,4 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Full-text query latency across 10,000 Markdown files.
+domain: Writing & Knowledge

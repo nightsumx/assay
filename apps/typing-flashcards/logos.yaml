@@ -1,0 +1,15 @@
+id: logos
+category: typing-flashcards
+name: Logos
+developer: Logos
+website: https://www.logos.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: logos
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

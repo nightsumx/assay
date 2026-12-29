@@ -1,0 +1,15 @@
+id: kdiff3
+category: git-clients
+name: KDiff3
+developer: Invent
+website: https://invent.kde.org/sdk/kdiff3
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kdiff3
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

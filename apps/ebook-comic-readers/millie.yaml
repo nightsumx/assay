@@ -1,0 +1,15 @@
+id: millie
+category: ebook-comic-readers
+name: Millie
+developer: Millie
+website: https://www.millie.co.kr/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: millie
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

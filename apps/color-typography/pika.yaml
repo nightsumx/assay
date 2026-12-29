@@ -1,0 +1,15 @@
+id: pika
+category: color-typography
+name: Pika
+developer: Superhighfives
+website: https://superhighfives.com/pika
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pika
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: true
+  offline_local: true

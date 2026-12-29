@@ -1,0 +1,15 @@
+id: empoche
+category: project-kanban
+name: Empoche
+developer: Empoche
+website: https://empoche.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: empoche
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

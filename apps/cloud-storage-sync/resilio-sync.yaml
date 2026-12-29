@@ -1,0 +1,15 @@
+id: resilio-sync
+category: cloud-storage-sync
+name: Resilio Sync
+developer: Resilio
+website: https://www.resilio.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: resilio-sync
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

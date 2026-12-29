@@ -1,0 +1,15 @@
+id: tunarr
+category: media-servers-iptv
+name: tunarr
+developer: Tunarr
+website: https://tunarr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tunarr
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

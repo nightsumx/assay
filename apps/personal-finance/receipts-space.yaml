@@ -1,0 +1,15 @@
+id: receipts-space
+category: personal-finance
+name: Receipts Space
+developer: Receipts-space
+website: https://receipts-space.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: receipts-space
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

@@ -1,0 +1,23 @@
+id: pkm-outliners
+name: PKM & Outliners
+domain: Writing & Knowledge
+tagline: Bidirectional-link PKM tools, outliners, and local-first second brains.
+capabilities:
+  - id: local_md
+    label: Local Files
+    description: Stores notes as plain Markdown/OPML on disk
+  - id: backlinks
+    label: Backlinks / Graph
+    description: Wiki-style links and backlink panel
+  - id: outlining
+    label: Block Outlining
+    description: Zoom, hoist, and fold nested blocks
+  - id: offline_first
+    label: Offline First
+    description: Full edit and search without internet
+metrics:
+  - id: open_10k_notes_ms
+    label: 10k Vault Open
+    unit: ms
+    direction: lower-is-better
+    description: Startup time on 10,000-note vault

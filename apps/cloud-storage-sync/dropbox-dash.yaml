@@ -1,0 +1,15 @@
+id: dropbox-dash
+category: cloud-storage-sync
+name: Dropbox Dash
+developer: Dropbox
+website: https://www.dropbox.com/dash
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dropbox-dash
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

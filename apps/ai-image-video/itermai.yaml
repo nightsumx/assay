@@ -1,0 +1,15 @@
+id: itermai
+category: ai-image-video
+name: iTerm2 AI Plugin
+developer: Iterm2
+website: https://iterm2.com/ai-plugin.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: itermai
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

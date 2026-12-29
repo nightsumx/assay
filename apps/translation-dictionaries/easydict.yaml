@@ -1,0 +1,15 @@
+id: easydict
+category: translation-dictionaries
+name: Easydict
+developer: tisfeng
+website: https://github.com/tisfeng/Easydict/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: easydict
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: true
+  menubar_agent: true

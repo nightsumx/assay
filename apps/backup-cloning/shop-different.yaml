@@ -1,0 +1,15 @@
+id: shop-different
+category: backup-cloning
+name: Apple Store Time Machine
+developer: Departmentmap
+website: https://departmentmap.store/timemachine/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: shop-different
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

@@ -1,0 +1,15 @@
+id: dropbox
+category: cloud-storage-sync
+name: Dropbox
+developer: Dropbox
+website: https://www.dropbox.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dropbox
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

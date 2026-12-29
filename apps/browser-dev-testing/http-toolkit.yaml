@@ -1,0 +1,15 @@
+id: http-toolkit
+category: browser-dev-testing
+name: HTTP Toolkit
+developer: Httptoolkit
+website: https://httptoolkit.tech/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: http-toolkit
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

@@ -1,0 +1,15 @@
+id: dmg-canvas
+category: archivers-compressors
+name: DMG Canvas
+developer: Araelium
+website: https://www.araelium.com/dmgcanvas
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dmg-canvas
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

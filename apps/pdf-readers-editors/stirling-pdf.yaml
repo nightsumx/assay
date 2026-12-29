@@ -1,0 +1,15 @@
+id: stirling-pdf
+category: pdf-readers-editors
+name: Stirling PDF
+developer: Stirling
+website: https://stirling.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: stirling-pdf
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: true
+  ocr_text: true

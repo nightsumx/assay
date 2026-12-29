@@ -1,0 +1,15 @@
+id: heroic
+category: game-launchers
+name: Heroic Games Launcher
+developer: Heroic-Games-Launcher
+website: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: heroic
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: true

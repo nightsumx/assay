@@ -1,0 +1,15 @@
+id: isubtitle
+category: video-converters
+name: iSubtitle
+developer: Bitfield
+website: https://www.bitfield.se/isubtitle/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: isubtitle
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

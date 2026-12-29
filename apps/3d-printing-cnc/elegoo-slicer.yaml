@@ -1,0 +1,15 @@
+id: elegoo-slicer
+category: 3d-printing-cnc
+name: ElegooSlicer
+developer: ELEGOO-3D
+website: https://github.com/ELEGOO-3D/ElegooSlicer
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: elegoo-slicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

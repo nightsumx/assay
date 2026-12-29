@@ -1,0 +1,15 @@
+id: raspberry-pi-imager
+category: disk-usb-tools
+name: Raspberry Pi Imager
+developer: Raspberrypi
+website: https://www.raspberrypi.com/software/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: raspberry-pi-imager
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: true
+  offline_local: true

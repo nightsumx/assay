@@ -1,0 +1,15 @@
+id: speedcrunch
+category: math-statistics
+name: SpeedCrunch
+developer: Speedcrunch
+website: https://speedcrunch.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: speedcrunch
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

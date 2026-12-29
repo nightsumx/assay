@@ -1,0 +1,15 @@
+id: marta
+category: file-managers
+name: Marta File Manager
+developer: Marta
+website: https://marta.sh/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: marta
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

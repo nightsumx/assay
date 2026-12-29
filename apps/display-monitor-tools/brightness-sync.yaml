@@ -1,0 +1,15 @@
+id: brightness-sync
+category: display-monitor-tools
+name: Brightness Sync
+developer: OCJvanDijk
+website: https://github.com/OCJvanDijk/Brightness-Sync
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: brightness-sync
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

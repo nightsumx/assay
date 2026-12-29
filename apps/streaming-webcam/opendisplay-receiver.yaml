@@ -1,0 +1,15 @@
+id: opendisplay-receiver
+category: streaming-webcam
+name: OpenDisplay Receiver
+developer: Opendisplay
+website: https://opendisplay.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: opendisplay-receiver
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: true
+  uvc_ctrl: true

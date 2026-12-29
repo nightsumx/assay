@@ -1,0 +1,15 @@
+id: lark
+category: project-kanban
+name: Lark
+developer: Larksuite
+website: https://www.larksuite.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lark
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

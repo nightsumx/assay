@@ -1,0 +1,15 @@
+id: post-haste
+category: project-kanban
+name: Post Haste
+developer: Digitalrebellion
+website: https://www.digitalrebellion.com/posthaste/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: post-haste
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

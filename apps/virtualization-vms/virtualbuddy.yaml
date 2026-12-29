@@ -1,0 +1,15 @@
+id: virtualbuddy
+category: virtualization-vms
+name: VirtualBuddy
+developer: insidegui
+website: https://github.com/insidegui/VirtualBuddy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: virtualbuddy
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

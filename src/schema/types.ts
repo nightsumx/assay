@@ -3,10 +3,12 @@ export type RuntimeStack =
   | 'native-rust'
   | 'electron'
   | 'chromium-cef'
+  | 'gecko'
   | 'tauri'
   | 'qt'
   | 'flutter'
   | 'jvm'
+  | 'dotnet'
   | 'catalyst'
   | 'unknown';
 
@@ -37,6 +39,7 @@ export interface CategoryMetricDef {
 export interface CategorySpec {
   id: string;
   name: string;
+  domain?: string;
   tagline: string;
   capabilities: CapabilityDef[];
   metrics: CategoryMetricDef[];
@@ -81,6 +84,8 @@ export interface StaticBundleAudit {
   staticTelemetrySdks: string[];
   autoUpdaters: string[];
   embeddedFrameworks: string[];
+  loginItems?: string[];
+  privilegedHelpers?: string[];
 }
 
 export interface RuntimeAudit {

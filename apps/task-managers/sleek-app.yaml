@@ -1,0 +1,15 @@
+id: sleek-app
+category: task-managers
+name: sleek
+developer: ransome1
+website: https://github.com/ransome1/sleek
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sleek-app
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

@@ -1,0 +1,15 @@
+id: shifty
+category: display-monitor-tools
+name: Shifty
+developer: Shifty
+website: https://shifty.natethompson.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: shifty
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

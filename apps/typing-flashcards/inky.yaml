@@ -1,0 +1,15 @@
+id: inky
+category: typing-flashcards
+name: Inky
+developer: Inklestudios
+website: https://www.inklestudios.com/ink/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: inky
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

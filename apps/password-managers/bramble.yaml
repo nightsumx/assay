@@ -1,0 +1,15 @@
+id: bramble
+category: password-managers
+name: Bramble
+developer: Bramble
+website: https://bramble.sh/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bramble
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

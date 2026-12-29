@@ -1,0 +1,15 @@
+id: aerial
+category: display-monitor-tools
+name: Aerial
+developer: Aerialscreensaver
+website: https://aerialscreensaver.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aerial
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

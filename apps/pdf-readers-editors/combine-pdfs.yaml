@@ -1,0 +1,15 @@
+id: combine-pdfs
+category: pdf-readers-editors
+name: Combine PDFs
+developer: Monkeybreadsoftware
+website: https://www.monkeybreadsoftware.de/Software/CombinePDFs.shtml
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: combine-pdfs
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

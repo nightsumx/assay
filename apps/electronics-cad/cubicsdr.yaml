@@ -1,0 +1,15 @@
+id: cubicsdr
+category: electronics-cad
+name: CubicSDR
+developer: Cubicsdr
+website: https://cubicsdr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cubicsdr
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

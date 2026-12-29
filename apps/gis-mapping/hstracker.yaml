@@ -1,0 +1,15 @@
+id: hstracker
+category: gis-mapping
+name: Hearthstone Deck Tracker
+developer: Hsdecktracker
+website: https://hsdecktracker.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hstracker
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

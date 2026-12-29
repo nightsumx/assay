@@ -1,0 +1,15 @@
+id: thorium
+category: ebook-comic-readers
+name: Thorium Reader
+developer: Edrlab
+website: https://www.edrlab.org/software/thorium-reader/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: thorium
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

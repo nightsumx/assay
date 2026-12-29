@@ -1,0 +1,15 @@
+id: firezone
+category: vpn-clients
+name: Firezone
+developer: Firezone
+website: https://www.firezone.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: firezone
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

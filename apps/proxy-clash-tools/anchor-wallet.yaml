@@ -1,0 +1,15 @@
+id: anchor-wallet
+category: proxy-clash-tools
+name: Anchor Wallet
+developer: Greymass
+website: https://www.greymass.com/anchor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anchor-wallet
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

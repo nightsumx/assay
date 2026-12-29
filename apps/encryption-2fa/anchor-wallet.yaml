@@ -1,0 +1,15 @@
+id: anchor-wallet
+category: encryption-2fa
+name: Anchor Wallet
+developer: Greymass
+website: https://www.greymass.com/anchor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anchor-wallet
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

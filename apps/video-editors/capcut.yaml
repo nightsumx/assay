@@ -1,0 +1,15 @@
+id: capcut
+category: video-editors
+name: CapCut
+developer: Capcut
+website: https://www.capcut.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: capcut
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

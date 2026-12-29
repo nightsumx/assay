@@ -1,0 +1,15 @@
+id: upscayl
+category: ai-image-video
+name: Upscayl
+developer: Upscayl
+website: https://upscayl.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: upscayl
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

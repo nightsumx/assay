@@ -1,0 +1,15 @@
+id: doomsday-engine
+category: ai-image-video
+name: Doomsday Engine
+developer: Dengine
+website: https://dengine.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: doomsday-engine
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

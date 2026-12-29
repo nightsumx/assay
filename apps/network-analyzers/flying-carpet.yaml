@@ -1,0 +1,15 @@
+id: flying-carpet
+category: network-analyzers
+name: Flying Carpet
+developer: spieglt
+website: https://github.com/spieglt/flyingcarpet
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: flying-carpet
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: true
+  offline_local: true

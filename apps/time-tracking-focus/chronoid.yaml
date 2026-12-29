@@ -1,0 +1,15 @@
+id: chronoid
+category: time-tracking-focus
+name: Chronoid
+developer: Chronoid
+website: https://chronoid.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chronoid
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

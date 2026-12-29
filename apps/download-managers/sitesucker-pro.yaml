@@ -1,0 +1,15 @@
+id: sitesucker-pro
+category: download-managers
+name: SiteSucker Pro
+developer: Ricks-apps
+website: https://ricks-apps.com/osx/sitesucker/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sitesucker-pro
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

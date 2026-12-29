@@ -1,0 +1,15 @@
+id: aquamacs
+category: distraction-free-writing
+name: Aquamacs
+developer: Aquamacs
+website: https://aquamacs.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aquamacs
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: true
+  offline_local: true

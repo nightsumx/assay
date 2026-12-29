@@ -1,0 +1,15 @@
+id: elan
+category: audio-editors-daw
+name: ELAN
+developer: Archive
+website: https://archive.mpi.nl/tla/elan
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: elan
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

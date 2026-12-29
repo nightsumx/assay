@@ -1,0 +1,15 @@
+id: godot
+category: mobile-cross-dev
+name: Godot Engine
+developer: Godotengine
+website: https://godotengine.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: godot
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

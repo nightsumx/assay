@@ -1,0 +1,15 @@
+id: bitbox
+category: electronics-cad
+name: BitBox
+developer: Bitbox
+website: https://bitbox.swiss/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bitbox
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: plex
+category: media-servers-iptv
+name: Plex
+developer: Plex
+website: https://www.plex.tv/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: plex
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: false
+  local_lan: true

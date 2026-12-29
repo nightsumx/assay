@@ -1,0 +1,15 @@
+id: archiver-app
+category: archivers-compressors
+name: Archiver
+developer: Archiverapp
+website: https://archiverapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: archiver-app
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: true
+  offline_local: true

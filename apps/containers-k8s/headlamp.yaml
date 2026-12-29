@@ -1,0 +1,15 @@
+id: headlamp
+category: containers-k8s
+name: Headlamp
+developer: Headlamp
+website: https://headlamp.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: headlamp
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

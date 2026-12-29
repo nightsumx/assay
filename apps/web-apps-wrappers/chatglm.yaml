@@ -1,0 +1,15 @@
+id: chatglm
+category: web-apps-wrappers
+name: ChatGLM
+developer: Chatglm
+website: https://chatglm.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chatglm
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

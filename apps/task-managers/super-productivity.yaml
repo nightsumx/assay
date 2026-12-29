@@ -1,0 +1,15 @@
+id: super-productivity
+category: task-managers
+name: Super Productivity
+developer: Super-productivity
+website: https://super-productivity.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: super-productivity
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

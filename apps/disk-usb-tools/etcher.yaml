@@ -1,0 +1,15 @@
+id: etcher
+category: disk-usb-tools
+name: Etcher
+developer: Balena
+website: https://balena.io/etcher
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: etcher
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: true
+  offline_local: true

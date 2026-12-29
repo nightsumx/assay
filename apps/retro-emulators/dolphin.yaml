@@ -1,0 +1,15 @@
+id: dolphin
+category: retro-emulators
+name: Dolphin
+developer: Dolphin-emu
+website: https://dolphin-emu.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dolphin
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

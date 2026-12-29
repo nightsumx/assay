@@ -1,0 +1,15 @@
+id: mmex
+category: personal-finance
+name: Money Manager Ex
+developer: Moneymanagerex
+website: https://moneymanagerex.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mmex
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

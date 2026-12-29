@@ -1,0 +1,15 @@
+id: handbrake-app
+category: video-converters
+name: HandBrake
+developer: Handbrake
+website: https://handbrake.fr/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: handbrake-app
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

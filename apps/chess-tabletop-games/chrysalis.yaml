@@ -1,0 +1,15 @@
+id: chrysalis
+category: chess-tabletop-games
+name: Chrysalis
+developer: keyboardio
+website: https://github.com/keyboardio/Chrysalis
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: chrysalis
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

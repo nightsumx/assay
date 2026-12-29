@@ -1,0 +1,15 @@
+id: keepingyouawake
+category: menu-bar-utils
+name: KeepingYouAwake
+developer: Keepingyouawake
+website: https://keepingyouawake.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keepingyouawake
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

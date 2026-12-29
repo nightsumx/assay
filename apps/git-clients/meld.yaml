@@ -1,0 +1,15 @@
+id: meld
+category: git-clients
+name: Meld for macOS
+developer: Gitlab
+website: https://gitlab.com/dehesselle/meld_macos
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: meld
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

@@ -1,0 +1,15 @@
+id: tripmode
+category: network-analyzers
+name: TripMode
+developer: Tripmode
+website: https://www.tripmode.ch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tripmode
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

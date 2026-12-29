@@ -1,0 +1,15 @@
+id: karing
+category: proxy-clash-tools
+name: Karing
+developer: Karing
+website: https://karing.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: karing
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

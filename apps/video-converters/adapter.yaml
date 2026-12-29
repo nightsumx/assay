@@ -1,0 +1,15 @@
+id: adapter
+category: video-converters
+name: Adapter
+developer: Macroplant
+website: https://macroplant.com/adapter
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: adapter
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

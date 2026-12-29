@@ -1,0 +1,15 @@
+id: flectar-mail
+category: email-clients
+name: Flectar Mail
+developer: Flectar
+website: https://flectar.com/mail/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: flectar-mail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: true
+  pgp_smime: true

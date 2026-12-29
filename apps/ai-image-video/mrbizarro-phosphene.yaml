@@ -1,0 +1,15 @@
+id: mrbizarro-phosphene
+category: ai-image-video
+name: Phosphene
+developer: Phosphene
+website: https://phosphene.video/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mrbizarro-phosphene
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

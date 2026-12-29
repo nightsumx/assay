@@ -1,0 +1,15 @@
+id: djstudio
+category: audio-editors-daw
+name: DJ.Studio
+developer: Dj
+website: https://dj.studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: djstudio
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: bluewallet
+category: crypto-wallets
+name: BlueWallet
+developer: Bluewallet
+website: https://bluewallet.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bluewallet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

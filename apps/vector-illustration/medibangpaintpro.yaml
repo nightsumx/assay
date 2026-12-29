@@ -1,0 +1,15 @@
+id: medibangpaintpro
+category: vector-illustration
+name: MediBang Paint Pro
+developer: Medibangpaint
+website: https://medibangpaint.com/en/pc/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: medibangpaintpro
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

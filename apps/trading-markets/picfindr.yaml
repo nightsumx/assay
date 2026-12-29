@@ -1,0 +1,15 @@
+id: picfindr
+category: trading-markets
+name: PicFindr
+developer: Softorino
+website: https://softorino.com/picfindr/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: picfindr
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

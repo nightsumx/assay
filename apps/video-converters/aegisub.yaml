@@ -1,0 +1,15 @@
+id: aegisub
+category: video-converters
+name: Aegisub
+developer: TypesettingTools
+website: https://github.com/TypesettingTools/Aegisub/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aegisub
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

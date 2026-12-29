@@ -1,0 +1,15 @@
+id: bonjeff
+category: display-monitor-tools
+name: Bonjeff
+developer: lapcat
+website: https://github.com/lapcat/Bonjeff
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bonjeff
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

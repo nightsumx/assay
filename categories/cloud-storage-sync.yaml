@@ -1,0 +1,23 @@
+id: cloud-storage-sync
+name: Cloud Drives & Sync
+domain: Security & Network
+tagline: Cloud storage clients, P2P folder sync, and WebDAV/S3 mounters.
+capabilities:
+  - id: file_provider
+    label: File Provider API
+    description: Native macOS on-demand virtual files
+  - id: p2p_selfhost
+    label: Self-Host / P2P
+    description: Syncs directly without third-party cloud
+  - id: e2ee_sync
+    label: Zero-Knowledge
+    description: Client-side encrypted file sync
+  - id: selective_sync
+    label: Selective Sync
+    description: Choose exact folders to keep local
+metrics:
+  - id: idle_ram_mb
+    label: Idle Sync RAM
+    unit: MB
+    direction: lower-is-better
+    description: Resident memory watching 50k files

@@ -1,0 +1,15 @@
+id: orcasheets
+category: data-science-bi
+name: OrcaSheets
+developer: Orcasheets
+website: https://orcasheets.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: orcasheets
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

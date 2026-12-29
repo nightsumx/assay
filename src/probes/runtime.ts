@@ -123,7 +123,7 @@ while time.monotonic() < deadline:
                     seen_remotes.add(host)
     time.sleep(1.5)
 
-final_pids = [p for p in find_app_pids() if p not in pre_pids] or pids
+final_pids = [p for p in find_app_pids() if p not in pre_pids]
 pid_stats = []
 for p in final_pids:
     rc, out, _ = run(["ps", "-o", "rss=,%cpu=", "-p", str(p)], timeout=3)
@@ -134,6 +134,7 @@ for p in final_pids:
 
 total_rss_kb = sum(r for _, r, _ in pid_stats)
 total_cpu = sum(c for _, _, c in pid_stats)
+MIN_VALID_RAM_BYTES = 2 * 1024 * 1024  # Ignore <2 MB exited/crash-reporter stubs
 
 # Measure phys_footprint across spawned processes (skip SIP /System binaries where footprint needs root).
 total_fp = 0
@@ -181,11 +182,15 @@ for p in final_pids:
     except Exception:
         pass
 
+rss_bytes = total_rss_kb * 1024 if total_rss_kb * 1024 >= MIN_VALID_RAM_BYTES else None
+fp_bytes = total_fp if (fp_ok and total_fp >= MIN_VALID_RAM_BYTES) else None
+alive_after_settle = (fp_bytes is not None) or (rss_bytes is not None)
+
 print(json.dumps({
-    "coldStartMs": cold_ms,
-    "idleFootprintBytes": total_fp if (fp_ok and total_fp > 0) else None,
-    "idleRssBytes": total_rss_kb * 1024 if total_rss_kb > 0 else None,
-    "idleCpuPercent": round(total_cpu, 2),
+    "coldStartMs": cold_ms if alive_after_settle else None,
+    "idleFootprintBytes": fp_bytes,
+    "idleRssBytes": rss_bytes,
+    "idleCpuPercent": round(total_cpu, 2) if alive_after_settle else None,
     "idleWakeupsPerSec": None,
     "outboundDomains": sorted(set(resolved)),
     "sampleDurationSec": SETTLE_SEC,

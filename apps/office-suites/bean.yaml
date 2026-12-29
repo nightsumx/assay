@@ -1,0 +1,15 @@
+id: bean
+category: office-suites
+name: Bean
+developer: Bean-osx
+website: https://www.bean-osx.com/Bean.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bean
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

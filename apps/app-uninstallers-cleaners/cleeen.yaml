@@ -1,0 +1,15 @@
+id: cleeen
+category: app-uninstallers-cleaners
+name: Cleeen
+developer: Cleeen
+website: https://cleeen.fehey.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cleeen
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

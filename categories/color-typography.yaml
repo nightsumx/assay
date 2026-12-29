@@ -1,0 +1,23 @@
+id: color-typography
+name: Color & Font Tools
+domain: Photo & Design
+tagline: Screen color pickers, contrast checkers, and font managers.
+capabilities:
+  - id: p3_srgb
+    label: Display P3 / sRGB
+    description: Accurate color space conversion & HEX/OKLCH
+  - id: wcag_check
+    label: WCAG Contrast
+    description: Real-time AA/AAA readability checks
+  - id: font_activate
+    label: Instant Preview
+    description: Live font/color preview without bloat
+  - id: offline_local
+    label: 100% Local
+    description: Zero cloud dependency
+metrics:
+  - id: cold_start_ms
+    label: Cold Start
+    unit: ms
+    direction: lower-is-better
+    description: Hotkey to loupe/picker ready

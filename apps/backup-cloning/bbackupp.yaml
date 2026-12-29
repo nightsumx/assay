@@ -1,0 +1,15 @@
+id: bbackupp
+category: backup-cloning
+name: BBackupp
+developer: Lakr233
+website: https://github.com/Lakr233/BBackupp
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bbackupp
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

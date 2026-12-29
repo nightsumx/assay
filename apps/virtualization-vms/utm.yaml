@@ -1,0 +1,15 @@
+id: utm
+category: virtualization-vms
+name: UTM
+developer: Mac
+website: https://mac.getutm.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: utm
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

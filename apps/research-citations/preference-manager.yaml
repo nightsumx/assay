@@ -1,0 +1,15 @@
+id: preference-manager
+category: research-citations
+name: Preference Manager
+developer: Digitalrebellion
+website: https://www.digitalrebellion.com/prefman/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: preference-manager
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

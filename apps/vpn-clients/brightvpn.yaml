@@ -1,0 +1,15 @@
+id: brightvpn
+category: vpn-clients
+name: Bright VPN
+developer: Brightvpn
+website: https://brightvpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: brightvpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

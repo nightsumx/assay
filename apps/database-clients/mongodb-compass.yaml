@@ -1,0 +1,15 @@
+id: mongodb-compass
+category: database-clients
+name: MongoDB Compass
+developer: Mongodb
+website: https://www.mongodb.com/products/compass
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mongodb-compass
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

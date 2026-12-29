@@ -1,0 +1,15 @@
+id: gpgfrontend
+category: encryption-2fa
+name: GpgFrontend
+developer: Gpgfrontend
+website: https://gpgfrontend.bktus.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gpgfrontend
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

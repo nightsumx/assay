@@ -1,0 +1,15 @@
+id: singlebox
+category: web-apps-wrappers
+name: Singlebox
+developer: Singlebox
+website: https://singlebox.app/en/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: singlebox
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

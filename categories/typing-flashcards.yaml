@@ -1,0 +1,23 @@
+id: typing-flashcards
+name: Flashcards & Learning
+domain: Writing & Knowledge
+tagline: Spaced repetition flashcards, touch-typing trainers, and study tools.
+capabilities:
+  - id: srs_algo
+    label: Spaced Repetition
+    description: SM-2 or FSRS memory scheduling
+  - id: offline_study
+    label: Offline Study
+    description: Full deck review without internet
+  - id: media_cards
+    label: Audio / LaTeX
+    description: Supports audio clips, images, and math
+  - id: open_decks
+    label: Open Export
+    description: Exports standard CSV/APKG decks
+metrics:
+  - id: deck_load_ms
+    label: 10k Card Load
+    unit: ms
+    direction: lower-is-better
+    description: Time to open 10,000-card deck

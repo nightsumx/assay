@@ -1,0 +1,15 @@
+id: transmission
+category: download-managers
+name: Transmission
+developer: Transmissionbt
+website: https://transmissionbt.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: transmission
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

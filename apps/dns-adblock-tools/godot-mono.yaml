@@ -1,0 +1,15 @@
+id: godot-mono
+category: dns-adblock-tools
+name: Godot Engine
+developer: Godotengine
+website: https://godotengine.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: godot-mono
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

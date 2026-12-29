@@ -1,0 +1,15 @@
+id: flixtools
+category: video-converters
+name: OpenSubtitles FlixTools Lite
+developer: Flixtools
+website: https://www.flixtools.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flixtools
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

@@ -1,0 +1,15 @@
+id: texifier
+category: research-citations
+name: Texifier
+developer: Texifier
+website: https://www.texifier.com/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: texifier
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

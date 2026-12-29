@@ -1,0 +1,15 @@
+id: petrichor
+category: music-players
+name: Petrichor
+developer: Petrichor
+website: https://petrichor.page/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: petrichor
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

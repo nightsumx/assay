@@ -1,0 +1,15 @@
+id: tree-outliner
+category: pkm-outliners
+name: Tree Outliner
+developer: Noteifyapp
+website: https://noteifyapp.com/tree-outliner/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tree-outliner
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

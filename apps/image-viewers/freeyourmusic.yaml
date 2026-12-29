@@ -1,0 +1,15 @@
+id: freeyourmusic
+category: image-viewers
+name: FreeYourMusic
+developer: Freeyourmusic
+website: https://freeyourmusic.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: freeyourmusic
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

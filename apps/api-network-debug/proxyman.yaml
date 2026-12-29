@@ -1,0 +1,15 @@
+id: proxyman
+category: api-network-debug
+name: Proxyman
+developer: Proxyman
+website: https://proxyman.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proxyman
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

@@ -1,0 +1,15 @@
+id: banktivity
+category: personal-finance
+name: Banktivity
+developer: Iggsoftware
+website: https://www.iggsoftware.com/banktivity/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: banktivity
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

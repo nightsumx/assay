@@ -1,0 +1,15 @@
+id: calendar-366
+category: menu-bar-utils
+name: Calendar 366 II
+developer: Nspektor
+website: https://nspektor.com/calendar366/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: calendar-366
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

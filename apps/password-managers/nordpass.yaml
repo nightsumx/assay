@@ -1,0 +1,15 @@
+id: nordpass
+category: password-managers
+name: NordPass
+developer: Nordpass
+website: https://nordpass.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nordpass
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

@@ -1,0 +1,15 @@
+id: input-source-pro
+category: keyboard-mouse-tools
+name: Input Source Pro
+developer: Inputsource
+website: https://inputsource.pro/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: input-source-pro
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: ivideonserver
+category: network-analyzers
+name: Ivideon Client
+developer: Ivideon
+website: https://www.ivideon.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ivideonserver
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

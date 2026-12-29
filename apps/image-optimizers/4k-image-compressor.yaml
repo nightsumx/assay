@@ -1,0 +1,15 @@
+id: 4k-image-compressor
+category: image-optimizers
+name: 4K Image Compressor
+developer: 4kdownload
+website: https://www.4kdownload.com/products/imagecompressor
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 4k-image-compressor
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

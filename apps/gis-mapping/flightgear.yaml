@@ -1,0 +1,15 @@
+id: flightgear
+category: gis-mapping
+name: FlightGear
+developer: Flightgear
+website: https://www.flightgear.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flightgear
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

@@ -1,0 +1,15 @@
+id: cryptomator
+category: encryption-2fa
+name: Cryptomator
+developer: Cryptomator
+website: https://cryptomator.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cryptomator
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

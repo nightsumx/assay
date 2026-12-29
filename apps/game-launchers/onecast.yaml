@@ -1,0 +1,15 @@
+id: onecast
+category: game-launchers
+name: OneCast
+developer: Onecast
+website: https://www.onecast.me/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: onecast
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

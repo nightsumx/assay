@@ -1,0 +1,15 @@
+id: kodi
+category: media-servers-iptv
+name: Kodi
+developer: Kodi
+website: https://kodi.tv/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kodi
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

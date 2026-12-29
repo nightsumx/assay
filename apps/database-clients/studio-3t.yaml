@@ -1,0 +1,15 @@
+id: studio-3t
+category: database-clients
+name: Studio 3T
+developer: Studio3t
+website: https://studio3t.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: studio-3t
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

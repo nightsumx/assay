@@ -1,0 +1,15 @@
+id: renamer
+category: file-managers
+name: Renamer
+developer: Renamer
+website: https://renamer.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: renamer
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: true
+  keyboard_nav: true

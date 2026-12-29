@@ -1,0 +1,15 @@
+id: kopiaui
+category: backup-cloning
+name: KopiaUI
+developer: Kopia
+website: https://kopia.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kopiaui
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

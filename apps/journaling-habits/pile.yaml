@@ -1,0 +1,15 @@
+id: pile
+category: journaling-habits
+name: Pile
+developer: Udara
+website: https://udara.io/pile/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pile
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

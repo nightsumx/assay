@@ -1,0 +1,15 @@
+id: lookaway
+category: task-managers
+name: LookAway
+developer: Lookaway
+website: https://lookaway.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lookaway
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

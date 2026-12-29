@@ -1,0 +1,15 @@
+id: artcraft-launcher
+category: vector-illustration
+name: ArtCraft Launcher
+developer: storytold
+website: https://github.com/storytold/craft-launcher
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: artcraft-launcher
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

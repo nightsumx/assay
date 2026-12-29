@@ -1,0 +1,15 @@
+id: defold
+category: mobile-cross-dev
+name: Defold
+developer: Defold
+website: https://defold.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: defold
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

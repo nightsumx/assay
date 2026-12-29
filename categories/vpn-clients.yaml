@@ -1,0 +1,23 @@
+id: vpn-clients
+name: VPN & Mesh Tunnels
+domain: Security & Network
+tagline: WireGuard, OpenVPN, zero-trust mesh networks, and privacy VPN apps.
+capabilities:
+  - id: wireguard
+    label: WireGuard Core
+    description: Modern kernel/userspace WireGuard protocol
+  - id: kill_switch
+    label: Kill Switch
+    description: Blocks traffic if tunnel drops
+  - id: split_tunnel
+    label: Split Tunneling
+    description: Per-app or subnet routing rules
+  - id: no_logs
+    label: Audited / OSS
+    description: Open-source client or audited no-logs
+metrics:
+  - id: tunnel_mbps
+    label: Tunnel Throughput
+    unit: Mbps
+    direction: higher-is-better
+    description: WireGuard throughput on 1 Gbps link

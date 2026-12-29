@@ -1,0 +1,15 @@
+id: whimsical
+category: mindmaps-diagrams
+name: Whimsical
+developer: Whimsical
+website: https://whimsical.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: whimsical
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

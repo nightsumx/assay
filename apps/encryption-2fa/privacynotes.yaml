@@ -1,0 +1,15 @@
+id: privacynotes
+category: encryption-2fa
+name: PrivacyNotes
+developer: Privacynotes
+website: https://privacynotes.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: privacynotes
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

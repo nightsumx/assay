@@ -1,0 +1,15 @@
+id: dcp-o-matic-combiner
+category: video-converters
+name: DCP-o-matic-combiner
+developer: Dcpomatic
+website: https://dcpomatic.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dcp-o-matic-combiner
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

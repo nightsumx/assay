@@ -1,0 +1,15 @@
+id: bootstrap-studio
+category: static-site-cms
+name: Bootstrap Studio
+developer: Bootstrapstudio
+website: https://bootstrapstudio.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bootstrap-studio
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

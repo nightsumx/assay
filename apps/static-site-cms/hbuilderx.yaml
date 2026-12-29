@@ -1,0 +1,15 @@
+id: hbuilderx
+category: static-site-cms
+name: HBuilderX
+developer: Dcloud
+website: https://www.dcloud.io/hbuilderx.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hbuilderx
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

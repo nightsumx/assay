@@ -1,0 +1,15 @@
+id: betterzip
+category: archivers-compressors
+name: BetterZip
+developer: Macitbetter
+website: https://macitbetter.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: betterzip
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

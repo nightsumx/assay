@@ -1,0 +1,23 @@
+id: chess-tabletop-games
+name: Native & Strategy Games
+domain: System & Lifestyle
+tagline: Open-source strategy, chess, puzzle, and native desktop games.
+capabilities:
+  - id: apple_silicon
+    label: Native arm64
+    description: Runs natively without Rosetta
+  - id: offline_play
+    label: 100% Offline
+    description: Zero DRM, zero always-online requirement
+  - id: open_source
+    label: Open Source
+    description: Community-maintained free game
+  - id: controller_kb
+    label: Crisp Controls
+    description: Native Retina & keyboard/pad support
+metrics:
+  - id: frame_fps
+    label: Retina FPS
+    unit: fps
+    direction: higher-is-better
+    description: Sustained Retina frame rate

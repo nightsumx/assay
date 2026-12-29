@@ -1,0 +1,15 @@
+id: kiwi-for-gmail
+category: ai-image-video
+name: Kiwi for Gmail
+developer: Kiwiforgmail
+website: https://www.kiwiforgmail.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kiwi-for-gmail
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

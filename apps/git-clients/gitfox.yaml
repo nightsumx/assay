@@ -1,0 +1,15 @@
+id: gitfox
+category: git-clients
+name: Gitfox
+developer: Gitfox
+website: https://www.gitfox.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gitfox
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

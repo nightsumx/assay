@@ -1,0 +1,15 @@
+id: ultimaker-cura
+category: 3d-printing-cnc
+name: UltiMaker Cura
+developer: Ultimaker
+website: https://ultimaker.com/software/ultimaker-cura
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ultimaker-cura
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

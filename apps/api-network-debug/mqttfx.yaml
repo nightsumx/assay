@@ -1,0 +1,15 @@
+id: mqttfx
+category: api-network-debug
+name: MQTT.fx
+developer: Softblade
+website: https://www.softblade.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mqttfx
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

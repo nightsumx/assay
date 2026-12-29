@@ -1,0 +1,15 @@
+id: sizeup
+category: image-optimizers
+name: SizeUp
+developer: Irradiatedsoftware
+website: https://www.irradiatedsoftware.com/sizeup/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sizeup
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: geomap
+category: gis-mapping
+name: GeoMapApp
+developer: Geomapapp
+website: https://www.geomapapp.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: geomap
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

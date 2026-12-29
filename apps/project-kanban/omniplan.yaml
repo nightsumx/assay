@@ -1,0 +1,15 @@
+id: omniplan
+category: project-kanban
+name: OmniPlan
+developer: Omnigroup
+website: https://www.omnigroup.com/omniplan/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omniplan
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

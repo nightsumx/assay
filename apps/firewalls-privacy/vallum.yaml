@@ -1,0 +1,15 @@
+id: vallum
+category: firewalls-privacy
+name: Vallum
+developer: Vallumfirewall
+website: https://www.vallumfirewall.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: vallum
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

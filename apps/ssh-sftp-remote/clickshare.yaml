@@ -1,0 +1,15 @@
+id: clickshare
+category: ssh-sftp-remote
+name: ClickShare
+developer: Barco
+website: https://www.barco.com/en/product/clickshare-app
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clickshare
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: false
+  multi_session: false

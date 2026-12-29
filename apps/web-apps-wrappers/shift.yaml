@@ -1,0 +1,15 @@
+id: shift
+category: web-apps-wrappers
+name: Shift
+developer: Shift
+website: https://shift.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: shift
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

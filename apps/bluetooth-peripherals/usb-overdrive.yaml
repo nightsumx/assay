@@ -1,0 +1,15 @@
+id: usb-overdrive
+category: bluetooth-peripherals
+name: USB Overdrive
+developer: Usboverdrive
+website: https://www.usboverdrive.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: usb-overdrive
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

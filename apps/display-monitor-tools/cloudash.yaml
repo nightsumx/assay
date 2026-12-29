@@ -1,0 +1,15 @@
+id: cloudash
+category: display-monitor-tools
+name: Cloudash
+developer: Cloudash
+website: https://cloudash.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cloudash
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

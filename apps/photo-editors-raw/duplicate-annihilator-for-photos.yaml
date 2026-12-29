@@ -1,0 +1,15 @@
+id: duplicate-annihilator-for-photos
+category: photo-editors-raw
+name: Duplicate Annihilator for Photos
+developer: Brattoo
+website: https://brattoo.com/duplicateannihilator/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: duplicate-annihilator-for-photos
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

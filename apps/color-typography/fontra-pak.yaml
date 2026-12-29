@@ -1,0 +1,15 @@
+id: fontra-pak
+category: color-typography
+name: Fontra Pak
+developer: Fontra
+website: https://fontra.xyz/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fontra-pak
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: true
+  offline_local: true

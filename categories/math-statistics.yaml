@@ -1,0 +1,23 @@
+id: math-statistics
+name: Math & Calculators
+domain: AI & Data
+tagline: Smart calculators, CAS math suites, graphing tools, and unit converters.
+capabilities:
+  - id: natural_lang
+    label: Natural Math
+    description: Supports variables, units, and currency inline
+  - id: graphing
+    label: 2D/3D Plotting
+    description: Interactive function graphing
+  - id: programmer
+    label: Programmer Mode
+    description: Hex, binary, bitwise operations
+  - id: offline_local
+    label: Offline Ready
+    description: Core math works without internet
+metrics:
+  - id: cold_start_ms
+    label: Cold Start
+    unit: ms
+    direction: lower-is-better
+    description: Time to first keystroke

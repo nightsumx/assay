@@ -1,0 +1,23 @@
+id: archivers-compressors
+name: Archivers & Zip
+domain: Capture & Desktop
+tagline: Archive extractors, ZIP/7z/RAR compressors, and archive browsers.
+capabilities:
+  - id: extract_all
+    label: Multi-Format
+    description: Handles ZIP, 7z, RAR, TAR, ZSTD
+  - id: encrypt_aes
+    label: AES-256 Encrypt
+    description: Password-protected encrypted archives
+  - id: preview_inside
+    label: Archive Preview
+    description: Browse contents without extracting
+  - id: offline_local
+    label: 100% Local
+    description: Zero network required
+metrics:
+  - id: extract_speed_mbps
+    label: Extract Throughput
+    unit: MB/s
+    direction: higher-is-better
+    description: Sequential extraction speed on 1 GB archive

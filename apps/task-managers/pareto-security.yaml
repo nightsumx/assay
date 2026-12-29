@@ -1,0 +1,15 @@
+id: pareto-security
+category: task-managers
+name: Pareto Security
+developer: Paretosecurity
+website: https://paretosecurity.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pareto-security
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

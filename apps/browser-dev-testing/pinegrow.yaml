@@ -1,0 +1,15 @@
+id: pinegrow
+category: browser-dev-testing
+name: Pinegrow
+developer: Pinegrow
+website: https://pinegrow.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pinegrow
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

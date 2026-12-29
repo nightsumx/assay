@@ -1,0 +1,15 @@
+id: reaper
+category: audio-editors-daw
+name: REAPER
+developer: Reaper
+website: https://www.reaper.fm/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: reaper
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

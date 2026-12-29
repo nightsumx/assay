@@ -1,0 +1,16 @@
+id: apple-calendar
+category: calendars-scheduling
+name: Apple Calendar
+developer: Apple
+website: https://support.apple.com/guide/calendar/welcome/mac
+pricing: built-in
+priceNote: Built into macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Calendar.app
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

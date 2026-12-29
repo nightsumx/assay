@@ -1,0 +1,15 @@
+id: navigraph-simlink
+category: gis-mapping
+name: Navigraph Simlink
+developer: Navigraph
+website: https://navigraph.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: navigraph-simlink
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

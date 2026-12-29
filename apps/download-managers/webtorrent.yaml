@@ -1,0 +1,15 @@
+id: webtorrent
+category: download-managers
+name: WebTorrent Desktop
+developer: Webtorrent
+website: https://webtorrent.io/desktop/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: webtorrent
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

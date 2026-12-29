@@ -1,0 +1,15 @@
+id: 5kplayer
+category: music-players
+name: 5KPlayer
+developer: 5kplayer
+website: https://www.5kplayer.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 5kplayer
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

@@ -1,0 +1,15 @@
+id: skim
+category: research-citations
+name: Skim
+developer: Skim-app
+website: https://skim-app.sourceforge.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: skim
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

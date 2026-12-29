@@ -1,0 +1,15 @@
+id: visit
+category: 3d-modeling-cad
+name: VisIt
+developer: Wci
+website: https://wci.llnl.gov/simulation/computer-codes/visit
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: visit
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

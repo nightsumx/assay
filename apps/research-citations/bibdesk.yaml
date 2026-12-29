@@ -1,0 +1,15 @@
+id: bibdesk
+category: research-citations
+name: BibDesk
+developer: Bibdesk
+website: https://bibdesk.sourceforge.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bibdesk
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

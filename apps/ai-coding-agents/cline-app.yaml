@@ -1,0 +1,15 @@
+id: cline-app
+category: ai-coding-agents
+name: Cline
+developer: Cline
+website: https://cline.bot/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cline-app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

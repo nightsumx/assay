@@ -1,0 +1,15 @@
+id: loomfy
+category: video-meetings
+name: Loomfy
+developer: Loomfy
+website: https://loomfy.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: loomfy
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

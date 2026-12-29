@@ -1,0 +1,15 @@
+id: mkvtoolnix-app
+category: video-converters
+name: MKVToolNix
+developer: Mkvtoolnix
+website: https://mkvtoolnix.download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mkvtoolnix-app
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

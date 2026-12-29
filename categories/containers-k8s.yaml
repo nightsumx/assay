@@ -1,0 +1,23 @@
+id: containers-k8s
+name: Docker & Kubernetes
+domain: Dev & Code
+tagline: Container runtimes, Docker Desktop alternatives, and Kubernetes IDEs.
+capabilities:
+  - id: apple_virt
+    label: Apple Virtualization
+    description: Uses native Virtualization.framework / Rosetta
+  - id: low_idle_cpu
+    label: Low Idle CPU
+    description: Near-zero CPU when containers are stopped
+  - id: k8s_dash
+    label: K8s Cluster UI
+    description: Inspects pods, logs, and manifests
+  - id: cli_compat
+    label: Docker CLI Compat
+    description: Drop-in docker socket compatibility
+metrics:
+  - id: idle_ram_mb
+    label: Idle VM RAM
+    unit: MB
+    direction: lower-is-better
+    description: Host memory with daemon idle

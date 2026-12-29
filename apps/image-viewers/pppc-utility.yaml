@@ -1,0 +1,15 @@
+id: pppc-utility
+category: image-viewers
+name: PPPC Utility
+developer: jamf
+website: https://github.com/jamf/PPPC-Utility
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pppc-utility
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

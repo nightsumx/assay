@@ -1,0 +1,15 @@
+id: nextcloud-office
+category: presentations-slides
+name: Nextcloud Office
+developer: Nextcloud
+website: https://nextcloud.com/office/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nextcloud-office
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: prismlauncher
+category: game-launchers
+name: Prism Launcher
+developer: Prismlauncher
+website: https://prismlauncher.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: prismlauncher
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: true

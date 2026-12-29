@@ -1,0 +1,15 @@
+id: pitch
+category: presentations-slides
+name: Pitch
+developer: Pitch
+website: https://pitch.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pitch
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

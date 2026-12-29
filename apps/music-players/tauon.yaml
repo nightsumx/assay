@@ -1,0 +1,15 @@
+id: tauon
+category: music-players
+name: Tauon
+developer: Tauonmusicbox
+website: https://tauonmusicbox.rocks/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tauon
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

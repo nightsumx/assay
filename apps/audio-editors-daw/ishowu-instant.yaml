@@ -1,0 +1,15 @@
+id: ishowu-instant
+category: audio-editors-daw
+name: iShowU Instant
+developer: Shinywhitebox
+website: https://www.shinywhitebox.com/ishowu-instant
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ishowu-instant
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

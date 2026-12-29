@@ -1,0 +1,15 @@
+id: boom-3d
+category: audio-routing-eq
+name: Boom 3D
+developer: Globaldelight
+website: https://www.globaldelight.com/boom/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: boom-3d
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

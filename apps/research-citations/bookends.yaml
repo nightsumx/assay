@@ -1,0 +1,15 @@
+id: bookends
+category: research-citations
+name: Bookends
+developer: Sonnysoftware
+website: https://www.sonnysoftware.com/bookends-for-mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bookends
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

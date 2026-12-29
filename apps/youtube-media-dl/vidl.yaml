@@ -1,0 +1,15 @@
+id: vidl
+category: youtube-media-dl
+name: ViDL for Mac
+developer: Omz-software
+website: https://omz-software.com/vidl/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vidl
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

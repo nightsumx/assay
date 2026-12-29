@@ -1,0 +1,15 @@
+id: wavebox
+category: web-apps-wrappers
+name: Wavebox
+developer: Wavebox
+website: https://wavebox.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wavebox
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

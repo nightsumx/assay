@@ -1,0 +1,15 @@
+id: enviouswispr
+category: ai-voice-transcription
+name: EnviousWispr
+developer: Enviouswispr
+website: https://enviouswispr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: enviouswispr
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

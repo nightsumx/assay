@@ -1,0 +1,15 @@
+id: ghostex
+category: static-site-cms
+name: Ghostex
+developer: Ghostex
+website: https://ghostex.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ghostex
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

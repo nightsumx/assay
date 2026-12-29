@@ -1,0 +1,15 @@
+id: epic
+category: firewalls-privacy
+name: Epic Privacy Browser
+developer: Epicbrowser
+website: https://epicbrowser.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: epic
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

@@ -1,0 +1,15 @@
+id: eqmac
+category: audio-routing-eq
+name: eqMac
+developer: Eqmac
+website: https://eqmac.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: eqmac
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: true
+  menubar_ui: true

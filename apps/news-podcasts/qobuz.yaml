@@ -1,0 +1,15 @@
+id: qobuz
+category: news-podcasts
+name: Qobuz
+developer: Qobuz
+website: https://www.qobuz.com/applications
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qobuz
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

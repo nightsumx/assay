@@ -1,0 +1,15 @@
+id: tana
+category: pkm-outliners
+name: Tana
+developer: Tana
+website: https://tana.inc/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tana
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

@@ -1,0 +1,15 @@
+id: replaywebpage
+category: image-optimizers
+name: ReplayWeb.page
+developer: Replayweb
+website: https://replayweb.page/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: replaywebpage
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: musicbrainz-picard
+category: ebook-comic-readers
+name: MusicBrainz Picard
+developer: Picard
+website: https://picard.musicbrainz.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: musicbrainz-picard
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

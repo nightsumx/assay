@@ -1,0 +1,15 @@
+id: cleanmymac
+category: app-uninstallers-cleaners
+name: CleanMyMac
+developer: Macpaw
+website: https://macpaw.com/cleanmymac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cleanmymac
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

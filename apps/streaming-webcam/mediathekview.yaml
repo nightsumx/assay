@@ -1,0 +1,15 @@
+id: mediathekview
+category: streaming-webcam
+name: MediathekView
+developer: Mediathekview
+website: https://mediathekview.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mediathekview
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

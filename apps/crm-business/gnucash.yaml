@@ -1,0 +1,15 @@
+id: gnucash
+category: crm-business
+name: GnuCash
+developer: Code
+website: https://code.gnucash.org/website/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gnucash
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: true

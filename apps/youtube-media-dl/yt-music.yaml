@@ -1,0 +1,15 @@
+id: yt-music
+category: youtube-media-dl
+name: YouTube Music
+developer: steve228uk
+website: https://github.com/steve228uk/YouTube-Music
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: yt-music
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: true
+  batch_playlist: true

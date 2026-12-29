@@ -1,0 +1,15 @@
+id: porting-kit
+category: virtualization-vms
+name: Porting Kit
+developer: Portingkit
+website: https://portingkit.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: porting-kit
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

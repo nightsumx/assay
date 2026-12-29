@@ -1,0 +1,15 @@
+id: goland
+category: network-analyzers
+name: Goland
+developer: Jetbrains
+website: https://www.jetbrains.com/go/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: goland
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

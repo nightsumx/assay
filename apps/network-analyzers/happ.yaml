@@ -1,0 +1,15 @@
+id: happ
+category: network-analyzers
+name: Happ
+developer: Happ
+website: https://www.happ.su/main/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: happ
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: true
+  offline_local: true

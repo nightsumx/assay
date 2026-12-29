@@ -1,0 +1,15 @@
+id: fetch-app
+category: file-transfer-lan
+name: Fetch
+developer: Fetchsoftworks
+website: https://fetchsoftworks.com/fetch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fetch-app
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

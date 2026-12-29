@@ -1,0 +1,15 @@
+id: aleph-one
+category: mobile-cross-dev
+name: Aleph One
+developer: Alephone
+website: https://alephone.lhowon.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aleph-one
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

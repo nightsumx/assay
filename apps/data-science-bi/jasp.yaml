@@ -1,0 +1,15 @@
+id: jasp
+category: data-science-bi
+name: JASP
+developer: Jasp-stats
+website: https://jasp-stats.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jasp
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

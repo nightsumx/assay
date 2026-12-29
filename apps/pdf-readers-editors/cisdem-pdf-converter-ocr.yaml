@@ -1,0 +1,15 @@
+id: cisdem-pdf-converter-ocr
+category: pdf-readers-editors
+name: Cisdem PDF Converter OCR
+developer: Cisdem
+website: https://www.cisdem.com/pdf-converter-ocr-mac.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cisdem-pdf-converter-ocr
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

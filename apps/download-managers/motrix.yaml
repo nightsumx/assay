@@ -1,0 +1,15 @@
+id: motrix
+category: download-managers
+name: Motrix
+developer: Motrix
+website: https://motrix.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: motrix
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

@@ -1,0 +1,15 @@
+id: ghostpepper
+category: static-site-cms
+name: GhostPepper
+developer: matthartman
+website: https://github.com/matthartman/ghost-pepper
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ghostpepper
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

@@ -1,0 +1,15 @@
+id: atomic-chat
+category: rss-read-later
+name: Atomic Chat
+developer: Atomic
+website: https://atomic.chat/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: atomic-chat
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

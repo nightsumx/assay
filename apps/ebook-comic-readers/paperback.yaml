@@ -1,0 +1,15 @@
+id: paperback
+category: ebook-comic-readers
+name: Paperback
+developer: Paperback
+website: https://paperback.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: paperback
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

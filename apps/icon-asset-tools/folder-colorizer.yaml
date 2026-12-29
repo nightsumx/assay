@@ -1,0 +1,15 @@
+id: folder-colorizer
+category: icon-asset-tools
+name: Folder Colorizer
+developer: Softorino
+website: https://softorino.com/folder-colorizer-mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: folder-colorizer
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

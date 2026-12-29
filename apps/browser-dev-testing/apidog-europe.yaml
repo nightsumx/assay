@@ -1,0 +1,15 @@
+id: apidog-europe
+category: browser-dev-testing
+name: Apidog Europe
+developer: Apidog
+website: https://apidog.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: apidog-europe
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

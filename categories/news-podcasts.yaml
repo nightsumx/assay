@@ -1,0 +1,23 @@
+id: news-podcasts
+name: Podcasts & Radio
+domain: Browsers & Web
+tagline: Podcast players, internet radio tuners, and audio news apps.
+capabilities:
+  - id: offline_dl
+    label: Offline Episodes
+    description: Downloads episodes for offline playback
+  - id: speed_trim
+    label: Silence Trim
+    description: Variable speed and silence skipping
+  - id: opml
+    label: OPML Import
+    description: Standard feed import/export
+  - id: menubar_ctrl
+    label: Mini Player
+    description: Compact menu bar playback control
+metrics:
+  - id: playback_cpu_pct
+    label: Playback CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU usage during audio playback

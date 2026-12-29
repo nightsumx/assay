@@ -1,0 +1,15 @@
+id: cog-app
+category: music-players
+name: Cog
+developer: Cog
+website: https://cog.losno.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cog-app
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

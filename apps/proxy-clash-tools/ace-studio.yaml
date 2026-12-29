@@ -1,0 +1,15 @@
+id: ace-studio
+category: proxy-clash-tools
+name: ACE Studio
+developer: Acestudio
+website: https://acestudio.ai/versions
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ace-studio
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

@@ -1,0 +1,15 @@
+id: infinidesk
+category: image-viewers
+name: InfiniDesk
+developer: Infinidesk
+website: https://infinidesk.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: infinidesk
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

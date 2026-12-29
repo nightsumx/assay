@@ -1,0 +1,15 @@
+id: clibor
+category: chess-tabletop-games
+name: Clibor for Mac
+developer: Chigusa-web
+website: https://chigusa-web.com/clibor-for-mac-en/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clibor
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

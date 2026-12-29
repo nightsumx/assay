@@ -1,0 +1,15 @@
+id: black-ink
+category: chess-tabletop-games
+name: Black Ink
+developer: Redsweater
+website: https://redsweater.com/blackink/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: black-ink
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

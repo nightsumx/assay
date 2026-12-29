@@ -1,0 +1,15 @@
+id: playonmac
+category: virtualization-vms
+name: PlayOnMac
+developer: Playonmac
+website: https://www.playonmac.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: playonmac
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

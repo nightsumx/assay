@@ -1,0 +1,15 @@
+id: blink1control
+category: bookmark-tab-managers
+name: Blink1Control
+developer: Blink1
+website: https://blink1.thingm.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: blink1control
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: true
+  offline_local: true

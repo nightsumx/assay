@@ -1,0 +1,15 @@
+id: balance-lock
+category: audio-routing-eq
+name: Balance Lock
+developer: Tunabellysoftware
+website: https://www.tunabellysoftware.com/balance_lock
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: balance-lock
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

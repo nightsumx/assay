@@ -1,0 +1,15 @@
+id: ideashell
+category: task-managers
+name: ideaShell
+developer: Ideashell
+website: https://ideashell.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ideashell
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

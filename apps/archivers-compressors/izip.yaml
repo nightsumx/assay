@@ -1,0 +1,15 @@
+id: izip
+category: archivers-compressors
+name: iZip
+developer: Izip
+website: https://www.izip.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: izip
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

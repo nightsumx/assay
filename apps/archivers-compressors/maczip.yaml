@@ -1,0 +1,15 @@
+id: maczip
+category: archivers-compressors
+name: MacZip
+developer: Ezip
+website: https://ezip.awehunt.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: maczip
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

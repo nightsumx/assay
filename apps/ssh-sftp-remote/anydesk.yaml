@@ -1,0 +1,15 @@
+id: anydesk
+category: ssh-sftp-remote
+name: AnyDesk
+developer: Anydesk
+website: https://anydesk.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: anydesk
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: false
+  multi_session: false

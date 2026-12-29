@@ -1,0 +1,15 @@
+id: rocket-typist
+category: automation-macros
+name: Rocket Typist
+developer: Witt-software
+website: https://witt-software.com/rockettypist/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rocket-typist
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

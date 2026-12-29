@@ -1,0 +1,15 @@
+id: sina-finance
+category: personal-finance
+name: Sina Finance
+developer: Finance
+website: https://finance.sina.com.cn/desktopapp/download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sina-finance
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

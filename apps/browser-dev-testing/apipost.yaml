@@ -1,0 +1,15 @@
+id: apipost
+category: browser-dev-testing
+name: Apipost
+developer: Apipost
+website: https://www.apipost.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: apipost
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

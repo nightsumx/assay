@@ -1,0 +1,15 @@
+id: scratch
+category: typing-flashcards
+name: Scratch
+developer: Scratch
+website: https://scratch.mit.edu/download
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: scratch
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

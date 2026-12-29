@@ -1,0 +1,15 @@
+id: libreoffice
+category: office-suites
+name: LibreOffice
+developer: Libreoffice
+website: https://www.libreoffice.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: libreoffice
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

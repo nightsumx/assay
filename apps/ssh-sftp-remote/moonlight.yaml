@@ -1,0 +1,15 @@
+id: moonlight
+category: ssh-sftp-remote
+name: Moonlight
+developer: Moonlight-stream
+website: https://moonlight-stream.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: moonlight
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: true
+  multi_session: true

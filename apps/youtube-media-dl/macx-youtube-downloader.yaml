@@ -1,0 +1,15 @@
+id: macx-youtube-downloader
+category: youtube-media-dl
+name: MacX YouTube Downloader
+developer: Macxdvd
+website: https://www.macxdvd.com/free-youtube-video-downloader-mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: macx-youtube-downloader
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

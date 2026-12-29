@@ -1,0 +1,15 @@
+id: harvest-app
+category: time-tracking-focus
+name: Harvest
+developer: Getharvest
+website: https://www.getharvest.com/apps/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: harvest
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

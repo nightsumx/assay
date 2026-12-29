@@ -1,0 +1,15 @@
+id: surfshark
+category: vpn-clients
+name: Surfshark
+developer: Surfshark
+website: https://surfshark.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: surfshark
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

@@ -1,0 +1,23 @@
+id: personal-finance
+name: Finance & Budgeting
+domain: System & Lifestyle
+tagline: Local-first personal finance, double-entry accounting, and budgeting.
+capabilities:
+  - id: local_ledger
+    label: Local Data
+    description: Owns complete ledger locally without cloud lock
+  - id: ofx_csv
+    label: OFX / QIF / CSV
+    description: Imports standard bank statements cleanly
+  - id: reports
+    label: Net Worth Reports
+    description: Cashflow, budgets, and category trends
+  - id: multi_currency
+    label: Multi-Currency
+    description: Tracks multiple currencies & FX rates
+metrics:
+  - id: load_10y_ms
+    label: 10-Yr Ledger Load
+    unit: ms
+    direction: lower-is-better
+    description: Startup time on 50k transactions

@@ -1,0 +1,15 @@
+id: timemator
+category: time-tracking-focus
+name: Timemator
+developer: Timemator
+website: https://timemator.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: timemator
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

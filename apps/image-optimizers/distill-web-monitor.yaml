@@ -1,0 +1,15 @@
+id: distill-web-monitor
+category: image-optimizers
+name: Distill Web Monitor
+developer: Distill
+website: https://distill.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: distill-web-monitor
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

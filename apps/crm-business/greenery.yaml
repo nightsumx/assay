@@ -1,0 +1,15 @@
+id: greenery
+category: crm-business
+name: Greenery
+developer: Greenery
+website: https://www.greenery.finance/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: greenery
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: true

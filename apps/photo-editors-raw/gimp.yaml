@@ -1,0 +1,15 @@
+id: gimp
+category: photo-editors-raw
+name: GIMP
+developer: Gimp
+website: https://www.gimp.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gimp
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

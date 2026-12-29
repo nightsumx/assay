@@ -1,0 +1,15 @@
+id: basecamp
+category: project-kanban
+name: Basecamp
+developer: Basecamp
+website: https://basecamp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: basecamp
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

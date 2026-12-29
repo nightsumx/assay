@@ -1,0 +1,15 @@
+id: browser-deputy
+category: color-typography
+name: Browser Deputy
+developer: Anybox
+website: https://anybox.ltd/browser-deputy
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: browser-deputy
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

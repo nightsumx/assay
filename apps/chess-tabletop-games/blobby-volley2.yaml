@@ -1,0 +1,15 @@
+id: blobby-volley2
+category: chess-tabletop-games
+name: Blobby Volley 2
+developer: Blobbyvolley
+website: https://blobbyvolley.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blobby-volley2
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

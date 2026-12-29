@@ -1,0 +1,15 @@
+id: wealthfolio
+category: trading-markets
+name: Wealthfolio
+developer: Wealthfolio
+website: https://wealthfolio.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: wealthfolio
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: true
+  offline_history: true

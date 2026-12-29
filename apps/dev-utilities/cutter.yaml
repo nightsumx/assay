@@ -1,0 +1,15 @@
+id: cutter
+category: dev-utilities
+name: Cutter
+developer: Cutter
+website: https://cutter.re/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cutter
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

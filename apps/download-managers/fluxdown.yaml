@@ -1,0 +1,15 @@
+id: fluxdown
+category: download-managers
+name: FluxDown
+developer: Fluxdown
+website: https://fluxdown.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fluxdown
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

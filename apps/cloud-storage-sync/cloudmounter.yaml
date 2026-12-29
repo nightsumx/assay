@@ -1,0 +1,15 @@
+id: cloudmounter
+category: cloud-storage-sync
+name: Eltima CloudMounter
+developer: Mac
+website: https://mac.eltima.com/mount-cloud-drive.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cloudmounter
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

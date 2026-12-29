@@ -1,0 +1,15 @@
+id: mochi
+category: typing-flashcards
+name: Mochi
+developer: Mochi
+website: https://mochi.cards/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mochi
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

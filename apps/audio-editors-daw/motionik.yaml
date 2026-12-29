@@ -1,0 +1,15 @@
+id: motionik
+category: audio-editors-daw
+name: Motionik
+developer: Motionik
+website: https://motionik.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: motionik
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

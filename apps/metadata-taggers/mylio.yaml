@@ -1,0 +1,15 @@
+id: mylio
+category: metadata-taggers
+name: Mylio
+developer: Mylio
+website: https://mylio.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mylio
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

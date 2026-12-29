@@ -1,0 +1,15 @@
+id: gitdifferent
+category: git-clients
+name: GitDifferent
+developer: Vheissulabs
+website: https://vheissulabs.com/projects/gitdifferent
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gitdifferent
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

@@ -1,0 +1,15 @@
+id: pdf-reader-pro
+category: pdf-readers-editors
+name: PDF Reader Pro
+developer: Pdfreaderpro
+website: https://www.pdfreaderpro.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdf-reader-pro
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

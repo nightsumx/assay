@@ -1,0 +1,15 @@
+id: blockstream
+category: crypto-wallets
+name: Blockstream Green
+developer: Blockstream
+website: https://blockstream.com/green/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: blockstream
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

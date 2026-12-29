@@ -1,0 +1,15 @@
+id: middleclick
+category: keyboard-mouse-tools
+name: MiddleClick
+developer: artginzburg
+website: https://github.com/artginzburg/MiddleClick
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: middleclick
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

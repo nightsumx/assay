@@ -1,0 +1,15 @@
+id: neat-reader
+category: ebook-comic-readers
+name: Neat Reader
+developer: Neat-reader
+website: https://www.neat-reader.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: neat-reader
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

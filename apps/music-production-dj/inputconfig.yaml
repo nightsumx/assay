@@ -1,0 +1,15 @@
+id: inputconfig
+category: music-production-dj
+name: InputConfig
+developer: Inputconfig
+website: https://inputconfig.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: inputconfig
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: true
+  offline_local: true

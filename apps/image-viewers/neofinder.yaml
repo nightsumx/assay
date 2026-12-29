@@ -1,0 +1,15 @@
+id: neofinder
+category: image-viewers
+name: NeoFinder
+developer: Cdfinder
+website: https://www.cdfinder.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: neofinder
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

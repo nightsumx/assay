@@ -31,10 +31,40 @@ describe('bundle static X-ray probe', () => {
       detectRuntimeStack({
         frameworks: [],
         relativePaths: [],
-        linkedLibs: ['/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'],
+        linkedLibs: [
+          '/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit',
+          '/usr/lib/swift/libswiftCore.dylib',
+        ],
         binarySample: 'rust_begin_unwind',
       }).stack
     ).toBe('native-swift-objc');
+
+    expect(
+      detectRuntimeStack({
+        frameworks: [],
+        relativePaths: [],
+        linkedLibs: ['/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'],
+        binarySample: 'rust_begin_unwind',
+      }).stack
+    ).toBe('native-rust');
+
+    expect(
+      detectRuntimeStack({
+        frameworks: ['Chromium Embedded Framework.framework'],
+        relativePaths: ['Contents/jbr/Contents/Home/lib/server/libjvm.dylib'],
+        linkedLibs: [],
+        binarySample: '',
+      }).stack
+    ).toBe('jvm');
+
+    expect(
+      detectRuntimeStack({
+        frameworks: [],
+        relativePaths: ['Contents/MacOS/XUL', 'Contents/Resources/omni.ja'],
+        linkedLibs: ['/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit'],
+        binarySample: '',
+      }).stack
+    ).toBe('gecko');
 
     expect(
       detectRuntimeStack({

@@ -1,0 +1,15 @@
+id: plexamp
+category: music-players
+name: Plexamp
+developer: Plexamp
+website: https://plexamp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: plexamp
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

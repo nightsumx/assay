@@ -1,0 +1,15 @@
+id: atoll
+category: menu-bar-utils
+name: Atoll
+developer: Getatoll
+website: https://getatoll.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: atoll
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

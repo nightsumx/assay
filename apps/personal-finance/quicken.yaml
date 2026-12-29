@@ -1,0 +1,15 @@
+id: quicken
+category: personal-finance
+name: Quicken
+developer: Quicken
+website: https://www.quicken.com/products/classic-premier-deluxe-mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: quicken
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

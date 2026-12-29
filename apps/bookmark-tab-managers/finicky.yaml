@@ -1,0 +1,15 @@
+id: finicky
+category: bookmark-tab-managers
+name: Finicky
+developer: johnste
+website: https://github.com/johnste/finicky
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: finicky
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: true
+  offline_local: true

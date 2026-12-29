@@ -1,0 +1,15 @@
+id: kid3
+category: metadata-taggers
+name: Kid3
+developer: Kid3
+website: https://kid3.kde.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kid3
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

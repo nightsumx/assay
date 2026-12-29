@@ -1,0 +1,15 @@
+id: 010-editor
+category: dev-utilities
+name: 010 Editor
+developer: Sweetscape
+website: https://www.sweetscape.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 010-editor
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

@@ -1,0 +1,15 @@
+id: syncthing-app
+category: cloud-storage-sync
+name: Syncthing
+developer: Syncthing
+website: https://syncthing.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: syncthing-app
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: true
+  selective_sync: true

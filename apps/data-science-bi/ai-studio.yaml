@@ -1,0 +1,15 @@
+id: ai-studio
+category: data-science-bi
+name: Altair AI Studio
+developer: Altair
+website: https://altair.com/altair-rapidminer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ai-studio
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

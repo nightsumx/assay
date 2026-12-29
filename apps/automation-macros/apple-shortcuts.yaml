@@ -1,0 +1,16 @@
+id: apple-shortcuts
+category: automation-macros
+name: Apple Shortcuts
+developer: Apple
+website: https://support.apple.com/guide/shortcuts-mac/welcome/mac
+pricing: built-in
+priceNote: Built into macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Shortcuts.app
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

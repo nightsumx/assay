@@ -1,0 +1,15 @@
+id: mathcha-notebook
+category: data-science-bi
+name: Mathcha Notebook
+developer: Mathcha
+website: https://www.mathcha.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mathcha-notebook
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

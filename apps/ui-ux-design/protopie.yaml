@@ -1,0 +1,15 @@
+id: protopie
+category: ui-ux-design
+name: ProtoPie
+developer: Protopie
+website: https://www.protopie.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: protopie
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

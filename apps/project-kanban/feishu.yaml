@@ -1,0 +1,15 @@
+id: feishu
+category: project-kanban
+name: Feishu
+developer: Feishu
+website: https://www.feishu.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: feishu
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

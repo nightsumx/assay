@@ -1,0 +1,15 @@
+id: restic-browser
+category: backup-cloning
+name: Restic Browser
+developer: emuell
+website: https://github.com/emuell/restic-browser
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: restic-browser
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

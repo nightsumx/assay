@@ -1,0 +1,15 @@
+id: cloudcompare
+category: 3d-modeling-cad
+name: CloudCompare
+developer: Danielgm
+website: https://www.danielgm.net/cc/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cloudcompare
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: false
+  offline_local: true

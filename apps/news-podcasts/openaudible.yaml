@@ -1,0 +1,15 @@
+id: openaudible
+category: news-podcasts
+name: OpenAudible
+developer: Openaudible
+website: https://openaudible.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openaudible
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: true
+  menubar_ctrl: true

@@ -1,0 +1,15 @@
+id: calibrite-profiler
+category: display-monitor-tools
+name: calibrite PROFILER
+developer: Calibrite
+website: https://calibrite.com/calibrite-profiler/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: calibrite-profiler
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

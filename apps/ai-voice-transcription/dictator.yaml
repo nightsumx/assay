@@ -1,0 +1,15 @@
+id: dictator
+category: ai-voice-transcription
+name: Dictator
+developer: Macos
+website: https://macos.telegram.org/dictator/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dictator
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

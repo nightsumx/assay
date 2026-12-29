@@ -1,0 +1,15 @@
+id: mactracker
+category: audio-editors-daw
+name: Mactracker
+developer: Mactracker
+website: https://mactracker.ca/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mactracker
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

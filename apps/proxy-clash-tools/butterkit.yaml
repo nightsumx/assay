@@ -1,0 +1,15 @@
+id: butterkit
+category: proxy-clash-tools
+name: ButterKit
+developer: Butterkit
+website: https://butterkit.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: butterkit
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

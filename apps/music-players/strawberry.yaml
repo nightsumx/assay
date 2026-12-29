@@ -1,0 +1,15 @@
+id: strawberry
+category: music-players
+name: Strawberry
+developer: Strawberrybrowser
+website: https://strawberrybrowser.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: strawberry
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

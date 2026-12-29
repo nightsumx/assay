@@ -1,0 +1,15 @@
+id: keeweb
+category: password-managers
+name: KeeWeb
+developer: Keeweb
+website: https://keeweb.info/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keeweb
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

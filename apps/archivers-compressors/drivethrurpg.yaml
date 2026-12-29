@@ -1,0 +1,15 @@
+id: drivethrurpg
+category: archivers-compressors
+name: DriveThruRPG Library App
+developer: Drivethrurpg
+website: https://www.drivethrurpg.com/library_client.php
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: drivethrurpg
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

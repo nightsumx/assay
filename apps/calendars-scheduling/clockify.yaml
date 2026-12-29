@@ -1,0 +1,15 @@
+id: clockify
+category: calendars-scheduling
+name: Clockify
+developer: Clockify
+website: https://clockify.me/mac-time-tracking
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clockify
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

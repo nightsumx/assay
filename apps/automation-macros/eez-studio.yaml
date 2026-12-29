@@ -1,0 +1,15 @@
+id: eez-studio
+category: automation-macros
+name: EEZ Studio
+developer: Envox
+website: https://www.envox.eu/studio/studio-introduction/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: eez-studio
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

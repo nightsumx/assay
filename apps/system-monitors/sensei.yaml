@@ -1,0 +1,15 @@
+id: sensei
+category: system-monitors
+name: Sensei
+developer: Cindori
+website: https://cindori.com/sensei
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sensei
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

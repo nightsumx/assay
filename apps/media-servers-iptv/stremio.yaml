@@ -1,0 +1,15 @@
+id: stremio
+category: media-servers-iptv
+name: Stremio
+developer: Strem
+website: https://www.strem.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: stremio
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

@@ -1,0 +1,15 @@
+id: devpod
+category: containers-k8s
+name: DevPod
+developer: Devpod
+website: https://devpod.sh/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: devpod
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

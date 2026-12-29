@@ -1,0 +1,15 @@
+id: infra
+category: containers-k8s
+name: infra
+developer: Infra
+website: https://infra.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: infra
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: false
+  cli_compat: false

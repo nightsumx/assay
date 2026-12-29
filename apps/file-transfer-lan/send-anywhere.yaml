@@ -1,0 +1,15 @@
+id: send-anywhere
+category: file-transfer-lan
+name: Send Anywhere
+developer: Send-anywhere
+website: https://send-anywhere.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: send-anywhere
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

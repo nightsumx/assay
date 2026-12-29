@@ -1,0 +1,15 @@
+id: image2icon
+category: icon-asset-tools
+name: Image2Icon
+developer: Img2icnsapp
+website: https://www.img2icnsapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: image2icon
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

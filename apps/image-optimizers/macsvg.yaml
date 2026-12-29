@@ -1,0 +1,15 @@
+id: macsvg
+category: image-optimizers
+name: macSVG
+developer: Macsvg
+website: https://macsvg.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macsvg
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: true
+  offline_local: true

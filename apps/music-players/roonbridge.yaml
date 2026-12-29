@@ -1,0 +1,15 @@
+id: roonbridge
+category: music-players
+name: Roon Bridge
+developer: Roon
+website: https://roon.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: roonbridge
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

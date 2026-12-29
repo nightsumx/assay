@@ -1,0 +1,15 @@
+id: blockbench
+category: vector-illustration
+name: Blockbench
+developer: Blockbench
+website: https://www.blockbench.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: blockbench
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: gama-jdk
+category: mobile-cross-dev
+name: GAMA Platform with embedded JDK
+developer: Gama-platform
+website: https://gama-platform.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gama-jdk
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: kubeterm
+category: containers-k8s
+name: Kubeterm
+developer: Kubeterm
+website: https://www.kubeterm.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kubeterm
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

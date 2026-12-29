@@ -1,0 +1,15 @@
+id: bluetility
+category: bluetooth-peripherals
+name: Bluetility
+developer: jnross
+website: https://github.com/jnross/Bluetility
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bluetility
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

@@ -1,0 +1,15 @@
+id: agentkube
+category: containers-k8s
+name: Agentkube
+developer: Agentkube
+website: https://agentkube.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: agentkube
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

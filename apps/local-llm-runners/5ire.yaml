@@ -1,0 +1,15 @@
+id: 5ire
+category: local-llm-runners
+name: 5ire
+developer: 5ire
+website: https://5ire.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: 5ire
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

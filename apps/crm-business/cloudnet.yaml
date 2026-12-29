@@ -1,0 +1,15 @@
+id: cloudnet
+category: crm-business
+name: CloudNet for Mac client
+developer: Cloudnet
+website: https://cloudnet.world/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cloudnet
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

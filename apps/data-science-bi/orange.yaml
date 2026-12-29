@@ -1,0 +1,15 @@
+id: orange
+category: data-science-bi
+name: Orange
+developer: Orangedatamining
+website: https://orangedatamining.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: orange
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

@@ -21,3 +21,4 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory during 1080p playback.
+domain: Media & Audio

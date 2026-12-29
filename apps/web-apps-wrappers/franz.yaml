@@ -1,0 +1,15 @@
+id: franz
+category: web-apps-wrappers
+name: Franz
+developer: Meetfranz
+website: https://meetfranz.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: franz
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

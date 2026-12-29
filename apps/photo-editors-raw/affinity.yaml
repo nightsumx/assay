@@ -1,0 +1,15 @@
+id: affinity
+category: photo-editors-raw
+name: Affinity
+developer: Affinity
+website: https://www.affinity.studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: affinity
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

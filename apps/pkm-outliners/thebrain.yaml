@@ -1,0 +1,15 @@
+id: thebrain
+category: pkm-outliners
+name: TheBrain
+developer: Thebrain
+website: https://www.thebrain.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: thebrain
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

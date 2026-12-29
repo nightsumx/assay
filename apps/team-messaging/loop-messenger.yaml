@@ -1,0 +1,15 @@
+id: loop-messenger
+category: team-messaging
+name: Loop
+developer: Loop
+website: https://loop.ru/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: loop-messenger
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

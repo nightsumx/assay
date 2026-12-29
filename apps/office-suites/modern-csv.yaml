@@ -1,0 +1,15 @@
+id: modern-csv
+category: office-suites
+name: Modern CSV
+developer: Moderncsv
+website: https://www.moderncsv.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: modern-csv
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

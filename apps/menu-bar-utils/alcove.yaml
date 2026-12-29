@@ -1,0 +1,15 @@
+id: alcove
+category: menu-bar-utils
+name: Alcove
+developer: Tryalcove
+website: https://tryalcove.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: alcove
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

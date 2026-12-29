@@ -1,0 +1,15 @@
+id: firealpaca
+category: vector-illustration
+name: Fire Alpaca
+developer: Firealpaca
+website: https://firealpaca.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: firealpaca
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

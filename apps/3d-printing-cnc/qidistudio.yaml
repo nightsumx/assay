@@ -1,0 +1,15 @@
+id: qidistudio
+category: 3d-printing-cnc
+name: QIDI Studio
+developer: Us
+website: https://us.qidi3d.com/pages/qidi-studio
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: qidistudio
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

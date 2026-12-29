@@ -1,0 +1,15 @@
+id: bitbox
+category: crypto-wallets
+name: BitBox
+developer: Bitbox
+website: https://bitbox.swiss/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bitbox
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

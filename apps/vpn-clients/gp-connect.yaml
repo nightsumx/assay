@@ -1,0 +1,15 @@
+id: gp-connect
+category: vpn-clients
+name: GP Connect
+developer: Gpgui
+website: https://gpgui.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gp-connect
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

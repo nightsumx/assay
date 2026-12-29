@@ -1,0 +1,15 @@
+id: ev3-classroom
+category: typing-flashcards
+name: EV3 Classroom
+developer: Education
+website: https://education.lego.com/en-us/downloads/mindstorms-ev3/software
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ev3-classroom
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

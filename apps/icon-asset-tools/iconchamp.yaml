@@ -1,0 +1,15 @@
+id: iconchamp
+category: icon-asset-tools
+name: IconChamp
+developer: Macenhance
+website: https://www.macenhance.com/iconchamp
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: iconchamp
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

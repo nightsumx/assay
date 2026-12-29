@@ -1,0 +1,15 @@
+id: gitahead
+category: git-clients
+name: GitAhead
+developer: gitahead
+website: https://github.com/gitahead/gitahead
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gitahead
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

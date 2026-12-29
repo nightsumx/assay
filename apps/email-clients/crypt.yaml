@@ -1,0 +1,15 @@
+id: crypt
+category: email-clients
+name: Crypt
+developer: Anoma
+website: https://anoma.ly/crypt/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: crypt
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

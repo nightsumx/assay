@@ -1,0 +1,15 @@
+id: cookie
+category: firewalls-privacy
+name: Cookie
+developer: Sweetpproductions
+website: https://sweetpproductions.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cookie
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

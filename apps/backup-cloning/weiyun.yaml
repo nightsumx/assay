@@ -1,0 +1,15 @@
+id: weiyun
+category: backup-cloning
+name: Weiyun
+developer: Weiyun
+website: https://www.weiyun.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: weiyun
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

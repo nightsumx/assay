@@ -1,0 +1,15 @@
+id: bluesnooze
+category: network-analyzers
+name: Bluesnooze
+developer: odlp
+website: https://github.com/odlp/bluesnooze
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bluesnooze
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: true
+  offline_local: true

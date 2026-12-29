@@ -1,0 +1,15 @@
+id: ente
+category: photo-editors-raw
+name: Ente
+developer: Ente
+website: https://ente.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ente
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

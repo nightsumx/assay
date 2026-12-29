@@ -1,0 +1,15 @@
+id: soulver
+category: math-statistics
+name: Soulver
+developer: Soulver
+website: https://soulver.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: soulver
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: fontbase
+category: color-typography
+name: FontBase
+developer: Fontba
+website: https://fontba.se/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fontbase
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

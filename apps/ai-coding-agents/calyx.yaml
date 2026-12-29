@@ -1,0 +1,15 @@
+id: calyx
+category: ai-coding-agents
+name: Calyx
+developer: yuuichieguchi
+website: https://github.com/yuuichieguchi/Calyx
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: calyx
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

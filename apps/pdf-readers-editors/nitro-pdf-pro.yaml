@@ -1,0 +1,15 @@
+id: nitro-pdf-pro
+category: pdf-readers-editors
+name: Nitro PDF Pro
+developer: Gonitro
+website: https://www.gonitro.com/pdf
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nitro-pdf-pro
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

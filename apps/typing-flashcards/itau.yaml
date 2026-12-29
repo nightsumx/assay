@@ -1,0 +1,15 @@
+id: itau
+category: typing-flashcards
+name: Itau
+developer: Itau
+website: https://www.itau.com.br/computador/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: itau
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

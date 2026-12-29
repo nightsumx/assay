@@ -1,0 +1,15 @@
+id: deckcraft
+category: presentations-slides
+name: DeckCraft
+developer: storytold
+website: https://github.com/storytold/deckcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: deckcraft
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: true
+  offline_local: true

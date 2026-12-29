@@ -1,0 +1,23 @@
+id: office-suites
+name: Office & Spreadsheets
+domain: Writing & Knowledge
+tagline: Word processors, spreadsheets, and full desktop office suites.
+capabilities:
+  - id: ooxml
+    label: DOCX / XLSX
+    description: High-fidelity Office file compatibility
+  - id: formulas
+    label: Pivot & Formulas
+    description: Full spreadsheet formula engine
+  - id: offline_local
+    label: 100% Offline
+    description: Edits local files without cloud login
+  - id: pdf_export
+    label: Native PDF Export
+    description: Direct crisp vector PDF export
+metrics:
+  - id: open_50mb_xlsx_ms
+    label: 50 MB Sheet Open
+    unit: ms
+    direction: lower-is-better
+    description: Time to open and recalc large workbook

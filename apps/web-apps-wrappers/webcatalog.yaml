@@ -1,0 +1,15 @@
+id: webcatalog
+category: web-apps-wrappers
+name: WebCatalog
+developer: Webcatalog
+website: https://webcatalog.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: webcatalog
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

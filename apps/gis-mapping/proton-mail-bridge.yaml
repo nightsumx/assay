@@ -1,0 +1,15 @@
+id: proton-mail-bridge
+category: gis-mapping
+name: Proton Mail Bridge
+developer: Proton
+website: https://proton.me/mail/bridge
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: proton-mail-bridge
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

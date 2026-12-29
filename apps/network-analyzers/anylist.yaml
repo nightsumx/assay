@@ -1,0 +1,15 @@
+id: anylist
+category: network-analyzers
+name: AnyList
+developer: Anylistapp
+website: https://www.anylistapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: anylist
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

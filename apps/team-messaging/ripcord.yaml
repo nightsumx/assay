@@ -1,0 +1,15 @@
+id: ripcord
+category: team-messaging
+name: Ripcord
+developer: Cancel
+website: https://cancel.fm/ripcord/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ripcord
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

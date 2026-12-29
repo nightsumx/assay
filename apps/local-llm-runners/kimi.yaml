@@ -1,0 +1,15 @@
+id: kimi
+category: local-llm-runners
+name: kimi
+developer: Moonshot
+website: https://www.moonshot.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kimi
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

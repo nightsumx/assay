@@ -1,0 +1,15 @@
+id: cashnotify
+category: menu-bar-utils
+name: CashNotify
+developer: Cashnotify
+website: https://cashnotify.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cashnotify
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

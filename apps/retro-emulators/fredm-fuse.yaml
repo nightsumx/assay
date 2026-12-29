@@ -1,0 +1,15 @@
+id: fredm-fuse
+category: retro-emulators
+name: Fuse for Mac OS X
+developer: Fuse-for-macosx
+website: https://fuse-for-macosx.sourceforge.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fredm-fuse
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

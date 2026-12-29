@@ -1,0 +1,15 @@
+id: bloom
+category: file-managers
+name: Bloom
+developer: Bloomapp
+website: https://bloomapp.club/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bloom
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

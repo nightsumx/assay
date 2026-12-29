@@ -1,0 +1,15 @@
+id: spacedrive
+category: file-managers
+name: Spacedrive
+developer: spacedriveapp
+website: https://github.com/spacedriveapp/spacedrive
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: spacedrive
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: true
+  keyboard_nav: true

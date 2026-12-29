@@ -1,0 +1,15 @@
+id: fluidvoice
+category: ai-voice-transcription
+name: FluidVoice
+developer: Altic
+website: https://altic.dev/fluid
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fluidvoice
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: lidanglesensor
+category: system-monitors
+name: LidAngleSensor
+developer: samhenrigold
+website: https://github.com/samhenrigold/LidAngleSensor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lidanglesensor
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

@@ -1,0 +1,15 @@
+id: reader
+category: journaling-habits
+name: Readwise Reader
+developer: Readwise
+website: https://readwise.io/read/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: reader
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

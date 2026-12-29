@@ -1,0 +1,16 @@
+id: apple-photos
+category: image-viewers
+name: Apple Photos
+developer: Apple
+website: https://www.apple.com/macos/photos/
+pricing: built-in
+priceNote: Built into macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Photos.app
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

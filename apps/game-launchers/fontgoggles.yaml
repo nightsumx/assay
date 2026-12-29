@@ -1,0 +1,15 @@
+id: fontgoggles
+category: game-launchers
+name: FontGoggles
+developer: Fontgoggles
+website: https://fontgoggles.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fontgoggles
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: true

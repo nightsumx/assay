@@ -1,0 +1,15 @@
+id: notes-better
+category: project-kanban
+name: Notes
+developer: Get-notes
+website: https://get-notes.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: notes-better
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: true

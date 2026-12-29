@@ -1,0 +1,15 @@
+id: feather
+category: crypto-wallets
+name: Feather
+developer: Featherwallet
+website: https://featherwallet.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: feather
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

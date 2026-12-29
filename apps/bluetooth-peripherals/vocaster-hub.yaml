@@ -1,0 +1,15 @@
+id: vocaster-hub
+category: bluetooth-peripherals
+name: Vocaster Hub
+developer: Focusrite
+website: https://focusrite.com/vocaster
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vocaster-hub
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

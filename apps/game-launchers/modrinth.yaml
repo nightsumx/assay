@@ -1,0 +1,15 @@
+id: modrinth
+category: game-launchers
+name: Modrinth App
+developer: Modrinth
+website: https://modrinth.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: modrinth
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

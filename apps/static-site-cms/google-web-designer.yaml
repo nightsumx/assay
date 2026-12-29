@@ -1,0 +1,15 @@
+id: google-web-designer
+category: static-site-cms
+name: Google Web Designer
+developer: Google
+website: https://www.google.com/webdesigner/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: google-web-designer
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

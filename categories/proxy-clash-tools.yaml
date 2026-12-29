@@ -1,0 +1,23 @@
+id: proxy-clash-tools
+name: Proxy & Clash Clients
+domain: Security & Network
+tagline: Rule-based proxy clients, Clash/Mihomo, sing-box, and V2Ray GUIs.
+capabilities:
+  - id: tun_mode
+    label: System TUN Mode
+    description: Transparently proxies CLI and non-proxy apps
+  - id: rule_engine
+    label: Rule Routing
+    description: Domain/GeoIP/Process split routing
+  - id: multi_proto
+    label: Multi-Protocol
+    description: VLESS, Trojan, Hysteria2, Shadowsocks, WG
+  - id: low_overhead
+    label: Low Idle CPU
+    description: Minimal overhead when idle
+metrics:
+  - id: proxy_ram_mb
+    label: Active Proxy RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory with 50k routing rules loaded

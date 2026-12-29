@@ -1,0 +1,15 @@
+id: minitube
+category: youtube-media-dl
+name: Minitube
+developer: Flavio
+website: https://flavio.tordini.org/minitube
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: minitube
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

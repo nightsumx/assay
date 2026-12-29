@@ -1,0 +1,15 @@
+id: icon-composer
+category: icon-asset-tools
+name: Icon Composer
+developer: Developer
+website: https://developer.apple.com/icon-composer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: icon-composer
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

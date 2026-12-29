@@ -1,0 +1,15 @@
+id: rapidweaver
+category: static-site-cms
+name: RapidWeaver
+developer: Realmacsoftware
+website: https://www.realmacsoftware.com/rapidweaver/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rapidweaver
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

@@ -1,0 +1,15 @@
+id: surge
+category: proxy-clash-tools
+name: Surge
+developer: Nssurge
+website: https://nssurge.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: surge
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

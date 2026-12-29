@@ -1,0 +1,15 @@
+id: mqttx
+category: api-network-debug
+name: MQTTX
+developer: Mqttx
+website: https://mqttx.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mqttx
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

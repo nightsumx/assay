@@ -1,0 +1,15 @@
+id: avogadro
+category: electronics-cad
+name: Avogadro
+developer: Avogadro
+website: https://avogadro.cc/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: avogadro
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

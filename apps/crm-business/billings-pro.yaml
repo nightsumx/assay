@@ -1,0 +1,15 @@
+id: billings-pro
+category: crm-business
+name: Billings Pro
+developer: Marketcircle
+website: https://www.marketcircle.com/billingspro/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: billings-pro
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

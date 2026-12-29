@@ -1,0 +1,15 @@
+id: genymotion
+category: mobile-cross-dev
+name: Genymotion
+developer: Genymotion
+website: https://www.genymotion.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: genymotion
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

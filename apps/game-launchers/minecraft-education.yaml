@@ -1,0 +1,15 @@
+id: minecraft-education
+category: game-launchers
+name: Minecraft Education Edition
+developer: Education
+website: https://education.minecraft.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: minecraft-education
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

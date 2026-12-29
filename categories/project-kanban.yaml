@@ -1,0 +1,23 @@
+id: project-kanban
+name: Project & Kanban
+domain: Communication & Work
+tagline: Issue trackers, Kanban boards, Gantt charts, and sprint planners.
+capabilities:
+  - id: kanban_board
+    label: Kanban / List
+    description: Drag-and-drop status boards
+  - id: keyboard_cmd
+    label: Command Palette
+    description: ⌘K instant triage and assignment
+  - id: offline_queue
+    label: Offline Cache
+    description: Reads issues cleanly without network
+  - id: git_sync
+    label: Git / PR Sync
+    description: Auto-links branches and pull requests
+metrics:
+  - id: board_switch_ms
+    label: Board Switch
+    unit: ms
+    direction: lower-is-better
+    description: View transition latency

@@ -1,0 +1,15 @@
+id: midikeys
+category: music-production-dj
+name: MidiKeys
+developer: Manyetas
+website: https://www.manyetas.com/creed/midikeys.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: midikeys
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: true
+  offline_local: true

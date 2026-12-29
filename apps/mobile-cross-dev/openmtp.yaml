@@ -1,0 +1,15 @@
+id: openmtp
+category: mobile-cross-dev
+name: OpenMTP
+developer: Openmtp
+website: https://openmtp.ganeshrvel.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openmtp
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

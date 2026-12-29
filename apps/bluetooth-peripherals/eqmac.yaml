@@ -1,0 +1,15 @@
+id: eqmac
+category: bluetooth-peripherals
+name: eqMac
+developer: Eqmac
+website: https://eqmac.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: eqmac
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

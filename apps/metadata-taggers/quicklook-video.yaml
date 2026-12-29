@@ -1,0 +1,15 @@
+id: quicklook-video
+category: metadata-taggers
+name: QuickLook Video
+developer: Marginal
+website: https://github.com/Marginal/QuickLookVideo
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: quicklook-video
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: true
+  lossless_meta: true

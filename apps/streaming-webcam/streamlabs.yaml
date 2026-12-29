@@ -1,0 +1,15 @@
+id: streamlabs
+category: streaming-webcam
+name: Streamlabs Desktop
+developer: Streamlabs
+website: https://streamlabs.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: streamlabs
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

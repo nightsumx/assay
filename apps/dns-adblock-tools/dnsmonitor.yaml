@@ -1,0 +1,15 @@
+id: dnsmonitor
+category: dns-adblock-tools
+name: DNSMonitor
+developer: Objective-see
+website: https://objective-see.org/products/utilities.html#DNSMonitor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dnsmonitor
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

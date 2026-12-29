@@ -1,0 +1,15 @@
+id: snapmaker-orca
+category: 3d-printing-cnc
+name: Snapmaker Orca
+developer: Snapmaker
+website: https://www.snapmaker.com/snapmaker-orca
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: snapmaker-orca
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

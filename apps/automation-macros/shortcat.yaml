@@ -1,0 +1,15 @@
+id: shortcat
+category: automation-macros
+name: Sproutcube Shortcat
+developer: Shortcat
+website: https://shortcat.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: shortcat
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

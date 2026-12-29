@@ -1,0 +1,15 @@
+id: fluxer
+category: ai-image-video
+name: Fluxer
+developer: Fluxer
+website: https://fluxer.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fluxer
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

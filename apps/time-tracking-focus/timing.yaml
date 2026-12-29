@@ -1,0 +1,15 @@
+id: timing
+category: time-tracking-focus
+name: Timing
+developer: Timingapp
+website: https://timingapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: timing
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

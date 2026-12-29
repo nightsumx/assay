@@ -1,0 +1,15 @@
+id: datagraph
+category: data-science-bi
+name: DataGraph
+developer: Visualdatatools
+website: https://www.visualdatatools.com/DataGraph/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: datagraph
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

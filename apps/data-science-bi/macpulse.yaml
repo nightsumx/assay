@@ -1,0 +1,15 @@
+id: macpulse
+category: data-science-bi
+name: MacPulse
+developer: Macpulse
+website: https://macpulse.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: macpulse
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: submariner
+category: music-players
+name: Submariner
+developer: Submarinerapp
+website: https://submarinerapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: submariner
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

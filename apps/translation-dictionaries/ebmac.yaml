@@ -1,0 +1,15 @@
+id: ebmac
+category: translation-dictionaries
+name: EBMac
+developer: Ebstudio
+website: https://ebstudio.info/manual/EBMac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ebmac
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

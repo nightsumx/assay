@@ -1,0 +1,15 @@
+id: forecast
+category: news-podcasts
+name: Forecast
+developer: Overcast
+website: https://overcast.fm/forecast
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: forecast
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

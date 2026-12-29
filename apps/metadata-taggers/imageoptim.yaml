@@ -1,0 +1,15 @@
+id: imageoptim
+category: metadata-taggers
+name: ImageOptim
+developer: Imageoptim
+website: https://imageoptim.com/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: imageoptim
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

@@ -1,0 +1,15 @@
+id: beid-viewer
+category: rss-read-later
+name: Belgian eID Viewer
+developer: Eid
+website: https://eid.belgium.be/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: beid-viewer
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

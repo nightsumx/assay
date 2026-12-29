@@ -1,0 +1,15 @@
+id: vanilla
+category: menu-bar-utils
+name: Vanilla
+developer: Matthewpalmer
+website: https://matthewpalmer.net/vanilla/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vanilla
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

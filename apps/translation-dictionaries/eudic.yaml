@@ -1,0 +1,15 @@
+id: eudic
+category: translation-dictionaries
+name: Eudic
+developer: Eudic
+website: https://www.eudic.net/v4/en/app/eudic
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: eudic
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

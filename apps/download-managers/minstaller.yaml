@@ -1,0 +1,15 @@
+id: minstaller
+category: download-managers
+name: mInstaller
+developer: Motionvfx
+website: https://www.motionvfx.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: minstaller
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

@@ -1,0 +1,15 @@
+id: aw-edid-editor
+category: display-monitor-tools
+name: AW EDID Editor
+developer: Analogway
+website: https://www.analogway.com/products/aw-edid-editor
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aw-edid-editor
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

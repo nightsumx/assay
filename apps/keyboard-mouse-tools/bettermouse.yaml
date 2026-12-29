@@ -1,0 +1,15 @@
+id: bettermouse
+category: keyboard-mouse-tools
+name: BetterMouse
+developer: Better-mouse
+website: https://better-mouse.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bettermouse
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

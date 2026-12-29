@@ -1,0 +1,15 @@
+id: pdfelement
+category: pdf-readers-editors
+name: Wondershare PDFelement for Mac
+developer: Pdf
+website: https://pdf.wondershare.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdfelement
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

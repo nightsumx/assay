@@ -1,0 +1,15 @@
+id: menubarx
+category: menu-bar-utils
+name: MenubarX
+developer: Menubarx
+website: https://menubarx.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: menubarx
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: bambusuite
+category: vector-illustration
+name: Bambu Suite
+developer: Bambulab
+website: https://bambulab.com/en/download/suite
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bambusuite
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

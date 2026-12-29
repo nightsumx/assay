@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appId": "obs",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:53.500Z",
+  "measuredAt": "2026-12-29T03:23:47.441Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.7.7",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/OBS.app",
@@ -40,7 +40,9 @@
       "Sparkle.framework",
       "Syphon.framework",
       "libobs.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

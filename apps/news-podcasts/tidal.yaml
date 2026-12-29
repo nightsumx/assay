@@ -1,0 +1,15 @@
+id: tidal
+category: news-podcasts
+name: TIDAL
+developer: Support
+website: https://support.tidal.com/hc/en-us
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tidal
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

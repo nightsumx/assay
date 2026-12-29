@@ -1,0 +1,15 @@
+id: envkey
+category: password-managers
+name: EnvKey
+developer: Envkey
+website: https://www.envkey.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: envkey
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

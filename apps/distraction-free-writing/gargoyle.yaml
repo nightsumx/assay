@@ -1,0 +1,15 @@
+id: gargoyle
+category: distraction-free-writing
+name: Gargoyle
+developer: garglk
+website: https://github.com/garglk/garglk
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gargoyle
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: true
+  offline_local: true

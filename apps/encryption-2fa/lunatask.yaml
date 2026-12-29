@@ -1,0 +1,15 @@
+id: lunatask
+category: encryption-2fa
+name: Lunatask
+developer: Lunatask
+website: https://lunatask.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lunatask
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

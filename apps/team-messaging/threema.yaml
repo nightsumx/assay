@@ -1,0 +1,15 @@
+id: threema
+category: team-messaging
+name: Threema
+developer: Threema
+website: https://threema.ch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: threema
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

@@ -1,0 +1,15 @@
+id: polypane
+category: browser-dev-testing
+name: Polypane
+developer: Polypane
+website: https://polypane.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: polypane
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

@@ -1,0 +1,15 @@
+id: icon-shelf
+category: icon-asset-tools
+name: Icon Shelf
+developer: Icon-shelf
+website: https://icon-shelf.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: icon-shelf
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

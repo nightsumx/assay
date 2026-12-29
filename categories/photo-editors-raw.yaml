@@ -1,0 +1,23 @@
+id: photo-editors-raw
+name: Photo & RAW Editors
+domain: Photo & Design
+tagline: Raster photo editors, non-destructive RAW developers, and retouching suites.
+capabilities:
+  - id: raw_support
+    label: Camera RAW
+    description: Develops DNG/ARW/CR3/NEF files
+  - id: layers_masks
+    label: Layers & Masks
+    description: Non-destructive layer adjustments
+  - id: metal_gpu
+    label: Metal Accelerated
+    description: GPU-accelerated brush & filter pipeline
+  - id: no_sub
+    label: No Forced Sub
+    description: Usable without monthly Creative Cloud
+metrics:
+  - id: raw_export_ms
+    label: 45MP RAW Export
+    unit: ms
+    direction: lower-is-better
+    description: Export time from RAW to JPEG

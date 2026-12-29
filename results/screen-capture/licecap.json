@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "licecap",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:34.106Z",
+  "measuredAt": "2026-12-29T03:24:07.440Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/licecap.app",
     "bundleId": "com.cockos.LICEcap",
@@ -27,18 +27,20 @@
     "signerAuthority": "Developer ID Application: Cockos Incorporated (Y3T58622SG)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 155,
+    "idleFootprintBytes": 23068672,
+    "idleRssBytes": 65929216,
+    "idleCpuPercent": 0.1,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

@@ -1,0 +1,15 @@
+id: iexplorer
+category: backup-cloning
+name: iExplorer
+developer: Macroplant
+website: https://macroplant.com/iexplorer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: iexplorer
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

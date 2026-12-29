@@ -1,0 +1,15 @@
+id: codeexpander
+category: chess-tabletop-games
+name: CodeExpander
+developer: Codeexpander
+website: https://codeexpander.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: codeexpander
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

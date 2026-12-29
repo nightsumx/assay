@@ -1,0 +1,15 @@
+id: goodsync
+category: cloud-storage-sync
+name: GoodSync
+developer: Goodsync
+website: https://www.goodsync.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: goodsync
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

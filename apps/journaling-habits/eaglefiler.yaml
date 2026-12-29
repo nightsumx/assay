@@ -1,0 +1,15 @@
+id: eaglefiler
+category: journaling-habits
+name: EagleFiler
+developer: C-command
+website: https://c-command.com/eaglefiler/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: eaglefiler
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

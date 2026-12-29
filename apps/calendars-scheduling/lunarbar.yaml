@@ -1,0 +1,15 @@
+id: lunarbar
+category: calendars-scheduling
+name: LunarBar
+developer: LunarBar-app
+website: https://github.com/LunarBar-app/LunarBar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lunarbar
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

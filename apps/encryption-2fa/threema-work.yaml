@@ -1,0 +1,15 @@
+id: threema-work
+category: encryption-2fa
+name: Threema Work
+developer: Threema
+website: https://threema.com/products/work
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: threema-work
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

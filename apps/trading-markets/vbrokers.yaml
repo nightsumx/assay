@@ -1,0 +1,15 @@
+id: vbrokers
+category: trading-markets
+name: VBrokers
+developer: Vbkr
+website: https://www.vbkr.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vbrokers
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

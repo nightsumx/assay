@@ -1,0 +1,15 @@
+id: triggerflo
+category: project-kanban
+name: TriggerFlo
+developer: Triggerflo
+website: https://triggerflo.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: triggerflo
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

@@ -1,0 +1,15 @@
+id: leapp
+category: password-managers
+name: Leapp
+developer: Leapp
+website: https://www.leapp.cloud/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: leapp
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

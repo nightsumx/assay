@@ -1,0 +1,15 @@
+id: dhs
+category: firewalls-privacy
+name: Dylib Hijack Scanner
+developer: Objective-see
+website: https://objective-see.org/products/dhs.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dhs
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

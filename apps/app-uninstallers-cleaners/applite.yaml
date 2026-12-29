@@ -1,0 +1,15 @@
+id: applite
+category: app-uninstallers-cleaners
+name: Applite
+developer: Applite
+website: https://applite.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: applite
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: true
+  offline_local: true

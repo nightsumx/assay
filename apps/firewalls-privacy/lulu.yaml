@@ -1,0 +1,15 @@
+id: lulu
+category: firewalls-privacy
+name: LuLu
+developer: Objective-see
+website: https://objective-see.org/products/lulu.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lulu
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

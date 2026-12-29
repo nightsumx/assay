@@ -1,0 +1,23 @@
+id: ai-voice-transcription
+name: Voice & Transcription
+domain: AI & Data
+tagline: Local Whisper speech-to-text, voice dictation, and meeting transcribers.
+capabilities:
+  - id: local_whisper
+    label: On-Device Whisper
+    description: Transcribes locally via CoreML/Metal
+  - id: global_hotkey
+    label: Push-to-Talk
+    description: Types into any active app via hotkey
+  - id: system_audio
+    label: Meeting Capture
+    description: Transcribes system audio + microphone
+  - id: offline_local
+    label: Zero Cloud Upload
+    description: Audio never leaves your Mac
+metrics:
+  - id: rtf_speed
+    label: Transcription RTF
+    unit: x
+    direction: higher-is-better
+    description: Real-time speed factor on 10 min audio

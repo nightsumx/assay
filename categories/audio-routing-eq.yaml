@@ -1,0 +1,23 @@
+id: audio-routing-eq
+name: Audio Routing & EQ
+domain: Media & Audio
+tagline: Per-app volume mixers, system-wide EQ, and virtual audio drivers.
+capabilities:
+  - id: per_app_vol
+    label: Per-App Volume
+    description: Independent volume slider per app
+  - id: system_eq
+    label: System EQ
+    description: Global parametric or AutoEQ profiles
+  - id: virtual_bus
+    label: Virtual Audio Bus
+    description: Routes app audio into OBS/DAWs
+  - id: menubar_ui
+    label: Menu Bar Mixer
+    description: Instant output switching
+metrics:
+  - id: audio_latency_ms
+    label: Added Latency
+    unit: ms
+    direction: lower-is-better
+    description: DSP pipeline buffer latency

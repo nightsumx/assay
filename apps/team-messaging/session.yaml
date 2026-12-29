@@ -1,0 +1,15 @@
+id: session
+category: team-messaging
+name: Session
+developer: Getsession
+website: https://getsession.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: session
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

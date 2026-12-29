@@ -1,0 +1,15 @@
+id: epilogue-playback
+category: vector-illustration
+name: Epilogue Playback
+developer: Epilogue
+website: https://www.epilogue.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: epilogue-playback
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

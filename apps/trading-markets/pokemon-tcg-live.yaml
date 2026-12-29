@@ -1,0 +1,15 @@
+id: pokemon-tcg-live
+category: trading-markets
+name: Pokemon Trading Card Game Live
+developer: Tcg
+website: https://tcg.pokemon.com/en-us/tcgl/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pokemon-tcg-live
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

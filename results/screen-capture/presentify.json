@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "presentify",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:34.639Z",
+  "measuredAt": "2026-12-29T03:24:27.136Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/presentify.app",
     "bundleId": "com.rampatra.presentify",
@@ -33,18 +33,20 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 107,
+    "idleFootprintBytes": 42991616,
+    "idleRssBytes": 88014848,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

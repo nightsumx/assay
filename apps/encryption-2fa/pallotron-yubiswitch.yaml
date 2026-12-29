@@ -1,0 +1,15 @@
+id: pallotron-yubiswitch
+category: encryption-2fa
+name: Yubiswitch
+developer: pallotron
+website: https://github.com/pallotron/yubiswitch
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pallotron-yubiswitch
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

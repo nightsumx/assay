@@ -1,0 +1,15 @@
+id: spamsieve
+category: dns-adblock-tools
+name: SpamSieve
+developer: C-command
+website: https://c-command.com/spamsieve/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: spamsieve
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: false
+  low_overhead: false

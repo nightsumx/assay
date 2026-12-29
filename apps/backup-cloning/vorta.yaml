@@ -1,0 +1,15 @@
+id: vorta
+category: backup-cloning
+name: Vorta
+developer: borgbase
+website: https://github.com/borgbase/vorta
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: vorta
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

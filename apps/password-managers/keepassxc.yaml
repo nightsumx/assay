@@ -1,0 +1,15 @@
+id: keepassxc
+category: password-managers
+name: KeePassXC
+developer: Keepassxc
+website: https://keepassxc.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keepassxc
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

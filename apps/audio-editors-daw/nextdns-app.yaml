@@ -1,0 +1,15 @@
+id: nextdns-app
+category: audio-editors-daw
+name: NextDNS
+developer: Nextdns
+website: https://nextdns.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nextdns-app
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: docker-desktop
+category: social-clients
+name: Docker Desktop
+developer: Docker
+website: https://www.docker.com/products/docker-desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: docker-desktop
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

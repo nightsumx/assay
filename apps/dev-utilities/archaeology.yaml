@@ -1,0 +1,15 @@
+id: archaeology
+category: dev-utilities
+name: Archaeology
+developer: Mothersruin
+website: https://www.mothersruin.com/software/Archaeology/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: archaeology
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

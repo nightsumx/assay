@@ -1,0 +1,15 @@
+id: julia-app
+category: typing-flashcards
+name: Julia
+developer: Julialang
+website: https://julialang.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: julia-app
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

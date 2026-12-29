@@ -1,0 +1,23 @@
+id: database-clients
+name: Database GUIs
+domain: Dev & Code
+tagline: PostgreSQL, MySQL, SQLite, MongoDB, and Redis desktop clients.
+capabilities:
+  - id: multi_engine
+    label: Multi-Engine
+    description: Connects to Postgres, MySQL, SQLite, or Redis
+  - id: ssh_tunnel
+    label: SSH Tunnel
+    description: Built-in bastion / SSH port forwarding
+  - id: inline_edit
+    label: Inline Grid Edit
+    description: Direct table editing with SQL preview
+  - id: export_csv
+    label: CSV / JSON Export
+    description: Fast streaming query export
+metrics:
+  - id: query_render_ms
+    label: 10k Row Render
+    unit: ms
+    direction: lower-is-better
+    description: Time to display 10,000 rows

@@ -1,0 +1,15 @@
+id: coderunner
+category: typing-flashcards
+name: CodeRunner
+developer: Coderunnerapp
+website: https://coderunnerapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: coderunner
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

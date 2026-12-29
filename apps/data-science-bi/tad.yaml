@@ -1,0 +1,15 @@
+id: tad
+category: data-science-bi
+name: Tad
+developer: Tadviewer
+website: https://www.tadviewer.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tad
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

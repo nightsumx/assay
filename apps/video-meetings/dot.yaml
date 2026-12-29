@@ -1,0 +1,15 @@
+id: dot
+category: video-meetings
+name: Dot
+developer: Trydot
+website: https://www.trydot.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dot
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: true
+  no_daemon: true

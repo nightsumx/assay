@@ -1,0 +1,15 @@
+id: raindropio
+category: rss-read-later
+name: Raindrop.io
+developer: Raindrop
+website: https://raindrop.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: raindropio
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

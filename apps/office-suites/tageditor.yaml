@@ -1,0 +1,15 @@
+id: tageditor
+category: office-suites
+name: Tag Editor
+developer: Amvidia
+website: https://amvidia.com/tag-editor
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tageditor
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

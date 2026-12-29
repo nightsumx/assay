@@ -1,0 +1,15 @@
+id: decimator-ucp
+category: disk-usb-tools
+name: Decimator USB Control Panel
+developer: Decimator
+website: https://decimator.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: decimator-ucp
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

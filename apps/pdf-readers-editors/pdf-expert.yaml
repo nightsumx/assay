@@ -1,0 +1,15 @@
+id: pdf-expert
+category: pdf-readers-editors
+name: PDF Expert
+developer: Pdfexpert
+website: https://pdfexpert.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdf-expert
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

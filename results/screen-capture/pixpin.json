@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "pixpin",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:35.234Z",
+  "measuredAt": "2026-12-29T03:23:57.525Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/pixpin.app",
     "bundleId": "com.depthpicture.PixPin",
@@ -46,18 +46,20 @@
       "QtSvg.framework",
       "QtWidgets.framework",
       "QtXml.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 169,
+    "idleFootprintBytes": 79250432,
+    "idleRssBytes": 186433536,
+    "idleCpuPercent": 5.1,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

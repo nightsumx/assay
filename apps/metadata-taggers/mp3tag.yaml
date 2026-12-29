@@ -1,0 +1,15 @@
+id: mp3tag
+category: metadata-taggers
+name: Mp3tag
+developer: Mp3tag
+website: https://mp3tag.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mp3tag
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

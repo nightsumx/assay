@@ -1,0 +1,15 @@
+id: openin
+category: bookmark-tab-managers
+name: OpenIn
+developer: Loshadki
+website: https://loshadki.app/openin4/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: openin
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: false
+  offline_local: true

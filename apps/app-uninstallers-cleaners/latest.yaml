@@ -1,0 +1,15 @@
+id: latest
+category: app-uninstallers-cleaners
+name: Latest
+developer: Max
+website: https://max.codes/latest
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: latest
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

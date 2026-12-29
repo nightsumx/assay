@@ -1,0 +1,15 @@
+id: soulseek
+category: download-managers
+name: Soulseek
+developer: Slsknet
+website: https://www.slsknet.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: soulseek
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

@@ -1,0 +1,15 @@
+id: reverso
+category: translation-dictionaries
+name: Reverso
+developer: Context
+website: https://context.reverso.net/translation/windows-mac-app
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: reverso
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

@@ -1,0 +1,15 @@
+id: connectiq
+category: system-monitors
+name: Garmin Connect IQ SDK
+developer: Developer
+website: https://developer.garmin.com/connect-iq/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: connectiq
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

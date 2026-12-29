@@ -1,0 +1,15 @@
+id: jettison
+category: disk-usb-tools
+name: Jettison
+developer: Stclairsoft
+website: https://stclairsoft.com/Jettison/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: jettison
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

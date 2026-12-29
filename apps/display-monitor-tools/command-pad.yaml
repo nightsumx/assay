@@ -1,0 +1,15 @@
+id: command-pad
+category: display-monitor-tools
+name: Command Pad
+developer: supnate
+website: https://github.com/supnate/command-pad
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: command-pad
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

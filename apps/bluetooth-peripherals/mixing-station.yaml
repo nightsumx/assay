@@ -1,0 +1,15 @@
+id: mixing-station
+category: bluetooth-peripherals
+name: Mixing Station
+developer: Mixingstation
+website: https://mixingstation.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mixing-station
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

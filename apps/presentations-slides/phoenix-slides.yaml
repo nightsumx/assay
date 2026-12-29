@@ -1,0 +1,15 @@
+id: phoenix-slides
+category: presentations-slides
+name: Phoenix Slides
+developer: Blyt
+website: https://blyt.net/phxslides/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: phoenix-slides
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: true
+  offline_local: true

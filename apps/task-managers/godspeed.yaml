@@ -1,0 +1,15 @@
+id: godspeed
+category: task-managers
+name: Godspeed
+developer: Godspeedapp
+website: https://godspeedapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: godspeed
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

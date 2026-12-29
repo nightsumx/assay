@@ -1,0 +1,15 @@
+id: atomic-wallet
+category: rss-read-later
+name: Atomic Wallet
+developer: Atomicwallet
+website: https://atomicwallet.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: atomic-wallet
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

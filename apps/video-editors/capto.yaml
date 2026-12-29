@@ -1,0 +1,15 @@
+id: capto
+category: video-editors
+name: Capto
+developer: Globaldelight
+website: https://www.globaldelight.com/capto/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: capto
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

@@ -1,0 +1,15 @@
+id: krita
+category: photo-editors-raw
+name: Krita
+developer: Krita
+website: https://krita.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: krita
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

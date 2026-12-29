@@ -1,0 +1,15 @@
+id: glean
+category: local-llm-runners
+name: Glean Desktop
+developer: Glean
+website: https://www.glean.com/glean-for-desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: glean
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

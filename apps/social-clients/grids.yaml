@@ -1,0 +1,15 @@
+id: grids
+category: social-clients
+name: Grids
+developer: Gridsapp
+website: https://gridsapp.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: grids
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

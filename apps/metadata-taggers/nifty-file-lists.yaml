@@ -1,0 +1,15 @@
+id: nifty-file-lists
+category: metadata-taggers
+name: Nifty File Lists
+developer: Publicspace
+website: https://www.publicspace.net/NiftyFileLists/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nifty-file-lists
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

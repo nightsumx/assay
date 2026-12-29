@@ -1,0 +1,15 @@
+id: blueharvest
+category: metadata-taggers
+name: BlueHarvest
+developer: Zeroonetwenty
+website: https://zeroonetwenty.com/blueharvest/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blueharvest
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

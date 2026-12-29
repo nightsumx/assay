@@ -1,0 +1,23 @@
+id: vector-illustration
+name: Vector & Digital Painting
+domain: Photo & Design
+tagline: SVG vector editors, digital painting studios, and pixel-art tools.
+capabilities:
+  - id: clean_svg
+    label: Clean SVG I/O
+    description: Standards-compliant SVG import/export
+  - id: tablet_pressure
+    label: Stylus Pressure
+    description: Wacom/Sidecar tilt & pressure support
+  - id: gpu_canvas
+    label: Smooth Canvas
+    description: 120Hz ProMotion brush/vector canvas
+  - id: offline_local
+    label: Local Files
+    description: Direct local file saving
+metrics:
+  - id: brush_latency_ms
+    label: Canvas Latency
+    unit: ms
+    direction: lower-is-better
+    description: Stroke input-to-display latency

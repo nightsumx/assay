@@ -1,0 +1,23 @@
+id: download-managers
+name: Downloads & Torrents
+domain: Browsers & Web
+tagline: Multi-thread download accelerators and BitTorrent clients.
+capabilities:
+  - id: multi_conn
+    label: Multi-Stream
+    description: Splits downloads across parallel connections
+  - id: resume
+    label: Pause & Resume
+    description: Recovers interrupted transfers cleanly
+  - id: magnet_bt
+    label: BitTorrent / Magnet
+    description: Supports DHT and magnet links
+  - id: speed_limit
+    label: Bandwidth Limit
+    description: Throttles upload/download speed
+metrics:
+  - id: throughput_mbps
+    label: Sustained Speed
+    unit: MB/s
+    direction: higher-is-better
+    description: Peak download throughput under load

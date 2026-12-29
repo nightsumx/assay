@@ -1,0 +1,15 @@
+id: exo
+category: local-llm-runners
+name: EXO
+developer: Exolabs
+website: https://exolabs.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: exo
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

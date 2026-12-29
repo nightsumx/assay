@@ -1,0 +1,15 @@
+id: gotomeeting
+category: video-meetings
+name: GoToMeeting
+developer: Goto
+website: https://www.goto.com/meeting
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gotomeeting
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

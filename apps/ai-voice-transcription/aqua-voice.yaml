@@ -1,0 +1,15 @@
+id: aqua-voice
+category: ai-voice-transcription
+name: Aqua Voice
+developer: Aquavoice
+website: https://aquavoice.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aqua-voice
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

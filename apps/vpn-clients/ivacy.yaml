@@ -1,0 +1,15 @@
+id: ivacy
+category: vpn-clients
+name: Ivacy
+developer: Ivacy
+website: https://www.ivacy.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ivacy
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

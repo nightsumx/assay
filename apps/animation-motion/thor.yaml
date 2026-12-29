@@ -1,0 +1,15 @@
+id: thor
+category: animation-motion
+name: Thor
+developer: gbammc
+website: https://github.com/gbammc/Thor/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: thor
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

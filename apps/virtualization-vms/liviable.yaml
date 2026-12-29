@@ -1,0 +1,15 @@
+id: liviable
+category: virtualization-vms
+name: Liviable
+developer: Eclecticlight
+website: https://eclecticlight.co/virtualisation-on-apple-silicon/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: liviable
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

@@ -1,0 +1,15 @@
+id: focused
+category: distraction-free-writing
+name: Focused
+developer: 71squared
+website: https://www.71squared.com/focused
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: focused
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

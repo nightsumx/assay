@@ -1,0 +1,15 @@
+id: mixxx
+category: music-production-dj
+name: Mixxx
+developer: Mixxx
+website: https://www.mixxx.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mixxx
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: true
+  offline_local: true

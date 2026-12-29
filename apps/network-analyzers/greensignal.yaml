@@ -1,0 +1,15 @@
+id: greensignal
+category: network-analyzers
+name: GreenSignal
+developer: Mutedeck
+website: https://mutedeck.com/tools/greensignal
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: greensignal
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

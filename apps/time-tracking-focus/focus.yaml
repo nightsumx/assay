@@ -1,0 +1,15 @@
+id: focus
+category: time-tracking-focus
+name: Focus
+developer: Heyfocus
+website: https://heyfocus.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: focus
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

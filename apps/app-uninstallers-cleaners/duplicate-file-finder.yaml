@@ -1,0 +1,15 @@
+id: duplicate-file-finder
+category: app-uninstallers-cleaners
+name: Duplicate File Finder
+developer: Nektony
+website: https://nektony.com/duplicate-finder-free
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: duplicate-file-finder
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

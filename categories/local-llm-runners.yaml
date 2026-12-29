@@ -1,0 +1,23 @@
+id: local-llm-runners
+name: Local LLM Runners
+domain: AI & Data
+tagline: Offline GGUF, MLX, and Apple Silicon local model runners.
+capabilities:
+  - id: metal_mlx
+    label: Metal / MLX GPU
+    description: Hardware-accelerated Apple Silicon inference
+  - id: openai_api
+    label: Local API Server
+    description: Exposes localhost OpenAI-compatible API
+  - id: gguf_import
+    label: GGUF / HF Hub
+    description: Downloads and manages local model weights
+  - id: airgap
+    label: Air-Gap Private
+    description: 100% offline inference with zero data egress
+metrics:
+  - id: tok_per_sec
+    label: Llama-8B Q4 Speed
+    unit: tok/s
+    direction: higher-is-better
+    description: Decode tokens/sec on M4 Max

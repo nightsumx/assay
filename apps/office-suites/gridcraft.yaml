@@ -1,0 +1,15 @@
+id: gridcraft
+category: office-suites
+name: GridCraft
+developer: storytold
+website: https://github.com/storytold/gridcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gridcraft
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: true

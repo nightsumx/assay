@@ -1,0 +1,15 @@
+id: handy
+category: ai-voice-transcription
+name: Handy
+developer: Handy
+website: https://handy.computer/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: handy
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

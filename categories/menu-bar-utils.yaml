@@ -1,0 +1,23 @@
+id: menu-bar-utils
+name: Menu Bar & Notch
+domain: Capture & Desktop
+tagline: Menu bar organizers, notch shelves, and status utilities.
+capabilities:
+  - id: hide_icons
+    label: Icon Hiding
+    description: Collapses cluttered menu bar icons
+  - id: notch_ui
+    label: Notch Support
+    description: Adapts cleanly to MacBook notch
+  - id: low_overhead
+    label: Agent Daemon
+    description: Runs without Dock icon
+  - id: offline_local
+    label: 100% Local
+    description: No cloud account required
+metrics:
+  - id: idle_wakeups
+    label: Idle Wakeups
+    unit: /s
+    direction: lower-is-better
+    description: Background timer wakeups while idle

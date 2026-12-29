@@ -1,0 +1,15 @@
+id: mongrel
+category: api-network-debug
+name: Mongrel
+developer: Visorcraft
+website: https://www.visorcraft.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mongrel
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

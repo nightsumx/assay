@@ -1,0 +1,15 @@
+id: freecad
+category: 3d-modeling-cad
+name: FreeCAD
+developer: Freecad
+website: https://www.freecad.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: freecad
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

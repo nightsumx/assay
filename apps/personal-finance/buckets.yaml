@@ -1,0 +1,15 @@
+id: buckets
+category: personal-finance
+name: Buckets
+developer: Budgetwithbuckets
+website: https://www.budgetwithbuckets.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: buckets
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

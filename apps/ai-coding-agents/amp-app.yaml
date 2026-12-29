@@ -1,0 +1,15 @@
+id: amp-app
+category: ai-coding-agents
+name: Amp
+developer: Ampcode
+website: https://ampcode.com/app
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: amp-app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: false

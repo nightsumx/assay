@@ -1,0 +1,15 @@
+id: llama-app
+category: local-llm-runners
+name: Llama
+developer: ggml-org
+website: https://github.com/ggml-org/Llama-macOS
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: llama-app
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

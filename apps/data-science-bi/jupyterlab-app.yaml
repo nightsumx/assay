@@ -1,0 +1,15 @@
+id: jupyterlab-app
+category: data-science-bi
+name: JupyterLab App
+developer: jupyterlab
+website: https://github.com/jupyterlab/jupyterlab-desktop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jupyterlab-app
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

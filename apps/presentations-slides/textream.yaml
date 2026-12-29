@@ -1,0 +1,15 @@
+id: textream
+category: presentations-slides
+name: Textream
+developer: f
+website: https://github.com/f/textream
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: textream
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: true
+  offline_local: true

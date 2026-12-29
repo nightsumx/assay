@@ -1,0 +1,15 @@
+id: batfi
+category: system-monitors
+name: BatFi
+developer: Micropixels
+website: https://micropixels.software/batfi
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: batfi
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

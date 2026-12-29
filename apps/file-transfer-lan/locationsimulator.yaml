@@ -1,0 +1,15 @@
+id: locationsimulator
+category: file-transfer-lan
+name: LocationSimulator
+developer: Schlaubischlump
+website: https://github.com/Schlaubischlump/LocationSimulator
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: locationsimulator
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

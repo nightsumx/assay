@@ -1,0 +1,23 @@
+id: translation-dictionaries
+name: Translation & Dictionaries
+domain: Writing & Knowledge
+tagline: Instant popup translators, offline dictionaries, and OCR readers.
+capabilities:
+  - id: hotkey_pop
+    label: Selection Hotkey
+    description: Translates highlighted text anywhere
+  - id: offline_dict
+    label: Offline Support
+    description: Local dictionaries or offline OCR
+  - id: ocr_capture
+    label: Screenshot OCR
+    description: Extracts and translates text from images
+  - id: menubar_agent
+    label: Menu Bar Agent
+    description: Zero Dock clutter
+metrics:
+  - id: popup_ms
+    label: Popup Response
+    unit: ms
+    direction: lower-is-better
+    description: Hotkey to translation popover

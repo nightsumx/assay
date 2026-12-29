@@ -1,0 +1,23 @@
+id: gis-mapping
+name: Maps, GIS & Astronomy
+domain: AI & Data
+tagline: QGIS, GPX route planners, astronomy planetariums, and earth viewers.
+capabilities:
+  - id: offline_maps
+    label: Offline Maps
+    description: Renders local tiles, shapefiles, or star catalogs
+  - id: gpx_geojson
+    label: GPX / GeoJSON
+    description: Imports and edits standard geo formats
+  - id: gpu_render
+    label: Hardware Render
+    description: Smooth 60fps zoom and pan
+  - id: open_data
+    label: Open Data
+    description: Works with OSM or NASA/ESA catalogs
+metrics:
+  - id: tile_render_fps
+    label: Pan / Zoom FPS
+    unit: fps
+    direction: higher-is-better
+    description: Viewport frame rate on vector layers

@@ -1,0 +1,15 @@
+id: bluos-controller
+category: audio-routing-eq
+name: BluOS Controller
+developer: Bluesound
+website: https://www.bluesound.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bluos-controller
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

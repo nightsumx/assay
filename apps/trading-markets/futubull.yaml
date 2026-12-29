@@ -1,0 +1,15 @@
+id: futubull
+category: trading-markets
+name: Futubull
+developer: Futunn
+website: https://www.futunn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: futubull
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

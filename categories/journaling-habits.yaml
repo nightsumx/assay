@@ -1,0 +1,23 @@
+id: journaling-habits
+name: Journals & Habits
+domain: Communication & Work
+tagline: Private daily journals, mood logs, and habit trackers.
+capabilities:
+  - id: e2ee_lock
+    label: Encrypted / Lock
+    description: Touch ID or end-to-end encryption
+  - id: md_export
+    label: Markdown Export
+    description: Full plain-text data portability
+  - id: media_attach
+    label: Photos & Location
+    description: Attaches photos, weather, and tags
+  - id: offline_local
+    label: Offline First
+    description: Write entries anywhere offline
+metrics:
+  - id: cold_start_ms
+    label: Cold Start
+    unit: ms
+    direction: lower-is-better
+    description: Time to new daily entry

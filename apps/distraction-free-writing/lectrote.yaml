@@ -1,0 +1,15 @@
+id: lectrote
+category: distraction-free-writing
+name: Lectrote
+developer: erkyrath
+website: https://github.com/erkyrath/lectrote
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lectrote
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: feedflow
+category: rss-read-later
+name: FeedFlow
+developer: Feedflow
+website: https://www.feedflow.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: feedflow
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

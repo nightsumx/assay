@@ -1,0 +1,15 @@
+id: hush
+category: dns-adblock-tools
+name: Hush
+developer: Oblador
+website: https://oblador.github.io/hush/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hush
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

@@ -1,0 +1,15 @@
+id: mail-assistant
+category: streaming-webcam
+name: Mail Assistant
+developer: Docs
+website: https://docs.getdrafts.com/misc/mail-assistant
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mail-assistant
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

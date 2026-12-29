@@ -1,0 +1,15 @@
+id: fido2-manage
+category: firewalls-privacy
+name: FIDO2.1 Security Key Management Tool
+developer: Token2
+website: https://www.token2.swiss/site/page/fido2-1-security-key-management-tool-for-macos-user-guide
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fido2-manage
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

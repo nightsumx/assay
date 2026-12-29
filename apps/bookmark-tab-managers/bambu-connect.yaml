@@ -1,0 +1,15 @@
+id: bambu-connect
+category: bookmark-tab-managers
+name: Bambu Connect
+developer: Wiki
+website: https://wiki.bambulab.com/en/software/bambu-connect
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bambu-connect
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: false
+  offline_local: true

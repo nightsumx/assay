@@ -1,0 +1,15 @@
+id: banksiagui
+category: chess-tabletop-games
+name: banksiagui
+developer: Banksiagui
+website: https://banksiagui.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: banksiagui
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

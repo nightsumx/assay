@@ -1,0 +1,15 @@
+id: egron
+category: firewalls-privacy
+name: Egron
+developer: Getegron
+website: https://getegron.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: egron
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

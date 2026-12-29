@@ -1,0 +1,15 @@
+id: brewy
+category: app-uninstallers-cleaners
+name: Brewy
+developer: starhaven-io
+website: https://github.com/starhaven-io/Brewy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: brewy
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: true
+  offline_local: true

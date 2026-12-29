@@ -1,0 +1,15 @@
+id: syntax-highlight
+category: personal-finance
+name: Syntax Highlight
+developer: sbarex
+website: https://github.com/sbarex/SourceCodeSyntaxHighlight
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: syntax-highlight
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

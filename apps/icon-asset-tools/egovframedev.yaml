@@ -1,0 +1,15 @@
+id: egovframedev
+category: icon-asset-tools
+name: eGovFrameDev
+developer: Egovframe
+website: https://www.egovframe.go.kr/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: egovframedev
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: kaleidoscope
+category: git-clients
+name: Kaleidoscope
+developer: Kaleidoscope
+website: https://kaleidoscope.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kaleidoscope
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

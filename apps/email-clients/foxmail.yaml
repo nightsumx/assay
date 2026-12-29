@@ -1,0 +1,15 @@
+id: foxmail
+category: email-clients
+name: Foxmail
+developer: Foxmail
+website: https://www.foxmail.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: foxmail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

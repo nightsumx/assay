@@ -1,0 +1,15 @@
+id: slideshower
+category: presentations-slides
+name: Slideshower for macOS
+developer: Slideshower
+website: https://slideshower.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: slideshower
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

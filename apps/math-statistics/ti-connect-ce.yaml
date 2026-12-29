@@ -1,0 +1,15 @@
+id: ti-connect-ce
+category: math-statistics
+name: TI Connect™ CE
+developer: Education
+website: https://education.ti.com/en/products/computer-software/ti-connect-ce-sw.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ti-connect-ce
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

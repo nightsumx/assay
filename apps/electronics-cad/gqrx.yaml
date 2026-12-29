@@ -1,0 +1,15 @@
+id: gqrx
+category: electronics-cad
+name: Gqrx
+developer: Gqrx
+website: https://www.gqrx.dk/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gqrx
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

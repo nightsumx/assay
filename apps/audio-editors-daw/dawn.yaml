@@ -1,0 +1,15 @@
+id: dawn
+category: audio-editors-daw
+name: Dawn
+developer: Dawn
+website: https://dawn.gg/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dawn
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

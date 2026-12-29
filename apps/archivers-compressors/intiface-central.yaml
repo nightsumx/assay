@@ -1,0 +1,15 @@
+id: intiface-central
+category: archivers-compressors
+name: Intiface Central
+developer: intiface
+website: https://github.com/intiface/intiface-central
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: intiface-central
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: morgen
+category: calendars-scheduling
+name: Morgen
+developer: Morgen
+website: https://morgen.so/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: morgen
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

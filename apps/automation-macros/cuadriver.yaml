@@ -1,0 +1,15 @@
+id: cuadriver
+category: automation-macros
+name: Cua Driver
+developer: Cua
+website: https://cua.ai/cua-driver
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cuadriver
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

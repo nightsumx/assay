@@ -1,0 +1,15 @@
+id: iconjar
+category: color-typography
+name: IconJar
+developer: Geticonjar
+website: https://geticonjar.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: iconjar
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

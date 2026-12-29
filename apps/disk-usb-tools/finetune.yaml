@@ -1,0 +1,15 @@
+id: finetune
+category: disk-usb-tools
+name: FineTune
+developer: ronitsingh10
+website: https://github.com/ronitsingh10/FineTune
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: finetune
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: true
+  offline_local: true

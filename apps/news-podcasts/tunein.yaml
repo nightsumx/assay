@@ -1,0 +1,15 @@
+id: tunein
+category: news-podcasts
+name: TuneIn
+developer: Tunein
+website: https://tunein.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tunein
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

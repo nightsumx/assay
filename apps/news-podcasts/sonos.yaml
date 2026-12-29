@@ -1,0 +1,15 @@
+id: sonos
+category: news-podcasts
+name: Sonos S2
+developer: Sonos
+website: https://www.sonos.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sonos
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

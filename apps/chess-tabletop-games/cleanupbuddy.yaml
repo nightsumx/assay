@@ -1,0 +1,15 @@
+id: cleanupbuddy
+category: chess-tabletop-games
+name: CleanupBuddy
+developer: Cleanupbuddy
+website: https://cleanupbuddy.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cleanupbuddy
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

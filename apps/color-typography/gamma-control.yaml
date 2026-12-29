@@ -1,0 +1,15 @@
+id: gamma-control
+category: color-typography
+name: Gamma Control
+developer: Michelf
+website: https://michelf.ca/projects/gamma-control/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gamma-control
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

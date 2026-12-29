@@ -1,0 +1,23 @@
+id: icon-asset-tools
+name: Icons & Mockups
+domain: Photo & Design
+tagline: Icon libraries, macOS app icon generators, and device mockup tools.
+capabilities:
+  - id: svg_copy
+    label: 1-Click SVG Copy
+    description: Copies clean SVG/SwiftUI/React code
+  - id: icns_export
+    label: macOS .icns
+    description: Generates full Retina icon sets
+  - id: search_fast
+    label: Instant Search
+    description: Sub-20ms search across 10k+ icons
+  - id: offline_local
+    label: Offline Assets
+    description: Local icon vault
+metrics:
+  - id: search_10k_ms
+    label: 10k Icon Search
+    unit: ms
+    direction: lower-is-better
+    description: Filter latency across 10k vectors

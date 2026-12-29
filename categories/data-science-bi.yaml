@@ -1,0 +1,23 @@
+id: data-science-bi
+name: Data Science & BI
+domain: AI & Data
+tagline: Jupyter notebooks, RStudio, SQL analytics, and visual BI dashboards.
+capabilities:
+  - id: notebooks
+    label: Interactive Cells
+    description: Code + charts + markdown inline
+  - id: large_csv
+    label: Large Datasets
+    description: Handles million-row CSV/Parquet files
+  - id: visual_charts
+    label: Built-in Plotting
+    description: Interactive charts without boilerplate
+  - id: offline_local
+    label: Local Kernel
+    description: Runs Python/R/SQL locally
+metrics:
+  - id: load_1m_rows_ms
+    label: 1M Row Load
+    unit: ms
+    direction: lower-is-better
+    description: Time to load 1M-row CSV

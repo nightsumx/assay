@@ -10,18 +10,23 @@ describe('registry & static leaderboard generation', () => {
   test('all category and app YAML specs pass strict schema validation', async () => {
     const res = await validateRegistry(REPO_ROOT);
     expect(res.errors).toEqual([]);
-    expect(res.categories).toBeGreaterThanOrEqual(10);
-    expect(res.apps).toBeGreaterThanOrEqual(200);
+    expect(res.categories).toBeGreaterThanOrEqual(100);
+    expect(res.apps).toBeGreaterThanOrEqual(2000);
   });
 
-  test('buildStaticSite emits Sum Style borderless dark/light leaderboard with inline X-Ray rows', async () => {
+  test('buildStaticSite emits fresh light/dark 100-category finder with split index and lazy X-Ray', async () => {
     const out = await buildStaticSite(REPO_ROOT);
     expect(out.htmlBytes).toBeGreaterThan(2000);
+    expect(out.htmlBytes).toBeLessThan(60_000);
+    expect(out.indexBytes).toBeGreaterThan(1000);
     const html = await readFile(out.htmlPath, 'utf8');
-    expect(html).toContain('data-theme="dark"');
-    expect(html).toContain(':root[data-theme="light"]');
+    expect(html).toContain('data-theme="light"');
+    expect(html).toContain(':root[data-theme="dark"]');
     expect(html).toContain('Screen Capture');
     expect(html).toContain('class="detail-row"');
     expect(html).toContain('data-mode="pareto"');
+    const idx = JSON.parse(await readFile(out.indexPath, 'utf8')) as { categories: unknown[]; rows: unknown[] };
+    expect(idx.categories.length).toBeGreaterThanOrEqual(100);
+    expect(idx.rows.length).toBeGreaterThan(200);
   });
 });

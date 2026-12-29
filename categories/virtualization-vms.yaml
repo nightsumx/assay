@@ -1,0 +1,23 @@
+id: virtualization-vms
+name: VMs & Compatibility
+domain: System & Lifestyle
+tagline: macOS/Linux/Windows virtual machines, Wine wrappers, and hypervisors.
+capabilities:
+  - id: apple_vf
+    label: Apple Virt Framework
+    description: Near-native ARM64 Linux/macOS VMs
+  - id: dx_metal
+    label: DirectX → Metal
+    description: GPU-accelerated Windows app/game layer
+  - id: snapshots
+    label: Instant Snapshots
+    description: APFS CoW snapshots and rollback
+  - id: headless_cli
+    label: CLI / Headless
+    description: Automatable VM lifecycle
+metrics:
+  - id: vm_boot_s
+    label: Linux ARM64 Boot
+    unit: s
+    direction: lower-is-better
+    description: Cold boot time to SSH ready

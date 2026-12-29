@@ -1,0 +1,15 @@
+id: grandperspective
+category: app-uninstallers-cleaners
+name: GrandPerspective
+developer: Grandperspectiv
+website: https://grandperspectiv.sourceforge.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: grandperspective
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

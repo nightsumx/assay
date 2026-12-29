@@ -1,0 +1,15 @@
+id: chatcut
+category: video-editors
+name: ChatCut
+developer: Chatcut
+website: https://chatcut.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chatcut
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

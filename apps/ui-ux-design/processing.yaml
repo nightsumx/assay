@@ -1,0 +1,15 @@
+id: processing
+category: ui-ux-design
+name: Processing
+developer: Processing
+website: https://processing.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: processing
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: true
+  offline_edit: true

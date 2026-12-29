@@ -1,0 +1,15 @@
+id: nozbe
+category: project-kanban
+name: Nozbe
+developer: Nozbe
+website: https://nozbe.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nozbe
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

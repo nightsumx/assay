@@ -1,0 +1,15 @@
+id: bookletcreator
+category: pdf-readers-editors
+name: BookletCreator
+developer: Bookletcreator
+website: https://www.bookletcreator.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bookletcreator
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

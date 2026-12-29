@@ -1,0 +1,15 @@
+id: free-download-manager
+category: download-managers
+name: Free Download Manager
+developer: Freedownloadmanager
+website: https://www.freedownloadmanager.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: free-download-manager
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

@@ -1,0 +1,15 @@
+id: bitwarden
+category: password-managers
+name: Bitwarden
+developer: Bitwarden
+website: https://bitwarden.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bitwarden
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

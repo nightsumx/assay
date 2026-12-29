@@ -1,0 +1,15 @@
+id: llamachat
+category: local-llm-runners
+name: LlamaChat
+developer: Llamachat
+website: https://llamachat.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: llamachat
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

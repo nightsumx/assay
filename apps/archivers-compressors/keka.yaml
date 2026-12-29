@@ -1,0 +1,15 @@
+id: keka
+category: archivers-compressors
+name: Keka
+developer: Keka
+website: https://www.keka.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: keka
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: true
+  offline_local: true

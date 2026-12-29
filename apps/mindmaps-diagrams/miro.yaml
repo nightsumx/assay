@@ -1,0 +1,15 @@
+id: miro
+category: mindmaps-diagrams
+name: Miro
+developer: Miro
+website: https://miro.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: miro
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

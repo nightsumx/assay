@@ -1,0 +1,15 @@
+id: knockknock
+category: firewalls-privacy
+name: KnockKnock
+developer: Objective-see
+website: https://objective-see.org/products/knockknock.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: knockknock
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

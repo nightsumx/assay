@@ -1,0 +1,15 @@
+id: devutils
+category: web-apps-wrappers
+name: DevUtils
+developer: Devutils
+website: https://devutils.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: devutils
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

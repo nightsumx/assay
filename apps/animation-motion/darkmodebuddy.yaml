@@ -1,0 +1,15 @@
+id: darkmodebuddy
+category: animation-motion
+name: DarkModeBuddy
+developer: insidegui
+website: https://github.com/insidegui/DarkModeBuddy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: darkmodebuddy
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

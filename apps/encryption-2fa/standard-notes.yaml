@@ -1,0 +1,15 @@
+id: standard-notes
+category: encryption-2fa
+name: Standard Notes
+developer: Standardnotes
+website: https://standardnotes.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: standard-notes
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

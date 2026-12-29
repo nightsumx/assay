@@ -1,0 +1,15 @@
+id: android-file-transfer
+category: mobile-cross-dev
+name: Android File Transfer
+developer: Android
+website: https://www.android.com/filetransfer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: android-file-transfer
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

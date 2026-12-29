@@ -1,0 +1,15 @@
+id: workflowy
+category: pkm-outliners
+name: WorkFlowy
+developer: Workflowy
+website: https://workflowy.com/download/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: workflowy
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

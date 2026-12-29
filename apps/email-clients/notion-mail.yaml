@@ -1,0 +1,15 @@
+id: notion-mail
+category: email-clients
+name: Notion Mail
+developer: Notion
+website: https://www.notion.com/product/mail
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: notion-mail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

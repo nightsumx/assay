@@ -1,0 +1,15 @@
+id: codexmonitor
+category: display-monitor-tools
+name: CodexMonitor
+developer: Codexmonitor
+website: https://www.codexmonitor.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: codexmonitor
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

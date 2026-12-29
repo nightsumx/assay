@@ -1,0 +1,15 @@
+id: libation
+category: news-podcasts
+name: Libation
+developer: Getlibation
+website: https://getlibation.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: libation
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: true
+  menubar_ctrl: true

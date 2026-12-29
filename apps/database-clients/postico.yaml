@@ -1,0 +1,15 @@
+id: postico
+category: database-clients
+name: Postico
+developer: Eggerapps
+website: https://eggerapps.at/postico2/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: postico
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

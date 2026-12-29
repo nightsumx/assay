@@ -1,0 +1,15 @@
+id: cycliqplus
+category: photo-editors-raw
+name: CycliqPlus
+developer: Cycliq
+website: https://cycliq.com/pages/cycliqplus-desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cycliqplus
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

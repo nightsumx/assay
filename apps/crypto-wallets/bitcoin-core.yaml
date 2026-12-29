@@ -1,0 +1,15 @@
+id: bitcoin-core
+category: crypto-wallets
+name: Bitcoin Core
+developer: Bitcoincore
+website: https://bitcoincore.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bitcoin-core
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

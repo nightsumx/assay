@@ -1,0 +1,15 @@
+id: wiso-steuer-2022
+category: personal-finance
+name: WISO Steuer 2022
+developer: Buhl
+website: https://www.buhl.de/download/wiso-steuer-2022/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wiso-steuer-2022
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

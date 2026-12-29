@@ -1,0 +1,15 @@
+id: jitsi-meet
+category: video-meetings
+name: Jitsi Meet
+developer: jitsi
+website: https://github.com/jitsi/jitsi-meet-electron/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jitsi-meet
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: true
+  no_daemon: true

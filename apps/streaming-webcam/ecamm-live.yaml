@@ -1,0 +1,15 @@
+id: ecamm-live
+category: streaming-webcam
+name: Ecamm Live
+developer: Ecamm
+website: https://www.ecamm.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ecamm-live
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

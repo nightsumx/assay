@@ -1,0 +1,15 @@
+id: a-better-finder-attributes
+category: file-managers
+name: A Better Finder Attributes
+developer: Publicspace
+website: https://www.publicspace.net/ABetterFinderAttributes/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: a-better-finder-attributes
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

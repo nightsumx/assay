@@ -1,0 +1,15 @@
+id: rstudio
+category: data-science-bi
+name: RStudio
+developer: Posit
+website: https://posit.co/products/open-source/rstudio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rstudio
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

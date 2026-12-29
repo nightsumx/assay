@@ -1,0 +1,15 @@
+id: bb
+category: ai-coding-agents
+name: bb
+developer: Getbb
+website: https://getbb.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bb
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

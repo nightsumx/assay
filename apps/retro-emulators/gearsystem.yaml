@@ -1,0 +1,15 @@
+id: gearsystem
+category: retro-emulators
+name: Gearsystem
+developer: drhelius
+website: https://github.com/drhelius/Gearsystem
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gearsystem
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

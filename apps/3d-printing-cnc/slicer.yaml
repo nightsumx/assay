@@ -1,0 +1,15 @@
+id: slicer
+category: 3d-printing-cnc
+name: 3D Slicer
+developer: Slicer
+website: https://www.slicer.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: slicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

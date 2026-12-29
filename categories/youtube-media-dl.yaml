@@ -1,0 +1,23 @@
+id: youtube-media-dl
+name: Video Downloaders
+domain: Browsers & Web
+tagline: YouTube, bilibili, HLS, and online media downloaders.
+capabilities:
+  - id: yt_dlp_core
+    label: Multi-Site
+    description: Supports 1000+ sites via yt-dlp or custom extractors
+  - id: hd_4k
+    label: 4K / HDR
+    description: Remuxes highest bitrate video+audio
+  - id: subtitles
+    label: Subtitles & Subs
+    description: Downloads and embeds subtitles
+  - id: batch_playlist
+    label: Batch Playlists
+    description: Queues entire channels or playlists
+metrics:
+  - id: remux_speed_x
+    label: Remux Speed
+    unit: x
+    direction: higher-is-better
+    description: Post-download container remux speed

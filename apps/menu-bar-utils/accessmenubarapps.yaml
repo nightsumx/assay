@@ -1,0 +1,15 @@
+id: accessmenubarapps
+category: menu-bar-utils
+name: AccessMenuBarApps
+developer: Ortisoft
+website: https://www.ortisoft.de/accessmenubarapps/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: accessmenubarapps
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

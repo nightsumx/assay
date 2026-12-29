@@ -1,0 +1,15 @@
+id: scape
+category: email-clients
+name: Scape
+developer: Scape
+website: https://scape.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: scape
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

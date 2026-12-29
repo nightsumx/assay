@@ -1,0 +1,15 @@
+id: agent-orchestrator
+category: ai-coding-agents
+name: Agent Orchestrator
+developer: Orchestrator
+website: https://orchestrator.inc/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: agent-orchestrator
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

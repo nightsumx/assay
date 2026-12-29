@@ -1,0 +1,15 @@
+id: gaphor
+category: mindmaps-diagrams
+name: Gaphor
+developer: Gaphor
+website: https://gaphor.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gaphor
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: true

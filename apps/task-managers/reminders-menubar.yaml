@@ -1,0 +1,15 @@
+id: reminders-menubar
+category: task-managers
+name: Reminders MenuBar
+developer: DamascenoRafael
+website: https://github.com/DamascenoRafael/reminders-menubar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: reminders-menubar
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

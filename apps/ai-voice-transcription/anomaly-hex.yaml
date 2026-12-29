@@ -1,0 +1,15 @@
+id: anomaly-hex
+category: ai-voice-transcription
+name: Hex
+developer: Anoma
+website: https://anoma.ly/hex/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anomaly-hex
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

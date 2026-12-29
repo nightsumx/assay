@@ -1,0 +1,15 @@
+id: artisan
+category: vector-illustration
+name: Artisan
+developer: Artisan-scope
+website: https://artisan-scope.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: artisan
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

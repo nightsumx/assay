@@ -1,0 +1,15 @@
+id: space-rabbit
+category: animation-motion
+name: Space Rabbit
+developer: Space-rabbit
+website: https://space-rabbit.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: space-rabbit
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

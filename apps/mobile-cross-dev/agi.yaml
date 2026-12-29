@@ -1,0 +1,15 @@
+id: agi
+category: mobile-cross-dev
+name: agi
+developer: Gpuinspector
+website: https://gpuinspector.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: agi
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

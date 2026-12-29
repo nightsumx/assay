@@ -1,0 +1,15 @@
+id: fman
+category: file-managers
+name: fman
+developer: Fman
+website: https://fman.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fman
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

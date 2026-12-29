@@ -1,0 +1,15 @@
+id: longplay
+category: music-players
+name: Longplay
+developer: Longplay
+website: https://longplay.rocks/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: longplay
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

@@ -1,0 +1,23 @@
+id: metadata-taggers
+name: Media Taggers & Renamers
+domain: Media & Audio
+tagline: MP3/FLAC ID3 taggers, EXIF inspectors, and media library organizers.
+capabilities:
+  - id: batch_tag
+    label: Batch Tagging
+    description: Tags hundreds of files in one pass
+  - id: online_lookup
+    label: MusicBrainz/TMDB
+    description: Auto-matches album art and metadata
+  - id: exif_strip
+    label: Privacy Strip
+    description: Removes GPS/camera EXIF cleanly
+  - id: lossless_meta
+    label: Lossless Write
+    description: Updates headers without re-encoding
+metrics:
+  - id: tag_1k_ms
+    label: 1k Files Tagging
+    unit: ms
+    direction: lower-is-better
+    description: Batch write time for 1,000 tracks

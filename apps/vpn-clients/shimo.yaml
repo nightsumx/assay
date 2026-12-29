@@ -1,0 +1,15 @@
+id: shimo
+category: vpn-clients
+name: Shimo
+developer: Shimovpn
+website: https://www.shimovpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: shimo
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

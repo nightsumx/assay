@@ -1,0 +1,15 @@
+id: keychron-assistant
+category: vector-illustration
+name: Keychron Assistant
+developer: Keychron
+website: https://www.keychron.com/blogs/news/how-to-download-and-install-keychron-assist
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keychron-assistant
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

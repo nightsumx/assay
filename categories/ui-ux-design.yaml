@@ -1,0 +1,23 @@
+id: ui-ux-design
+name: UI/UX & Prototyping
+domain: Photo & Design
+tagline: Interface design systems, wireframing, and interactive prototyping apps.
+capabilities:
+  - id: components
+    label: Design Tokens
+    description: Reusable components and variables
+  - id: interactive_proto
+    label: Interactive Proto
+    description: Clickable flows and micro-interactions
+  - id: css_inspect
+    label: Dev Handoff
+    description: Inspects CSS/SwiftUI spacing and specs
+  - id: offline_edit
+    label: Offline Editing
+    description: Edits files cleanly without internet
+metrics:
+  - id: canvas_ram_mb
+    label: Large File RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory with 100 artboards loaded

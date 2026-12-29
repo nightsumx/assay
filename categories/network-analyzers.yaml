@@ -1,0 +1,23 @@
+id: network-analyzers
+name: Network & Wi-Fi Tools
+domain: Security & Network
+tagline: Packet analyzers, Wi-Fi scanners, LAN discovery, and speed/ping tools.
+capabilities:
+  - id: packet_cap
+    label: Packet / Wi-Fi
+    description: Deep pcap or 802.11 channel inspection
+  - id: lan_scan
+    label: LAN Discovery
+    description: Maps local devices, MACs, and open ports
+  - id: live_graph
+    label: Live Throughput
+    description: Real-time latency & bandwidth charts
+  - id: offline_local
+    label: Local Diagnostics
+    description: Works on isolated local networks
+metrics:
+  - id: scan_254_ms
+    label: /24 Subnet Scan
+    unit: ms
+    direction: lower-is-better
+    description: Time to discover active LAN hosts

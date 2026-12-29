@@ -1,0 +1,15 @@
+id: whalebird
+category: social-clients
+name: Whalebird
+developer: Whalebird
+website: https://whalebird.social/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: whalebird
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

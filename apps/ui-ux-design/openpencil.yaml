@@ -1,0 +1,15 @@
+id: openpencil
+category: ui-ux-design
+name: OpenPencil
+developer: Openpencil
+website: https://openpencil.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openpencil
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: true
+  offline_edit: true

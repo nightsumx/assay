@@ -1,0 +1,15 @@
+id: op-studio
+category: ui-ux-design
+name: OP Studio
+developer: Op
+website: https://op.zseven.tech/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: op-studio
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: true
+  offline_edit: true

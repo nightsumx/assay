@@ -1,0 +1,15 @@
+id: cyberghost-vpn
+category: static-site-cms
+name: CyberGhost
+developer: Cyberghostvpn
+website: https://www.cyberghostvpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cyberghost-vpn
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

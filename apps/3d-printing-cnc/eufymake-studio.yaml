@@ -1,0 +1,15 @@
+id: eufymake-studio
+category: 3d-printing-cnc
+name: eufyMake Studio
+developer: Eufymake
+website: https://www.eufymake.com/eufymake-studio
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: eufymake-studio
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

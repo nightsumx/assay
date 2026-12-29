@@ -1,0 +1,23 @@
+id: distraction-free-writing
+name: Long-Form Writing
+domain: Writing & Knowledge
+tagline: Focused writing environments for essays, books, and screenplays.
+capabilities:
+  - id: focus_mode
+    label: Typewriter / Focus
+    description: Sentence/paragraph focus highlighting
+  - id: export_epub
+    label: DOCX / PDF / EPUB
+    description: Publication-ready multi-format export
+  - id: word_goals
+    label: Word Goals
+    description: Chapter targets and progress stats
+  - id: offline_local
+    label: Offline Local
+    description: Local documents without forced web sync
+metrics:
+  - id: typing_latency_ms
+    label: Keystroke Latency
+    unit: ms
+    direction: lower-is-better
+    description: Input latency on 50k-word manuscript

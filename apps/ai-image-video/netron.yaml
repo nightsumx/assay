@@ -1,0 +1,15 @@
+id: netron
+category: ai-image-video
+name: Netron
+developer: lutzroeder
+website: https://github.com/lutzroeder/netron
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: netron
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

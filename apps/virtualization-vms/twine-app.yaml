@@ -1,0 +1,15 @@
+id: twine-app
+category: virtualization-vms
+name: Twine
+developer: Twinery
+website: https://twinery.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: twine-app
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

@@ -1,0 +1,15 @@
+id: dataflare
+category: database-clients
+name: Dataflare
+developer: Dataflare
+website: https://dataflare.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dataflare
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

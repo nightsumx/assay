@@ -1,0 +1,15 @@
+id: image-optimizer
+category: image-optimizers
+name: Image Optimizer
+developer: antonreshetov
+website: https://github.com/antonreshetov/image-optimizer
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: image-optimizer
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: true
+  offline_local: true

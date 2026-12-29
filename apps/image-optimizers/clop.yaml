@@ -1,0 +1,15 @@
+id: clop
+category: image-optimizers
+name: Clop
+developer: Lowtechguys
+website: https://lowtechguys.com/clop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clop
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: cloudroom
+category: ai-coding-agents
+name: Cloudroom
+developer: Cloudroom
+website: https://www.cloudroom.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cloudroom
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

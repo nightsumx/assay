@@ -1,0 +1,15 @@
+id: archipelago
+category: proxy-clash-tools
+name: Archipelago
+developer: npezza93
+website: https://github.com/npezza93/archipelago
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: archipelago
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

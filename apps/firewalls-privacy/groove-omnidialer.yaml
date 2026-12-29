@@ -1,0 +1,15 @@
+id: groove-omnidialer
+category: firewalls-privacy
+name: Groove OmniDialer
+developer: Groove
+website: https://www.groove.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: groove-omnidialer
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

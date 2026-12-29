@@ -1,0 +1,15 @@
+id: inform
+category: distraction-free-writing
+name: Inform
+developer: Ganelson
+website: https://ganelson.github.io/inform-website
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: inform
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: true
+  offline_local: true

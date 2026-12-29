@@ -1,0 +1,15 @@
+id: eul
+category: system-monitors
+name: eul
+developer: gao-sun
+website: https://github.com/gao-sun/eul
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: eul
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

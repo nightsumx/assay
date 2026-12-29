@@ -1,0 +1,15 @@
+id: hagimimonitordirect
+category: electronics-cad
+name: Hagimi Monitor
+developer: Acerola-1
+website: https://acerola-1.github.io/hagimi-monitor/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hagimimonitordirect
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

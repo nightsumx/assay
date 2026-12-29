@@ -1,0 +1,15 @@
+id: datovka
+category: database-clients
+name: Datovka
+developer: Datovka
+website: https://www.datovka.cz/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: datovka
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

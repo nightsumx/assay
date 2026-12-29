@@ -1,0 +1,15 @@
+id: pdf-squeezer
+category: pdf-readers-editors
+name: PDF Squeezer
+developer: Witt-software
+website: https://witt-software.com/pdfsqueezer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdf-squeezer
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

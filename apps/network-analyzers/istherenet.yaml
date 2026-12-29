@@ -1,0 +1,15 @@
+id: istherenet
+category: network-analyzers
+name: IsThereNet
+developer: Lowtechguys
+website: https://lowtechguys.com/istherenet/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: istherenet
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

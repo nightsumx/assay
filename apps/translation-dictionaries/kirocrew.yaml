@@ -1,0 +1,15 @@
+id: kirocrew
+category: translation-dictionaries
+name: Kiro Crew
+developer: Kiro
+website: https://kiro.dev/docs/crew/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kirocrew
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

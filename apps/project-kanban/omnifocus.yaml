@@ -1,0 +1,15 @@
+id: omnifocus
+category: project-kanban
+name: OmniFocus
+developer: Omnigroup
+website: https://www.omnigroup.com/omnifocus/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omnifocus
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

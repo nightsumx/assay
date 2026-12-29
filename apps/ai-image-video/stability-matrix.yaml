@@ -1,0 +1,15 @@
+id: stability-matrix
+category: ai-image-video
+name: Stability Matrix
+developer: LykosAI
+website: https://github.com/LykosAI/StabilityMatrix
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: stability-matrix
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

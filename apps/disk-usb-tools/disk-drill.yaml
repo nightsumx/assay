@@ -1,0 +1,15 @@
+id: disk-drill
+category: disk-usb-tools
+name: Disk Drill
+developer: Cleverfiles
+website: https://www.cleverfiles.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: disk-drill
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

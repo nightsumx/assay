@@ -1,0 +1,15 @@
+id: http-toolkit
+category: api-network-debug
+name: HTTP Toolkit
+developer: Httptoolkit
+website: https://httptoolkit.tech/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: http-toolkit
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

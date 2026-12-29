@@ -1,0 +1,15 @@
+id: postman
+category: api-network-debug
+name: Postman
+developer: Postman
+website: https://www.postman.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: postman
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

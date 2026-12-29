@@ -1,0 +1,15 @@
+id: prusaslicer
+category: 3d-printing-cnc
+name: PrusaSlicer
+developer: Prusa3d
+website: https://www.prusa3d.com/slic3r-prusa-edition/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: prusaslicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

@@ -1,0 +1,15 @@
+id: connect-fonts
+category: color-typography
+name: Connect Fonts
+developer: Extensis
+website: https://www.extensis.com/products/connect
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: connect-fonts
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

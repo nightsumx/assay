@@ -1,0 +1,15 @@
+id: laserpecker-design-space
+category: crm-business
+name: LaserPecker Design Space
+developer: Laserpecker
+website: https://laserpecker.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: laserpecker-design-space
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

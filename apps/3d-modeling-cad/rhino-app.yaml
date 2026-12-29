@@ -1,0 +1,15 @@
+id: rhino-app
+category: 3d-modeling-cad
+name: Rhinoceros
+developer: Rhino3d
+website: https://www.rhino3d.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rhino-app
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: false
+  offline_local: true

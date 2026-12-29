@@ -1,0 +1,15 @@
+id: geospoof-gps
+category: gis-mapping
+name: GeoSpoof GPS
+developer: Geospoof
+website: https://geospoof.com/gps
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: geospoof-gps
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

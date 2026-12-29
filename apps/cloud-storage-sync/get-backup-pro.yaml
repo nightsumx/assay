@@ -1,0 +1,15 @@
+id: get-backup-pro
+category: cloud-storage-sync
+name: Get Backup Pro 3
+developer: Belightsoft
+website: https://www.belightsoft.com/products/getbackup/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: get-backup-pro
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

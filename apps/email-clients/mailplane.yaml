@@ -1,0 +1,15 @@
+id: mailplane
+category: email-clients
+name: Mailplane
+developer: Mailplaneapp
+website: https://mailplaneapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mailplane
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

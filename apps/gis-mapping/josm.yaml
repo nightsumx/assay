@@ -1,0 +1,15 @@
+id: josm
+category: gis-mapping
+name: JOSM
+developer: Josm
+website: https://josm.openstreetmap.de/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: josm
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

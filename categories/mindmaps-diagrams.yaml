@@ -1,0 +1,23 @@
+id: mindmaps-diagrams
+name: Mind Maps & Diagrams
+domain: Writing & Knowledge
+tagline: Diagramming tools, architecture flowcharts, mind maps, and whiteboards.
+capabilities:
+  - id: infinite_canvas
+    label: Infinite Canvas
+    description: Smooth zoom/pan across large boards
+  - id: vector_export
+    label: SVG / PNG Export
+    description: Clean high-DPI diagram export
+  - id: local_files
+    label: Local Files
+    description: Saves open XML/JSON/SVG on disk
+  - id: keyboard_fast
+    label: Quick Nodes
+    description: Tab/Enter rapid mind-map creation
+metrics:
+  - id: canvas_500_fps
+    label: 500-Node FPS
+    unit: fps
+    direction: higher-is-better
+    description: Pan/zoom smoothness with 500 nodes

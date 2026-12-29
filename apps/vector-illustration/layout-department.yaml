@@ -1,0 +1,15 @@
+id: layout-department
+category: vector-illustration
+name: Layout Department
+developer: Layoutdepartment
+website: https://layoutdepartment.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: layout-department
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

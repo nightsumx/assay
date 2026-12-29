@@ -1,0 +1,15 @@
+id: drata-agent
+category: firewalls-privacy
+name: Drata Agent
+developer: Drata
+website: https://drata.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: drata-agent
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

@@ -1,0 +1,15 @@
+id: publii
+category: static-site-cms
+name: Publii
+developer: Getpublii
+website: https://getpublii.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: publii
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

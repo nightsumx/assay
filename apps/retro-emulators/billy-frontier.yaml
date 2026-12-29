@@ -1,0 +1,15 @@
+id: billy-frontier
+category: retro-emulators
+name: Billy Frontier
+developer: Jorio
+website: https://jorio.itch.io/billyfrontier
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: billy-frontier
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

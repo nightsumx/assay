@@ -1,0 +1,15 @@
+id: atomic-wallet
+category: crypto-wallets
+name: Atomic Wallet
+developer: Atomicwallet
+website: https://atomicwallet.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: atomic-wallet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

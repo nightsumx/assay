@@ -1,0 +1,15 @@
+id: gitkraken-on-premise-serverless
+category: git-clients
+name: GitKraken Serverless
+developer: Gitkraken
+website: https://www.gitkraken.com/git-client/on-premise
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gitkraken-on-premise-serverless
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

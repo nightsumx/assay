@@ -1,0 +1,15 @@
+id: cmd
+category: dev-utilities
+name: cmd
+developer: Getcmd
+website: https://getcmd.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cmd
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

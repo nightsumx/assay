@@ -1,0 +1,15 @@
+id: capy
+category: ai-coding-agents
+name: Capy
+developer: Capy
+website: https://capy.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: capy
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: false

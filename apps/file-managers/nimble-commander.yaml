@@ -1,0 +1,15 @@
+id: nimble-commander
+category: file-managers
+name: Nimble Commander
+developer: Magnumbytes
+website: https://magnumbytes.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nimble-commander
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: floe
+category: color-typography
+name: Floe
+developer: Getthaw
+website: https://www.getthaw.app/floe
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: floe
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: true
+  offline_local: true

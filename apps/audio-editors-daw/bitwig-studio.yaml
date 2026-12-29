@@ -1,0 +1,15 @@
+id: bitwig-studio
+category: audio-editors-daw
+name: Bitwig Studio
+developer: Bitwig
+website: https://www.bitwig.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bitwig-studio
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

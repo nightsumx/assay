@@ -1,0 +1,15 @@
+id: deviceshelf
+category: firewalls-privacy
+name: DeviceShelf
+developer: Deviceshelf
+website: https://deviceshelf.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deviceshelf
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

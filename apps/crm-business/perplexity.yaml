@@ -1,0 +1,15 @@
+id: perplexity
+category: crm-business
+name: Perplexity AI
+developer: Perplexity
+website: https://www.perplexity.ai/personal-computer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: perplexity
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

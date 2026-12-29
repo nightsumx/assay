@@ -1,0 +1,15 @@
+id: data-science-studio
+category: ai-image-video
+name: Dataiku Data Science Studio
+developer: Dataiku
+website: https://www.dataiku.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: data-science-studio
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: stellarium
+category: gis-mapping
+name: Stellarium
+developer: Stellarium
+website: https://stellarium.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: stellarium
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

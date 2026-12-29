@@ -1,0 +1,15 @@
+id: openscreen
+category: video-editors
+name: OpenScreen
+developer: Getopenscreen
+website: https://getopenscreen.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openscreen
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

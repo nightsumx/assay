@@ -1,0 +1,15 @@
+id: mgba-app
+category: retro-emulators
+name: mGBA
+developer: Mgba
+website: https://mgba.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mgba-app
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

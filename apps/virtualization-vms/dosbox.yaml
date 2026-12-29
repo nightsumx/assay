@@ -1,0 +1,15 @@
+id: dosbox
+category: virtualization-vms
+name: DOSBox
+developer: Dosbox
+website: https://www.dosbox.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dosbox
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

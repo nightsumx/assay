@@ -1,0 +1,15 @@
+id: aurora-hdr
+category: photo-editors-raw
+name: Aurora HDR
+developer: Skylum
+website: https://skylum.com/aurorahdr
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aurora-hdr
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

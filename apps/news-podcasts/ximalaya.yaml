@@ -1,0 +1,15 @@
+id: ximalaya
+category: news-podcasts
+name: ximalaya
+developer: Ximalaya
+website: https://www.ximalaya.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ximalaya
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

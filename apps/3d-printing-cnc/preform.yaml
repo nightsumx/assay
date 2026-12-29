@@ -1,0 +1,15 @@
+id: preform
+category: 3d-printing-cnc
+name: PreForm
+developer: Formlabs
+website: https://formlabs.com/tools/preform/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: preform
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

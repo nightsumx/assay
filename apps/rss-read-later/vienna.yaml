@@ -1,0 +1,15 @@
+id: vienna
+category: rss-read-later
+name: Vienna
+developer: Vienna-rss
+website: https://www.vienna-rss.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vienna
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

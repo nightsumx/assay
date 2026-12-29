@@ -1,0 +1,15 @@
+id: birdfont
+category: color-typography
+name: BirdFont
+developer: Birdfont
+website: https://birdfont.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: birdfont
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

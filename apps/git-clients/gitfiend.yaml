@@ -1,0 +1,15 @@
+id: gitfiend
+category: git-clients
+name: GitFiend
+developer: Gitfiend
+website: https://gitfiend.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gitfiend
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

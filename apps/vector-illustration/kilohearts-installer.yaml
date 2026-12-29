@@ -1,0 +1,15 @@
+id: kilohearts-installer
+category: vector-illustration
+name: Kilohearts Installer
+developer: Kilohearts
+website: https://kilohearts.com/download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kilohearts-installer
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

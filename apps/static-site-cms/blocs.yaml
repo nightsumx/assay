@@ -1,0 +1,15 @@
+id: blocs
+category: static-site-cms
+name: Blocs
+developer: Blocsapp
+website: https://blocsapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blocs
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

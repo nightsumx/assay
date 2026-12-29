@@ -1,0 +1,15 @@
+id: yattee
+category: youtube-media-dl
+name: Yattee
+developer: yattee
+website: https://github.com/yattee/yattee
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: yattee
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: true
+  batch_playlist: true

@@ -1,0 +1,15 @@
+id: transnomino
+category: file-managers
+name: Transnomino
+developer: Transnomino
+website: https://www.transnomino.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: transnomino
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

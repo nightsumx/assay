@@ -1,0 +1,15 @@
+id: lody
+category: ebook-comic-readers
+name: Lody
+developer: Lody
+website: https://lody.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lody
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

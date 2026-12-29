@@ -1,0 +1,15 @@
+id: lattice
+category: research-citations
+name: Lattice
+developer: Lattice-writer
+website: https://lattice-writer.github.io/lattice/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lattice
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: true
+  offline_local: true

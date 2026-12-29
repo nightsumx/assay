@@ -1,0 +1,15 @@
+id: optimage
+category: image-optimizers
+name: Optimage
+developer: Optimage
+website: https://optimage.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: optimage
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

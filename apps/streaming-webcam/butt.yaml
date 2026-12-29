@@ -1,0 +1,15 @@
+id: butt
+category: streaming-webcam
+name: Broadcast Using This Tool
+developer: Danielnoethen
+website: https://danielnoethen.de/butt/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: butt
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

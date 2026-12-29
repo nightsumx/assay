@@ -1,0 +1,15 @@
+id: oleafly
+category: research-citations
+name: Oleafly
+developer: Oleafly
+website: https://oleafly.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: oleafly
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: true
+  offline_local: true

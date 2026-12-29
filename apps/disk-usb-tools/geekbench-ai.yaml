@@ -1,0 +1,15 @@
+id: geekbench-ai
+category: disk-usb-tools
+name: Geekbench AI
+developer: Geekbench
+website: https://www.geekbench.com/ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: geekbench-ai
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

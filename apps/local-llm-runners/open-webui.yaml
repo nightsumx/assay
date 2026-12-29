@@ -1,0 +1,15 @@
+id: open-webui
+category: local-llm-runners
+name: Open WebUI
+developer: Openwebui
+website: https://openwebui.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: open-webui
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

@@ -1,0 +1,15 @@
+id: free-podcast-transcription
+category: news-podcasts
+name: Free Podcast Transcription
+developer: Freepodcasttranscription
+website: https://freepodcasttranscription.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: free-podcast-transcription
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

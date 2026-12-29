@@ -1,0 +1,15 @@
+id: changes
+category: git-clients
+name: Changes
+developer: maoyama
+website: https://github.com/maoyama/Changes
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: changes
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

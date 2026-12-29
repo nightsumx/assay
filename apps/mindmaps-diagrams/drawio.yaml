@@ -1,0 +1,15 @@
+id: drawio
+category: mindmaps-diagrams
+name: draw.io Desktop
+developer: Diagrams
+website: https://www.diagrams.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: drawio
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: true

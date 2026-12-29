@@ -1,0 +1,15 @@
+id: nodebox
+category: ai-image-video
+name: NodeBox
+developer: Nodebox
+website: https://www.nodebox.net/node/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nodebox
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

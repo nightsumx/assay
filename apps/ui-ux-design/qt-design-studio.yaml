@@ -1,0 +1,15 @@
+id: qt-design-studio
+category: ui-ux-design
+name: Qt Design Studio
+developer: Qt
+website: https://www.qt.io/product/ui-design-tools
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qt-design-studio
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

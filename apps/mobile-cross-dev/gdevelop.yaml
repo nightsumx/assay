@@ -1,0 +1,15 @@
+id: gdevelop
+category: mobile-cross-dev
+name: GDevelop
+developer: Gdevelop
+website: https://gdevelop.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gdevelop
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

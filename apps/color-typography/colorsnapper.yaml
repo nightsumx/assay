@@ -1,0 +1,15 @@
+id: colorsnapper
+category: color-typography
+name: ColorSnapper 2
+developer: Colorsnapper
+website: https://colorsnapper.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: colorsnapper
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: fs-uae-launcher
+category: retro-emulators
+name: FS-UAE Launcher
+developer: Fs-uae
+website: https://fs-uae.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fs-uae-launcher
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

@@ -1,0 +1,15 @@
+id: caido
+category: browser-dev-testing
+name: Caido
+developer: Caido
+website: https://caido.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: caido
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

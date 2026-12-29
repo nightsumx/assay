@@ -1,0 +1,15 @@
+id: flowvision
+category: ai-image-video
+name: FlowVision
+developer: Flowvision
+website: https://flowvision.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: flowvision
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

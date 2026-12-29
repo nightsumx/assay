@@ -1,0 +1,15 @@
+id: doxygen-app
+category: dev-utilities
+name: Doxygen
+developer: Doxygen
+website: https://www.doxygen.nl/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: doxygen-app
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

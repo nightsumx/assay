@@ -1,0 +1,15 @@
+id: adrafinil
+category: ai-coding-agents
+name: Adrafinil
+developer: Kagerou
+website: https://kagerou.glass/adrafinil/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: adrafinil
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

@@ -1,0 +1,15 @@
+id: astrofox
+category: animation-motion
+name: Astrofox
+developer: Astrofox
+website: https://astrofox.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: astrofox
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

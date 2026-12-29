@@ -1,0 +1,15 @@
+id: texpile
+category: research-citations
+name: Texpile
+developer: Texpile
+website: https://texpile.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: texpile
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

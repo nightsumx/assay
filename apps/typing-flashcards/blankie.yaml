@@ -1,0 +1,15 @@
+id: blankie
+category: typing-flashcards
+name: Blankie
+developer: Blankie
+website: https://blankie.rest/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: blankie
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

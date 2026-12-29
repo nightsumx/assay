@@ -1,0 +1,15 @@
+id: elpass
+category: password-managers
+name: Elpass
+developer: Elpass
+website: https://elpass.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: elpass
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

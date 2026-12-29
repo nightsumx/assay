@@ -1,0 +1,15 @@
+id: proclaim
+category: presentations-slides
+name: Proclaim
+developer: Proclaim
+website: https://proclaim.logos.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proclaim
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

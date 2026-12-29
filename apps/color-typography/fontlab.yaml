@@ -1,0 +1,15 @@
+id: fontlab
+category: color-typography
+name: Fontlab
+developer: Fontlab
+website: https://www.fontlab.com/font-editor/fontlab/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fontlab
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

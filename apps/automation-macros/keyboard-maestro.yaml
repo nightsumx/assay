@@ -1,0 +1,15 @@
+id: keyboard-maestro
+category: automation-macros
+name: Keyboard Maestro
+developer: Keyboardmaestro
+website: https://www.keyboardmaestro.com/main/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keyboard-maestro
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

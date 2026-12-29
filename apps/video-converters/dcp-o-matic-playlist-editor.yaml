@@ -1,0 +1,15 @@
+id: dcp-o-matic-playlist-editor
+category: video-converters
+name: DCP-o-matic Playlist Editor
+developer: Dcpomatic
+website: https://dcpomatic.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dcp-o-matic-playlist-editor
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

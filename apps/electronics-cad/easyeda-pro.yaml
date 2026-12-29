@@ -1,0 +1,15 @@
+id: easyeda-pro
+category: electronics-cad
+name: EasyEDA Pro
+developer: Pro
+website: https://pro.easyeda.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: easyeda-pro
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: hedy
+category: video-meetings
+name: Hedy AI
+developer: Hedy
+website: https://hedy.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hedy
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

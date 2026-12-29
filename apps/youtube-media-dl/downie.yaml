@@ -1,0 +1,15 @@
+id: downie
+category: youtube-media-dl
+name: Downie
+developer: Software
+website: https://software.charliemonroe.net/downie.php
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: downie
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

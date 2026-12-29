@@ -1,0 +1,15 @@
+id: oversight
+category: firewalls-privacy
+name: OverSight
+developer: Objective-see
+website: https://objective-see.org/products/oversight.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: oversight
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

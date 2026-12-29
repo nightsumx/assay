@@ -1,0 +1,15 @@
+id: tyme
+category: time-tracking-focus
+name: Tyme
+developer: Tyme-app
+website: https://www.tyme-app.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tyme
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

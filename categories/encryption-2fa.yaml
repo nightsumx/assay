@@ -1,0 +1,23 @@
+id: encryption-2fa
+name: Encryption & 2FA
+domain: Security & Network
+tagline: Encrypted disk vaults, PGP/GPG suites, and desktop TOTP/2FA authenticators.
+capabilities:
+  - id: open_crypto
+    label: Open Standards
+    description: Uses AES-256, ChaCha20, OpenPGP, or TOTP
+  - id: secure_enclave
+    label: Hardware Key
+    description: Touch ID, Secure Enclave, or YubiKey
+  - id: cross_plat
+    label: Cross-Platform
+    description: Decryptable on Linux/Windows/iOS
+  - id: offline_local
+    label: Air-Gap Ready
+    description: Zero cloud account needed
+metrics:
+  - id: encrypt_mbps
+    label: Vault Throughput
+    unit: MB/s
+    direction: higher-is-better
+    description: Sequential encrypted read/write speed

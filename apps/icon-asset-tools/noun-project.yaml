@@ -1,0 +1,15 @@
+id: noun-project
+category: icon-asset-tools
+name: Noun Project
+developer: Thenounproject
+website: https://thenounproject.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: noun-project
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

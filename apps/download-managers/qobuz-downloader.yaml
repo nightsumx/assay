@@ -1,0 +1,15 @@
+id: qobuz-downloader
+category: download-managers
+name: Qobuz Downloader
+developer: Qobuz
+website: https://www.qobuz.com/applications
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qobuz-downloader
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

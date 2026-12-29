@@ -1,0 +1,15 @@
+id: cloud-pbx
+category: file-transfer-lan
+name: Cloud PBX
+developer: Geschaeftskunden
+website: https://geschaeftskunden.telekom.de/internet-dsl/tarife/festnetz-internet-dsl/companyflex/cloud-pbx
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cloud-pbx
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

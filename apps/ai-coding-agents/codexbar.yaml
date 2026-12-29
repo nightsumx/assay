@@ -1,0 +1,15 @@
+id: codexbar
+category: ai-coding-agents
+name: CodexBar
+developer: Codexbar
+website: https://codexbar.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: codexbar
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

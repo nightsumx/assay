@@ -1,0 +1,15 @@
+id: parsify
+category: math-statistics
+name: Parsify
+developer: Parsify
+website: https://parsify.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: parsify
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

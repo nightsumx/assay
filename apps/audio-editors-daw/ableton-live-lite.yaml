@@ -1,0 +1,15 @@
+id: ableton-live-lite
+category: audio-editors-daw
+name: Ableton Live Lite
+developer: Ableton
+website: https://www.ableton.com/en/products/live-lite/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ableton-live-lite
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

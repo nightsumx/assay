@@ -1,0 +1,15 @@
+id: lens
+category: containers-k8s
+name: Lens
+developer: Lenshq
+website: https://lenshq.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lens
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: false
+  cli_compat: false

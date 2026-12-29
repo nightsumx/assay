@@ -1,0 +1,15 @@
+id: yacreader
+category: ebook-comic-readers
+name: YACReader
+developer: Yacreader
+website: https://www.yacreader.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: yacreader
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

@@ -1,0 +1,23 @@
+id: crm-business
+name: Invoicing & Business
+domain: Communication & Work
+tagline: Invoicing, billing, document signing, and desktop business tools.
+capabilities:
+  - id: pdf_invoice
+    label: PDF Invoices
+    description: Generates customizable PDF invoices
+  - id: multi_currency
+    label: Multi-Currency
+    description: Handles international taxes & FX
+  - id: offline_data
+    label: Local Records
+    description: Stores business records locally
+  - id: csv_export
+    label: Accountant Export
+    description: Clean CSV/ledger export
+metrics:
+  - id: pdf_gen_ms
+    label: Invoice PDF Gen
+    unit: ms
+    direction: lower-is-better
+    description: Time to export PDF invoice

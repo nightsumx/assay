@@ -1,0 +1,15 @@
+id: chapar
+category: api-network-debug
+name: Chapar
+developer: Chapar
+website: https://chapar.rest/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: chapar
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

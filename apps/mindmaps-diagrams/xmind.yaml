@@ -1,0 +1,15 @@
+id: xmind
+category: mindmaps-diagrams
+name: XMind
+developer: Xmind
+website: https://www.xmind.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: xmind
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

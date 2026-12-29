@@ -1,0 +1,15 @@
+id: amethyst-nostr
+category: social-clients
+name: Amethyst
+developer: vitorpamplona
+website: https://github.com/vitorpamplona/amethyst
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: amethyst-nostr
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

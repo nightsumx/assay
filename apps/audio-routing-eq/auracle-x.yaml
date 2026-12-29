@@ -1,0 +1,15 @@
+id: auracle-x
+category: audio-routing-eq
+name: Auracle for X-Series
+developer: Iconnectivity
+website: https://www.iconnectivity.com/auracle-x-series
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: auracle-x
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

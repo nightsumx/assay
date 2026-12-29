@@ -1,0 +1,15 @@
+id: piphero
+category: image-viewers
+name: PiPHero
+developer: Piphero
+website: https://piphero.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: piphero
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

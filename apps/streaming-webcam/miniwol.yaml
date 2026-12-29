@@ -1,0 +1,15 @@
+id: miniwol
+category: streaming-webcam
+name: miniWOL
+developer: Tweaking4all
+website: https://www.tweaking4all.com/network-internet/miniwol2/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: miniwol
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

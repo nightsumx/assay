@@ -1,0 +1,15 @@
+id: simple-comic
+category: ebook-comic-readers
+name: Simple Comic
+developer: MaddTheSane
+website: https://github.com/MaddTheSane/Simple-Comic
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: simple-comic
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

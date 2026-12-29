@@ -1,0 +1,15 @@
+id: sky
+category: social-clients
+name: Sky
+developer: jcsalterego
+website: https://github.com/jcsalterego/Sky.app
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sky
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

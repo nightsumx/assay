@@ -1,0 +1,15 @@
+id: avec
+category: email-clients
+name: Avec
+developer: Avec
+website: https://www.avec.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: avec
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

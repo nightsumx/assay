@@ -1,0 +1,15 @@
+id: bloopemail
+category: email-clients
+name: Bloop.email
+developer: Bloop
+website: https://bloop.email/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bloopemail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: true
+  pgp_smime: true

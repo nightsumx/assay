@@ -1,0 +1,15 @@
+id: akiflow
+category: calendars-scheduling
+name: Akiflow
+developer: Akiflow
+website: https://akiflow.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: akiflow
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

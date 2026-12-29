@@ -1,0 +1,15 @@
+id: obscura-vpn
+category: streaming-webcam
+name: Obscura VPN
+developer: Obscura
+website: https://obscura.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: obscura-vpn
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

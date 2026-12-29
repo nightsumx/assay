@@ -1,0 +1,15 @@
+id: beutl
+category: video-editors
+name: Beutl
+developer: Beutl
+website: https://beutl.beditor.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: beutl
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

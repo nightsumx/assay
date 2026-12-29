@@ -1,0 +1,15 @@
+id: channel-works
+category: data-science-bi
+name: Channel Works
+developer: Channel
+website: https://channel.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: channel-works
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

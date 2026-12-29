@@ -1,0 +1,15 @@
+id: sina-finance
+category: trading-markets
+name: Sina Finance
+developer: Finance
+website: https://finance.sina.com.cn/desktopapp/download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sina-finance
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

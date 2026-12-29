@@ -1,0 +1,15 @@
+id: latexit
+category: research-citations
+name: LaTeXiT
+developer: Chachatelier
+website: https://www.chachatelier.fr/latexit/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: latexit
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

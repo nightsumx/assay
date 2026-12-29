@@ -1,0 +1,15 @@
+id: iconset
+category: icon-asset-tools
+name: Iconset
+developer: Iconset
+website: https://iconset.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: iconset
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

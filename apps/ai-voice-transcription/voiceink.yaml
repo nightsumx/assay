@@ -1,0 +1,15 @@
+id: voiceink
+category: ai-voice-transcription
+name: VoiceInk
+developer: Tryvoiceink
+website: https://tryvoiceink.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: voiceink
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

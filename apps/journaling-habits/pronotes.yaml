@@ -1,0 +1,15 @@
+id: pronotes
+category: journaling-habits
+name: ProNotes
+developer: Pronotes
+website: https://www.pronotes.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pronotes
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

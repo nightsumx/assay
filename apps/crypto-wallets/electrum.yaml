@@ -1,0 +1,15 @@
+id: electrum
+category: crypto-wallets
+name: Electrum
+developer: Electrum
+website: https://electrum.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: electrum
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

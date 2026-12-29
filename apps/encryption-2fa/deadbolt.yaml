@@ -1,0 +1,15 @@
+id: deadbolt
+category: encryption-2fa
+name: Deadbolt
+developer: alichtman
+website: https://github.com/alichtman/deadbolt
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: deadbolt
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

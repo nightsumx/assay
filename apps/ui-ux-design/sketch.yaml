@@ -1,0 +1,15 @@
+id: sketch
+category: ui-ux-design
+name: Sketch
+developer: Sketch
+website: https://www.sketch.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sketch
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

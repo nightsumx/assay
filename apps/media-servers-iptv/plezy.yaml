@@ -1,0 +1,15 @@
+id: plezy
+category: media-servers-iptv
+name: Plezy
+developer: Plezy
+website: https://plezy.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: plezy
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

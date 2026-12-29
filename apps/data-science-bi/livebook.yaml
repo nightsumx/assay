@@ -1,0 +1,15 @@
+id: livebook
+category: data-science-bi
+name: Livebook
+developer: Livebook
+website: https://livebook.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: livebook
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

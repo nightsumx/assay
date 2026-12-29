@@ -1,0 +1,15 @@
+id: menubar-stats
+category: system-monitors
+name: MenuBar Stats
+developer: Seense
+website: https://seense.com/menubarstats/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: menubar-stats
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

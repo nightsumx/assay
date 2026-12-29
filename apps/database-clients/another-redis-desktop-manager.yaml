@@ -1,0 +1,15 @@
+id: another-redis-desktop-manager
+category: database-clients
+name: Another Redis Desktop Manager
+developer: qishibo
+website: https://github.com/qishibo/AnotherRedisDesktopManager/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: another-redis-desktop-manager
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: true
+  export_csv: true

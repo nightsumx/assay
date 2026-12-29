@@ -1,0 +1,15 @@
+id: camunda-modeler
+category: automation-macros
+name: Camunda Modeler
+developer: Camunda
+website: https://camunda.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: camunda-modeler
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

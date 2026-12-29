@@ -1,0 +1,15 @@
+id: openpht
+category: social-clients
+name: OpenPHT
+developer: RasPlex
+website: https://github.com/RasPlex/OpenPHT
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openpht
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

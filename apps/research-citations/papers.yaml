@@ -1,0 +1,15 @@
+id: papers
+category: research-citations
+name: ReadCube Papers
+developer: Readcube
+website: https://www.readcube.com/home
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: papers
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

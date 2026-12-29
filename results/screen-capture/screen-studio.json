@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "screen-studio",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:48.646Z",
+  "measuredAt": "2026-12-29T03:23:17.995Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Screen Studio.app",
     "bundleId": "com.timpler.screenstudio",
@@ -37,18 +37,20 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 111,
+    "idleFootprintBytes": 285545472,
+    "idleRssBytes": 605028352,
+    "idleCpuPercent": 9,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

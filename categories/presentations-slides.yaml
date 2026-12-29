@@ -1,0 +1,23 @@
+id: presentations-slides
+name: Presentations & Slides
+domain: Writing & Knowledge
+tagline: Markdown slide decks, visual presentation makers, and teleprompters.
+capabilities:
+  - id: md_slides
+    label: Markdown / Fast
+    description: Rapid text-to-slide layout
+  - id: presenter_view
+    label: Presenter Notes
+    description: Timer and speaker notes on second screen
+  - id: pdf_export
+    label: PDF / Video Export
+    description: Crisp vector PDF or slide video export
+  - id: offline_local
+    label: Offline Present
+    description: Never depends on venue Wi-Fi
+metrics:
+  - id: slide_transition_fps
+    label: Slide FPS
+    unit: fps
+    direction: higher-is-better
+    description: Presentation animation smoothness

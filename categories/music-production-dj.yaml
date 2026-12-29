@@ -1,0 +1,23 @@
+id: music-production-dj
+name: Notation, MIDI & DJ
+domain: Media & Audio
+tagline: Sheet music editors, guitar tabs, MIDI tools, and DJ mixing decks.
+capabilities:
+  - id: midi_io
+    label: CoreMIDI I/O
+    description: Plug-and-play USB MIDI controllers
+  - id: musicxml
+    label: MusicXML / MIDI
+    description: Standard score import/export
+  - id: realtime_dsp
+    label: Real-Time Audio
+    description: Low-jitter live performance playback
+  - id: offline_local
+    label: Offline Ready
+    description: Works on stage without Wi-Fi
+metrics:
+  - id: midi_jitter_ms
+    label: MIDI Jitter
+    unit: ms
+    direction: lower-is-better
+    description: Clock timing jitter under load

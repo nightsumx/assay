@@ -1,0 +1,15 @@
+id: netnewswire
+category: rss-read-later
+name: NetNewsWire
+developer: Netnewswire
+website: https://netnewswire.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: netnewswire
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

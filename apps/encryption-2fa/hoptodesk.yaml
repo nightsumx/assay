@@ -1,0 +1,15 @@
+id: hoptodesk
+category: encryption-2fa
+name: HopToDesk
+developer: Hoptodesk
+website: https://www.hoptodesk.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hoptodesk
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: insomnia
+category: api-network-debug
+name: Insomnia
+developer: Insomnia
+website: https://insomnia.rest/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: insomnia
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

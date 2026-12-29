@@ -1,0 +1,15 @@
+id: blood-on-the-clocktower-online
+category: chess-tabletop-games
+name: Blood on the Clocktower Online
+developer: Bloodontheclocktower
+website: https://bloodontheclocktower.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: blood-on-the-clocktower-online
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

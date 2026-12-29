@@ -1,0 +1,15 @@
+id: drivedx
+category: journaling-habits
+name: DriveDX
+developer: Binaryfruit
+website: https://binaryfruit.com/drivedx
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: drivedx
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

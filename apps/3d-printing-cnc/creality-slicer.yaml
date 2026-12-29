@@ -1,0 +1,15 @@
+id: creality-slicer
+category: 3d-printing-cnc
+name: Creality Slicer
+developer: Creality
+website: https://www.creality.com/download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: creality-slicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

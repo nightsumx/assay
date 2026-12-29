@@ -1,0 +1,15 @@
+id: dbgate
+category: database-clients
+name: DbGate
+developer: Dbgate
+website: https://dbgate.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dbgate
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: true
+  export_csv: true

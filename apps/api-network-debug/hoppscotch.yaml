@@ -1,0 +1,15 @@
+id: hoppscotch
+category: api-network-debug
+name: Hoppscotch
+developer: Hoppscotch
+website: https://hoppscotch.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: hoppscotch
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

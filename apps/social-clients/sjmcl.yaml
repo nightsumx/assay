@@ -1,0 +1,15 @@
+id: sjmcl
+category: social-clients
+name: SJMCL
+developer: Mc
+website: https://mc.sjtu.cn/sjmcl/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sjmcl
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

@@ -1,0 +1,15 @@
+id: clawd-on-desk
+category: ai-coding-agents
+name: Clawd on Desk
+developer: rullerzhou-afk
+website: https://github.com/rullerzhou-afk/clawd-on-desk
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clawd-on-desk
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

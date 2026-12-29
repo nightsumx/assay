@@ -1,0 +1,15 @@
+id: ohmyshot
+category: audio-editors-daw
+name: OhMyShot
+developer: Ohmyshot
+website: https://www.ohmyshot.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ohmyshot
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: true
+  offline_local: true

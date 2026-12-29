@@ -1,0 +1,15 @@
+id: exifrenamer
+category: metadata-taggers
+name: ExifRenamer
+developer: Qdev
+website: https://www.qdev.de/?location=mac/exifrenamer&forcelang=en
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: exifrenamer
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

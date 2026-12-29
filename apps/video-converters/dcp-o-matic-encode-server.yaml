@@ -1,0 +1,15 @@
+id: dcp-o-matic-encode-server
+category: video-converters
+name: DCP-o-matic Encode Server
+developer: Dcpomatic
+website: https://dcpomatic.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dcp-o-matic-encode-server
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

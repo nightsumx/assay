@@ -1,0 +1,15 @@
+id: seafile-client
+category: cloud-storage-sync
+name: Seafile Client
+developer: Seafile
+website: https://www.seafile.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: seafile-client
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

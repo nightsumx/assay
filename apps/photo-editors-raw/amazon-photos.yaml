@@ -1,0 +1,15 @@
+id: amazon-photos
+category: photo-editors-raw
+name: Amazon Photos
+developer: Amazon
+website: https://www.amazon.com/Amazon-Photos/b?node=13234696011
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: amazon-photos
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

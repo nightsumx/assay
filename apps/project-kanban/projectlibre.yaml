@@ -1,0 +1,15 @@
+id: projectlibre
+category: project-kanban
+name: ProjectLibre
+developer: Projectlibre
+website: https://www.projectlibre.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: projectlibre
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

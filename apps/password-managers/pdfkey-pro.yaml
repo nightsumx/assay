@@ -1,0 +1,15 @@
+id: pdfkey-pro
+category: password-managers
+name: PDFKey Pro
+developer: Pdfkey
+website: https://pdfkey.com/en/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdfkey-pro
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

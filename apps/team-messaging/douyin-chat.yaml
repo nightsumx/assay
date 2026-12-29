@@ -1,0 +1,15 @@
+id: douyin-chat
+category: team-messaging
+name: Douyin Chat
+developer: Douyin
+website: https://www.douyin.com/downloadpage/chat
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: douyin-chat
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

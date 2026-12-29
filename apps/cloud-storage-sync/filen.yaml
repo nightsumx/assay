@@ -1,0 +1,15 @@
+id: filen
+category: cloud-storage-sync
+name: Filen
+developer: Filen
+website: https://filen.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: filen
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

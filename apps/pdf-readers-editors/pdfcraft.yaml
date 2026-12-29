@@ -1,0 +1,15 @@
+id: pdfcraft
+category: pdf-readers-editors
+name: PdfCraft
+developer: Getartcraft
+website: https://getartcraft.com/apps/pdfcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pdfcraft
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: true
+  ocr_text: true

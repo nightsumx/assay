@@ -1,0 +1,23 @@
+id: app-uninstallers-cleaners
+name: Cleaners & Disk Space
+domain: Capture & Desktop
+tagline: App uninstallers, leftover cleaners, and disk space visualizers.
+capabilities:
+  - id: deep_uninstall
+    label: Leftover Scan
+    description: Finds ~/Library caches and plists
+  - id: disk_map
+    label: Space Visualizer
+    description: Visualizes large files and folders
+  - id: safe_preview
+    label: Dry-Run Preview
+    description: Shows exact paths before deleting
+  - id: offline_local
+    label: Local Scan
+    description: Zero telemetry upload
+metrics:
+  - id: scan_speed_s
+    label: Full Disk Scan
+    unit: s
+    direction: lower-is-better
+    description: Time to index 500 GB APFS volume

@@ -1,0 +1,15 @@
+id: rive
+category: ui-ux-design
+name: Rive
+developer: Rive
+website: https://rive.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rive
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

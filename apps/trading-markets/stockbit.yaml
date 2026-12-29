@@ -1,0 +1,15 @@
+id: stockbit
+category: trading-markets
+name: Stockbit
+developer: Stockbit
+website: https://stockbit.com/desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: stockbit
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

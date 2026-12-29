@@ -1,0 +1,15 @@
+id: advancedrestclient
+category: browser-dev-testing
+name: Advanced REST Client
+developer: advanced-rest-client
+website: https://github.com/advanced-rest-client/arc-electron
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: advancedrestclient
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

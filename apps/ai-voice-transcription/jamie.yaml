@@ -1,0 +1,15 @@
+id: jamie
+category: ai-voice-transcription
+name: Jamie
+developer: Meetjamie
+website: https://www.meetjamie.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jamie
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

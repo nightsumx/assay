@@ -1,0 +1,15 @@
+id: macx-video-converter-pro
+category: image-optimizers
+name: MacX Video Converter Pro
+developer: Macxdvd
+website: https://www.macxdvd.com/mac-video-converter-pro/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: macx-video-converter-pro
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

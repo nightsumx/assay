@@ -1,0 +1,15 @@
+id: mysteriumdark
+category: vpn-clients
+name: Mysterium VPN
+developer: Mysteriumvpn
+website: https://www.mysteriumvpn.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mysteriumdark
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

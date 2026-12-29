@@ -1,0 +1,15 @@
+id: keep-it
+category: data-science-bi
+name: Keep It
+developer: Reinventedsoftware
+website: https://reinventedsoftware.com/keepit/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keep-it
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: switchresx
+category: display-monitor-tools
+name: SwitchResX
+developer: Madrau
+website: https://www.madrau.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: switchresx
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

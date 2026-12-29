@@ -1,0 +1,15 @@
+id: ares-emulator
+category: proxy-clash-tools
+name: ares
+developer: Ares-emu
+website: https://ares-emu.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ares-emulator
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

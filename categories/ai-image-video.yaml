@@ -1,0 +1,23 @@
+id: ai-image-video
+name: AI Image & Upscaling
+domain: AI & Data
+tagline: Local Stable Diffusion, Flux, AI upscalers, and background removers.
+capabilities:
+  - id: local_metal
+    label: Local Metal GPU
+    description: Runs diffusion or ESRGAN on Apple Silicon
+  - id: batch_upscale
+    label: Batch Processing
+    description: Processes entire folders unattended
+  - id: custom_models
+    label: Custom Checkpoints
+    description: Imports LoRA, Flux, or ONNX models
+  - id: offline_local
+    label: Offline Inference
+    description: No credits or cloud upload required
+metrics:
+  - id: img_gen_s
+    label: 1024px Render Time
+    unit: s
+    direction: lower-is-better
+    description: Generation or 4x upscale latency

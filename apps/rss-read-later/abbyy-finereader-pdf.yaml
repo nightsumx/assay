@@ -1,0 +1,15 @@
+id: abbyy-finereader-pdf
+category: rss-read-later
+name: ABBYY FineReader PDF
+developer: Pdf
+website: https://pdf.abbyy.com/finereader-pdf-for-mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: abbyy-finereader-pdf
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

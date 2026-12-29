@@ -1,0 +1,15 @@
+id: bitwarden
+category: encryption-2fa
+name: Bitwarden
+developer: Bitwarden
+website: https://bitwarden.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bitwarden
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: claudoscope
+category: chess-tabletop-games
+name: Claudoscope
+developer: Claudoscope
+website: https://claudoscope.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: claudoscope
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

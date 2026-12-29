@@ -1,0 +1,15 @@
+id: backuploupe
+category: backup-cloning
+name: BackupLoupe
+developer: Soma-zone
+website: https://www.soma-zone.com/BackupLoupe/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: backuploupe
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

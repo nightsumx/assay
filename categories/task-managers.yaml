@@ -1,0 +1,23 @@
+id: task-managers
+name: Task Managers & GTD
+domain: Communication & Work
+tagline: To-do lists, GTD task managers, and quick-capture inbox tools.
+capabilities:
+  - id: quick_entry
+    label: Global Quick Add
+    description: Capture a task via hotkey from any app
+  - id: recurring
+    label: Smart Recurrence
+    description: Flexible repeating dates and reminders
+  - id: offline_first
+    label: Offline First
+    description: Instant local edits with background sync
+  - id: keyboard_nav
+    label: Keyboard Driven
+    description: Complete, defer, and tag via keyboard
+metrics:
+  - id: quick_add_ms
+    label: Quick Entry Open
+    unit: ms
+    direction: lower-is-better
+    description: Hotkey to ready input cursor

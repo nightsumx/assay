@@ -1,0 +1,15 @@
+id: tradingview
+category: trading-markets
+name: TradingView Desktop
+developer: Tradingview
+website: https://www.tradingview.com/desktop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tradingview
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

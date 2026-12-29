@@ -1,0 +1,15 @@
+id: plaud
+category: file-transfer-lan
+name: Plaud
+developer: Plaud
+website: https://www.plaud.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: plaud
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

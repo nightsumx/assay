@@ -1,0 +1,15 @@
+id: altersend
+category: file-transfer-lan
+name: AlterSend
+developer: Altersend
+website: https://altersend.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: altersend
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

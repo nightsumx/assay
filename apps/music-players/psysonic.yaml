@@ -1,0 +1,15 @@
+id: psysonic
+category: music-players
+name: Psysonic
+developer: Psysonic
+website: https://www.psysonic.de/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: psysonic
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

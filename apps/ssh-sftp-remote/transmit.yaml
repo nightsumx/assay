@@ -1,0 +1,15 @@
+id: transmit
+category: ssh-sftp-remote
+name: Transmit
+developer: Panic
+website: https://panic.com/transmit/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: transmit
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: false
+  multi_session: false

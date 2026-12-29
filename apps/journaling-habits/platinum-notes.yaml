@@ -1,0 +1,15 @@
+id: platinum-notes
+category: journaling-habits
+name: Platinum Notes
+developer: Mixedinkey
+website: https://mixedinkey.com/platinum-notes/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: platinum-notes
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: filmcraft
+category: video-editors
+name: FilmCraft
+developer: Getartcraft
+website: https://getartcraft.com/apps/filmcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: filmcraft
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

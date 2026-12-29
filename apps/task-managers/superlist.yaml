@@ -1,0 +1,15 @@
+id: superlist
+category: task-managers
+name: Superlist
+developer: Superlist
+website: https://www.superlist.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: superlist
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: poe
+category: team-messaging
+name: Poe
+developer: Poe
+website: https://poe.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: poe
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

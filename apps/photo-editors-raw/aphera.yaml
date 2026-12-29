@@ -1,0 +1,15 @@
+id: aphera
+category: photo-editors-raw
+name: Aphera
+developer: Aphera
+website: https://aphera.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aphera
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

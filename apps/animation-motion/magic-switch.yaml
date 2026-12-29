@@ -1,0 +1,15 @@
+id: magic-switch
+category: animation-motion
+name: Magic Switch
+developer: MegaManSec
+website: https://github.com/MegaManSec/magic-switch
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: magic-switch
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

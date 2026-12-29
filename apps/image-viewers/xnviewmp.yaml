@@ -1,0 +1,15 @@
+id: xnviewmp
+category: image-viewers
+name: XnViewMP
+developer: Xnview
+website: https://www.xnview.com/en/xnviewmp/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: xnviewmp
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

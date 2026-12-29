@@ -1,0 +1,15 @@
+id: altair-graphql-client
+category: api-network-debug
+name: Altair GraphQL Client
+developer: Altairgraphql
+website: https://altairgraphql.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: altair-graphql-client
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

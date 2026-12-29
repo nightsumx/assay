@@ -1,0 +1,15 @@
+id: mathpix-snipping-tool
+category: math-statistics
+name: Mathpix Snipping Tool
+developer: Mathpix
+website: https://mathpix.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mathpix-snipping-tool
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

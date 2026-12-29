@@ -1,0 +1,15 @@
+id: final-fantasy-xiv-online
+category: distraction-free-writing
+name: Final Fantasy XIV
+developer: Finalfantasyxiv
+website: https://www.finalfantasyxiv.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: final-fantasy-xiv-online
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

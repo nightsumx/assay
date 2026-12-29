@@ -1,0 +1,15 @@
+id: black-light
+category: ai-image-video
+name: Black Light
+developer: Michelf
+website: https://michelf.ca/projects/black-light/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: black-light
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

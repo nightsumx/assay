@@ -1,0 +1,15 @@
+id: genoffice
+category: office-suites
+name: GenOffice
+developer: Genoffice
+website: https://genoffice.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: genoffice
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: true

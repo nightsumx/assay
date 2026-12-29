@@ -1,0 +1,15 @@
+id: revolver-office
+category: project-kanban
+name: Revolver Office
+developer: Revolver
+website: https://www.revolver.info/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: revolver-office
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

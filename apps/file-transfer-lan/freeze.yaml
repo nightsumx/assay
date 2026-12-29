@@ -1,0 +1,15 @@
+id: freeze
+category: file-transfer-lan
+name: Freeze
+developer: Freezeapp
+website: https://www.freezeapp.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: freeze
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

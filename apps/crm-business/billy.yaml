@@ -1,0 +1,15 @@
+id: billy
+category: crm-business
+name: Billy
+developer: Usebilly
+website: https://usebilly.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: billy
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

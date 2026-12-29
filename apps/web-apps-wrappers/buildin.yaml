@@ -1,0 +1,15 @@
+id: buildin
+category: web-apps-wrappers
+name: Buildin
+developer: Buildin
+website: https://buildin.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: buildin
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

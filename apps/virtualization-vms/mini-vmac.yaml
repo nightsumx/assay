@@ -1,0 +1,15 @@
+id: mini-vmac
+category: virtualization-vms
+name: Mini vMac
+developer: Gryphel
+website: https://www.gryphel.com/c/minivmac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mini-vmac
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

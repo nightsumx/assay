@@ -1,0 +1,15 @@
+id: kubetail-app
+category: containers-k8s
+name: Kubetail
+developer: Kubetail
+website: https://www.kubetail.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kubetail-app
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

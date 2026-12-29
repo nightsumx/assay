@@ -1,0 +1,15 @@
+id: retroarch
+category: retro-emulators
+name: RetroArch
+developer: Retroarch
+website: https://www.retroarch.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: retroarch
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

@@ -1,0 +1,15 @@
+id: dnclient
+category: vpn-clients
+name: DNClient
+developer: Defined
+website: https://www.defined.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dnclient
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

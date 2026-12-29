@@ -1,0 +1,15 @@
+id: backglow
+category: menu-bar-utils
+name: Backglow
+developer: Backglow
+website: https://backglow.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: backglow
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: gallery-remote
+category: presentations-slides
+name: Gallery Remote
+developer: Ntwind
+website: https://www.ntwind.com/remote/gallery.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gallery-remote
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

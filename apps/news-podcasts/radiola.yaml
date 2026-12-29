@@ -1,0 +1,15 @@
+id: radiola
+category: news-podcasts
+name: Radiola
+developer: SokoloffA
+website: https://github.com/SokoloffA/radiola
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: radiola
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: true
+  menubar_ctrl: true

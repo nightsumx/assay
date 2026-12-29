@@ -1,0 +1,15 @@
+id: heptabase
+category: pkm-outliners
+name: Hepta
+developer: Heptabase
+website: https://heptabase.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: heptabase
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

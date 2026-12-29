@@ -1,0 +1,15 @@
+id: opencat
+category: team-messaging
+name: OpenCat
+developer: Opencat
+website: https://opencat.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: opencat
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

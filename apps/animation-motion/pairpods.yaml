@@ -1,0 +1,15 @@
+id: pairpods
+category: animation-motion
+name: PairPods
+developer: Pairpods
+website: https://pairpods.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pairpods
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

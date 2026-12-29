@@ -1,0 +1,15 @@
+id: caffeine
+category: menu-bar-utils
+name: Caffeine
+developer: Intelliscapesolutions
+website: https://intelliscapesolutions.com/apps/caffeine
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: caffeine
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: sharemouse
+category: animation-motion
+name: ShareMouse
+developer: Sharemouse
+website: https://www.sharemouse.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sharemouse
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

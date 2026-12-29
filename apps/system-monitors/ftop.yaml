@@ -1,0 +1,15 @@
+id: ftop
+category: system-monitors
+name: ftop
+developer: Nongfsq
+website: https://github.com/Nongfsq/ftop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ftop
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

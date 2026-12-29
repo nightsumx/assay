@@ -1,0 +1,15 @@
+id: quba
+category: crm-business
+name: Quba-Viewer
+developer: Quba-viewer
+website: https://quba-viewer.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: quba
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: true

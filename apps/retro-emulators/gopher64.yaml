@@ -1,0 +1,15 @@
+id: gopher64
+category: retro-emulators
+name: Gopher64
+developer: gopher64
+website: https://github.com/gopher64/gopher64
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gopher64
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

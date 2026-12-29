@@ -1,0 +1,15 @@
+id: onlyoffice
+category: office-suites
+name: ONLYOFFICE
+developer: Onlyoffice
+website: https://www.onlyoffice.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: onlyoffice
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: true

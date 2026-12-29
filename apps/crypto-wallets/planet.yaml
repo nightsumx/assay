@@ -1,0 +1,15 @@
+id: planet
+category: crypto-wallets
+name: Planet
+developer: Planetable
+website: https://www.planetable.xyz/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: planet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

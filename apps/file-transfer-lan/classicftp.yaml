@@ -1,0 +1,15 @@
+id: classicftp
+category: file-transfer-lan
+name: ClassicFTP
+developer: Nchsoftware
+website: https://www.nchsoftware.com/classic/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: classicftp
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

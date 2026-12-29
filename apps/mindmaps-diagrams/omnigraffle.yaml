@@ -1,0 +1,15 @@
+id: omnigraffle
+category: mindmaps-diagrams
+name: OmniGraffle
+developer: Omnigroup
+website: https://www.omnigroup.com/omnigraffle/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omnigraffle
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

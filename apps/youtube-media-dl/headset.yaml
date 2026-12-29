@@ -1,0 +1,15 @@
+id: headset
+category: youtube-media-dl
+name: Headset
+developer: Headsetapp
+website: https://headsetapp.co/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: headset
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: true
+  batch_playlist: true

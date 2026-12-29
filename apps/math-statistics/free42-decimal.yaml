@@ -1,0 +1,15 @@
+id: free42-decimal
+category: math-statistics
+name: Free42 Decimal
+developer: Thomasokken
+website: https://thomasokken.com/free42/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: free42-decimal
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

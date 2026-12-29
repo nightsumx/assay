@@ -1,0 +1,15 @@
+id: qcad
+category: 3d-modeling-cad
+name: QCAD
+developer: Qcad
+website: https://www.qcad.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: qcad
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

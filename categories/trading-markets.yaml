@@ -1,0 +1,23 @@
+id: trading-markets
+name: Trading & Portfolios
+domain: System & Lifestyle
+tagline: Charting platforms, stock/crypto terminals, and portfolio trackers.
+capabilities:
+  - id: realtime_charts
+    label: Real-Time Charts
+    description: Multi-timeframe indicators and layouts
+  - id: portfolio_xirr
+    label: XIRR / TWR
+    description: Accurate tax-lot and return analytics
+  - id: multi_monitor
+    label: Multi-Window
+    description: Detached chart windows across monitors
+  - id: offline_history
+    label: Local History
+    description: Exports full trade ledger CSV
+metrics:
+  - id: chart_fps
+    label: Multi-Chart FPS
+    unit: fps
+    direction: higher-is-better
+    description: Smoothness across 4 live charts

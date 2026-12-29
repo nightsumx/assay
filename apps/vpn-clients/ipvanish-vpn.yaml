@@ -1,0 +1,15 @@
+id: ipvanish-vpn
+category: vpn-clients
+name: IPVanish
+developer: Ipvanish
+website: https://www.ipvanish.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ipvanish-vpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

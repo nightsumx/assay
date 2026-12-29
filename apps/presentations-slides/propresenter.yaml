@@ -1,0 +1,15 @@
+id: propresenter
+category: presentations-slides
+name: ProPresenter
+developer: Renewedvision
+website: https://renewedvision.com/propresenter/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: propresenter
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

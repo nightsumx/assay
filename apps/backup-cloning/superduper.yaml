@@ -1,0 +1,15 @@
+id: superduper
+category: backup-cloning
+name: SuperDuper!
+developer: Shirt-pocket
+website: https://www.shirt-pocket.com/superduper4.php
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: superduper
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

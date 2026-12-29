@@ -1,0 +1,15 @@
+id: scene-maestro
+category: dns-adblock-tools
+name: Scene Maestro
+developer: Sceni
+website: https://sceni.ca/en/scene-maestro/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: scene-maestro
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: false
+  low_overhead: false

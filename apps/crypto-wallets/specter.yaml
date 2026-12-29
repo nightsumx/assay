@@ -1,0 +1,15 @@
+id: specter
+category: crypto-wallets
+name: Specter
+developer: Specter
+website: https://specter.solutions/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: specter
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

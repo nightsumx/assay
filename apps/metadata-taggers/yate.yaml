@@ -1,0 +1,15 @@
+id: yate
+category: metadata-taggers
+name: Yate
+developer: 2manyrobots
+website: https://2manyrobots.com/yate/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: yate
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

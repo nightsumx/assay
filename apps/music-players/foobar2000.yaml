@@ -1,0 +1,15 @@
+id: foobar2000
+category: music-players
+name: foobar2000
+developer: Foobar2000
+website: https://www.foobar2000.org/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: foobar2000
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

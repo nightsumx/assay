@@ -1,0 +1,15 @@
+id: localsr
+category: ai-image-video
+name: LocalSR
+developer: Localsr
+website: https://localsr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: localsr
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: fluor
+category: streaming-webcam
+name: Fluor
+developer: Pyroh
+website: https://github.com/Pyroh/Fluor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fluor
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: true
+  uvc_ctrl: true

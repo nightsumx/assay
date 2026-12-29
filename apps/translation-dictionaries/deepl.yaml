@@ -1,0 +1,15 @@
+id: deepl
+category: translation-dictionaries
+name: DeepL
+developer: Deepl
+website: https://www.deepl.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deepl
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

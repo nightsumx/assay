@@ -1,0 +1,15 @@
+id: devtools
+category: dev-utilities
+name: DevTools
+developer: me-shaon
+website: https://github.com/me-shaon/devtools
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: devtools
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

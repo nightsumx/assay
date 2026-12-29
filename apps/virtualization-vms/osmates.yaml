@@ -1,0 +1,15 @@
+id: osmates
+category: virtualization-vms
+name: OSMates
+developer: Osmates
+website: https://osmates.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: osmates
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

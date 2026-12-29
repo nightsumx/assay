@@ -1,0 +1,15 @@
+id: istatistica-core
+category: system-monitors
+name: iStatistica Core
+developer: Imagetasks
+website: https://www.imagetasks.com/istatistica/core/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: istatistica-core
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

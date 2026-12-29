@@ -1,0 +1,15 @@
+id: coverload
+category: image-viewers
+name: CoverLoad
+developer: Coverloadapp
+website: https://coverloadapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: coverload
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

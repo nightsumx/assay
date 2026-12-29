@@ -1,0 +1,23 @@
+id: email-clients
+name: Email Clients
+domain: Communication & Work
+tagline: Native IMAP/Gmail/Exchange desktop email clients.
+capabilities:
+  - id: native_imap
+    label: Direct IMAP/API
+    description: No third-party password proxy server
+  - id: offline_search
+    label: Offline Search
+    description: Instant local full-text mail search
+  - id: keyboard_triage
+    label: Keyboard Triage
+    description: Fast archive/reply/snooze shortcuts
+  - id: pgp_smime
+    label: PGP / S/MIME
+    description: Supports end-to-end encrypted mail
+metrics:
+  - id: search_50k_ms
+    label: 50k Mail Search
+    unit: ms
+    direction: lower-is-better
+    description: Search latency over 50k messages

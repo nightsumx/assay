@@ -1,0 +1,15 @@
+id: chitubox
+category: 3d-printing-cnc
+name: CHITUBOX
+developer: Chitubox
+website: https://www.chitubox.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chitubox
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

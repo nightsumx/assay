@@ -1,0 +1,15 @@
+id: openshot-video-editor
+category: video-editors
+name: OpenShot Video Editor
+developer: Openshot
+website: https://openshot.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openshot-video-editor
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

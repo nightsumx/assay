@@ -1,0 +1,15 @@
+id: antinote
+category: archivers-compressors
+name: Antinote
+developer: Antinote
+website: https://antinote.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: antinote
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

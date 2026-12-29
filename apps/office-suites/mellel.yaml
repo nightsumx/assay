@@ -1,0 +1,15 @@
+id: mellel
+category: office-suites
+name: Mellel
+developer: Mellel
+website: https://www.mellel.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mellel
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

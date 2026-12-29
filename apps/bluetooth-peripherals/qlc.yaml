@@ -1,0 +1,15 @@
+id: qlc
+category: bluetooth-peripherals
+name: Q Light Controller+
+developer: Qlcplus
+website: https://www.qlcplus.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qlc+
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

@@ -1,0 +1,15 @@
+id: rotato
+category: icon-asset-tools
+name: Rotato
+developer: Rotato
+website: https://rotato.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rotato
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

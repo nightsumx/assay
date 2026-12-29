@@ -1,0 +1,15 @@
+id: maintenance
+category: app-uninstallers-cleaners
+name: Maintenance
+developer: Titanium-software
+website: https://www.titanium-software.fr/en/maintenance.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: maintenance
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

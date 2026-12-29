@@ -1,0 +1,15 @@
+id: logseq
+category: pkm-outliners
+name: Logseq
+developer: logseq
+website: https://github.com/logseq/logseq
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: logseq
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

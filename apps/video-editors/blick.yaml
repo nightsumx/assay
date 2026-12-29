@@ -1,0 +1,15 @@
+id: blick
+category: video-editors
+name: Blick
+developer: Blickeditor
+website: https://blickeditor.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blick
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

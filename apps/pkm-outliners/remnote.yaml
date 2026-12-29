@@ -1,0 +1,15 @@
+id: remnote
+category: pkm-outliners
+name: RemNote
+developer: Remnote
+website: https://www.remnote.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: remnote
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

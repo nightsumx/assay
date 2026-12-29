@@ -1,0 +1,15 @@
+id: pacifist
+category: archivers-compressors
+name: Pacifist
+developer: Charlessoft
+website: https://www.charlessoft.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pacifist
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

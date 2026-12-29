@@ -1,0 +1,15 @@
+id: dbeaver-enterprise
+category: database-clients
+name: DBeaver Enterprise Edition
+developer: Dbeaver
+website: https://dbeaver.com/dbeaver-enterprise/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dbeaver-enterprise
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

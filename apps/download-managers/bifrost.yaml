@@ -1,0 +1,15 @@
+id: bifrost
+category: download-managers
+name: Bifrost
+developer: Bifrost
+website: https://bifrost.zwander.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bifrost
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

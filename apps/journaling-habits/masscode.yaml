@@ -1,0 +1,15 @@
+id: masscode
+category: journaling-habits
+name: massCode
+developer: Masscode
+website: https://masscode.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: masscode
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

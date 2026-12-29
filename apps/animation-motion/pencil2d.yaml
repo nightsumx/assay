@@ -1,0 +1,15 @@
+id: pencil2d
+category: animation-motion
+name: Pencil2D
+developer: Pencil2d
+website: https://www.pencil2d.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pencil2d
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

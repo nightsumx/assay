@@ -1,0 +1,15 @@
+id: cpu-info
+category: electronics-cad
+name: CPU Info
+developer: kamgurgul
+website: https://github.com/kamgurgul/cpu-info
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cpu-info
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

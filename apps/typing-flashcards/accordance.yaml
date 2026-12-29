@@ -1,0 +1,15 @@
+id: accordance
+category: typing-flashcards
+name: Accordance Bible Software
+developer: Accordancebible
+website: https://www.accordancebible.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: accordance
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

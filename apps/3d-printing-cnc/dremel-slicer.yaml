@@ -1,0 +1,15 @@
+id: dremel-slicer
+category: 3d-printing-cnc
+name: Dremel DigiLab 3D Slicer
+developer: 3pitech
+website: https://3pitech.com/pages/desktop-slicer-software
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dremel-slicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

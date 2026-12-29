@@ -1,0 +1,15 @@
+id: shattered-pixel-dungeon
+category: chess-tabletop-games
+name: Shattered Pixel Dungeon
+developer: Shatteredpixel
+website: https://shatteredpixel.com/shatteredpd
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: shattered-pixel-dungeon
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

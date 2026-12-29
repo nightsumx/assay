@@ -1,0 +1,15 @@
+id: rotki
+category: trading-markets
+name: Rotki
+developer: Rotki
+website: https://rotki.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rotki
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: true
+  offline_history: true

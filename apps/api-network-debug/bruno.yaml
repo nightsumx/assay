@@ -1,0 +1,15 @@
+id: bruno
+category: api-network-debug
+name: Bruno
+developer: Usebruno
+website: https://www.usebruno.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bruno
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

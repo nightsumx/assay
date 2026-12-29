@@ -1,0 +1,15 @@
+id: ff-works
+category: video-converters
+name: ff·Works
+developer: Ffworks
+website: https://www.ffworks.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ff-works
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

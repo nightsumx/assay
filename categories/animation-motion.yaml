@@ -1,0 +1,23 @@
+id: animation-motion
+name: Animation & Motion
+domain: Photo & Design
+tagline: 2D frame animation, vector motion graphics, and sprite animators.
+capabilities:
+  - id: timeline_curves
+    label: Graph Editor
+    description: Cubic bezier keyframe easing curves
+  - id: lottie_svg
+    label: Lottie / Video
+    description: Exports MP4, WebM, GIF, or Lottie JSON
+  - id: onion_skin
+    label: Onion Skinning
+    description: Frame-by-frame onion-skin overlay
+  - id: offline_local
+    label: Offline Local
+    description: Local project files
+metrics:
+  - id: preview_fps
+    label: Timeline Preview
+    unit: fps
+    direction: higher-is-better
+    description: Real-time playback frame rate

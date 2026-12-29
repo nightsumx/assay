@@ -1,0 +1,15 @@
+id: brainfm
+category: web-apps-wrappers
+name: Brain.fm
+developer: Brain
+website: https://www.brain.fm/download
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: brainfm
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

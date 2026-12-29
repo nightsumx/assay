@@ -1,0 +1,15 @@
+id: gyazmail
+category: email-clients
+name: GyazMail
+developer: Gyazsquare
+website: https://gyazsquare.com/gyazmail/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gyazmail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

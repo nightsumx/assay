@@ -1,0 +1,15 @@
+id: jamovi
+category: data-science-bi
+name: jamovi
+developer: Jamovi
+website: https://www.jamovi.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: jamovi
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

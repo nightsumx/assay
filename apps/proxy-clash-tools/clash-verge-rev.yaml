@@ -1,0 +1,15 @@
+id: clash-verge-rev
+category: proxy-clash-tools
+name: Clash Verge Rev
+developer: Clashverge
+website: https://www.clashverge.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clash-verge-rev
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

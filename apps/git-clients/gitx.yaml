@@ -1,0 +1,15 @@
+id: gitx
+category: git-clients
+name: GitX
+developer: gitx
+website: https://github.com/gitx/gitx
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gitx
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

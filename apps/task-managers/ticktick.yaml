@@ -1,0 +1,15 @@
+id: ticktick
+category: task-managers
+name: TickTick
+developer: Ticktick
+website: https://www.ticktick.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ticktick
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

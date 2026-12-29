@@ -1,0 +1,15 @@
+id: mater
+category: time-tracking-focus
+name: Mater
+developer: jasonlong
+website: https://github.com/jasonlong/mater
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mater
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: true

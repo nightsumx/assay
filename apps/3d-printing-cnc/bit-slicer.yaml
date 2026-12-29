@@ -1,0 +1,15 @@
+id: bit-slicer
+category: 3d-printing-cnc
+name: Bit Slicer
+developer: zorgiepoo
+website: https://github.com/zorgiepoo/bit-slicer/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bit-slicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

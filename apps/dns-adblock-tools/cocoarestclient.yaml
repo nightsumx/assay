@@ -1,0 +1,15 @@
+id: cocoarestclient
+category: dns-adblock-tools
+name: CocoaRestClient
+developer: Mmattozzi
+website: https://mmattozzi.github.io/cocoa-rest-client/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cocoarestclient
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

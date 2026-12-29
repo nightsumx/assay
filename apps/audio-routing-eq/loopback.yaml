@@ -1,0 +1,15 @@
+id: loopback
+category: audio-routing-eq
+name: Loopback
+developer: Rogueamoeba
+website: https://rogueamoeba.com/loopback/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: loopback
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

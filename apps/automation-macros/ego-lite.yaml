@@ -1,0 +1,15 @@
+id: ego-lite
+category: automation-macros
+name: ego lite
+developer: Lite
+website: https://lite.ego.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ego-lite
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

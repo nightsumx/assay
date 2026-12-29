@@ -1,0 +1,15 @@
+id: gridtracker2
+category: electronics-cad
+name: GridTracker2
+developer: Gridtracker
+website: https://gridtracker.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gridtracker2
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

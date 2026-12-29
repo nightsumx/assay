@@ -1,0 +1,15 @@
+id: hp-easy-start
+category: vector-illustration
+name: HP Easy Start
+developer: Support
+website: https://support.hp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hp-easy-start
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

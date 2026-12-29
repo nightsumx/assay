@@ -1,0 +1,15 @@
+id: omnifocus
+category: calendars-scheduling
+name: OmniFocus
+developer: Omnigroup
+website: https://www.omnigroup.com/omnifocus/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omnifocus
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

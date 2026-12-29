@@ -1,0 +1,15 @@
+id: pcsx2
+category: retro-emulators
+name: PCSX2
+developer: Pcsx2
+website: https://pcsx2.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pcsx2
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

@@ -1,0 +1,15 @@
+id: activitywatch
+category: time-tracking-focus
+name: ActivityWatch
+developer: Activitywatch
+website: https://activitywatch.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: activitywatch
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: true

@@ -1,0 +1,15 @@
+id: classroom-mode-for-minecraft
+category: typing-flashcards
+name: Classroom Mode for Minecraft
+developer: Education
+website: https://education.minecraft.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: classroom-mode-for-minecraft
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

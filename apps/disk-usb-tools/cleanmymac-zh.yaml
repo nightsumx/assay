@@ -1,0 +1,15 @@
+id: cleanmymac-zh
+category: disk-usb-tools
+name: CleanMyMac X Chinese
+developer: Mycleanmymac
+website: https://www.mycleanmymac.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cleanmymac-zh
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

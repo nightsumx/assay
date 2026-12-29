@@ -1,0 +1,23 @@
+id: 3d-printing-cnc
+name: 3D Printing & CNC
+domain: Photo & Design
+tagline: 3D printer slicers, G-code visualizers, and laser/CNC controllers.
+capabilities:
+  - id: multi_printer
+    label: Multi-Printer
+    description: Profiles for Bambu, Prusa, Klipper, Voron
+  - id: step_import
+    label: STEP / 3MF
+    description: Slices native STEP & 3MF assemblies
+  - id: lan_print
+    label: LAN Direct Send
+    description: Sends prints over local Wi-Fi without cloud
+  - id: preview_gcode
+    label: G-Code Preview
+    description: Layer-by-layer toolpath visualization
+metrics:
+  - id: slice_benchy_ms
+    label: 3DBenchy Slice
+    unit: ms
+    direction: lower-is-better
+    description: Time to slice standard 3DBenchy

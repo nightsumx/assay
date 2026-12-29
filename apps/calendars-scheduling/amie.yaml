@@ -1,0 +1,15 @@
+id: amie
+category: calendars-scheduling
+name: Amie
+developer: Amie
+website: https://amie.so/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: amie
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

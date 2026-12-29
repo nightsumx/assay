@@ -1,0 +1,23 @@
+id: file-managers
+name: File Managers
+domain: Capture & Desktop
+tagline: Dual-pane file managers, Finder replacements, and batch renamers.
+capabilities:
+  - id: dual_pane
+    label: Dual Pane
+    description: Side-by-side directory browsing
+  - id: batch_ops
+    label: Batch Ops
+    description: Multi-file rename or attribute editing
+  - id: remote_fs
+    label: Remote FS
+    description: Mounts SFTP/S3/WebDAV inline
+  - id: keyboard_nav
+    label: Keyboard First
+    description: Full keyboard file operations
+metrics:
+  - id: dir_list_ms
+    label: 10k Files Listing
+    unit: ms
+    direction: lower-is-better
+    description: Time to list a 10,000-file directory

@@ -20,3 +20,4 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Background RAM with one open chat.
+domain: AI & Data

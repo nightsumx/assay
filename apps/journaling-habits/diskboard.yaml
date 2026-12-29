@@ -1,0 +1,15 @@
+id: diskboard
+category: journaling-habits
+name: DiskBoard
+developer: Diskboard
+website: https://www.diskboard.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: diskboard
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

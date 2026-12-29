@@ -1,0 +1,15 @@
+id: timemachinestatus
+category: backup-cloning
+name: TimeMachineStatus
+developer: lukepistrol
+website: https://github.com/lukepistrol/TimeMachineStatus
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: timemachinestatus
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: true
+  multi_dest: true

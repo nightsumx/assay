@@ -1,0 +1,15 @@
+id: minmaxcal
+category: calendars-scheduling
+name: MinMaxCal
+developer: Mikemcquaid
+website: https://mikemcquaid.com/minmaxcal/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: minmaxcal
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

@@ -1,0 +1,15 @@
+id: provisionql
+category: ebook-comic-readers
+name: ProvisionQL
+developer: ealeksandrov
+website: https://github.com/ealeksandrov/ProvisionQL
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: provisionql
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

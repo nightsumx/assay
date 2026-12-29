@@ -1,0 +1,15 @@
+id: subler
+category: video-converters
+name: Subler
+developer: Subler
+website: https://subler.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: subler
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

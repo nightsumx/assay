@@ -1,0 +1,15 @@
+id: clarify
+category: crm-business
+name: Clarify
+developer: Clarify
+website: https://clarify.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clarify
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: true

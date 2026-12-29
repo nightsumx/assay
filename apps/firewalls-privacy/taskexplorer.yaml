@@ -1,0 +1,15 @@
+id: taskexplorer
+category: firewalls-privacy
+name: TaskExplorer
+developer: Objective-see
+website: https://objective-see.org/products/taskexplorer.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: taskexplorer
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

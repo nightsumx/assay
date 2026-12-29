@@ -1,0 +1,15 @@
+id: flacon
+category: video-converters
+name: Flacon
+developer: Flacon
+website: https://flacon.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: flacon
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

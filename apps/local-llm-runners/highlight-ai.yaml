@@ -1,0 +1,15 @@
+id: highlight-ai
+category: local-llm-runners
+name: Highlight
+developer: Highlightai
+website: https://highlightai.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: highlight-ai
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

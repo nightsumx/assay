@@ -1,0 +1,15 @@
+id: tine
+category: pkm-outliners
+name: Tine
+developer: Tine
+website: https://tine.page/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tine
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

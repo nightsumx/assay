@@ -1,0 +1,15 @@
+id: btcpayserver-vault
+category: web-apps-wrappers
+name: BTCPayServer Vault
+developer: btcpayserver
+website: https://github.com/btcpayserver/BTCPayServer.Vault
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: btcpayserver-vault
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

@@ -1,0 +1,15 @@
+id: nextcloud-office
+category: office-suites
+name: Nextcloud Office
+developer: Nextcloud
+website: https://nextcloud.com/office/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nextcloud-office
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

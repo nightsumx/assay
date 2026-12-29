@@ -1,0 +1,15 @@
+id: kreya
+category: api-network-debug
+name: Kreya
+developer: Kreya
+website: https://kreya.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kreya
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

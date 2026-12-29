@@ -1,0 +1,15 @@
+id: grammarly-desktop
+category: translation-dictionaries
+name: Grammarly Desktop
+developer: Grammarly
+website: https://www.grammarly.com/desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: grammarly-desktop
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

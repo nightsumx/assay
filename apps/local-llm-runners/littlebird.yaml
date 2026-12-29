@@ -1,0 +1,15 @@
+id: littlebird
+category: local-llm-runners
+name: Littlebird
+developer: Littlebird
+website: https://littlebird.ai/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: littlebird
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

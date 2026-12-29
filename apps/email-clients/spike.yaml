@@ -1,0 +1,15 @@
+id: spike
+category: email-clients
+name: Lego SPIKE
+developer: Education
+website: https://education.lego.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: spike
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

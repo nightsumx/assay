@@ -1,0 +1,23 @@
+id: team-messaging
+name: Team & Encrypted Chat
+domain: Communication & Work
+tagline: Workspace messengers, E2EE chat, Matrix, IRC, and XMPP clients.
+capabilities:
+  - id: e2ee
+    label: End-to-End Encrypt
+    description: Verified E2EE messaging support
+  - id: multi_workspace
+    label: Multi-Workspace
+    description: Switch teams or servers cleanly
+  - id: threads_search
+    label: Threads & Search
+    description: Fast message history lookup
+  - id: low_ram
+    label: Lean Idle RAM
+    description: Does not consume 1 GB while idle
+metrics:
+  - id: idle_ram_mb
+    label: Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory after 10 min connected idle

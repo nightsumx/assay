@@ -1,0 +1,15 @@
+id: dana-dex
+category: crm-business
+name: Dex
+developer: Getdex
+website: https://getdex.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dana-dex
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

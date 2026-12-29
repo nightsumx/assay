@@ -1,0 +1,15 @@
+id: longbridge-pro
+category: trading-markets
+name: Longbridge Pro
+developer: Longbridge
+website: https://longbridge.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: longbridge-pro
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

@@ -1,0 +1,23 @@
+id: calendars-scheduling
+name: Calendars & Scheduling
+domain: Communication & Work
+tagline: Menu bar calendars, multi-account schedulers, and time-blocking apps.
+capabilities:
+  - id: caldav_sync
+    label: CalDAV / iCloud
+    description: Syncs Apple, Google, and CalDAV calendars
+  - id: menubar_next
+    label: Menu Bar Next Up
+    description: Shows next event and 1-click join link
+  - id: natural_input
+    label: Natural Parsing
+    description: Parses "Lunch tomorrow 12pm"
+  - id: offline_view
+    label: Offline Access
+    description: View and edit schedule offline
+metrics:
+  - id: idle_ram_mb
+    label: Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory staying resident all day

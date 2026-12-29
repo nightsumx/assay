@@ -1,0 +1,15 @@
+id: clocker
+category: calendars-scheduling
+name: Clocker
+developer: Abhishekbanthia
+website: https://abhishekbanthia.com/clocker
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clocker
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

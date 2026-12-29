@@ -1,0 +1,15 @@
+id: pdf-over
+category: pdf-readers-editors
+name: PDF-Over
+developer: Technology
+website: https://technology.a-sit.at/en/software/pdf-over/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pdf-over
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: true
+  ocr_text: true

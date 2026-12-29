@@ -1,0 +1,15 @@
+id: boxy-suite
+category: calendars-scheduling
+name: Boxy Suite
+developer: Boxysuite
+website: https://www.boxysuite.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: boxy-suite
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

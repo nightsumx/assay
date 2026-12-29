@@ -1,0 +1,15 @@
+id: serial
+category: mobile-cross-dev
+name: Serial
+developer: Decisivetactics
+website: https://www.decisivetactics.com/products/serial/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: serial
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

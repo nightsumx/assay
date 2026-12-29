@@ -1,0 +1,15 @@
+id: datweatherdoe
+category: gis-mapping
+name: DatWeatherDoe
+developer: inderdhir
+website: https://github.com/inderdhir/DatWeatherDoe
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: datweatherdoe
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

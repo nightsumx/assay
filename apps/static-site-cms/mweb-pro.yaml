@@ -1,0 +1,15 @@
+id: mweb-pro
+category: static-site-cms
+name: MWeb Pro
+developer: Mweb
+website: https://www.mweb.im/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mweb-pro
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

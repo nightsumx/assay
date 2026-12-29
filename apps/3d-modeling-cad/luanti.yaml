@@ -1,0 +1,15 @@
+id: luanti
+category: 3d-modeling-cad
+name: Luanti
+developer: Luanti
+website: https://www.luanti.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: luanti
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

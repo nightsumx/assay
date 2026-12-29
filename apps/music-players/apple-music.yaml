@@ -1,0 +1,16 @@
+id: apple-music
+category: music-players
+name: Apple Music
+developer: Apple
+website: https://www.apple.com/apple-music/
+pricing: built-in
+priceNote: Built into macOS
+openSource: false
+install:
+  localPaths:
+    - /System/Applications/Music.app
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

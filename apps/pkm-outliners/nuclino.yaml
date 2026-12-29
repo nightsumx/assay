@@ -1,0 +1,15 @@
+id: nuclino
+category: pkm-outliners
+name: Nuclino
+developer: Nuclino
+website: https://www.nuclino.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nuclino
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

@@ -1,0 +1,15 @@
+id: genesis-plus
+category: disk-usb-tools
+name: Genesis Plus
+developer: Bannister
+website: https://www.bannister.org/software/gplus.htm
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: genesis-plus
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

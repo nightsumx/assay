@@ -1,0 +1,15 @@
+id: foqos
+category: time-tracking-focus
+name: Foqos
+developer: Foqos
+website: https://www.foqos.app/mac.html
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: foqos
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: true

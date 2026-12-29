@@ -1,0 +1,15 @@
+id: path-finder
+category: file-managers
+name: Path Finder
+developer: Cocoatech
+website: https://www.cocoatech.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: path-finder
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: jubler
+category: video-converters
+name: Jubler
+developer: Jubler
+website: https://www.jubler.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jubler
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

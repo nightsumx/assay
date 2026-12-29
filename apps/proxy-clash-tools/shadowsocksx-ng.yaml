@@ -1,0 +1,15 @@
+id: shadowsocksx-ng
+category: proxy-clash-tools
+name: ShadowsocksX-NG2
+developer: shadowsocks
+website: https://github.com/shadowsocks/ShadowsocksX-NG/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: shadowsocksx-ng
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

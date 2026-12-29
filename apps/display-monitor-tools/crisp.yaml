@@ -1,0 +1,15 @@
+id: crisp
+category: display-monitor-tools
+name: Crisp
+developer: Crispmac
+website: https://crispmac.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: crisp
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

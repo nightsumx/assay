@@ -1,0 +1,15 @@
+id: effectcraft
+category: video-editors
+name: EffectCraft
+developer: Getartcraft
+website: https://getartcraft.com/apps/effectcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: effectcraft
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

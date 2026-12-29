@@ -1,0 +1,15 @@
+id: githalo
+category: git-clients
+name: GitHalo
+developer: chobitsX
+website: https://github.com/chobitsX/githalo
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: githalo
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

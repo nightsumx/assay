@@ -1,0 +1,15 @@
+id: synalyze-it-pro
+category: dev-utilities
+name: Synalyze It! Pro
+developer: Synalysis
+website: https://www.synalysis.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: synalyze-it-pro
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

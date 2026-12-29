@@ -1,0 +1,15 @@
+id: actual
+category: firewalls-privacy
+name: Actual
+developer: Actualbudget
+website: https://actualbudget.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: actual
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

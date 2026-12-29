@@ -1,0 +1,15 @@
+id: figma
+category: ui-ux-design
+name: Figma
+developer: Figma
+website: https://www.figma.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: figma
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

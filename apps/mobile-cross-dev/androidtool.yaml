@@ -1,0 +1,15 @@
+id: androidtool
+category: mobile-cross-dev
+name: AndroidTool
+developer: mortenjust
+website: https://github.com/mortenjust/androidtool-mac
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: androidtool
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

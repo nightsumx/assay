@@ -1,0 +1,23 @@
+id: video-editors
+name: Video Editors
+domain: Media & Audio
+tagline: Non-linear video editors, lossless clip cutters, and screen compositors.
+capabilities:
+  - id: hw_encode
+    label: VideoToolbox HW
+    description: Apple Silicon hardware H.264/HEVC/ProRes
+  - id: lossless_cut
+    label: Lossless Cut
+    description: Stream-copy trim without re-encoding
+  - id: multi_track
+    label: Multi-Track
+    description: Audio, video, and subtitle tracks
+  - id: no_watermark
+    label: No Watermark
+    description: Clean export without forced branding
+metrics:
+  - id: export_1080p_s
+    label: 60s 1080p Export
+    unit: s
+    direction: lower-is-better
+    description: Hardware H.264 export duration

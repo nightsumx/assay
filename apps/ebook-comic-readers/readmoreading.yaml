@@ -1,0 +1,15 @@
+id: readmoreading
+category: ebook-comic-readers
+name: Readmo Reading
+developer: Readmoo
+website: https://readmoo.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: readmoreading
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: hubstaff
+category: time-tracking-focus
+name: Hubstaff
+developer: Hubstaff
+website: https://hubstaff.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hubstaff
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

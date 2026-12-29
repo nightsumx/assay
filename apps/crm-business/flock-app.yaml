@@ -1,0 +1,15 @@
+id: flock-app
+category: crm-business
+name: Flock
+developer: Flock
+website: https://flock.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flock-app
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

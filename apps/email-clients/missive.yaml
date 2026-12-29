@@ -1,0 +1,15 @@
+id: missive
+category: email-clients
+name: Missive
+developer: Missiveapp
+website: https://missiveapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: missive
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

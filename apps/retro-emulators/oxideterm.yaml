@@ -1,0 +1,15 @@
+id: oxideterm
+category: retro-emulators
+name: OxideTerm
+developer: Oxideterm
+website: https://oxideterm.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: oxideterm
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

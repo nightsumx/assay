@@ -1,0 +1,15 @@
+id: farrago
+category: audio-routing-eq
+name: Farrago
+developer: Rogueamoeba
+website: https://rogueamoeba.com/farrago/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: farrago
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

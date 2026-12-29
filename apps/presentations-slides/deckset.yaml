@@ -1,0 +1,15 @@
+id: deckset
+category: presentations-slides
+name: Deckset
+developer: Decksetapp
+website: https://www.decksetapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deckset
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: beat-link-trigger
+category: automation-macros
+name: Beat Link Trigger
+developer: Deep-Symmetry
+website: https://github.com/Deep-Symmetry/beat-link-trigger
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: beat-link-trigger
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

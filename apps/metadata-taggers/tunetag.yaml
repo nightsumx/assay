@@ -1,0 +1,15 @@
+id: tunetag
+category: metadata-taggers
+name: TuneTag
+developer: Tunetag
+website: https://tunetag.sweetpproductions.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tunetag
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

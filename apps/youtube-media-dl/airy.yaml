@@ -1,0 +1,15 @@
+id: airy
+category: youtube-media-dl
+name: Airy
+developer: Airy-youtube-downloader
+website: https://www.airy-youtube-downloader.com/mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airy
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

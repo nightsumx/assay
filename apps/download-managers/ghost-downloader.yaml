@@ -1,0 +1,15 @@
+id: ghost-downloader
+category: download-managers
+name: Ghost Downloader
+developer: Gd
+website: https://gd.xychr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ghost-downloader
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

@@ -1,0 +1,15 @@
+id: ipfs-desktop
+category: network-analyzers
+name: IPFS Desktop
+developer: ipfs
+website: https://github.com/ipfs/ipfs-desktop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ipfs-desktop
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: dropdmg
+category: archivers-compressors
+name: DropDMG
+developer: C-command
+website: https://c-command.com/dropdmg/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dropdmg
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

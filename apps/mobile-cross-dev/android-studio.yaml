@@ -1,0 +1,15 @@
+id: android-studio
+category: mobile-cross-dev
+name: Android Studio
+developer: Developer
+website: https://developer.android.com/studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: android-studio
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

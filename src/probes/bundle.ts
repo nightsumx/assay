@@ -76,6 +76,81 @@ const TELEMETRY_SIGNATURES: TelemetrySignature[] = [
     pathPatterns: [/Aptabase/i],
     binaryNeedles: ['us.aptabase.com', 'eu.aptabase.com'],
   },
+  {
+    name: 'Statsig',
+    pathPatterns: [/Statsig\.framework/i],
+    binaryNeedles: ['statsigapi.net'],
+  },
+  {
+    name: 'LaunchDarkly',
+    pathPatterns: [/LaunchDarkly\.framework/i],
+    binaryNeedles: ['events.launchdarkly.com'],
+  },
+  {
+    name: 'Plausible',
+    pathPatterns: [],
+    binaryNeedles: ['plausible.io/api/event'],
+  },
+  {
+    name: 'Heap',
+    pathPatterns: [/Heap\.framework/i],
+    binaryNeedles: ['heapanalytics.com'],
+  },
+  {
+    name: 'FullStory',
+    pathPatterns: [/FullStory\.framework/i],
+    binaryNeedles: ['rs.fullstory.com', 'fullstory.com/s/fs.js'],
+  },
+  {
+    name: 'Intercom',
+    pathPatterns: [/Intercom\.framework/i],
+    binaryNeedles: ['api-iam.intercom.io'],
+  },
+  {
+    name: 'Pendo',
+    pathPatterns: [/Pendo\.framework/i],
+    binaryNeedles: ['app.pendo.io'],
+  },
+  {
+    name: 'New Relic',
+    pathPatterns: [/NewRelic\.framework/i],
+    binaryNeedles: ['mobile-collector.newrelic.com'],
+  },
+  {
+    name: 'AppsFlyer',
+    pathPatterns: [/AppsFlyerLib\.framework/i],
+    binaryNeedles: ['appsflyer.com'],
+  },
+  {
+    name: 'Rollbar',
+    pathPatterns: [/Rollbar\.framework/i],
+    binaryNeedles: ['api.rollbar.com'],
+  },
+  {
+    name: 'LogRocket',
+    pathPatterns: [],
+    binaryNeedles: ['cdn.logrocket.io'],
+  },
+  {
+    name: 'Snowplow',
+    pathPatterns: [/SnowplowTracker/i],
+    binaryNeedles: ['com.snowplowanalytics'],
+  },
+  {
+    name: 'Microsoft Clarity',
+    pathPatterns: [],
+    binaryNeedles: ['www.clarity.ms'],
+  },
+  {
+    name: 'ByteDance Rangers',
+    pathPatterns: [/RangersAppLog/i],
+    binaryNeedles: ['mcs.snssdk.com'],
+  },
+  {
+    name: 'Tencent Bugly',
+    pathPatterns: [/Bugly\.framework/i, /BeaconAPI_Base\.framework/i],
+    binaryNeedles: ['ios.bugly.qq.com'],
+  },
 ];
 
 const UPDATER_SIGNATURES: TelemetrySignature[] = [
@@ -168,17 +243,21 @@ export function detectRuntimeStack(params: {
     return { stack: 'electron', evidence: ev };
   }
 
-  if (/Contents\/(?:PlugIns|runtime|jbr)\/.*\.jdk/i.test(pathBlob) || /Contents\/jbr\//i.test(pathBlob) || /libjvm\.dylib/i.test(pathBlob)) {
+  if (/Contents\/(?:PlugIns|runtime|jbr)\/.*\.jdk/i.test(pathBlob) || /Contents\/jbr\//i.test(pathBlob) || /libjvm\.dylib|libjli\.dylib/i.test(pathBlob)) {
     return { stack: 'jvm', evidence: ['Embedded JVM'] };
+  }
+
+  if (/Contents\/MacOS\/XUL\b|libxul\.dylib|libmozglue\.dylib|Contents\/Resources\/omni\.ja/i.test(pathBlob)) {
+    return { stack: 'gecko', evidence: ['Mozilla Gecko / XUL'] };
   }
 
   if (
     fwLower.some((f) =>
-      /chromium.*framework|chrome framework|edge framework|vivaldi framework|opera framework|brave browser framework|helium framework/i.test(f)
+      /chromium.*framework|chrome framework|edge framework|vivaldi framework|opera framework|brave browser framework|helium framework|nwjs framework|qqnt\.framework/i.test(f)
     )
   ) {
     const ev = frameworks
-      .filter((f) => /chromium|chrome|edge|vivaldi|opera|brave|helium/i.test(f))
+      .filter((f) => /chromium|chrome|edge|vivaldi|opera|brave|helium|nwjs|qqnt/i.test(f))
       .slice(0, 2);
     return { stack: 'chromium-cef', evidence: ev };
   }
@@ -192,6 +271,10 @@ export function detectRuntimeStack(params: {
     return { stack: 'flutter', evidence: ['FlutterMacOS.framework'] };
   }
 
+  if (/libcoreclr\.dylib|libmonosgen|Mono\.framework/i.test(pathBlob)) {
+    return { stack: 'dotnet', evidence: ['.NET / Mono'] };
+  }
+
   if (binarySample.includes('tauri::') || binarySample.includes('__TAURI__') || binarySample.includes('wry::')) {
     return { stack: 'tauri', evidence: ['Tauri / WRY symbols'] };
   }
@@ -201,20 +284,25 @@ export function detectRuntimeStack(params: {
   }
 
   if (binarySample.includes('rust_begin_unwind') || binarySample.includes('__rustc')) {
-    const hasAppKit = /AppKit\.framework/i.test(libBlob) || /SwiftUI\.framework/i.test(libBlob);
-    if (hasAppKit) {
-      return { stack: 'native-swift-objc', evidence: ['AppKit/Swift + embedded Rust core'] };
+    const hasSwift = /SwiftUI\.framework|libswiftCore/i.test(libBlob);
+    if (hasSwift) {
+      return { stack: 'native-swift-objc', evidence: ['Swift/AppKit + Rust core'] };
     }
     return { stack: 'native-rust', evidence: ['Rust Mach-O binary'] };
   }
 
-  if (/AppKit\.framework|SwiftUI\.framework|Foundation\.framework|Safari\.framework|WebKit\.framework|CoreFoundation\.framework/i.test(libBlob)) {
+  if (/AppKit\.framework|SwiftUI\.framework|Foundation\.framework|Safari\.framework|WebKit\.framework|CoreFoundation\.framework|CoreGraphics\.framework|Cocoa\.framework|Carbon\.framework|libobjc\.A\.dylib|libswiftCore/i.test(libBlob)) {
     const ev: string[] = [];
     if (/SwiftUI\.framework/i.test(libBlob)) ev.push('SwiftUI');
     if (/AppKit\.framework/i.test(libBlob)) ev.push('AppKit');
     if (/Safari\.framework/i.test(libBlob)) ev.push('Safari/WebKit');
     if (/Metal\.framework/i.test(libBlob)) ev.push('Metal');
-    return { stack: 'native-swift-objc', evidence: ev.length ? ev : ['Foundation'] };
+    return { stack: 'native-swift-objc', evidence: ev.length ? ev : ['Cocoa / CoreFoundation'] };
+  }
+
+  // Fallback for stub launchers whose main binary dynamically dlopens bundled Cocoa/Swift frameworks.
+  if (fwLower.some((f) => /sparkle|cocoa|swift|appkit/i.test(f))) {
+    return { stack: 'native-swift-objc', evidence: ['Native macOS bundle'] };
   }
 
   return { stack: 'unknown', evidence: [] };
@@ -340,6 +428,21 @@ export async function inspectAppBundle(appPath: string): Promise<StaticBundleAud
   const signerAuthority = authMatch?.[1]?.trim() ?? null;
   const sandboxed = entRes.exitCode === 0 && entRes.stdout.includes('com.apple.security.app-sandbox');
 
+  const loginItems = Array.from(
+    new Set(
+      walk.relativePaths
+        .map((p) => p.match(/^Contents\/Library\/LoginItems\/([^/]+\.app)(?:\/|$)/)?.[1])
+        .filter((x): x is string => Boolean(x))
+    )
+  ).sort();
+  const privilegedHelpers = Array.from(
+    new Set(
+      walk.relativePaths
+        .map((p) => p.match(/^Contents\/Library\/LaunchServices\/([^/]+)$/)?.[1])
+        .filter((x): x is string => Boolean(x))
+    )
+  ).sort();
+
   return {
     appPath,
     bundleId,
@@ -360,5 +463,7 @@ export async function inspectAppBundle(appPath: string): Promise<StaticBundleAud
     staticTelemetrySdks,
     autoUpdaters,
     embeddedFrameworks: frameworks,
+    loginItems,
+    privilegedHelpers,
   };
 }

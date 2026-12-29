@@ -1,0 +1,15 @@
+id: duefocus
+category: time-tracking-focus
+name: DueFocus
+developer: Duefocus
+website: https://duefocus.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: duefocus
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

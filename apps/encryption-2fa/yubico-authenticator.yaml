@@ -1,0 +1,15 @@
+id: yubico-authenticator
+category: encryption-2fa
+name: Yubico Authenticator
+developer: Developers
+website: https://developers.yubico.com/yubioath-flutter/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: yubico-authenticator
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

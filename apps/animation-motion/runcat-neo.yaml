@@ -1,0 +1,15 @@
+id: runcat-neo
+category: animation-motion
+name: RunCat Neo
+developer: Runcat-dev
+website: https://runcat-dev.github.io/RunCatNeo/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: runcat-neo
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

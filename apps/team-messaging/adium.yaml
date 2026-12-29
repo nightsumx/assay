@@ -1,0 +1,15 @@
+id: adium
+category: team-messaging
+name: Adium
+developer: Adium
+website: https://www.adium.im/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: adium
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

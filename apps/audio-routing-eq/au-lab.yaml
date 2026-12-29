@@ -1,0 +1,15 @@
+id: au-lab
+category: audio-routing-eq
+name: AU Lab
+developer: Apple
+website: https://www.apple.com/apple-music/apple-digital-masters/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: au-lab
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

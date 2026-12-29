@@ -1,0 +1,15 @@
+id: couchbase-server-community
+category: social-clients
+name: Couchbase Server
+developer: Couchbase
+website: https://www.couchbase.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: couchbase-server-community
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

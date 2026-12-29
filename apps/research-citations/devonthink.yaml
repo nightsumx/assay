@@ -1,0 +1,15 @@
+id: devonthink
+category: research-citations
+name: DEVONthink
+developer: Devontechnologies
+website: https://www.devontechnologies.com/apps/devonthink
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: devonthink
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

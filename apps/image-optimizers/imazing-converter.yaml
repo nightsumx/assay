@@ -1,0 +1,15 @@
+id: imazing-converter
+category: image-optimizers
+name: iMazing Converter
+developer: Imazing
+website: https://imazing.com/converter
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: imazing-converter
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: freeplane
+category: mindmaps-diagrams
+name: Freeplane
+developer: Docs
+website: https://docs.freeplane.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: freeplane
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

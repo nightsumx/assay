@@ -1,0 +1,15 @@
+id: monal
+category: team-messaging
+name: Monal
+developer: Monal-im
+website: https://monal-im.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: monal
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

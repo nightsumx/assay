@@ -1,0 +1,15 @@
+id: qmk-toolbox
+category: bluetooth-peripherals
+name: QMK Toolbox
+developer: Qmk
+website: https://qmk.fm/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: qmk-toolbox
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

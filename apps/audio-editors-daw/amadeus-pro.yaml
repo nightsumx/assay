@@ -1,0 +1,15 @@
+id: amadeus-pro
+category: audio-editors-daw
+name: Amadeus Pro
+developer: Hairersoft
+website: https://www.hairersoft.com/pro.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: amadeus-pro
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

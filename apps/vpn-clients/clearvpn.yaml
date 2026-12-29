@@ -1,0 +1,15 @@
+id: clearvpn
+category: vpn-clients
+name: ClearVPN
+developer: Clearvpn
+website: https://clearvpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clearvpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

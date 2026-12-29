@@ -1,0 +1,15 @@
+id: pgadmin4
+category: database-clients
+name: pgAdmin4
+developer: Pgadmin
+website: https://www.pgadmin.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pgadmin4
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

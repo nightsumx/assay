@@ -1,0 +1,15 @@
+id: kyokan-bob
+category: dns-adblock-tools
+name: Bob Wallet
+developer: Bobwallet
+website: https://bobwallet.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kyokan-bob
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

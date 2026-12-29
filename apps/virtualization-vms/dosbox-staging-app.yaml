@@ -1,0 +1,15 @@
+id: dosbox-staging-app
+category: virtualization-vms
+name: DOSBox Staging
+developer: dosbox-staging
+website: https://github.com/dosbox-staging/dosbox-staging/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dosbox-staging-app
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

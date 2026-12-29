@@ -1,0 +1,15 @@
+id: clementine
+category: archivers-compressors
+name: Clementine
+developer: Clementine-player
+website: https://www.clementine-player.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clementine
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: true
+  offline_local: true

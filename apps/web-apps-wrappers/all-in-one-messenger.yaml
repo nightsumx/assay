@@ -1,0 +1,15 @@
+id: all-in-one-messenger
+category: web-apps-wrappers
+name: All-in-One Messenger
+developer: Allinone
+website: https://allinone.im/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: all-in-one-messenger
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

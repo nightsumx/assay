@@ -1,0 +1,15 @@
+id: altar-ai
+category: video-meetings
+name: Altar AI
+developer: App
+website: https://app.altar.inc/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: altar-ai
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

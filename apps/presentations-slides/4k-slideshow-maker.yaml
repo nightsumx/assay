@@ -1,0 +1,15 @@
+id: 4k-slideshow-maker
+category: presentations-slides
+name: 4K Slideshow Maker
+developer: 4kdownload
+website: https://www.4kdownload.com/products/product-slideshowmaker
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 4k-slideshow-maker
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

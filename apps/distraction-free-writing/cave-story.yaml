@@ -1,0 +1,15 @@
+id: cave-story
+category: distraction-free-writing
+name: Cave Story
+developer: Cavestory
+website: https://www.cavestory.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cave-story
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

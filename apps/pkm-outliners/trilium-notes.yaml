@@ -1,0 +1,15 @@
+id: trilium-notes
+category: pkm-outliners
+name: TriliumNext Notes
+developer: Triliumnext
+website: https://triliumnext.github.io/Docs/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: trilium-notes
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

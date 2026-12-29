@@ -1,0 +1,15 @@
+id: switchhosts
+category: dns-adblock-tools
+name: SwitchHosts
+developer: Switchhosts
+website: https://switchhosts.vercel.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: switchhosts
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

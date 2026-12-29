@@ -1,0 +1,15 @@
+id: hark
+category: local-llm-runners
+name: Hark
+developer: Hark
+website: https://hark.com/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hark
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

@@ -1,0 +1,15 @@
+id: fission
+category: audio-editors-daw
+name: Fission
+developer: Rogueamoeba
+website: https://rogueamoeba.com/fission/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fission
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

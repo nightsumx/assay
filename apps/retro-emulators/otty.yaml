@@ -1,0 +1,15 @@
+id: otty
+category: retro-emulators
+name: Otty
+developer: Otty
+website: https://otty.sh/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: otty
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

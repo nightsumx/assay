@@ -1,0 +1,15 @@
+id: compositor
+category: research-citations
+name: Compositor
+developer: Compositorapp
+website: https://compositorapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: compositor
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

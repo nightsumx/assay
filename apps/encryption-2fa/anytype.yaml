@@ -1,0 +1,15 @@
+id: anytype
+category: encryption-2fa
+name: Anytype
+developer: Anytype
+website: https://anytype.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: anytype
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

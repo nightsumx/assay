@@ -1,0 +1,15 @@
+id: 8x8-work
+category: video-meetings
+name: 8x8_work
+developer: Docs
+website: https://docs.8x8.com/8x8WebHelp/8x8-work-for-desktop/Content/workd/about-the-app.htm
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 8x8-work
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

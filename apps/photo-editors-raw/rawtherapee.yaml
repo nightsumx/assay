@@ -1,0 +1,15 @@
+id: rawtherapee
+category: photo-editors-raw
+name: RawTherapee
+developer: Rawtherapee
+website: https://rawtherapee.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rawtherapee
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

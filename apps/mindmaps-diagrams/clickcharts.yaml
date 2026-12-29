@@ -1,0 +1,15 @@
+id: clickcharts
+category: mindmaps-diagrams
+name: ClickCharts
+developer: Nchsoftware
+website: https://www.nchsoftware.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clickcharts
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

@@ -1,0 +1,15 @@
+id: netspot
+category: network-analyzers
+name: NetSpot
+developer: Netspotapp
+website: https://www.netspotapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: netspot
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

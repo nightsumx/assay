@@ -1,0 +1,15 @@
+id: micro-snitch
+category: file-transfer-lan
+name: Micro Snitch
+developer: Obdev
+website: https://www.obdev.at/products/microsnitch/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: micro-snitch
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

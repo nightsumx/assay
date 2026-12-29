@@ -1,0 +1,15 @@
+id: virtualbuddy
+category: containers-k8s
+name: VirtualBuddy
+developer: insidegui
+website: https://github.com/insidegui/VirtualBuddy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: virtualbuddy
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

@@ -1,0 +1,15 @@
+id: smartgit
+category: git-clients
+name: SmartGit
+developer: Smartgit
+website: https://www.smartgit.dev/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: smartgit
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

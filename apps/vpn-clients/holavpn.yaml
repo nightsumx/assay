@@ -1,0 +1,15 @@
+id: holavpn
+category: vpn-clients
+name: Hola VPN
+developer: Hola
+website: https://hola.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: holavpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

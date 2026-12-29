@@ -1,0 +1,15 @@
+id: readest
+category: ebook-comic-readers
+name: Readest
+developer: Readest
+website: https://readest.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: readest
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: true
+  offline_local: true

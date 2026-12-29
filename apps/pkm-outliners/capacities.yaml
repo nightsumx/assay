@@ -1,0 +1,15 @@
+id: capacities
+category: pkm-outliners
+name: Capacities
+developer: Capacities
+website: https://capacities.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: capacities
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

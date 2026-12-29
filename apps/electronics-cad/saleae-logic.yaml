@@ -1,0 +1,15 @@
+id: saleae-logic
+category: electronics-cad
+name: Saleae Logic2
+developer: Saleae
+website: https://www.saleae.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: saleae-logic
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

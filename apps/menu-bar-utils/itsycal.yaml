@@ -1,0 +1,15 @@
+id: itsycal
+category: menu-bar-utils
+name: Itsycal
+developer: Mowglii
+website: https://www.mowglii.com/itsycal/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: itsycal
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: there
+category: calendars-scheduling
+name: There
+developer: There
+website: https://there.pm/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: there
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

@@ -1,0 +1,15 @@
+id: orcaslicer
+category: 3d-printing-cnc
+name: Orca Slicer
+developer: OrcaSlicer
+website: https://github.com/OrcaSlicer/OrcaSlicer
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: orcaslicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

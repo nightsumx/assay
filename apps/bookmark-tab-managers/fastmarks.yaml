@@ -1,0 +1,15 @@
+id: fastmarks
+category: bookmark-tab-managers
+name: Fastmarks
+developer: Retina
+website: https://retina.studio/fastmarks/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fastmarks
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: false
+  offline_local: true

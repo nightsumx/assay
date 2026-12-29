@@ -1,0 +1,15 @@
+id: kontur-talk
+category: video-meetings
+name: Kontur Talk
+developer: Kontur
+website: https://kontur.ru/talk
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kontur-talk
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

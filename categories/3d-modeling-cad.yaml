@@ -1,0 +1,23 @@
+id: 3d-modeling-cad
+name: 3D Modeling & CAD
+domain: Photo & Design
+tagline: 3D modeling, sculpting, rendering, and parametric mechanical CAD.
+capabilities:
+  - id: metal_render
+    label: Metal GPU Render
+    description: Apple Silicon Metal viewport / Cycles
+  - id: step_stl_gltf
+    label: STEP / STL / glTF
+    description: Standard CAD and 3D exchange formats
+  - id: parametric
+    label: Parametric / Mod
+    description: Non-destructive modifiers or sketches
+  - id: offline_local
+    label: Offline Local
+    description: Local project files without cloud lock
+metrics:
+  - id: viewport_fps
+    label: 1M Poly Viewport
+    unit: fps
+    direction: higher-is-better
+    description: Orbit FPS on 1M-triangle mesh

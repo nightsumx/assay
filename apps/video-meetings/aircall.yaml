@@ -1,0 +1,15 @@
+id: aircall
+category: video-meetings
+name: Aircall
+developer: Aircall
+website: https://aircall.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aircall
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

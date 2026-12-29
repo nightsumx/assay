@@ -1,0 +1,15 @@
+id: avtouchbar
+category: audio-routing-eq
+name: AVTouchBar
+developer: Avtouchbar
+website: https://www.avtouchbar.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: avtouchbar
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

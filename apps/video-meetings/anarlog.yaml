@@ -1,0 +1,15 @@
+id: anarlog
+category: video-meetings
+name: Anarlog
+developer: Anarlog
+website: https://anarlog.so/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anarlog
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: true
+  no_daemon: true

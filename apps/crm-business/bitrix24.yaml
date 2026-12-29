@@ -1,0 +1,15 @@
+id: bitrix24
+category: crm-business
+name: Bitrix24
+developer: Bitrix24
+website: https://www.bitrix24.com/apps/mobile-and-desktop-apps.php#desktop_app
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bitrix24
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

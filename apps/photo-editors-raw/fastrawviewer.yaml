@@ -1,0 +1,15 @@
+id: fastrawviewer
+category: photo-editors-raw
+name: FastRawViewer
+developer: Fastrawviewer
+website: https://www.fastrawviewer.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fastrawviewer
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: false
+  no_sub: false

@@ -1,0 +1,15 @@
+id: devtoys
+category: dev-utilities
+name: DevToys
+developer: DevToys-app
+website: https://github.com/DevToys-app/DevToys
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: devtoys
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

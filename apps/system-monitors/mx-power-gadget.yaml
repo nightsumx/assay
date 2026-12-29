@@ -1,0 +1,15 @@
+id: mx-power-gadget
+category: system-monitors
+name: Mx Power Gadget
+developer: Seense
+website: https://www.seense.com/menubarstats/mxpg/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mx-power-gadget
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

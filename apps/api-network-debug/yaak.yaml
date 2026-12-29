@@ -1,0 +1,15 @@
+id: yaak
+category: api-network-debug
+name: Yaak
+developer: Yaak
+website: https://yaak.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: yaak
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

@@ -1,0 +1,15 @@
+id: ape
+category: proxy-clash-tools
+name: ApE (A Plasmid Editor)
+developer: Jorgensen
+website: https://jorgensen.biology.utah.edu/wayned/ape/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ape
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

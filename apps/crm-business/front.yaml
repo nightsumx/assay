@@ -1,0 +1,15 @@
+id: front
+category: crm-business
+name: Front
+developer: Front
+website: https://front.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: front
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

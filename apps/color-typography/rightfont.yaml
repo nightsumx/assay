@@ -1,0 +1,15 @@
+id: rightfont
+category: color-typography
+name: RightFont
+developer: Rightfontapp
+website: https://rightfontapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rightfont
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

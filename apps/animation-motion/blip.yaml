@@ -1,0 +1,15 @@
+id: blip
+category: animation-motion
+name: blip
+developer: Blip
+website: https://blip.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blip
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

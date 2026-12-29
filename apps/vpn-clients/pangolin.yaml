@@ -1,0 +1,15 @@
+id: pangolin
+category: vpn-clients
+name: Pangolin
+developer: Pangolin
+website: https://pangolin.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pangolin
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: true
+  no_logs: true

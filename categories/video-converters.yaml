@@ -1,0 +1,23 @@
+id: video-converters
+name: Video Transcoders & Subs
+domain: Media & Audio
+tagline: Batch video encoders, GIF makers, DVD rippers, and subtitle editors.
+capabilities:
+  - id: hw_vt
+    label: Hardware Encode
+    description: Uses Apple VideoToolbox
+  - id: batch_queue
+    label: Batch Queue
+    description: Converts folders of media unattended
+  - id: lossless_remux
+    label: Container Remux
+    description: Switches MKV/MP4 without re-encoding
+  - id: subs_burn
+    label: Subtitle Support
+    description: Muxes or burns SRT/ASS tracks
+metrics:
+  - id: transcode_fps
+    label: 1080p Encode FPS
+    unit: fps
+    direction: higher-is-better
+    description: Average H.265 transcode speed

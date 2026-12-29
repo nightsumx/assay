@@ -1,0 +1,15 @@
+id: doughnut
+category: news-podcasts
+name: Doughnut
+developer: dyerc
+website: https://github.com/dyerc/Doughnut/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: doughnut
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: true
+  menubar_ctrl: true

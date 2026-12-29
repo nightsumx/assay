@@ -1,0 +1,15 @@
+id: the-unarchiver
+category: archivers-compressors
+name: The Unarchiver
+developer: Theunarchiver
+website: https://theunarchiver.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: the-unarchiver
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

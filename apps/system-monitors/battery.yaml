@@ -1,0 +1,15 @@
+id: battery
+category: system-monitors
+name: Battery
+developer: actuallymentor
+website: https://github.com/actuallymentor/battery/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: battery
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

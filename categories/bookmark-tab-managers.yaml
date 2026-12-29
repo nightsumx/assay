@@ -1,0 +1,23 @@
+id: bookmark-tab-managers
+name: Bookmarks & Links
+domain: Browsers & Web
+tagline: Browser pickers, link routers, and bookmark organizers.
+capabilities:
+  - id: url_rules
+    label: URL Routing
+    description: Routes domains to specific browsers/profiles
+  - id: tagging
+    label: Tag & Search
+    description: Instant full-text or tag search
+  - id: browser_ext
+    label: Browser Integration
+    description: Captures active tab with hotkey
+  - id: offline_local
+    label: Local Storage
+    description: Works offline without SaaS lock-in
+metrics:
+  - id: route_ms
+    label: Link Dispatch
+    unit: ms
+    direction: lower-is-better
+    description: Time to open routed URL

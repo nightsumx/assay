@@ -1,0 +1,23 @@
+id: disk-usb-tools
+name: Disk & USB Flashers
+domain: System & Lifestyle
+tagline: SD/USB image flashers, NTFS drivers, SMART health, and disk utilities.
+capabilities:
+  - id: verify_write
+    label: Write Verification
+    description: Checksum-verifies flashed images
+  - id: apfs_ntfs
+    label: Multi-Filesystem
+    description: APFS, ExFAT, ext4, or NTFS support
+  - id: smart_health
+    label: SMART / Speed
+    description: Drive health diagnostics or benchmarks
+  - id: offline_local
+    label: 100% Local
+    description: No telemetry while touching raw disks
+metrics:
+  - id: flash_verify_mbps
+    label: Flash Speed
+    unit: MB/s
+    direction: higher-is-better
+    description: Sequential USB 3 write + verify

@@ -1,0 +1,15 @@
+id: scilab
+category: math-statistics
+name: Scilab
+developer: Scilab
+website: https://www.scilab.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: scilab
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

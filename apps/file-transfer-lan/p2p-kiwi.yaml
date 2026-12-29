@@ -1,0 +1,15 @@
+id: p2p-kiwi
+category: file-transfer-lan
+name: p2p.kiwi
+developer: P2p
+website: https://p2p.kiwi/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: p2p-kiwi
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

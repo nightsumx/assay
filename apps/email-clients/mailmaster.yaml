@@ -1,0 +1,15 @@
+id: mailmaster
+category: email-clients
+name: NetEase Mail Master
+developer: Dashi
+website: https://dashi.163.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mailmaster
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

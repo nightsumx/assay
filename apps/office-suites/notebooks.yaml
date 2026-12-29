@@ -1,0 +1,15 @@
+id: notebooks
+category: office-suites
+name: Notebooks
+developer: Notebooksapp
+website: https://www.notebooksapp.com/mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: notebooks
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

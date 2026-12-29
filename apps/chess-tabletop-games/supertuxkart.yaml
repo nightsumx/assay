@@ -1,0 +1,15 @@
+id: supertuxkart
+category: chess-tabletop-games
+name: SuperTuxKart
+developer: Supertuxkart
+website: https://supertuxkart.net/Main_Page
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: supertuxkart
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

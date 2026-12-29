@@ -1,0 +1,15 @@
+id: duplicateaudiofinder
+category: crm-business
+name: Duplicate Audio Finder
+developer: Speechpulse
+website: https://speechpulse.com/avbeam-software-store/duplicateaudiofinder/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: duplicateaudiofinder
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

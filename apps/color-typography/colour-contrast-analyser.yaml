@@ -1,0 +1,15 @@
+id: colour-contrast-analyser
+category: color-typography
+name: Colour Contrast Analyser
+developer: Tpgi
+website: https://www.tpgi.com/color-contrast-checker/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: colour-contrast-analyser
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: true
+  offline_local: true

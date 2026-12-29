@@ -1,0 +1,15 @@
+id: batchoutput-pdf
+category: pdf-readers-editors
+name: BatchOutput PDF
+developer: Zevrix
+website: https://zevrix.com/batchoutputpdf/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: batchoutput-pdf
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

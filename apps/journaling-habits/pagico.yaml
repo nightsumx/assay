@@ -1,0 +1,15 @@
+id: pagico
+category: journaling-habits
+name: Pagico
+developer: Pagico
+website: https://www.pagico.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pagico
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

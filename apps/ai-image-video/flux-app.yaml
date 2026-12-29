@@ -1,0 +1,15 @@
+id: flux-app
+category: ai-image-video
+name: f.lux
+developer: Justgetflux
+website: https://justgetflux.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flux-app
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

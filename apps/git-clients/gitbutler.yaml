@@ -1,0 +1,15 @@
+id: gitbutler
+category: git-clients
+name: GitButler
+developer: Gitbutler
+website: https://gitbutler.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gitbutler
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

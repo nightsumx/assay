@@ -1,0 +1,15 @@
+id: unity-hub
+category: mobile-cross-dev
+name: Unity Hub
+developer: Docs
+website: https://docs.unity.com/en-us/hub
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: unity-hub
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

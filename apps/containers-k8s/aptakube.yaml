@@ -1,0 +1,15 @@
+id: aptakube
+category: containers-k8s
+name: Aptakube
+developer: Aptakube
+website: https://aptakube.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aptakube
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: false
+  cli_compat: false

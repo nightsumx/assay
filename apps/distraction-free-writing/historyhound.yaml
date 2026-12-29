@@ -1,0 +1,15 @@
+id: historyhound
+category: distraction-free-writing
+name: HistoryHound
+developer: Stclairsoft
+website: https://www.stclairsoft.com/HistoryHound/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: historyhound
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

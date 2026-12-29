@@ -1,0 +1,23 @@
+id: dev-utilities
+name: Dev Toolboxes & Hex
+domain: Dev & Code
+tagline: Offline developer toolboxes, JSON/regex testers, hex editors, and docs.
+capabilities:
+  - id: offline_local
+    label: 100% Offline
+    description: Processes sensitive payloads locally
+  - id: large_files
+    label: Large File Safe
+    description: Opens multi-GB JSON or binary files
+  - id: clipboard_detect
+    label: Smart Detect
+    description: Auto-detects JWT, JSON, Base64, Unix time
+  - id: native_ui
+    label: Fast Launch
+    description: Instant single-window utility
+metrics:
+  - id: open_100mb_ms
+    label: 100 MB File Open
+    unit: ms
+    direction: lower-is-better
+    description: Time to load 100 MB payload

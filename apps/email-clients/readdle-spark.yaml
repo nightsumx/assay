@@ -1,0 +1,15 @@
+id: readdle-spark
+category: email-clients
+name: Spark
+developer: Sparkmailapp
+website: https://sparkmailapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: readdle-spark
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

@@ -1,0 +1,15 @@
+id: beardie
+category: keyboard-mouse-tools
+name: Beardie
+developer: Stillness-2
+website: https://github.com/Stillness-2/beardie
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: beardie
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: cc-switch
+category: ai-coding-agents
+name: CC Switch
+developer: farion1231
+website: https://github.com/farion1231/cc-switch
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cc-switch
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

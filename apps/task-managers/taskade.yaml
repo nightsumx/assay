@@ -1,0 +1,15 @@
+id: taskade
+category: task-managers
+name: Taskade
+developer: Taskade
+website: https://www.taskade.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: taskade
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

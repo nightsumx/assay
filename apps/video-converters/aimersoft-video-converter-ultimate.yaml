@@ -1,0 +1,15 @@
+id: aimersoft-video-converter-ultimate
+category: video-converters
+name: Aimersoft Video Converter Ultimate
+developer: Aimersoft
+website: https://www.aimersoft.com/video-converter-ultimate.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aimersoft-video-converter-ultimate
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

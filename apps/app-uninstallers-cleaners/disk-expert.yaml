@@ -1,0 +1,15 @@
+id: disk-expert
+category: app-uninstallers-cleaners
+name: Disk Expert
+developer: Nektony
+website: https://nektony.com/disk-expert
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: disk-expert
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

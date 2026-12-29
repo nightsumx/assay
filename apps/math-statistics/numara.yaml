@@ -1,0 +1,15 @@
+id: numara
+category: math-statistics
+name: Numara
+developer: Numara
+website: https://numara.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: numara
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

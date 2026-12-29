@@ -1,0 +1,15 @@
+id: mia-for-gmail
+category: email-clients
+name: Mia for Gmail
+developer: Miaforgmail
+website: https://www.miaforgmail.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mia-for-gmail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

@@ -1,0 +1,15 @@
+id: metamer
+category: metadata-taggers
+name: Metamer
+developer: Eclecticlight
+website: https://eclecticlight.co/xattred-sandstrip-xattr-tools/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: metamer
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

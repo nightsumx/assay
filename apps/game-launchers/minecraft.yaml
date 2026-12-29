@@ -1,0 +1,15 @@
+id: minecraft
+category: game-launchers
+name: Minecraft
+developer: Minecraft
+website: https://minecraft.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: minecraft
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

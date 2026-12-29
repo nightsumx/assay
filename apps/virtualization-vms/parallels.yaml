@@ -1,0 +1,15 @@
+id: parallels
+category: virtualization-vms
+name: Parallels Desktop
+developer: Parallels
+website: https://www.parallels.com/products/desktop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: parallels
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

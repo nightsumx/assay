@@ -1,0 +1,15 @@
+id: musescore
+category: typing-flashcards
+name: MuseScore
+developer: Musescore
+website: https://musescore.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: musescore
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

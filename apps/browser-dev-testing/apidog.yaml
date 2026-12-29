@@ -1,0 +1,15 @@
+id: apidog
+category: browser-dev-testing
+name: Apidog
+developer: Apidog
+website: https://apidog.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: apidog
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

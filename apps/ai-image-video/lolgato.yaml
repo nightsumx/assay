@@ -1,0 +1,15 @@
+id: lolgato
+category: ai-image-video
+name: Lolgato
+developer: raine
+website: https://github.com/raine/Lolgato/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lolgato
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: true
+  offline_local: true

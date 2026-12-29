@@ -1,0 +1,15 @@
+id: gearboy
+category: retro-emulators
+name: Gearboy
+developer: drhelius
+website: https://github.com/drhelius/Gearboy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gearboy
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

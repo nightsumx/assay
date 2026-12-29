@@ -1,0 +1,15 @@
+id: 8bitdo-firmware-updater
+category: bluetooth-peripherals
+name: 8BitDo Firmware Updater
+developer: Support
+website: https://support.8bitdo.com/firmware-updater.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 8bitdo-firmware-updater
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

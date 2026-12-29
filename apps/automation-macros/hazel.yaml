@@ -1,0 +1,15 @@
+id: hazel
+category: automation-macros
+name: Hazel
+developer: Noodlesoft
+website: https://www.noodlesoft.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hazel
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

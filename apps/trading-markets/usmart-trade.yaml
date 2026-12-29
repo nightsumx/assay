@@ -1,0 +1,15 @@
+id: usmart-trade
+category: trading-markets
+name: uSMART Trade
+developer: Usmartglobal
+website: https://www.usmartglobal.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: usmart-trade
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

@@ -1,0 +1,15 @@
+id: chatwise
+category: local-llm-runners
+name: ChatWise
+developer: Chatwise
+website: https://chatwise.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chatwise
+capabilities:
+  metal_mlx: true
+  openai_api: false
+  gguf_import: false
+  airgap: true

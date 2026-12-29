@@ -1,0 +1,15 @@
+id: nteract
+category: data-science-bi
+name: nteract
+developer: nteract
+website: https://github.com/nteract/desktop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nteract
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

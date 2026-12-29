@@ -1,0 +1,15 @@
+id: omegat
+category: translation-dictionaries
+name: OmegaT
+developer: Omegat
+website: https://omegat.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omegat
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

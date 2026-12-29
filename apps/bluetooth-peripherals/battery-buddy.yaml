@@ -1,0 +1,15 @@
+id: battery-buddy
+category: bluetooth-peripherals
+name: Battery Buddy
+developer: Batterybuddy
+website: https://batterybuddy.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: battery-buddy
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

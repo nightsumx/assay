@@ -1,0 +1,23 @@
+id: time-tracking-focus
+name: Time Trackers & Focus
+domain: Communication & Work
+tagline: Automatic time trackers, Pomodoro timers, and website blockers.
+capabilities:
+  - id: auto_track
+    label: Auto Activity Log
+    description: Logs active window/project automatically
+  - id: pomodoro
+    label: Focus / Pomodoro
+    description: Structured work/break intervals
+  - id: local_privacy
+    label: Local Time Data
+    description: Keeps activity logs on your own Mac
+  - id: csv_export
+    label: Timesheet Export
+    description: Exports billable hours to CSV/JSON
+metrics:
+  - id: idle_cpu_pct
+    label: Background CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU usage while tracking silently

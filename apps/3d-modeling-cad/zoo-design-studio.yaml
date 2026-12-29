@@ -1,0 +1,15 @@
+id: zoo-design-studio
+category: 3d-modeling-cad
+name: Zoo Design Studio
+developer: Zoo
+website: https://zoo.dev/design-studio
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: zoo-design-studio
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: profit
+category: trading-markets
+name: Profit
+developer: Nelogica
+website: https://www.nelogica.com.br/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: profit
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

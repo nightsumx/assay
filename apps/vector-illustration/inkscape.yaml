@@ -1,0 +1,15 @@
+id: inkscape
+category: vector-illustration
+name: Inkscape
+developer: Inkscape
+website: https://inkscape.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: inkscape
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

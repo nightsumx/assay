@@ -1,0 +1,15 @@
+id: protonvpn
+category: vpn-clients
+name: ProtonVPN
+developer: Protonvpn
+website: https://protonvpn.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: protonvpn
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

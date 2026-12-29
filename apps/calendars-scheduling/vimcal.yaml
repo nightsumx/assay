@@ -1,0 +1,15 @@
+id: vimcal
+category: calendars-scheduling
+name: Vimcal
+developer: Vimcal
+website: https://vimcal.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vimcal
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

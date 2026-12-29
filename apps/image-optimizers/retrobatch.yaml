@@ -1,0 +1,15 @@
+id: retrobatch
+category: image-optimizers
+name: Retrobatch
+developer: Flyingmeat
+website: https://flyingmeat.com/retrobatch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: retrobatch
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

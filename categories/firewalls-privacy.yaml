@@ -1,0 +1,23 @@
+id: firewalls-privacy
+name: Firewalls & Privacy
+domain: Security & Network
+tagline: Application firewalls, outbound connection monitors, and malware scanners.
+capabilities:
+  - id: per_app_fw
+    label: Per-App Rules
+    description: Blocks or alerts per binary/domain
+  - id: ne_extension
+    label: Network Extension
+    description: Modern Apple NetworkExtension (no kext)
+  - id: zero_cloud
+    label: 100% Local
+    description: No cloud telemetry required to inspect
+  - id: live_log
+    label: Live Traffic Log
+    description: Real-time connection visibility
+metrics:
+  - id: rule_eval_us
+    label: Filter Overhead
+    unit: µs
+    direction: lower-is-better
+    description: Latency added per new socket

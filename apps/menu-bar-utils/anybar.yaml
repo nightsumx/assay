@@ -1,0 +1,15 @@
+id: anybar
+category: menu-bar-utils
+name: AnyBar
+developer: tonsky
+website: https://github.com/tonsky/AnyBar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anybar
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

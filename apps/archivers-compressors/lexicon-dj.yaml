@@ -1,0 +1,15 @@
+id: lexicon-dj
+category: archivers-compressors
+name: Lexicon
+developer: Lexicondj
+website: https://www.lexicondj.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lexicon-dj
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

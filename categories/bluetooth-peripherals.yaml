@@ -1,0 +1,23 @@
+id: bluetooth-peripherals
+name: Bluetooth & Peripherals
+domain: System & Lifestyle
+tagline: AirPods switchers, Bluetooth battery monitors, and hardware utilities.
+capabilities:
+  - id: instant_connect
+    label: 1-Click Connect
+    description: Fast AirPods/headphone switching
+  - id: battery_status
+    label: Battery Readout
+    description: Menu bar battery for mouse/keyboard/buds
+  - id: firmware_cfg
+    label: Device Config
+    description: Remaps hardware profiles on-device
+  - id: low_overhead
+    label: Low Daemon Tax
+    description: No bloated background suite
+metrics:
+  - id: idle_ram_mb
+    label: Resident RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory staying resident in menu bar

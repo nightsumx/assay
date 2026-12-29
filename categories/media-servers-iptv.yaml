@@ -1,0 +1,23 @@
+id: media-servers-iptv
+name: Media Servers & TV
+domain: Media & Audio
+tagline: Home theater frontends, Plex/Jellyfin clients, DLNA, and IPTV players.
+capabilities:
+  - id: hw_decode
+    label: 4K HDR Decode
+    description: Hardware HEVC/AV1/Dolby decoding
+  - id: direct_play
+    label: Direct Play
+    description: Plays MKV/ASS without server transcoding
+  - id: remote_ctrl
+    label: Remote / Gamepad
+    description: 10-foot living-room UI navigation
+  - id: local_lan
+    label: LAN Local
+    description: Streams directly over local network
+metrics:
+  - id: decode_4k_cpu_pct
+    label: 4K Playback CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU usage during 4K60 playback

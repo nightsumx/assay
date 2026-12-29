@@ -1,0 +1,15 @@
+id: energiza
+category: system-monitors
+name: Energiza Pro
+developer: Appgineers
+website: https://appgineers.de/energiza/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: energiza
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

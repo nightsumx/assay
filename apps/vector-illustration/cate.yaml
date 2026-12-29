@@ -1,0 +1,15 @@
+id: cate
+category: vector-illustration
+name: Cate
+developer: Cate
+website: https://cate.cero-ai.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cate
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

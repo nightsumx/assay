@@ -1,0 +1,15 @@
+id: carbon-copy-cloner
+category: backup-cloning
+name: Carbon Copy Cloner
+developer: Bombich
+website: https://bombich.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: carbon-copy-cloner
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

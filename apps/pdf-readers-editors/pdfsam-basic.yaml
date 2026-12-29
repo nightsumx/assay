@@ -1,0 +1,15 @@
+id: pdfsam-basic
+category: pdf-readers-editors
+name: PDFsam Basic
+developer: Pdfsam
+website: https://pdfsam.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pdfsam-basic
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: true
+  ocr_text: true

@@ -1,0 +1,15 @@
+id: little-snitch
+category: firewalls-privacy
+name: Little Snitch
+developer: Obdev
+website: https://www.obdev.at/products/littlesnitch/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: little-snitch
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

@@ -1,0 +1,15 @@
+id: cacher
+category: automation-macros
+name: Cacher
+developer: Cacher
+website: https://www.cacher.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cacher
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

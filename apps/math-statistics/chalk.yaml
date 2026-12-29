@@ -1,0 +1,15 @@
+id: chalk
+category: math-statistics
+name: Chalk
+developer: Chachatelier
+website: https://www.chachatelier.fr/chalk/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: chalk
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

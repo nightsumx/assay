@@ -1,0 +1,15 @@
+id: gemini
+category: app-uninstallers-cleaners
+name: Gemini
+developer: Macpaw
+website: https://macpaw.com/gemini
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gemini
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: nrf-connect
+category: mobile-cross-dev
+name: nRF Connect for Desktop
+developer: Nordicsemi
+website: https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-Desktop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nrf-connect
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

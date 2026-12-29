@@ -1,0 +1,15 @@
+id: airserver
+category: media-servers-iptv
+name: AirServer
+developer: Airserver
+website: https://www.airserver.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airserver
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: false
+  local_lan: true

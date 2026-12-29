@@ -1,0 +1,15 @@
+id: amiberry
+category: proxy-clash-tools
+name: Amiberry
+developer: Amiberry
+website: https://amiberry.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: amiberry
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

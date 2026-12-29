@@ -1,0 +1,15 @@
+id: relay
+category: journaling-habits
+name: Relay
+developer: msllrs
+website: https://github.com/msllrs/relay/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: relay
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

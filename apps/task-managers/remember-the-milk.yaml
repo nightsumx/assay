@@ -1,0 +1,15 @@
+id: remember-the-milk
+category: task-managers
+name: Remember The Milk
+developer: Rememberthemilk
+website: https://www.rememberthemilk.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: remember-the-milk
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

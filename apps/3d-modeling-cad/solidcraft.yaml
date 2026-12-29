@@ -1,0 +1,15 @@
+id: solidcraft
+category: 3d-modeling-cad
+name: SolidCraft
+developer: Solidcraft
+website: https://solidcraft.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: solidcraft
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: true
+  offline_local: true

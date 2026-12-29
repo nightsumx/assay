@@ -1,0 +1,15 @@
+id: unite
+category: web-apps-wrappers
+name: Unite
+developer: Bzgapps
+website: https://bzgapps.com/unite
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: unite
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

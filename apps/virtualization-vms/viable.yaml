@@ -1,0 +1,15 @@
+id: viable
+category: virtualization-vms
+name: Viable
+developer: Eclecticlight
+website: https://eclecticlight.co/virtualisation-on-apple-silicon/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: viable
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

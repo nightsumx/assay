@@ -1,0 +1,15 @@
+id: master-pdf-editor
+category: pdf-readers-editors
+name: Master PDF Editor
+developer: Code-industry
+website: https://code-industry.net/masterpdfeditor/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: master-pdf-editor
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

@@ -1,0 +1,15 @@
+id: lehreroffice
+category: typing-flashcards
+name: LehrerOffice
+developer: Cmi-bildung
+website: https://www.cmi-bildung.ch/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lehreroffice
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

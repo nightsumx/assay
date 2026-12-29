@@ -1,0 +1,23 @@
+id: mobile-cross-dev
+name: Mobile & Embedded Dev
+domain: Dev & Code
+tagline: Android, iOS, Flutter, Arduino, and hardware/serial development IDEs.
+capabilities:
+  - id: device_bridge
+    label: Device Bridge
+    description: Connects to USB devices or simulators
+  - id: live_debug
+    label: Live Inspector
+    description: Logs, network, or state debugging
+  - id: apple_silicon
+    label: Apple Silicon
+    description: Native arm64 host tooling
+  - id: offline_local
+    label: Local Build
+    description: Builds without cloud dependency
+metrics:
+  - id: cold_launch_ms
+    label: IDE Cold Start
+    unit: ms
+    direction: lower-is-better
+    description: Time from click to interactive workspace

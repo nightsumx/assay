@@ -1,0 +1,15 @@
+id: proton-drive
+category: cloud-storage-sync
+name: Proton Drive
+developer: Proton
+website: https://proton.me/drive
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proton-drive
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

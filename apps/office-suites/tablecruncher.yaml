@@ -1,0 +1,15 @@
+id: tablecruncher
+category: office-suites
+name: Tablecruncher
+developer: Tablecruncher
+website: https://tablecruncher.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tablecruncher
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

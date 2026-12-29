@@ -1,0 +1,15 @@
+id: meetingbar
+category: menu-bar-utils
+name: MeetingBar
+developer: leits
+website: https://github.com/leits/MeetingBar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: meetingbar
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

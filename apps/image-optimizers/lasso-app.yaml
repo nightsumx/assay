@@ -1,0 +1,15 @@
+id: lasso-app
+category: image-optimizers
+name: Lasso
+developer: Thelasso
+website: https://thelasso.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lasso-app
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

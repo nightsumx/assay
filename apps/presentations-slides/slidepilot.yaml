@@ -1,0 +1,15 @@
+id: slidepilot
+category: presentations-slides
+name: SlidePilot
+developer: Slidepilotapp
+website: https://slidepilotapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: slidepilot
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: true
+  offline_local: true

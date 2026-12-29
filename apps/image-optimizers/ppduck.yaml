@@ -1,0 +1,15 @@
+id: ppduck
+category: image-optimizers
+name: PPDuck
+developer: Ppduck
+website: https://ppduck.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ppduck
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: commander-one
+category: file-managers
+name: Commander One
+developer: Mac
+website: https://mac.eltima.com/file-manager.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: commander-one
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

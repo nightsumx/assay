@@ -1,0 +1,15 @@
+id: yuque
+category: pkm-outliners
+name: Yuque
+developer: Yuque
+website: https://www.yuque.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: yuque
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

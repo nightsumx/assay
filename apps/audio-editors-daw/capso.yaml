@@ -1,0 +1,15 @@
+id: capso
+category: audio-editors-daw
+name: Capso
+developer: lzhgus
+website: https://github.com/lzhgus/Capso
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: capso
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: true
+  offline_local: true

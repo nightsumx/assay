@@ -1,0 +1,15 @@
+id: astro-editor
+category: proxy-clash-tools
+name: Astro Editor
+developer: Astroeditor
+website: https://astroeditor.danny.is/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: astro-editor
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

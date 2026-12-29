@@ -1,0 +1,15 @@
+id: mailx
+category: email-clients
+name: MailX
+developer: Mailxapp
+website: https://mailxapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mailx
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: true
+  pgp_smime: true

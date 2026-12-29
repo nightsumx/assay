@@ -1,0 +1,15 @@
+id: flashspace
+category: disk-usb-tools
+name: FlashSpace
+developer: wojciech-kulik
+website: https://github.com/wojciech-kulik/FlashSpace
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: flashspace
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: true
+  offline_local: true

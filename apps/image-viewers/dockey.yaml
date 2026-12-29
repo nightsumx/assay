@@ -1,0 +1,15 @@
+id: dockey
+category: image-viewers
+name: dockey
+developer: Dockey
+website: https://dockey.publicspace.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dockey
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

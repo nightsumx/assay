@@ -1,0 +1,15 @@
+id: contexts
+category: animation-motion
+name: Contexts
+developer: Contexts
+website: https://contexts.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: contexts
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

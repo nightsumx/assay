@@ -1,0 +1,15 @@
+id: nightfall
+category: display-monitor-tools
+name: Nightfall
+developer: r-thomson
+website: https://github.com/r-thomson/Nightfall/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nightfall
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

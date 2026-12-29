@@ -1,0 +1,15 @@
+id: cloud189
+category: cloud-storage-sync
+name: Cloud189
+developer: Cloud
+website: https://cloud.189.cn/web/static/download-client/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cloud189
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

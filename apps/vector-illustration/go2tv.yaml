@@ -1,0 +1,15 @@
+id: go2tv
+category: vector-illustration
+name: Go2TV
+developer: alexballas
+website: https://github.com/alexballas/go2tv
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: go2tv
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

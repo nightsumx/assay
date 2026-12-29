@@ -1,0 +1,15 @@
+id: freellmapi
+category: local-llm-runners
+name: FreeLLMAPI
+developer: Freellmapi
+website: https://freellmapi.co/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: freellmapi
+capabilities:
+  metal_mlx: true
+  openai_api: true
+  gguf_import: true
+  airgap: true

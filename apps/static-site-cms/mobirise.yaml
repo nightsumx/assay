@@ -1,0 +1,15 @@
+id: mobirise
+category: static-site-cms
+name: Mobirise
+developer: Mobirise
+website: https://mobirise.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mobirise
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

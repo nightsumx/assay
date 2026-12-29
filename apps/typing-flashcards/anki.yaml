@@ -1,0 +1,15 @@
+id: anki
+category: typing-flashcards
+name: Anki
+developer: Apps
+website: https://apps.ankiweb.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anki
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

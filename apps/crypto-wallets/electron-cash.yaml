@@ -1,0 +1,15 @@
+id: electron-cash
+category: crypto-wallets
+name: Electron Cash
+developer: Electroncash
+website: https://electroncash.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: electron-cash
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

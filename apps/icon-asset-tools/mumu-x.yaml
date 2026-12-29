@@ -1,0 +1,15 @@
+id: mumu-x
+category: icon-asset-tools
+name: Mumu X
+developer: Getmumu
+website: https://getmumu.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mumu-x
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

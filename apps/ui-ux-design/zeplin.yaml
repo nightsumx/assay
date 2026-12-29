@@ -1,0 +1,15 @@
+id: zeplin
+category: ui-ux-design
+name: Zeplin
+developer: Zeplin
+website: https://zeplin.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: zeplin
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

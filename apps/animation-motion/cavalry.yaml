@@ -1,0 +1,15 @@
+id: cavalry
+category: animation-motion
+name: Cavalry
+developer: Cavalry
+website: https://cavalry.studio/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cavalry
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: redis-insight
+category: database-clients
+name: Redis Insight
+developer: Redis
+website: https://redis.io/insight/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: redis-insight
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

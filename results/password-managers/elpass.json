@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "elpass",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T03:37:46.778Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Elpass.app (cask:elpass)",
+    "bundleId": "app.elpass.macos",
+    "version": "539",
+    "shortVersion": "2.0.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 40193707,
+    "physicalBytes": 40845312,
+    "fileCount": 258,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Surge Networks Inc. (YCKFLA6N72)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Bugsnag.framework",
+      "MASShortcut.framework",
+      "MMMarkdown.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "OpenSSL.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

@@ -1,0 +1,15 @@
+id: file-juicer
+category: office-suites
+name: File Juicer
+developer: Echoone
+website: https://echoone.com/filejuicer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: file-juicer
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

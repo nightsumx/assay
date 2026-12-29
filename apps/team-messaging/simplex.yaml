@@ -1,0 +1,15 @@
+id: simplex
+category: team-messaging
+name: SimpleX Chat
+developer: Simplex
+website: https://simplex.chat/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: simplex
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

@@ -1,0 +1,23 @@
+id: automation-macros
+name: Automation & Snippets
+domain: Capture & Desktop
+tagline: Workflow automation, macro runners, and text expanders.
+capabilities:
+  - id: triggers
+    label: Event Triggers
+    description: Runs on hotkeys, folders, or app events
+  - id: text_expand
+    label: Text Expansion
+    description: Expands abbreviations system-wide
+  - id: scripting
+    label: Scriptable
+    description: Supports Shell, AppleScript, or Lua/JS
+  - id: offline_local
+    label: Local Execution
+    description: Runs automations locally
+metrics:
+  - id: trigger_latency_ms
+    label: Trigger Latency
+    unit: ms
+    direction: lower-is-better
+    description: Delay from hotkey to action

@@ -1,0 +1,15 @@
+id: freepdf
+category: rss-read-later
+name: FreePDF
+developer: zstar1003
+website: https://github.com/zstar1003/FreePDF
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: freepdf
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

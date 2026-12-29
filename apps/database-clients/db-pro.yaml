@@ -1,0 +1,15 @@
+id: db-pro
+category: database-clients
+name: DB Pro
+developer: Dbpro
+website: https://www.dbpro.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: db-pro
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

@@ -1,0 +1,15 @@
+id: todoist-app
+category: task-managers
+name: Todoist
+developer: Todoist
+website: https://todoist.com/home
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: todoist-app
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

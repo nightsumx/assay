@@ -1,0 +1,15 @@
+id: switchy
+category: animation-motion
+name: Switchy
+developer: Mangobuns
+website: https://mangobuns.com/switchy/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: switchy
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

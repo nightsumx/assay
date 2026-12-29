@@ -1,0 +1,15 @@
+id: keycue
+category: typing-flashcards
+name: KeyCue
+developer: Ergonis
+website: https://ergonis.com/keycue
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keycue
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: false
+  open_decks: false

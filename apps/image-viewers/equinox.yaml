@@ -1,0 +1,15 @@
+id: equinox
+category: image-viewers
+name: Equinox
+developer: Equinoxmac
+website: https://equinoxmac.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: equinox
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

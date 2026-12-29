@@ -1,0 +1,15 @@
+id: burp-suite
+category: social-clients
+name: Burp Suite Community Edition
+developer: Portswigger
+website: https://portswigger.net/burp/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: burp-suite
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

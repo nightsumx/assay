@@ -1,0 +1,15 @@
+id: figcraft
+category: typing-flashcards
+name: FigCraft
+developer: Getartcraft
+website: https://getartcraft.com/apps/figcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: figcraft
+capabilities:
+  srs_algo: true
+  offline_study: true
+  media_cards: true
+  open_decks: true

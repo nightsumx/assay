@@ -1,0 +1,23 @@
+id: image-viewers
+name: Image Viewers & Galleries
+domain: Photo & Design
+tagline: Instant image viewers, reference boards, and photo asset managers.
+capabilities:
+  - id: instant_open
+    label: Instant Open
+    description: Sub-50ms folder image browsing
+  - id: modern_formats
+    label: WebP / AVIF / HEIC
+    description: Native support for modern & RAW formats
+  - id: color_managed
+    label: Color Managed
+    description: Honors Display P3 and ICC profiles
+  - id: keyboard_cull
+    label: Rapid Culling
+    description: Arrow-key triage, rate, and delete
+metrics:
+  - id: next_img_ms
+    label: Next-Image Latency
+    unit: ms
+    direction: lower-is-better
+    description: Time to decode next 24MP photo

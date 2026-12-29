@@ -1,0 +1,15 @@
+id: wolfram-engine
+category: math-statistics
+name: Wolfram Engine
+developer: Wolfram
+website: https://www.wolfram.com/engine/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wolfram-engine
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

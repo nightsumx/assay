@@ -1,0 +1,15 @@
+id: podman-desktop
+category: containers-k8s
+name: Podman Desktop
+developer: Podman-desktop
+website: https://podman-desktop.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: podman-desktop
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

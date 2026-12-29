@@ -1,0 +1,15 @@
+id: favro
+category: network-analyzers
+name: Favro
+developer: Favro
+website: https://www.favro.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: favro
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

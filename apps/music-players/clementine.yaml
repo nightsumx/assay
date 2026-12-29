@@ -1,0 +1,15 @@
+id: clementine
+category: music-players
+name: Clementine
+developer: Clementine-player
+website: https://www.clementine-player.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clementine
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: true
+  local_lib: true

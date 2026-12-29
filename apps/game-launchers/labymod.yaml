@@ -1,0 +1,15 @@
+id: labymod
+category: game-launchers
+name: LabyMod Launcher
+developer: Labymod
+website: https://labymod.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: labymod
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

@@ -1,0 +1,15 @@
+id: companion-satellite
+category: gis-mapping
+name: Bitfocus Satellite
+developer: Bitfocus
+website: https://bitfocus.io/companion-satellite
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: companion-satellite
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

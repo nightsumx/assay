@@ -1,0 +1,15 @@
+id: geotag
+category: metadata-taggers
+name: GeoTag
+developer: Snafu
+website: https://www.snafu.org/GeoTag/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: geotag
+capabilities:
+  batch_tag: true
+  online_lookup: true
+  exif_strip: false
+  lossless_meta: false

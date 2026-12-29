@@ -1,0 +1,15 @@
+id: paparazzi
+category: image-optimizers
+name: Paparazzi!
+developer: Derailer
+website: https://derailer.org/paparazzi/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: paparazzi
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

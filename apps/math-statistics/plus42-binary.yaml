@@ -1,0 +1,15 @@
+id: plus42-binary
+category: math-statistics
+name: Plus42 Binary
+developer: Thomasokken
+website: https://thomasokken.com/plus42/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: plus42-binary
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

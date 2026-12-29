@@ -1,0 +1,15 @@
+id: xbar
+category: automation-macros
+name: xbar
+developer: Xbarapp
+website: https://xbarapp.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: xbar
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

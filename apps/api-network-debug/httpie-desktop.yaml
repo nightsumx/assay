@@ -1,0 +1,15 @@
+id: httpie-desktop
+category: api-network-debug
+name: HTTPie for Desktop
+developer: Httpie
+website: https://httpie.io/product
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: httpie-desktop
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: true
+  no_login: true

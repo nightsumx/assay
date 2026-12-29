@@ -1,0 +1,15 @@
+id: file-juicer
+category: presentations-slides
+name: File Juicer
+developer: Echoone
+website: https://echoone.com/filejuicer/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: file-juicer
+capabilities:
+  md_slides: true
+  presenter_view: true
+  pdf_export: false
+  offline_local: true

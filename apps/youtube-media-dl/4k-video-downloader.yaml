@@ -1,0 +1,15 @@
+id: 4k-video-downloader
+category: youtube-media-dl
+name: 4K Video Downloader Plus
+developer: 4kdownload
+website: https://www.4kdownload.com/products/videodownloader
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 4k-video-downloader+
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

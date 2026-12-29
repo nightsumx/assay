@@ -1,0 +1,15 @@
+id: expo-orbit
+category: vector-illustration
+name: Expo Orbit
+developer: expo
+website: https://github.com/expo/orbit/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: expo-orbit
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

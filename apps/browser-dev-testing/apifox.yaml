@@ -1,0 +1,15 @@
+id: apifox
+category: browser-dev-testing
+name: Apifox
+developer: apifox
+website: https://github.com/apifox/apifox
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: apifox
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

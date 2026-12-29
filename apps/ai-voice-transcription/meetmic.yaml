@@ -1,0 +1,15 @@
+id: meetmic
+category: ai-voice-transcription
+name: MeetMic
+developer: Meetmic
+website: https://meetmic.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: meetmic
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

@@ -1,0 +1,23 @@
+id: retro-emulators
+name: Retro Emulators
+domain: System & Lifestyle
+tagline: Console, handheld, and arcade emulators tuned for Apple Silicon.
+capabilities:
+  - id: metal_vulkan
+    label: Metal / MoltenVK
+    description: Hardware-accelerated Apple Silicon rendering
+  - id: save_states
+    label: Save States
+    description: Instant save/load + rewind
+  - id: controller_plug
+    label: Plug & Play Pad
+    description: Native DualSense / Xbox / 8BitDo support
+  - id: shaders
+    label: CRT Shaders
+    description: Zero-lag integer scaling & CRT filters
+metrics:
+  - id: frame_pacing_fps
+    label: 60fps Stability
+    unit: fps
+    direction: higher-is-better
+    description: 1% low frame rate in 3D titles

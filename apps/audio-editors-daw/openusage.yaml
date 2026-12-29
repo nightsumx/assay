@@ -1,0 +1,15 @@
+id: openusage
+category: audio-editors-daw
+name: OpenUsage
+developer: Openusage
+website: https://www.openusage.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openusage
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: true
+  offline_local: true

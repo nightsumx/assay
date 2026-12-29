@@ -1,0 +1,15 @@
+id: rex-app
+category: media-servers-iptv
+name: Rex
+developer: Superlogical
+website: https://www.superlogical.com/rex
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rex-app
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: false
+  local_lan: true

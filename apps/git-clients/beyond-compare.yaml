@@ -1,0 +1,15 @@
+id: beyond-compare
+category: git-clients
+name: Beyond Compare
+developer: Scootersoftware
+website: https://www.scootersoftware.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: beyond-compare
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

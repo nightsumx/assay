@@ -1,0 +1,15 @@
+id: pixivbiu-app
+category: download-managers
+name: PixivBiu
+developer: Biu
+website: https://biu.tls.moe/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: pixivbiu-app
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

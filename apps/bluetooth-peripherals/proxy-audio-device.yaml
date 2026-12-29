@@ -1,0 +1,15 @@
+id: proxy-audio-device
+category: bluetooth-peripherals
+name: Proxy Audio Device
+developer: briankendall
+website: https://github.com/briankendall/proxy-audio-device
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: proxy-audio-device
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

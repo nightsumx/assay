@@ -1,0 +1,15 @@
+id: betterwispr
+category: ai-voice-transcription
+name: BetterWispr
+developer: Betterwispr
+website: https://betterwispr.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: betterwispr
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

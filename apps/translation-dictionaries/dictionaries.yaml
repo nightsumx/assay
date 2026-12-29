@@ -1,0 +1,15 @@
+id: dictionaries
+category: translation-dictionaries
+name: Dictionaries
+developer: Dictionaries
+website: https://dictionaries.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dictionaries
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

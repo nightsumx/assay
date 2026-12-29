@@ -1,0 +1,15 @@
+id: cursr
+category: display-monitor-tools
+name: Cursr
+developer: Cursr
+website: https://cursr.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cursr
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

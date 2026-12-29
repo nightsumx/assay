@@ -1,0 +1,15 @@
+id: open-video-downloader
+category: youtube-media-dl
+name: Open Video Downloader
+developer: jely2002
+website: https://github.com/jely2002/youtube-dl-gui
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: open-video-downloader
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: true
+  batch_playlist: true

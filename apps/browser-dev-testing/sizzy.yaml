@@ -1,0 +1,15 @@
+id: sizzy
+category: browser-dev-testing
+name: Sizzy
+developer: Sizzy
+website: https://sizzy.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sizzy
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

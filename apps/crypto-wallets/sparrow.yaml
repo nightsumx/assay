@@ -1,0 +1,15 @@
+id: sparrow
+category: crypto-wallets
+name: Sparrow Bitcoin Wallet
+developer: Sparrowwallet
+website: https://sparrowwallet.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sparrow
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

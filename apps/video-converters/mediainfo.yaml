@@ -1,0 +1,15 @@
+id: mediainfo
+category: video-converters
+name: MediaInfo
+developer: Mediaarea
+website: https://mediaarea.net/en/MediaInfo
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mediainfo
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: false
+  subs_burn: false

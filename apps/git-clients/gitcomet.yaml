@@ -1,0 +1,15 @@
+id: gitcomet
+category: git-clients
+name: GitComet
+developer: Gitcomet
+website: https://gitcomet.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gitcomet
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: true
+  large_repo: true

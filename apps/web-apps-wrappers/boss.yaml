@@ -1,0 +1,15 @@
+id: boss
+category: web-apps-wrappers
+name: BOSS
+developer: Risalabs
+website: https://www.risalabs.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: boss
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

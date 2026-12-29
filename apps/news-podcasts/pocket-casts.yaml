@@ -1,0 +1,15 @@
+id: pocket-casts
+category: news-podcasts
+name: Pocket Casts
+developer: Play
+website: https://play.pocketcasts.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pocket-casts
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

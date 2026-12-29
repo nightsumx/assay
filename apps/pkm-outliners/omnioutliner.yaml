@@ -1,0 +1,15 @@
+id: omnioutliner
+category: pkm-outliners
+name: OmniOutliner
+developer: Omnigroup
+website: https://www.omnigroup.com/omnioutliner/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omnioutliner
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

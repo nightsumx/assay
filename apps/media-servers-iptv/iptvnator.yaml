@@ -1,0 +1,15 @@
+id: iptvnator
+category: media-servers-iptv
+name: IPTVnator
+developer: 4gray
+website: https://github.com/4gray/iptvnator
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: iptvnator
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

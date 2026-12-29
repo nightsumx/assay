@@ -1,0 +1,15 @@
+id: darkline
+category: rss-read-later
+name: Darkline
+developer: Anoma
+website: https://anoma.ly/darkline/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: darkline
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

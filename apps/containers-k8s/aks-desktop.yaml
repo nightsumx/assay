@@ -1,0 +1,15 @@
+id: aks-desktop
+category: containers-k8s
+name: AKS desktop
+developer: Azure
+website: https://github.com/Azure/aks-desktop
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aks-desktop
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

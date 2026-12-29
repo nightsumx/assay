@@ -1,0 +1,15 @@
+id: baidunetdisk
+category: cloud-storage-sync
+name: Baidu NetDisk
+developer: Pan
+website: https://pan.baidu.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: baidunetdisk
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

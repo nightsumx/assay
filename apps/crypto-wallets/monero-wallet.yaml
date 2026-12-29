@@ -1,0 +1,15 @@
+id: monero-wallet
+category: crypto-wallets
+name: Monero Wallet
+developer: Getmonero
+website: https://getmonero.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: monero-wallet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

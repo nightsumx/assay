@@ -1,0 +1,15 @@
+id: capybar
+category: menu-bar-utils
+name: CapyBar
+developer: stepn1k
+website: https://github.com/stepn1k/CapyBar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: capybar
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

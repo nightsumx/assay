@@ -1,0 +1,15 @@
+id: bazecor
+category: keyboard-mouse-tools
+name: Bazecor
+developer: Dygmalab
+website: https://github.com/Dygmalab/Bazecor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bazecor
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

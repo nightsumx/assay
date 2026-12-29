@@ -1,0 +1,15 @@
+id: restfox
+category: dns-adblock-tools
+name: Restfox
+developer: Restfox
+website: https://restfox.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: restfox
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

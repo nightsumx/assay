@@ -1,0 +1,15 @@
+id: graphicconverter
+category: image-optimizers
+name: GraphicConverter
+developer: Lemkesoft
+website: https://www.lemkesoft.de/en/products/graphicconverter/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: graphicconverter
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

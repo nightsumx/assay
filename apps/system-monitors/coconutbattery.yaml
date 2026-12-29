@@ -1,0 +1,15 @@
+id: coconutbattery
+category: system-monitors
+name: coconutBattery
+developer: Coconut-flavour
+website: https://www.coconut-flavour.com/coconutbattery/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: coconutbattery
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

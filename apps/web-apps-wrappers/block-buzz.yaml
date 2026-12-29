@@ -1,0 +1,15 @@
+id: block-buzz
+category: web-apps-wrappers
+name: Buzz
+developer: block
+website: https://github.com/block/buzz
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: block-buzz
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

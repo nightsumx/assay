@@ -1,0 +1,15 @@
+id: jellybeansoup-netflix
+category: vector-illustration
+name: Netflix
+developer: jellybeansoup
+website: https://github.com/jellybeansoup/macos-netflix
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jellybeansoup-netflix
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

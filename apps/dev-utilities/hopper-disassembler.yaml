@@ -1,0 +1,15 @@
+id: hopper-disassembler
+category: dev-utilities
+name: Hopper Disassembler
+developer: Hopperapp
+website: https://www.hopperapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hopper-disassembler
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

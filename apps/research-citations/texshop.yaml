@@ -1,0 +1,15 @@
+id: texshop
+category: research-citations
+name: TeXShop
+developer: Texshop
+website: https://texshop.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: texshop
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: true
+  offline_local: true

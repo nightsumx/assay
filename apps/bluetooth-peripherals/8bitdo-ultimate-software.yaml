@@ -1,0 +1,15 @@
+id: 8bitdo-ultimate-software
+category: bluetooth-peripherals
+name: 8BitDo Ultimate Software
+developer: Support
+website: https://support.8bitdo.com/ultimate-software.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 8bitdo-ultimate-software
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

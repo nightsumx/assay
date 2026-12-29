@@ -1,0 +1,15 @@
+id: rize
+category: dns-adblock-tools
+name: Rize
+developer: Rize
+website: https://rize.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rize
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

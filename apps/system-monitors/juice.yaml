@@ -1,0 +1,15 @@
+id: juice
+category: system-monitors
+name: Juice
+developer: brianmichel
+website: https://github.com/brianmichel/Juice
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: juice
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

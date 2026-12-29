@@ -1,0 +1,15 @@
+id: desktop-composer
+category: streaming-webcam
+name: Desktop Composer
+developer: Apptorium
+website: https://www.apptorium.com/desktop-composer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: desktop-composer
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

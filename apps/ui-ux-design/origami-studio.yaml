@@ -1,0 +1,15 @@
+id: origami-studio
+category: ui-ux-design
+name: Origami Studio
+developer: Origami
+website: https://origami.design/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: origami-studio
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

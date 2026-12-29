@@ -1,0 +1,15 @@
+id: festnetz-check
+category: network-analyzers
+name: Festnetz-Check
+developer: Breitbandmessung
+website: https://www.breitbandmessung.de/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: festnetz-check
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

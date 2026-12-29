@@ -1,0 +1,15 @@
+id: sonic-pi
+category: music-production-dj
+name: Sonic Pi
+developer: Sonic-pi
+website: https://sonic-pi.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sonic-pi
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: false
+  offline_local: true

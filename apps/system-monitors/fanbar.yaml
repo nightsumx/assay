@@ -1,0 +1,15 @@
+id: fanbar
+category: system-monitors
+name: FanBar
+developer: Getfanbar
+website: https://getfanbar.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fanbar
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

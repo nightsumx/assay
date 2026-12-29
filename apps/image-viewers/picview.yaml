@@ -1,0 +1,15 @@
+id: picview
+category: image-viewers
+name: PicView
+developer: Picview
+website: https://picview.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: picview
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

@@ -1,0 +1,15 @@
+id: localsend
+category: file-transfer-lan
+name: LocalSend
+developer: Localsend
+website: https://localsend.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: localsend
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

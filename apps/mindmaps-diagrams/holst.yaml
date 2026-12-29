@@ -1,0 +1,15 @@
+id: holst
+category: mindmaps-diagrams
+name: Holst
+developer: Holst
+website: https://holst.so/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: holst
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

@@ -1,0 +1,15 @@
+id: rotki
+category: personal-finance
+name: Rotki
+developer: Rotki
+website: https://rotki.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rotki
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

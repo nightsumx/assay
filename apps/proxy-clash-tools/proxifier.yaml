@@ -1,0 +1,15 @@
+id: proxifier
+category: proxy-clash-tools
+name: Proxifier
+developer: Proxifier
+website: https://www.proxifier.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: proxifier
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

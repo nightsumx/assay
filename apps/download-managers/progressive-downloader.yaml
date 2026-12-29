@@ -1,0 +1,15 @@
+id: progressive-downloader
+category: download-managers
+name: Progressive Downloader
+developer: Macpsd
+website: https://www.macpsd.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: progressive-downloader
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

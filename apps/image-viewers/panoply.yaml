@@ -1,0 +1,15 @@
+id: panoply
+category: image-viewers
+name: Panoply netCDF, HDF and GRIB Data Viewer
+developer: Giss
+website: https://www.giss.nasa.gov/tools/panoply/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: panoply
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

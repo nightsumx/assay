@@ -1,0 +1,15 @@
+id: camo-studio
+category: streaming-webcam
+name: Camo Studio
+developer: Reincubate
+website: https://reincubate.com/camo/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: camo-studio
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

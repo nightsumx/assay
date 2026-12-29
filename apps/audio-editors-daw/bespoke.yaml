@@ -1,0 +1,15 @@
+id: bespoke
+category: audio-editors-daw
+name: Bespoke Synth
+developer: Bespokesynth
+website: https://www.bespokesynth.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bespoke
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: true
+  offline_local: true

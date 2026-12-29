@@ -1,0 +1,15 @@
+id: calendr
+category: menu-bar-utils
+name: Calendr
+developer: pakerwreah
+website: https://github.com/pakerwreah/Calendr
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: calendr
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

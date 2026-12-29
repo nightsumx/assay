@@ -1,0 +1,15 @@
+id: mixin
+category: team-messaging
+name: Mixin Messenger Desktop
+developer: Messenger
+website: https://messenger.mixin.one/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mixin
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

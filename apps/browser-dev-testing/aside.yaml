@@ -1,0 +1,15 @@
+id: aside
+category: browser-dev-testing
+name: Aside
+developer: Aside
+website: https://aside.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aside
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

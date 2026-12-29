@@ -1,0 +1,23 @@
+id: rss-read-later
+name: RSS & Read-Later
+domain: Browsers & Web
+tagline: RSS/Atom feed readers, newsletters, and offline read-it-later apps.
+capabilities:
+  - id: offline_read
+    label: Offline Reading
+    description: Caches full articles locally
+  - id: sync_feeds
+    label: Feed Sync
+    description: Supports FreshRSS, Feedbin, or iCloud
+  - id: reader_view
+    label: Clean Reader
+    description: Strips ads and clutter automatically
+  - id: keyboard_nav
+    label: Keyboard Nav
+    description: j/k rapid triage
+metrics:
+  - id: sync_1k_ms
+    label: 1k Items Sync
+    unit: ms
+    direction: lower-is-better
+    description: Time to refresh 1,000 feed items

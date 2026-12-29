@@ -1,0 +1,15 @@
+id: rescuetime
+category: time-tracking-focus
+name: RescueTime
+developer: Rescuetime
+website: https://www.rescuetime.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rescuetime
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

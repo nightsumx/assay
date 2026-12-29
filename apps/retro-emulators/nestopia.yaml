@@ -1,0 +1,15 @@
+id: nestopia
+category: retro-emulators
+name: Nestopia
+developer: Bannister
+website: https://www.bannister.org/software/nestopia.htm
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nestopia
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

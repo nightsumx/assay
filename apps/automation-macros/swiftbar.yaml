@@ -1,0 +1,15 @@
+id: swiftbar
+category: automation-macros
+name: SwiftBar
+developer: Swiftbar
+website: https://swiftbar.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: swiftbar
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: true
+  offline_local: true

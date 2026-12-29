@@ -1,0 +1,15 @@
+id: captains-deck
+category: file-managers
+name: Captain's Deck
+developer: Captains-deck
+website: https://www.captains-deck.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: captains-deck
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: ledger-wallet
+category: crypto-wallets
+name: Ledger Wallet
+developer: Shop
+website: https://shop.ledger.com/pages/ledger-wallet
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ledger-wallet
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

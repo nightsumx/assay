@@ -1,0 +1,15 @@
+id: dbcode
+category: database-clients
+name: DBCode
+developer: Dbcode
+website: https://dbcode.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dbcode
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: true
+  export_csv: true

@@ -1,0 +1,15 @@
+id: ableton-live-suite
+category: audio-routing-eq
+name: Ableton Live Suite
+developer: Ableton
+website: https://www.ableton.com/en/live/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ableton-live-suite
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

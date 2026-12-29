@@ -1,0 +1,15 @@
+id: 8bitdo-firmware-updater
+category: mobile-cross-dev
+name: 8BitDo Firmware Updater
+developer: Support
+website: https://support.8bitdo.com/firmware-updater.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 8bitdo-firmware-updater
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: menumeters
+category: audio-routing-eq
+name: MenuMeters for El Capitan (and later)
+developer: Member
+website: https://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: menumeters
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: true
+  menubar_ui: true

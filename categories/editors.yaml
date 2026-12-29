@@ -24,3 +24,4 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open and render a 100MB minified file.
+domain: Dev & Code

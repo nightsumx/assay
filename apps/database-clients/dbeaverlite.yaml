@@ -1,0 +1,15 @@
+id: dbeaverlite
+category: database-clients
+name: DBeaver Lite Edition
+developer: Dbeaver
+website: https://dbeaver.com/dbeaver-lite/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dbeaverlite
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

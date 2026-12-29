@@ -1,0 +1,15 @@
+id: journey
+category: journaling-habits
+name: Journey
+developer: 2appstudio
+website: https://2appstudio.com/journey/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: journey
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

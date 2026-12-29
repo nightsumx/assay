@@ -1,0 +1,15 @@
+id: notebooks
+category: data-science-bi
+name: Notebooks
+developer: Notebooksapp
+website: https://www.notebooksapp.com/mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: notebooks
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

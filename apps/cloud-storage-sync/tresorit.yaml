@@ -1,0 +1,15 @@
+id: tresorit
+category: cloud-storage-sync
+name: Tresorit
+developer: Tresorit
+website: https://tresorit.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tresorit
+capabilities:
+  file_provider: true
+  p2p_selfhost: true
+  e2ee_sync: false
+  selective_sync: false

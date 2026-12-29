@@ -1,0 +1,15 @@
+id: macbreakz
+category: ebook-comic-readers
+name: MacBreakZ
+developer: Publicspace
+website: https://www.publicspace.net/MacBreakZ/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: macbreakz
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

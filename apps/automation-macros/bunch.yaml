@@ -1,0 +1,15 @@
+id: bunch
+category: automation-macros
+name: Bunch
+developer: Bunchapp
+website: https://bunchapp.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bunch
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

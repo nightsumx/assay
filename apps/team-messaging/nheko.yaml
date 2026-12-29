@@ -1,0 +1,15 @@
+id: nheko
+category: team-messaging
+name: Nheko
+developer: Nheko-reborn
+website: https://nheko-reborn.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nheko
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

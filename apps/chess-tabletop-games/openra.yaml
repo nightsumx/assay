@@ -1,0 +1,15 @@
+id: openra
+category: chess-tabletop-games
+name: OpenRA
+developer: Openra
+website: https://www.openra.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: openra
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: true
+  controller_kb: true

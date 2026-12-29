@@ -1,0 +1,15 @@
+id: swinsian
+category: music-players
+name: Swinsian
+developer: Swinsian
+website: https://swinsian.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: swinsian
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

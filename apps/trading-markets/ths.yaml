@@ -1,0 +1,15 @@
+id: ths
+category: trading-markets
+name: Straight Flush
+developer: Download
+website: https://download.10jqka.com.cn/free/mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ths
+capabilities:
+  realtime_charts: true
+  portfolio_xirr: true
+  multi_monitor: false
+  offline_history: true

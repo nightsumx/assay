@@ -1,0 +1,15 @@
+id: jitsi
+category: video-meetings
+name: Jitsi
+developer: Desktop
+website: https://desktop.jitsi.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: jitsi
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: true
+  no_daemon: true

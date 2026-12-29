@@ -1,0 +1,15 @@
+id: murus
+category: firewalls-privacy
+name: Murus Firewall
+developer: Murusfirewall
+website: https://www.murusfirewall.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: murus
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: true
+  live_log: true

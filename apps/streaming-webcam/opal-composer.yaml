@@ -1,0 +1,15 @@
+id: opal-composer
+category: streaming-webcam
+name: Opal Composer
+developer: Opalcamera
+website: https://opalcamera.com/opal-composer
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: opal-composer
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

@@ -1,0 +1,23 @@
+id: file-transfer-lan
+name: LAN Share & AirDrop Alt
+domain: Security & Network
+tagline: Cross-platform local file sharing, AirDrop alternatives, and phone bridges.
+capabilities:
+  - id: cross_os
+    label: Cross-Platform
+    description: Sends between Mac, iOS, Android, Windows, Linux
+  - id: lan_direct
+    label: Direct LAN Speed
+    description: No cloud relay, full Wi-Fi/Ethernet speed
+  - id: no_account
+    label: Zero Account
+    description: Works instantly on same Wi-Fi
+  - id: tls_encrypt
+    label: Encrypted LAN
+    description: TLS-encrypted peer transfers
+metrics:
+  - id: lan_mbps
+    label: 1 GB LAN Transfer
+    unit: MB/s
+    direction: higher-is-better
+    description: Sustained Wi-Fi 6E transfer speed

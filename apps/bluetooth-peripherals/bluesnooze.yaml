@@ -1,0 +1,15 @@
+id: bluesnooze
+category: bluetooth-peripherals
+name: Bluesnooze
+developer: odlp
+website: https://github.com/odlp/bluesnooze
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bluesnooze
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: true
+  low_overhead: true

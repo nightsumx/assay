@@ -1,0 +1,15 @@
+id: devcleaner
+category: app-uninstallers-cleaners
+name: DevCleaner
+developer: vashpan
+website: https://github.com/vashpan/xcode-dev-cleaner
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: devcleaner
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: devin-desktop
+category: ai-coding-agents
+name: Devin Desktop
+developer: Devin
+website: https://devin.ai/desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: devin-desktop
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: false

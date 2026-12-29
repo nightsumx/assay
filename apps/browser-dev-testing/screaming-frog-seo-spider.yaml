@@ -1,0 +1,15 @@
+id: screaming-frog-seo-spider
+category: browser-dev-testing
+name: Screaming Frog SEO Spider
+developer: Screamingfrog
+website: https://www.screamingfrog.co.uk/seo-spider/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: screaming-frog-seo-spider
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

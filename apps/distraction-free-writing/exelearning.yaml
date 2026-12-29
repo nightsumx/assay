@@ -1,0 +1,15 @@
+id: exelearning
+category: distraction-free-writing
+name: eXeLearning
+developer: Exelearning
+website: https://exelearning.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: exelearning
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: true
+  offline_local: true

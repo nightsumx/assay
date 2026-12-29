@@ -1,0 +1,15 @@
+id: rcmd
+category: automation-macros
+name: rcmd
+developer: Lowtechguys
+website: https://lowtechguys.com/rcmd/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: rcmd
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

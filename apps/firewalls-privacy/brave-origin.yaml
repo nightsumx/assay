@@ -1,0 +1,15 @@
+id: brave-origin
+category: firewalls-privacy
+name: Brave Origin
+developer: Brave
+website: https://brave.com/origin
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: brave-origin
+capabilities:
+  per_app_fw: true
+  ne_extension: true
+  zero_cloud: false
+  live_log: false

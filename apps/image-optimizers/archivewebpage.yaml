@@ -1,0 +1,15 @@
+id: archivewebpage
+category: image-optimizers
+name: ArchiveWeb.page
+developer: Archiveweb
+website: https://archiveweb.page/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: archivewebpage
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: true
+  offline_local: true

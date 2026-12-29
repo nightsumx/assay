@@ -1,0 +1,15 @@
+id: ccmenu
+category: display-monitor-tools
+name: CCMenu
+developer: Ccmenu
+website: https://ccmenu.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ccmenu
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

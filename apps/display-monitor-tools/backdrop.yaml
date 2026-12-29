@@ -1,0 +1,15 @@
+id: backdrop
+category: display-monitor-tools
+name: Backdrop
+developer: Cindori
+website: https://cindori.com/backdrop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: backdrop
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

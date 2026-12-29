@@ -1,0 +1,15 @@
+id: airdash
+category: photo-editors-raw
+name: AirDash
+developer: Airdash-project
+website: https://airdash-project.web.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: airdash
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

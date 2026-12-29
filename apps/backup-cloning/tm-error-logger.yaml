@@ -1,0 +1,15 @@
+id: tm-error-logger
+category: backup-cloning
+name: TM Error Logger
+developer: Carnationsoftware
+website: https://carnationsoftware.com/TM_Error_Log_WebPage.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tm-error-logger
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

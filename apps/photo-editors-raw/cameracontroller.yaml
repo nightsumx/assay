@@ -1,0 +1,15 @@
+id: cameracontroller
+category: photo-editors-raw
+name: CameraController
+developer: Itaybre
+website: https://github.com/Itaybre/CameraController/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cameracontroller
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

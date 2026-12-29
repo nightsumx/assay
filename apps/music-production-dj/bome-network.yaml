@@ -1,0 +1,15 @@
+id: bome-network
+category: music-production-dj
+name: Bome Network
+developer: Bome
+website: https://www.bome.com/products/bomenet
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bome-network
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: false
+  offline_local: true

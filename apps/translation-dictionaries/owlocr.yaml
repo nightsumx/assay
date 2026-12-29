@@ -1,0 +1,15 @@
+id: owlocr
+category: translation-dictionaries
+name: OwlOCR
+developer: Owlocr
+website: https://owlocr.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: owlocr
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

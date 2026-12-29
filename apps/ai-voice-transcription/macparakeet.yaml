@@ -1,0 +1,15 @@
+id: macparakeet
+category: ai-voice-transcription
+name: MacParakeet
+developer: Macparakeet
+website: https://macparakeet.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macparakeet
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

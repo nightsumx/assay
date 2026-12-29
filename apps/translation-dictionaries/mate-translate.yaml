@@ -1,0 +1,15 @@
+id: mate-translate
+category: translation-dictionaries
+name: Mate Translate
+developer: Gikken
+website: https://gikken.co/mate-translate/mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mate-translate
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

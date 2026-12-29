@@ -1,0 +1,15 @@
+id: kiri
+category: containers-k8s
+name: Kiri
+developer: Runkiri
+website: https://runkiri.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kiri
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

@@ -1,0 +1,15 @@
+id: reveal
+category: dev-utilities
+name: Reveal
+developer: Revealapp
+website: https://revealapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: reveal
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

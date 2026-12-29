@@ -1,0 +1,15 @@
+id: grok-build-app
+category: icon-asset-tools
+name: Grok Build
+developer: Cursor
+website: https://www.cursor.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: grok-build-app
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

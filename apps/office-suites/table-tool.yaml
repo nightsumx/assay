@@ -1,0 +1,15 @@
+id: table-tool
+category: office-suites
+name: Table Tool
+developer: jakob
+website: https://github.com/jakob/TableTool
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: table-tool
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: true

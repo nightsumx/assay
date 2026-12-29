@@ -1,0 +1,15 @@
+id: marsedit
+category: static-site-cms
+name: MarsEdit
+developer: Redsweater
+website: https://redsweater.com/marsedit/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: marsedit
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: false

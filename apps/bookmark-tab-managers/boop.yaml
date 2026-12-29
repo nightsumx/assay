@@ -1,0 +1,15 @@
+id: boop
+category: bookmark-tab-managers
+name: Boop
+developer: Boop
+website: https://boop.okat.best/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: boop
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: true
+  offline_local: true

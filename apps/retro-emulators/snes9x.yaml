@@ -1,0 +1,15 @@
+id: snes9x
+category: retro-emulators
+name: Snes9x
+developer: Snes9x
+website: https://www.snes9x.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: snes9x
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

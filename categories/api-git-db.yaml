@@ -21,3 +21,4 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: App launch to ready process.
+domain: Dev & Code

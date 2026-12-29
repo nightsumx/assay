@@ -1,0 +1,15 @@
+id: clarc
+category: web-apps-wrappers
+name: Clarc
+developer: ttnear
+website: https://github.com/ttnear/Clarc
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clarc
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

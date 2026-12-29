@@ -1,0 +1,15 @@
+id: auto-tune-central
+category: download-managers
+name: Auto-Tune Central
+developer: Antarestech
+website: https://www.antarestech.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: auto-tune-central
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

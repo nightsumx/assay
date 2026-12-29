@@ -1,0 +1,15 @@
+id: robbietilton-compositor
+category: video-editors
+name: Compositor
+developer: Robbietilton
+website: https://robbietilton.com/compositor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: robbietilton-compositor
+capabilities:
+  hw_encode: true
+  lossless_cut: true
+  multi_track: true
+  no_watermark: true

@@ -1,0 +1,15 @@
+id: xee
+category: image-viewers
+name: Xee³
+developer: Theunarchiver
+website: https://theunarchiver.com/xee
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: xee
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

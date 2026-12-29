@@ -1,0 +1,15 @@
+id: open-science
+category: data-science-bi
+name: Open Science
+developer: Aipoch
+website: https://aipoch.com/open-science
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: open-science
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: true
+  offline_local: true

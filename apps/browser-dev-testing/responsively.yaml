@@ -1,0 +1,15 @@
+id: responsively
+category: browser-dev-testing
+name: Responsively
+developer: Responsively
+website: https://responsively.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: responsively
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: true
+  headless_ci: true

@@ -1,0 +1,15 @@
+id: 115browser
+category: browser-dev-testing
+name: 115Browser
+developer: Pc
+website: https://pc.115.com/browser.html#mac
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 115browser
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

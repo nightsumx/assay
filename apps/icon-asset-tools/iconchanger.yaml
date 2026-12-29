@@ -1,0 +1,15 @@
+id: iconchanger
+category: icon-asset-tools
+name: IconChanger
+developer: underthestars-zhy
+website: https://github.com/underthestars-zhy/IconChanger
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: iconchanger
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

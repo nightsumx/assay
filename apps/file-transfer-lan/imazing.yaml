@@ -1,0 +1,15 @@
+id: imazing
+category: file-transfer-lan
+name: iMazing
+developer: Imazing
+website: https://imazing.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: imazing
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

@@ -1,0 +1,15 @@
+id: clock-signal
+category: retro-emulators
+name: Clock Signal
+developer: TomHarte
+website: https://github.com/TomHarte/CLK
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: clock-signal
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: true
+  shaders: true

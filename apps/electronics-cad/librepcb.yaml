@@ -1,0 +1,15 @@
+id: librepcb
+category: electronics-cad
+name: LibrePCB
+developer: Librepcb
+website: https://librepcb.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: librepcb
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

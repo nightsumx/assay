@@ -1,0 +1,15 @@
+id: mattermost
+category: team-messaging
+name: Mattermost
+developer: Mattermost
+website: https://mattermost.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mattermost
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

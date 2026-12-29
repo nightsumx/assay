@@ -1,0 +1,15 @@
+id: cisdem-data-recovery
+category: disk-usb-tools
+name: Cisdem Data Recovery
+developer: Cisdem
+website: https://www.cisdem.com/data-recovery-mac.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cisdem-data-recovery
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

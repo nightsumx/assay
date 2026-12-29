@@ -1,0 +1,15 @@
+id: sculptor
+category: 3d-modeling-cad
+name: Sculptor
+developer: Imbue
+website: https://imbue.com/sculptor/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sculptor
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: false
+  offline_local: true

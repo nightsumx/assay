@@ -1,0 +1,15 @@
+id: lyn
+category: image-viewers
+name: Lyn
+developer: Lynapp
+website: https://www.lynapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lyn
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

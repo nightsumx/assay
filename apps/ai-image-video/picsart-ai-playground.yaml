@@ -1,0 +1,15 @@
+id: picsart-ai-playground
+category: ai-image-video
+name: Picsart AI Playground
+developer: Picsart
+website: https://picsart.com/ai-playground/desktop/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: picsart-ai-playground
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: screenflow
+category: video-editors
+name: ScreenFlow
+developer: Telestream
+website: https://www.telestream.net/screenflow/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: screenflow
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

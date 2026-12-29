@@ -1,0 +1,23 @@
+id: ssh-sftp-remote
+name: SSH, FTP & Remote Desktop
+domain: Dev & Code
+tagline: SFTP/FTP file transfer, SSH managers, VNC, and remote desktop clients.
+capabilities:
+  - id: sftp_s3
+    label: SFTP / S3
+    description: Encrypted file transfers and cloud buckets
+  - id: rdp_vnc
+    label: RDP / VNC / Stream
+    description: Low-latency remote screen control
+  - id: key_auth
+    label: SSH Keys & Agent
+    description: Supports Ed25519 keys and ssh-agent
+  - id: multi_session
+    label: Tabbed Sessions
+    description: Manage multiple hosts simultaneously
+metrics:
+  - id: connect_ms
+    label: Handshake Time
+    unit: ms
+    direction: lower-is-better
+    description: Time from click to active session

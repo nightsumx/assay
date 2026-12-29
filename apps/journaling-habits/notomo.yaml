@@ -1,0 +1,15 @@
+id: notomo
+category: journaling-habits
+name: Notomo
+developer: Notomo
+website: https://notomo.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: notomo
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

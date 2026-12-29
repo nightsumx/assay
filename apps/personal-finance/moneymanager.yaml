@@ -1,0 +1,15 @@
+id: moneymanager
+category: personal-finance
+name: MoneyManager
+developer: Realbyteapps
+website: https://realbyteapps.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: moneymanager
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

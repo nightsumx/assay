@@ -1,0 +1,15 @@
+id: itermcompanion
+category: file-transfer-lan
+name: iTerm2 Companion Plugin
+developer: Iterm2
+website: https://iterm2.com/companion-plugin.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: itermcompanion
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: false
+  tls_encrypt: false

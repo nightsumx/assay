@@ -1,0 +1,15 @@
+id: bettercmdtab
+category: bookmark-tab-managers
+name: BetterCmdTab
+developer: Bettercmdtab
+website: https://bettercmdtab.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bettercmdtab
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: true
+  offline_local: true

@@ -1,0 +1,15 @@
+id: blender
+category: video-editors
+name: Blender
+developer: Blender
+website: https://www.blender.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: blender
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

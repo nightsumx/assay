@@ -1,0 +1,15 @@
+id: annotate
+category: keyboard-mouse-tools
+name: Annotate
+developer: epilande
+website: https://github.com/epilande/Annotate/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: annotate
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

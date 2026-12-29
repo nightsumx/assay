@@ -1,0 +1,15 @@
+id: wordpresscom
+category: static-site-cms
+name: WordPress.com
+developer: Apps
+website: https://apps.wordpress.com/desktop/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: wordpresscom
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

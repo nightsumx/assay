@@ -1,0 +1,15 @@
+id: knime
+category: data-science-bi
+name: KNIME Analytics Platform
+developer: Knime
+website: https://www.knime.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: knime
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

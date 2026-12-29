@@ -1,0 +1,15 @@
+id: riverside-studio
+category: news-podcasts
+name: Riverside Studio
+developer: Riverside
+website: https://riverside.fm/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: riverside-studio
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

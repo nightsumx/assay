@@ -1,0 +1,15 @@
+id: planet
+category: static-site-cms
+name: Planet
+developer: Planetable
+website: https://www.planetable.xyz/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: planet
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

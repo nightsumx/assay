@@ -1,0 +1,15 @@
+id: ethui
+category: crypto-wallets
+name: ethui
+developer: Ethui
+website: https://ethui.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ethui
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: true
+  coin_control: true

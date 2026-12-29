@@ -1,0 +1,15 @@
+id: default-folder-x
+category: file-managers
+name: Default Folder X
+developer: Stclairsoft
+website: https://www.stclairsoft.com/DefaultFolderX/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: default-folder-x
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

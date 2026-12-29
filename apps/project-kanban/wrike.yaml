@@ -1,0 +1,15 @@
+id: wrike
+category: project-kanban
+name: Wrike
+developer: Wrike
+website: https://www.wrike.com/apps/mobile-and-desktop/desktop-app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wrike
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

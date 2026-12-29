@@ -1,0 +1,15 @@
+id: solidtime
+category: dns-adblock-tools
+name: solidtime
+developer: Solidtime
+website: https://www.solidtime.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: solidtime
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

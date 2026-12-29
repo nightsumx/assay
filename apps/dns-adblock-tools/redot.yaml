@@ -1,0 +1,15 @@
+id: redot
+category: dns-adblock-tools
+name: Redot Engine
+developer: Redotengine
+website: https://redotengine.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: redot
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

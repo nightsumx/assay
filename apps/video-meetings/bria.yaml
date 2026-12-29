@@ -1,0 +1,15 @@
+id: bria
+category: video-meetings
+name: Bria
+developer: Counterpath
+website: https://www.counterpath.com/bria-solo/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bria
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

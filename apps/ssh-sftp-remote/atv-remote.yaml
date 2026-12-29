@@ -1,0 +1,15 @@
+id: atv-remote
+category: ssh-sftp-remote
+name: ATV Remote
+developer: bsharper
+website: https://github.com/bsharper/atv-desktop-remote
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: atv-remote
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: true
+  multi_session: true

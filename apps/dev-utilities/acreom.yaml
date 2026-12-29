@@ -1,0 +1,15 @@
+id: acreom
+category: dev-utilities
+name: acreom
+developer: Acreom
+website: https://acreom.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: acreom
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

@@ -1,0 +1,15 @@
+id: oscilloscope
+category: electronics-cad
+name: Oscilloscope
+developer: kritzikratzi
+website: https://github.com/kritzikratzi/Oscilloscope
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: oscilloscope
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: true
+  offline_local: true

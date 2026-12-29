@@ -1,0 +1,15 @@
+id: airscroll
+category: keyboard-mouse-tools
+name: AirScroll
+developer: Airscroll
+website: https://airscroll.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airscroll
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: cd-to
+category: file-managers
+name: cd to
+developer: jbtule
+website: https://github.com/jbtule/cdto
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: cd-to
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: true
+  keyboard_nav: true

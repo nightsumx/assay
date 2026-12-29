@@ -1,0 +1,15 @@
+id: bcut
+category: youtube-media-dl
+name: Bcut
+developer: Bcut
+website: https://bcut.bilibili.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bcut
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

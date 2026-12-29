@@ -1,0 +1,15 @@
+id: creality-print
+category: 3d-printing-cnc
+name: Creality Print
+developer: Creality
+website: https://www.creality.com/pages/download-software
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: creality-print
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: true
+  preview_gcode: true

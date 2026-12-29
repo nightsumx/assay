@@ -1,0 +1,15 @@
+id: couchbase-server-enterprise
+category: database-clients
+name: Couchbase Server
+developer: Couchbase
+website: https://www.couchbase.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: couchbase-server-enterprise
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

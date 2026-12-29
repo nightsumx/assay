@@ -1,0 +1,15 @@
+id: replicator
+category: animation-motion
+name: Replicator
+developer: jamf
+website: https://github.com/jamf/Replicator
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: replicator
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

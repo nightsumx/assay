@@ -1,0 +1,15 @@
+id: framer
+category: ui-ux-design
+name: Framer
+developer: Framer
+website: https://www.framer.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: framer
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

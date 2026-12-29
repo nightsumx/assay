@@ -1,0 +1,15 @@
+id: excalidrawz
+category: photo-editors-raw
+name: ExcalidrawZ
+developer: Excalidrawz
+website: https://excalidrawz.chocoford.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: excalidrawz
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

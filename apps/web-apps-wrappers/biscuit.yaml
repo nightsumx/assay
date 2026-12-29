@@ -1,0 +1,15 @@
+id: biscuit
+category: web-apps-wrappers
+name: Biscuit
+developer: Eatbiscuit
+website: https://eatbiscuit.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: biscuit
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: true
+  custom_css: true

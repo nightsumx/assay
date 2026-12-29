@@ -1,0 +1,15 @@
+id: ideashell-cn
+category: task-managers
+name: ideaShell CN
+developer: Ideashell
+website: https://ideashell.cn/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ideashell-cn
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

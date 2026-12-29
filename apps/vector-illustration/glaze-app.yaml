@@ -1,0 +1,15 @@
+id: glaze-app
+category: vector-illustration
+name: Glaze
+developer: Glaze
+website: https://glaze.cs.uchicago.edu/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: glaze-app
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

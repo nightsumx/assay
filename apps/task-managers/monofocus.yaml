@@ -1,0 +1,15 @@
+id: monofocus
+category: task-managers
+name: MonoFocus
+developer: Monofocus
+website: https://monofocus.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: monofocus
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

@@ -1,0 +1,15 @@
+id: lunatask
+category: task-managers
+name: Lunatask
+developer: Lunatask
+website: https://lunatask.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lunatask
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

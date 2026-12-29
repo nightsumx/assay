@@ -1,0 +1,15 @@
+id: keymapp
+category: bluetooth-peripherals
+name: Keymapp
+developer: Zsa
+website: https://www.zsa.io/flash
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keymapp
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

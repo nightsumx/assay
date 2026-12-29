@@ -1,0 +1,15 @@
+id: subtitle-edit
+category: video-converters
+name: Subtitle Edit
+developer: Nikse
+website: https://www.nikse.dk/subtitleedit
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: subtitle-edit
+capabilities:
+  hw_vt: true
+  batch_queue: true
+  lossless_remux: true
+  subs_burn: true

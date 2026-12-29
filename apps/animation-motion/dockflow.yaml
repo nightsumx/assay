@@ -1,0 +1,15 @@
+id: dockflow
+category: animation-motion
+name: DockFlow
+developer: Dockflow
+website: https://dockflow.appitstudio.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: dockflow
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

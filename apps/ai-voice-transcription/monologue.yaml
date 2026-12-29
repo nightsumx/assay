@@ -1,0 +1,15 @@
+id: monologue
+category: ai-voice-transcription
+name: Monologue
+developer: Monologue
+website: https://www.monologue.to/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: monologue
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

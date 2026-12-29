@@ -1,0 +1,15 @@
+id: clipboard-remote
+category: animation-motion
+name: Clipboard Remote
+developer: Ntwind
+website: https://www.ntwind.com/remote/clipboard.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clipboard-remote
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

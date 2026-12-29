@@ -1,0 +1,15 @@
+id: ardia
+category: bookmark-tab-managers
+name: Ardia
+developer: Ardia
+website: https://ardia.dev/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ardia
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: true
+  offline_local: true

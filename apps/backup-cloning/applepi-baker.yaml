@@ -1,0 +1,15 @@
+id: applepi-baker
+category: backup-cloning
+name: ApplePi-Baker
+developer: Tweaking4all
+website: https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: applepi-baker
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

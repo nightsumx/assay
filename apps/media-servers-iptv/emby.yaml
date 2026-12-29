@@ -1,0 +1,15 @@
+id: emby
+category: media-servers-iptv
+name: Emby
+developer: Emby
+website: https://emby.media/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: emby
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

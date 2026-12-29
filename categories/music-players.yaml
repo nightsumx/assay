@@ -1,0 +1,23 @@
+id: music-players
+name: Hi-Fi Music Players
+domain: Media & Audio
+tagline: Local FLAC/DSD players, lightweight audio players, and streaming clients.
+capabilities:
+  - id: flac_dsd
+    label: FLAC / Hi-Res
+    description: Bit-perfect lossless audio playback
+  - id: gapless
+    label: Gapless Playback
+    description: Seamless album track transitions
+  - id: eq_dsp
+    label: Built-in EQ
+    description: Parametric or graphic equalizer
+  - id: local_lib
+    label: Local Library
+    description: Fast indexing of 50k+ local tracks
+metrics:
+  - id: playback_ram_mb
+    label: Playback RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory playing 24-bit FLAC

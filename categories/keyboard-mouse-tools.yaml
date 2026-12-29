@@ -1,0 +1,23 @@
+id: keyboard-mouse-tools
+name: Keyboard & Mouse
+domain: Capture & Desktop
+tagline: Key remappers, mouse smoothers, trackpad gestures, and shortcuts.
+capabilities:
+  - id: remap_keys
+    label: Key Remapping
+    description: Customizes keyboard or mouse bindings
+  - id: per_app
+    label: Per-App Rules
+    description: Applies distinct rules per application
+  - id: apple_silicon
+    label: Apple Silicon
+    description: Native arm64 binary
+  - id: offline_local
+    label: Offline Local
+    description: Zero cloud dependency
+metrics:
+  - id: input_latency_ms
+    label: Input Latency
+    unit: ms
+    direction: lower-is-better
+    description: Added event tap latency

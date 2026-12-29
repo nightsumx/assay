@@ -1,0 +1,15 @@
+id: artcraft
+category: vector-illustration
+name: ArtCraft
+developer: Getartcraft
+website: https://getartcraft.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: artcraft
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: true
+  offline_local: true

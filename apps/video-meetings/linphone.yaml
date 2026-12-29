@@ -1,0 +1,15 @@
+id: linphone
+category: video-meetings
+name: Linphone
+developer: Linphone
+website: https://www.linphone.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: linphone
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

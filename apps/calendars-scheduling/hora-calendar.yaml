@@ -1,0 +1,15 @@
+id: hora-calendar
+category: calendars-scheduling
+name: hora Calendar
+developer: Horacal
+website: https://horacal.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hora-calendar
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

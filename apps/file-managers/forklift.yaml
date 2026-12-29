@@ -1,0 +1,15 @@
+id: forklift
+category: file-managers
+name: ForkLift
+developer: Binarynights
+website: https://binarynights.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: forklift
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

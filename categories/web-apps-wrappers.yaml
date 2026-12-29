@@ -1,0 +1,23 @@
+id: web-apps-wrappers
+name: Web App Wrappers
+domain: Browsers & Web
+tagline: Site-specific browsers, multi-account workspaces, and PWA wrappers.
+capabilities:
+  - id: isolated_cookies
+    label: Isolated Sessions
+    description: Separate cookie jars per workspace
+  - id: hibernation
+    label: Tab Hibernation
+    description: Suspends idle apps to save RAM
+  - id: badges
+    label: Dock Badges
+    description: Native unread count notifications
+  - id: custom_css
+    label: CSS / JS Inject
+    description: Custom styling or user scripts
+metrics:
+  - id: ram_per_app_mb
+    label: RAM per WebApp
+    unit: MB
+    direction: lower-is-better
+    description: Marginal memory per active web app

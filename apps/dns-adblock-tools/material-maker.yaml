@@ -1,0 +1,15 @@
+id: material-maker
+category: dns-adblock-tools
+name: Material Maker
+developer: Rodzilla
+website: https://rodzilla.itch.io/material-maker
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: material-maker
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

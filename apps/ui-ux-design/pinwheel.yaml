@@ -1,0 +1,15 @@
+id: pinwheel
+category: ui-ux-design
+name: Pinwheel
+developer: Bjango
+website: https://bjango.com/mac/pinwheel/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pinwheel
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

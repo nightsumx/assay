@@ -1,0 +1,15 @@
+id: lobehub
+category: icon-asset-tools
+name: LobeHub
+developer: lobehub
+website: https://github.com/lobehub/lobe-chat
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: lobehub
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: true
+  offline_local: true

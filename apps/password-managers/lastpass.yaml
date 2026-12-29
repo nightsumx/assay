@@ -1,0 +1,15 @@
+id: lastpass
+category: password-managers
+name: LastPass
+developer: Lastpass
+website: https://www.lastpass.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lastpass
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

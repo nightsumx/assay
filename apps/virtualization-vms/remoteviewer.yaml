@@ -1,0 +1,15 @@
+id: remoteviewer
+category: virtualization-vms
+name: Remote Viewer
+developer: Spice-space
+website: https://www.spice-space.org/osx-client.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: remoteviewer
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

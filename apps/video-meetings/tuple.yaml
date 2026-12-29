@@ -1,0 +1,15 @@
+id: tuple
+category: video-meetings
+name: Tuple
+developer: Tuple
+website: https://tuple.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tuple
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

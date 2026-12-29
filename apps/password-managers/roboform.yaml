@@ -1,0 +1,15 @@
+id: roboform
+category: password-managers
+name: RoboForm
+developer: Roboform
+website: https://www.roboform.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: roboform
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: false
+  open_audit: false

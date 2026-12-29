@@ -1,0 +1,15 @@
+id: airbuddy
+category: bluetooth-peripherals
+name: AirBuddy
+developer: Airbuddy
+website: https://airbuddy.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airbuddy
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

@@ -1,0 +1,15 @@
+id: buildsettingextractor
+category: dev-utilities
+name: BuildSettingExtractor
+developer: dempseyatgithub
+website: https://github.com/dempseyatgithub/BuildSettingExtractor
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: buildsettingextractor
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: true
+  native_ui: true

@@ -1,0 +1,15 @@
+id: replit
+category: ai-coding-agents
+name: Replit
+developer: Replit
+website: https://replit.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: replit
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: false

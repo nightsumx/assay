@@ -1,0 +1,15 @@
+id: aya
+category: mobile-cross-dev
+name: AYA
+developer: Aya
+website: https://aya.liriliri.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: aya
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

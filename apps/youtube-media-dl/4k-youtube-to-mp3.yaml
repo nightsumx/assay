@@ -1,0 +1,15 @@
+id: 4k-youtube-to-mp3
+category: youtube-media-dl
+name: 4K YouTube to MP3
+developer: 4kdownload
+website: https://www.4kdownload.com/products/youtubetomp3/1
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 4k-youtube-to-mp3
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

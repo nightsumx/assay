@@ -1,0 +1,15 @@
+id: attachecase
+category: encryption-2fa
+name: AttacheCase
+developer: Hibara
+website: https://hibara.jp/software/attachecase/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: attachecase
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

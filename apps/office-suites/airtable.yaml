@@ -1,0 +1,15 @@
+id: airtable
+category: office-suites
+name: Airtable
+developer: Airtable
+website: https://airtable.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airtable
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

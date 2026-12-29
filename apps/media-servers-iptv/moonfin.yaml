@@ -1,0 +1,15 @@
+id: moonfin
+category: media-servers-iptv
+name: Moonfin
+developer: Moonfin
+website: https://moonfin.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: moonfin
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

@@ -1,0 +1,15 @@
+id: clicker-for-youtube
+category: youtube-media-dl
+name: Clicker for YouTube
+developer: Dbklabs
+website: https://www.dbklabs.com/clicker-for-youtube/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: clicker-for-youtube
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

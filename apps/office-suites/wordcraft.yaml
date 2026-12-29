@@ -1,0 +1,15 @@
+id: wordcraft
+category: office-suites
+name: WordCraft
+developer: storytold
+website: https://github.com/storytold/wordcraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: wordcraft
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: true

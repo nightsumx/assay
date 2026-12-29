@@ -1,0 +1,15 @@
+id: avbeam
+category: audio-routing-eq
+name: AVbeam
+developer: Speechpulse
+website: https://speechpulse.com/avbeam-software-store/avbeam/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: avbeam
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

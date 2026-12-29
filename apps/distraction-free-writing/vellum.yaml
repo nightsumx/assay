@@ -1,0 +1,15 @@
+id: vellum
+category: distraction-free-writing
+name: Vellum
+developer: Vellum
+website: https://vellum.pub/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: vellum
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

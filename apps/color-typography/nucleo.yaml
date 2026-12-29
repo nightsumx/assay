@@ -1,0 +1,15 @@
+id: nucleo
+category: color-typography
+name: Nucleo
+developer: Nucleoapp
+website: https://nucleoapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nucleo
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

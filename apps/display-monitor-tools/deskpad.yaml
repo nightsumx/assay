@@ -1,0 +1,15 @@
+id: deskpad
+category: display-monitor-tools
+name: DeskPad
+developer: Stengo
+website: https://github.com/Stengo/DeskPad
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: deskpad
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: true
+  offline_local: true

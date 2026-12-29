@@ -1,0 +1,15 @@
+id: astro-command-center
+category: bookmark-tab-managers
+name: ASTRO Command Center
+developer: Astrogaming
+website: https://www.astrogaming.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: astro-command-center
+capabilities:
+  url_rules: true
+  tagging: true
+  browser_ext: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: flic
+category: disk-usb-tools
+name: Flic
+developer: Flic
+website: https://flic.io/applications/mac-app
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flic
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

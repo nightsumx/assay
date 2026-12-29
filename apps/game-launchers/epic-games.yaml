@@ -1,0 +1,15 @@
+id: epic-games
+category: game-launchers
+name: Epic Games Launcher
+developer: Epicgames
+website: https://www.epicgames.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: epic-games
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

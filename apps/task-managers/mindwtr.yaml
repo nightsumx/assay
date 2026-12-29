@@ -1,0 +1,15 @@
+id: mindwtr
+category: task-managers
+name: Mindwtr
+developer: dongdongbh
+website: https://github.com/dongdongbh/Mindwtr
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mindwtr
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: true

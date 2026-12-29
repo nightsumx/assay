@@ -1,0 +1,15 @@
+id: honto
+category: rss-read-later
+name: honto view app
+developer: Honto
+website: https://honto.jp/ebook/dlinfo.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: honto
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

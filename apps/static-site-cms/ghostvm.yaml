@@ -1,0 +1,15 @@
+id: ghostvm
+category: static-site-cms
+name: GhostVM
+developer: Ghostvm
+website: https://ghostvm.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ghostvm
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

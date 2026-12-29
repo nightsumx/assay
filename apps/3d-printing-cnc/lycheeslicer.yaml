@@ -1,0 +1,15 @@
+id: lycheeslicer
+category: 3d-printing-cnc
+name: Lychee Slicer
+developer: Mango3d
+website: https://mango3d.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lycheeslicer
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

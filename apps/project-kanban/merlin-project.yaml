@@ -1,0 +1,15 @@
+id: merlin-project
+category: project-kanban
+name: Merlin Project
+developer: Projectwizards
+website: https://www.projectwizards.net/en/products/merlin-project/what-is
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: merlin-project
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: false

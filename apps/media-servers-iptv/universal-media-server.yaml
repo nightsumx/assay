@@ -1,0 +1,15 @@
+id: universal-media-server
+category: media-servers-iptv
+name: Universal Media Server
+developer: Universalmediaserver
+website: https://www.universalmediaserver.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: universal-media-server
+capabilities:
+  hw_decode: true
+  direct_play: true
+  remote_ctrl: true
+  local_lan: true

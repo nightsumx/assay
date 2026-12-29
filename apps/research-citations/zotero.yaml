@@ -1,0 +1,15 @@
+id: zotero
+category: research-citations
+name: Zotero
+developer: Zotero
+website: https://www.zotero.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: zotero
+capabilities:
+  bibtex_sync: true
+  pdf_annotate: true
+  live_preview: false
+  offline_local: true

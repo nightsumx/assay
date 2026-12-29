@@ -1,0 +1,15 @@
+id: tencent-meeting
+category: video-meetings
+name: Tencent Meeting
+developer: Meeting
+website: https://meeting.tencent.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: tencent-meeting
+capabilities:
+  hw_video: true
+  screen_share: true
+  noise_cancel: false
+  no_daemon: false

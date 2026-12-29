@@ -1,0 +1,15 @@
+id: quiet
+category: team-messaging
+name: Quiet
+developer: Tryquiet
+website: https://tryquiet.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: quiet
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

@@ -1,0 +1,15 @@
+id: rancher
+category: containers-k8s
+name: Rancher Desktop
+developer: Rancherdesktop
+website: https://rancherdesktop.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rancher
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

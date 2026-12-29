@@ -1,0 +1,15 @@
+id: mucommander
+category: file-managers
+name: muCommander
+developer: Mucommander
+website: https://www.mucommander.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: mucommander
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: true
+  keyboard_nav: true

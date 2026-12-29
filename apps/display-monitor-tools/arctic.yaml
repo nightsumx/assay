@@ -1,0 +1,15 @@
+id: arctic
+category: display-monitor-tools
+name: Arctic
+developer: Hedge
+website: https://hedge.video/arctic
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: arctic
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

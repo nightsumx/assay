@@ -1,0 +1,15 @@
+id: padloc
+category: password-managers
+name: Padloc
+developer: Padloc
+website: https://padloc.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: padloc
+capabilities:
+  passkeys: true
+  local_vault: true
+  touch_id: true
+  open_audit: true

@@ -1,0 +1,15 @@
+id: airdroid
+category: ebook-comic-readers
+name: AirDroid
+developer: Airdroid
+website: https://www.airdroid.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: airdroid
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

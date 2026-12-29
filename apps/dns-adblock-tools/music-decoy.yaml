@@ -1,0 +1,15 @@
+id: music-decoy
+category: dns-adblock-tools
+name: Music Decoy
+developer: Lowtechguys
+website: https://lowtechguys.com/musicdecoy
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: music-decoy
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

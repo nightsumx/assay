@@ -1,0 +1,15 @@
+id: devknife
+category: dev-utilities
+name: DevKnife
+developer: Devknife
+website: https://devknife.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: devknife
+capabilities:
+  offline_local: true
+  large_files: true
+  clipboard_detect: false
+  native_ui: false

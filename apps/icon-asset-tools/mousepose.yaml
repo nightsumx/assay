@@ -1,0 +1,15 @@
+id: mousepose
+category: icon-asset-tools
+name: Mouseposé
+developer: Boinx
+website: https://boinx.com/mousepose/overview/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mousepose
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

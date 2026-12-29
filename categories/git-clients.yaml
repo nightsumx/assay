@@ -1,0 +1,23 @@
+id: git-clients
+name: Git & Diff Clients
+domain: Dev & Code
+tagline: Dedicated Git GUIs, visual merge tools, and code diff viewers.
+capabilities:
+  - id: interactive_rebase
+    label: Interactive Rebase
+    description: Visual squash, fixup, and reorder
+  - id: hunk_stage
+    label: Line/Hunk Staging
+    description: Stage individual lines cleanly
+  - id: three_way_merge
+    label: 3-Way Merge
+    description: Built-in visual conflict resolver
+  - id: large_repo
+    label: Large Repo Ready
+    description: Fast on 100k+ commit histories
+metrics:
+  - id: status_ms
+    label: Repo Status
+    unit: ms
+    direction: lower-is-better
+    description: Refresh time on 50k-file repo

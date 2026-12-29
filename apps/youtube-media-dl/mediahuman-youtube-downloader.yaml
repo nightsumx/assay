@@ -1,0 +1,15 @@
+id: mediahuman-youtube-downloader
+category: youtube-media-dl
+name: MediaHuman YouTube Downloader
+developer: Mediahuman
+website: https://www.mediahuman.net/youtube-video-downloader/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mediahuman-youtube-downloader
+capabilities:
+  yt_dlp_core: true
+  hd_4k: true
+  subtitles: false
+  batch_playlist: false

@@ -1,0 +1,15 @@
+id: command-tab-plus
+category: chess-tabletop-games
+name: Command-Tab Plus
+developer: Noteifyapp
+website: https://noteifyapp.com/command-tab-plus/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: command-tab-plus
+capabilities:
+  apple_silicon: true
+  offline_play: true
+  open_source: false
+  controller_kb: false

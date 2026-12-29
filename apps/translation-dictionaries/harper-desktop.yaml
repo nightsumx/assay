@@ -1,0 +1,15 @@
+id: harper-desktop
+category: translation-dictionaries
+name: Harper Desktop
+developer: Writewithharper
+website: https://writewithharper.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: harper-desktop
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: true
+  menubar_agent: true

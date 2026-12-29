@@ -1,0 +1,15 @@
+id: memory
+category: time-tracking-focus
+name: Memory Tracker by Timely
+developer: Memory
+website: https://memory.ai/timely/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: memory
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

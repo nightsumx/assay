@@ -1,0 +1,15 @@
+id: data-rescue
+category: disk-usb-tools
+name: Data Rescue 6
+developer: Prosofteng
+website: https://www.prosofteng.com/mac-data-recovery
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: data-rescue
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

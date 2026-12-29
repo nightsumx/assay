@@ -1,0 +1,15 @@
+id: istat-menus
+category: system-monitors
+name: iStats Menus
+developer: Bjango
+website: https://bjango.com/mac/istatmenus/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: istat-menus
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: false
+  low_overhead: false

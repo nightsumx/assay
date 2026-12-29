@@ -1,0 +1,15 @@
+id: argo-books
+category: crm-business
+name: Argo Books
+developer: Argorobots
+website: https://argorobots.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: argo-books
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

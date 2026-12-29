@@ -1,0 +1,15 @@
+id: anytype
+category: pkm-outliners
+name: Anytype
+developer: Anytype
+website: https://anytype.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: anytype
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

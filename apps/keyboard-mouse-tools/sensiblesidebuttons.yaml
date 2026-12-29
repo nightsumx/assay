@@ -1,0 +1,15 @@
+id: sensiblesidebuttons
+category: keyboard-mouse-tools
+name: Sensible Side Buttons
+developer: Sensible-side-buttons
+website: https://sensible-side-buttons.archagon.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: sensiblesidebuttons
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: true
+  offline_local: true

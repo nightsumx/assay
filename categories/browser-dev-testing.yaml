@@ -1,0 +1,23 @@
+id: browser-dev-testing
+name: Web Dev & Testing
+domain: Browsers & Web
+tagline: Responsive browsers, web scrapers, SEO crawlers, and QA tools.
+capabilities:
+  - id: multi_viewport
+    label: Multi-Viewport
+    description: Previews mobile/tablet/desktop simultaneously
+  - id: inspect_http
+    label: Traffic Inspect
+    description: Inspects headers, cookies, and payloads
+  - id: a11y_audit
+    label: Audit Tools
+    description: Accessibility or SEO checks built-in
+  - id: headless_ci
+    label: Export / Replay
+    description: Replays or exports test flows
+metrics:
+  - id: idle_ram_mb
+    label: Idle RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory with 3 viewports open

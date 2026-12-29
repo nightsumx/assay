@@ -1,0 +1,15 @@
+id: sketch
+category: vector-illustration
+name: Sketch
+developer: Sketch
+website: https://www.sketch.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sketch
+capabilities:
+  clean_svg: true
+  tablet_pressure: true
+  gpu_canvas: false
+  offline_local: true

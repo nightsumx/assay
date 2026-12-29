@@ -1,0 +1,15 @@
+id: arduino-ide
+category: mobile-cross-dev
+name: Arduino IDE
+developer: Arduino
+website: https://www.arduino.cc/en/software
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: arduino-ide
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

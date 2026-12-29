@@ -1,0 +1,15 @@
+id: amical
+category: ai-voice-transcription
+name: Amical
+developer: Amical
+website: https://amical.ai/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: amical
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: true
+  offline_local: true

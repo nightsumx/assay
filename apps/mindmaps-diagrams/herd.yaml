@@ -1,0 +1,15 @@
+id: herd
+category: mindmaps-diagrams
+name: Laravel Herd
+developer: Herd
+website: https://herd.laravel.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: herd
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

@@ -1,0 +1,15 @@
+id: ocenaudio
+category: audio-editors-daw
+name: ocenaudio
+developer: Ocenaudio
+website: https://www.ocenaudio.com/en
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ocenaudio
+capabilities:
+  au_vst3: true
+  multitrack: true
+  low_latency: false
+  offline_local: true

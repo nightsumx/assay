@@ -1,0 +1,15 @@
+id: ppsspp-emulator
+category: retro-emulators
+name: PPSSPP
+developer: Ppsspp
+website: https://www.ppsspp.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ppsspp-emulator
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

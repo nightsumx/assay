@@ -1,0 +1,15 @@
+id: zipic
+category: archivers-compressors
+name: Zipic
+developer: Zipic
+website: https://zipic.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: zipic
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

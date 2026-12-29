@@ -1,0 +1,15 @@
+id: duplicati
+category: encryption-2fa
+name: Duplicati
+developer: Duplicati
+website: https://duplicati.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: duplicati
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: false
+  offline_local: true

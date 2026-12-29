@@ -1,0 +1,15 @@
+id: keeperdb
+category: mindmaps-diagrams
+name: KeeperDB
+developer: Keepersecurity
+website: https://www.keepersecurity.com/keeperdb/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: keeperdb
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

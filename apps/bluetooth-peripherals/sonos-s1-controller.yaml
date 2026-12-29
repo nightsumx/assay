@@ -1,0 +1,15 @@
+id: sonos-s1-controller
+category: bluetooth-peripherals
+name: Sonos S1
+developer: Sonos
+website: https://www.sonos.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sonos-s1-controller
+capabilities:
+  instant_connect: true
+  battery_status: true
+  firmware_cfg: false
+  low_overhead: false

@@ -1,0 +1,15 @@
+id: privacynotes
+category: journaling-habits
+name: PrivacyNotes
+developer: Privacynotes
+website: https://privacynotes.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: privacynotes
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: rencal
+category: calendars-scheduling
+name: renCal
+developer: Rencal
+website: https://rencal.org/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: rencal
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: true
+  offline_view: true

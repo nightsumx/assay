@@ -1,0 +1,15 @@
+id: descript
+category: video-editors
+name: Descript
+developer: Descript
+website: https://www.descript.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: descript
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

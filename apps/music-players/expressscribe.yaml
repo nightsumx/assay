@@ -1,0 +1,15 @@
+id: expressscribe
+category: music-players
+name: Express Scribe Transcription Software
+developer: Nch
+website: https://www.nch.com.au/scribe/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: expressscribe
+capabilities:
+  flac_dsd: true
+  gapless: true
+  eq_dsp: false
+  local_lib: true

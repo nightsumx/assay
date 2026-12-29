@@ -1,0 +1,15 @@
+id: 86box
+category: proxy-clash-tools
+name: 86Box
+developer: 86box
+website: https://86box.net/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: 86box
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: true
+  low_overhead: true

@@ -1,0 +1,15 @@
+id: audiobook-builder
+category: news-podcasts
+name: Audiobook Builder
+developer: Splasm
+website: https://www.splasm.com/audiobookbuilder/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: audiobook-builder
+capabilities:
+  offline_dl: true
+  speed_trim: true
+  opml: false
+  menubar_ctrl: false

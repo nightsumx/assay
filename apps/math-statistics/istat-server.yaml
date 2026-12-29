@@ -1,0 +1,15 @@
+id: istat-server
+category: math-statistics
+name: iStat Server
+developer: Bjango
+website: https://bjango.com/istatserver/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: istat-server
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: ariax
+category: download-managers
+name: AriaX
+developer: saltpi
+website: https://github.com/saltpi/Aria.X
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ariax
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

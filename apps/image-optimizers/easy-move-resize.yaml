@@ -1,0 +1,15 @@
+id: easy-move-resize
+category: image-optimizers
+name: Easy Move+Resize
+developer: dmarcotte
+website: https://github.com/dmarcotte/easy-move-resize
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: easy-move+resize
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: true
+  offline_local: true

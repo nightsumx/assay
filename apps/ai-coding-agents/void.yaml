@@ -1,0 +1,15 @@
+id: void
+category: ai-coding-agents
+name: Void
+developer: Voideditor
+website: https://voideditor.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: void
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true

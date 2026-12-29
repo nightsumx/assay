@@ -1,0 +1,15 @@
+id: sunsama
+category: calendars-scheduling
+name: Sunsama
+developer: Sunsama
+website: https://www.sunsama.com/desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: sunsama
+capabilities:
+  caldav_sync: true
+  menubar_next: true
+  natural_input: false
+  offline_view: true

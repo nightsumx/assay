@@ -1,0 +1,15 @@
+id: balsamiq-wireframes
+category: ui-ux-design
+name: Balsamiq Wireframes
+developer: Balsamiq
+website: https://balsamiq.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: balsamiq-wireframes
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

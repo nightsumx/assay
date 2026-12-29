@@ -1,0 +1,15 @@
+id: colorwell
+category: color-typography
+name: ColorWell
+developer: Colorwell
+website: https://colorwell.sweetpproductions.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: colorwell
+capabilities:
+  p3_srgb: true
+  wcag_check: true
+  font_activate: false
+  offline_local: true

@@ -1,0 +1,15 @@
+id: araxis-merge
+category: git-clients
+name: Araxis Merge
+developer: Araxis
+website: https://www.araxis.com/merge/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: araxis-merge
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

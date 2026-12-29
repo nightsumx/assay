@@ -1,0 +1,15 @@
+id: powerphotos
+category: crm-business
+name: PowerPhotos
+developer: Fatcatsoftware
+website: https://www.fatcatsoftware.com/powerphotos/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: powerphotos
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

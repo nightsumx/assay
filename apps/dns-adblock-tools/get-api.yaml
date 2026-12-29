@@ -1,0 +1,15 @@
+id: get-api
+category: dns-adblock-tools
+name: GetAPI
+developer: Getapi
+website: https://getapi.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: get-api
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: false
+  low_overhead: false

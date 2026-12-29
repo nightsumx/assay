@@ -1,0 +1,15 @@
+id: itermbrowserplugin
+category: crm-business
+name: iTerm2 Browser Plugin
+developer: Iterm2
+website: https://iterm2.com/browser-plugin.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: itermbrowserplugin
+capabilities:
+  pdf_invoice: true
+  multi_currency: true
+  offline_data: true
+  csv_export: false

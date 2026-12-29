@@ -1,0 +1,15 @@
+id: retro-virtual-machine
+category: virtualization-vms
+name: Retro Virtual Machine
+developer: Retrovirtualmachine
+website: https://www.retrovirtualmachine.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: retro-virtual-machine
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: false
+  headless_cli: false

@@ -1,0 +1,15 @@
+id: picgo
+category: static-site-cms
+name: PicGo
+developer: Picgo
+website: https://picgo.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: picgo
+capabilities:
+  static_export: true
+  git_deploy: true
+  offline_edit: true
+  media_opt: true

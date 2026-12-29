@@ -1,0 +1,15 @@
+id: taskpaper
+category: task-managers
+name: TaskPaper
+developer: Hogbaysoftware
+website: https://www.hogbaysoftware.com/taskpaper/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: taskpaper
+capabilities:
+  quick_entry: true
+  recurring: true
+  offline_first: true
+  keyboard_nav: false

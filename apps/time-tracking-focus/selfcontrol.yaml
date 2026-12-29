@@ -1,0 +1,15 @@
+id: selfcontrol
+category: time-tracking-focus
+name: SelfControl
+developer: Selfcontrolapp
+website: https://selfcontrolapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: selfcontrol
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: false

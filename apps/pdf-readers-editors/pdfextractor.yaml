@@ -1,0 +1,15 @@
+id: pdfextractor
+category: pdf-readers-editors
+name: PDFExtractor
+developer: Pdfextractor-app
+website: https://pdfextractor-app.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: pdfextractor
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

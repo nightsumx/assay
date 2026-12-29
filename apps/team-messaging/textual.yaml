@@ -1,0 +1,15 @@
+id: textual
+category: team-messaging
+name: Textual
+developer: Textualapp
+website: https://www.textualapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: textual
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

@@ -1,0 +1,15 @@
+id: anicraft
+category: animation-motion
+name: AniCraft
+developer: storytold
+website: https://github.com/storytold/anicraft
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: anicraft
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: true
+  offline_local: true

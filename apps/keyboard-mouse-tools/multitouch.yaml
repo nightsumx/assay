@@ -1,0 +1,15 @@
+id: multitouch
+category: keyboard-mouse-tools
+name: Multitouch
+developer: Multitouch
+website: https://multitouch.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: multitouch
+capabilities:
+  remap_keys: true
+  per_app: true
+  apple_silicon: false
+  offline_local: true

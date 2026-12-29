@@ -1,0 +1,15 @@
+id: omnidisksweeper
+category: app-uninstallers-cleaners
+name: OmniDiskSweeper
+developer: Omnigroup
+website: https://www.omnigroup.com/more/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: omnidisksweeper
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

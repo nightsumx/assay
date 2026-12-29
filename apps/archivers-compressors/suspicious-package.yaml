@@ -1,0 +1,15 @@
+id: suspicious-package
+category: archivers-compressors
+name: Suspicious Package
+developer: Mothersruin
+website: https://www.mothersruin.com/software/SuspiciousPackage/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: suspicious-package
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: false
+  offline_local: true

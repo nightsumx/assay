@@ -1,0 +1,15 @@
+id: airstats
+category: menu-bar-utils
+name: AirStats
+developer: Airstats
+website: https://airstats.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: airstats
+capabilities:
+  hide_icons: true
+  notch_ui: true
+  low_overhead: true
+  offline_local: true

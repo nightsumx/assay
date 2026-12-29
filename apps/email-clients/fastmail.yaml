@@ -1,0 +1,15 @@
+id: fastmail
+category: email-clients
+name: Fastmail
+developer: Fastmail
+website: https://www.fastmail.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fastmail
+capabilities:
+  native_imap: true
+  offline_search: true
+  keyboard_triage: false
+  pgp_smime: false

@@ -1,0 +1,15 @@
+id: maa
+category: journaling-habits
+name: MAA
+developer: MaaAssistantArknights
+website: https://github.com/MaaAssistantArknights/MaaAssistantArknights
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: maa
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

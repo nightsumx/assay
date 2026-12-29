@@ -1,0 +1,15 @@
+id: kkterm
+category: ssh-sftp-remote
+name: KKTerm
+developer: ryantsai
+website: https://github.com/ryantsai/KKTerm
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kkterm
+capabilities:
+  sftp_s3: true
+  rdp_vnc: true
+  key_auth: true
+  multi_session: true

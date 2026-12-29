@@ -1,0 +1,15 @@
+id: claude-status-bar
+category: streaming-webcam
+name: Claude Status Bar
+developer: m1ckc3s
+website: https://github.com/m1ckc3s/claude-status-bar
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: claude-status-bar
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: true
+  uvc_ctrl: true

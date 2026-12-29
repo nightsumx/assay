@@ -1,0 +1,15 @@
+id: purei-play
+category: retro-emulators
+name: Play!
+developer: Purei
+website: https://purei.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: purei-play
+capabilities:
+  metal_vulkan: true
+  save_states: true
+  controller_plug: false
+  shaders: false

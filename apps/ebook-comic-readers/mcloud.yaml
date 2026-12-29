@@ -1,0 +1,15 @@
+id: mcloud
+category: ebook-comic-readers
+name: mcloud
+developer: Yun
+website: https://yun.139.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mcloud
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

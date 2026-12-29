@@ -1,0 +1,15 @@
+id: qspace-pro
+category: file-managers
+name: QSpace Pro
+developer: Qspace
+website: https://qspace.awehunt.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qspace-pro
+capabilities:
+  dual_pane: true
+  batch_ops: true
+  remote_fs: false
+  keyboard_nav: false

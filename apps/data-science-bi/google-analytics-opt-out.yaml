@@ -1,0 +1,15 @@
+id: google-analytics-opt-out
+category: data-science-bi
+name: Google Analytics Opt Out
+developer: Tools
+website: https://tools.google.com/dlpage/gaoptout
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: google-analytics-opt-out
+capabilities:
+  notebooks: true
+  large_csv: true
+  visual_charts: false
+  offline_local: true

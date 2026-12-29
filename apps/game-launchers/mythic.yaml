@@ -1,0 +1,15 @@
+id: mythic
+category: game-launchers
+name: Mythic
+developer: Getmythic
+website: https://getmythic.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: mythic
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

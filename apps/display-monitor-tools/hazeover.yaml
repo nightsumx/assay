@@ -1,0 +1,15 @@
+id: hazeover
+category: display-monitor-tools
+name: HazeOver
+developer: Hazeover
+website: https://hazeover.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hazeover
+capabilities:
+  ddc_control: true
+  hidpi: true
+  menubar_ui: false
+  offline_local: true

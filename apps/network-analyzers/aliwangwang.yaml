@@ -1,0 +1,15 @@
+id: aliwangwang
+category: network-analyzers
+name: AliWangwang
+developer: Pages
+website: https://pages.tmall.com/wow/qnww/act/index
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aliwangwang
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: false
+  offline_local: true

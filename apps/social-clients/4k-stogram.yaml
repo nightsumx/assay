@@ -1,0 +1,15 @@
+id: 4k-stogram
+category: social-clients
+name: 4K Stogram
+developer: 4kdownload
+website: https://www.4kdownload.com/products/product-stogram
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: 4k-stogram
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

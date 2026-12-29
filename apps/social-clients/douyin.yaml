@@ -1,0 +1,15 @@
+id: douyin
+category: social-clients
+name: Douyin
+developer: Douyin
+website: https://www.douyin.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: douyin
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

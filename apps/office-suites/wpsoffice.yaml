@@ -1,0 +1,15 @@
+id: wpsoffice
+category: office-suites
+name: WPS Office
+developer: Wps
+website: https://www.wps.com/office/mac/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: wpsoffice
+capabilities:
+  ooxml: true
+  formulas: true
+  offline_local: true
+  pdf_export: false

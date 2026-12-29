@@ -1,0 +1,15 @@
+id: deltachat
+category: team-messaging
+name: Delta Chat
+developer: Delta
+website: https://delta.chat/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deltachat
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: false
+  low_ram: false

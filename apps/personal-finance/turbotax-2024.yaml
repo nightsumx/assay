@@ -1,0 +1,15 @@
+id: turbotax-2024
+category: personal-finance
+name: TurboTax 2024
+developer: Turbotax
+website: https://turbotax.intuit.com/personal-taxes/cd-download/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: turbotax-2024
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: false
+  multi_currency: false

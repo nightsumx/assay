@@ -1,0 +1,15 @@
+id: fanny
+category: system-monitors
+name: Fanny
+developer: Fannywidget
+website: https://fannywidget.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fanny
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

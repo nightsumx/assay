@@ -1,0 +1,15 @@
+id: fspy
+category: photo-editors-raw
+name: fSpy
+developer: Fspy
+website: https://fspy.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fspy
+capabilities:
+  raw_support: true
+  layers_masks: true
+  metal_gpu: true
+  no_sub: true

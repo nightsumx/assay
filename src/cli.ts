@@ -5,7 +5,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pc from 'picocolors';
 import { inspectAppBundle } from './probes/bundle.ts';
-import { fetchAndExtractCaskApp } from './probes/fetch.ts';
+import { fetchAndExtractCaskApp, withCaskAppBundle } from './probes/fetch.ts';
 import { emptyRuntimeAudit } from './probes/runtime.ts';
 import { EphemeralMacVmSession } from './probes/vm.ts';
 import {
@@ -36,8 +36,10 @@ function fmtStack(stack: RuntimeStack): string {
     case 'tauri': return pc.cyan('Tauri');
     case 'qt': return pc.yellow('Qt / C++');
     case 'electron': return pc.red('Electron');
-    case 'chromium-cef': return pc.red('Chromium CEF');
+    case 'chromium-cef': return pc.red('Chromium');
+    case 'gecko': return pc.yellow('Gecko / C++');
     case 'jvm': return pc.red('JVM');
+    case 'dotnet': return pc.yellow('.NET');
     case 'flutter': return pc.yellow('Flutter');
     case 'catalyst': return pc.yellow('Catalyst');
     default: return pc.dim('Unknown');
@@ -129,15 +131,40 @@ async function cmdValidate(): Promise<void> {
   console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Validated ${res.categories} categories, ${res.apps} apps`);
 }
 
+async function loadMeasuredByCask(): Promise<Map<string, AssayReport>> {
+  const byCask = new Map<string, AssayReport>();
+  const categories = await loadCategories(REPO_ROOT);
+  for (const cat of categories) {
+    const [apps, reports] = await Promise.all([
+      loadAppsForCategory(REPO_ROOT, cat.id),
+      loadReportsForCategory(REPO_ROOT, cat.id),
+    ]);
+    for (const app of apps) {
+      const rep = reports.get(app.id);
+      if (!rep) continue;
+      const key = app.install.brewCask ? `cask:${app.install.brewCask}` : app.install.localPaths?.[0] ? `path:${app.install.localPaths[0]}` : null;
+      if (!key) continue;
+      const prev = byCask.get(key);
+      if (!prev || (!prev.runtime.measuredInVm && rep.runtime.measuredInVm)) {
+        byCask.set(key, rep);
+      }
+    }
+  }
+  return byCask;
+}
+
 async function runCategory(
   category: CategorySpec,
   opts: {
     fetchCasks: boolean;
     useVm: boolean;
     force: boolean;
+    refreshStatic: boolean;
+    localOnly: boolean;
     concurrency: number;
     sharedVms?: EphemeralMacVmSession[];
     cleanCacheAfter: boolean;
+    globalMeasured?: Map<string, AssayReport>;
   }
 ): Promise<void> {
   const apps = await loadAppsForCategory(REPO_ROOT, category.id);
@@ -157,10 +184,15 @@ async function runCategory(
 
   const prepared: PreparedApp[] = [];
   const toRun = apps.filter((app) => {
+    if (opts.localOnly) {
+      const hasLocal = (app.install.localPaths ?? []).some((p) => existsSync(p));
+      if (!hasLocal) return false;
+    }
     if (opts.force) return true;
     const prev = existingReports.get(app.id);
     if (!prev) return true;
     if (opts.useVm && !prev.runtime.measuredInVm) return true;
+    if (opts.refreshStatic && !prev.runtime.measuredInVm) return true;
     return false;
   });
 
@@ -171,30 +203,53 @@ async function runCategory(
 
   // Phase 1: Parallel fetch + static X-ray on host (saturates M4 Max cores, zero host app mutation).
   await runPool(toRun, opts.concurrency, async (app) => {
-    const localPath = (app.install.localPaths ?? []).find((p) => existsSync(p));
-    let targetPath: string | null = localPath ?? null;
-    let isCachedExtract = false;
-
-    if (!targetPath && opts.fetchCasks && app.install.brewCask) {
-      try {
-        targetPath = await fetchAndExtractCaskApp(app.id, app.install.brewCask, CACHE_ROOT);
-        isCachedExtract = true;
-      } catch (err) {
-        const msg = err instanceof Error ? err.message : String(err);
-        console.log(`  ${pc.yellow('✗')} ${app.name.padEnd(20)} ${pc.dim(msg.slice(0, 80))}`);
-        return;
-      }
-    }
-
-    if (!targetPath) {
-      console.log(`  ${pc.dim('○')} ${app.name.padEnd(20)} ${pc.dim('not available locally')}`);
+    const dedupKey = app.install.brewCask
+      ? `cask:${app.install.brewCask}`
+      : app.install.localPaths?.[0]
+        ? `path:${app.install.localPaths[0]}`
+        : null;
+    const cachedReport = !opts.force && !opts.refreshStatic && dedupKey ? opts.globalMeasured?.get(dedupKey) : undefined;
+    if (cachedReport && (!opts.useVm || cachedReport.runtime.measuredInVm)) {
+      const cloned: AssayReport = {
+        ...cachedReport,
+        appId: app.id,
+        category: category.id,
+        categoryMetrics: Object.fromEntries(category.metrics.map((m) => [m.id, null])),
+      };
+      await writeFile(join(outDir, `${app.id}.json`), `${JSON.stringify(cloned, null, 2)}\n`, 'utf8');
       return;
     }
 
+    const localPath = (app.install.localPaths ?? []).find((p) => existsSync(p));
     try {
-      const bundle = await inspectAppBundle(targetPath);
-      const vmReadyPath = opts.useVm ? await stageAppForVm(app.id, targetPath) : targetPath;
-      prepared.push({ app, appPath: vmReadyPath, bundle, isCachedExtract });
+      let bundle: StaticBundleAudit;
+      let vmReadyPath = localPath ?? '';
+
+      if (!opts.useVm && !localPath && opts.fetchCasks && app.install.brewCask) {
+        // Zero-copy in-place X-Ray directly on mounted DMG / extracted archive (3-5x faster, minimal disk).
+        bundle = await withCaskAppBundle(
+          app.id,
+          app.install.brewCask,
+          async (extractedPath) => {
+            const audit = await inspectAppBundle(extractedPath);
+            // Store logical cache label rather than ephemeral temp mount path.
+            return { ...audit, appPath: `/Applications/${app.name}.app (cask:${app.install.brewCask})` };
+          },
+          CACHE_ROOT
+        );
+      } else {
+        let targetPath: string | null = localPath ?? null;
+        if (!targetPath && opts.fetchCasks && app.install.brewCask) {
+          targetPath = await fetchAndExtractCaskApp(app.id, app.install.brewCask, CACHE_ROOT);
+        }
+        if (!targetPath) {
+          console.log(`  ${pc.dim('○')} ${app.name.padEnd(20)} ${pc.dim('not available locally')}`);
+          return;
+        }
+        bundle = await inspectAppBundle(targetPath);
+        vmReadyPath = opts.useVm ? await stageAppForVm(app.id, targetPath) : targetPath;
+        prepared.push({ app, appPath: vmReadyPath, bundle, isCachedExtract: !localPath });
+      }
 
       // Always persist the real static X-ray immediately so an interrupted VM run
       // never discards already-computed bundle audits.
@@ -213,6 +268,7 @@ async function runCategory(
           categoryMetrics: Object.fromEntries(category.metrics.map((m) => [m.id, null])),
         };
         await writeFile(join(outDir, `${app.id}.json`), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+        if (dedupKey) opts.globalMeasured?.set(dedupKey, report);
       }
 
       if (!opts.useVm) {
@@ -240,6 +296,13 @@ async function runCategory(
           const item = prepared[idx]!;
           try {
             const runtime = await vm.measureRuntime(item.appPath);
+            const hasValidRam = (runtime.idleFootprintBytes ?? runtime.idleRssBytes) != null;
+            if (!hasValidRam) {
+              console.log(
+                `  ${pc.yellow('~')} ${item.app.name.padEnd(20)} ${fmtSize(item.bundle.logicalBytes).padStart(9)}  ${pc.dim('exited/headless-blocked in VM (kept static)')}`
+              );
+              continue;
+            }
             const report: AssayReport = {
               schemaVersion: 1,
               appId: item.app.id,
@@ -253,6 +316,12 @@ async function runCategory(
               categoryMetrics: Object.fromEntries(category.metrics.map((m) => [m.id, null])),
             };
             await writeFile(join(outDir, `${item.app.id}.json`), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+            const dedupKey = item.app.install.brewCask
+              ? `cask:${item.app.install.brewCask}`
+              : item.app.install.localPaths?.[0]
+                ? `path:${item.app.install.localPaths[0]}`
+                : null;
+            if (dedupKey) opts.globalMeasured?.set(dedupKey, report);
             const ramBytes = runtime.idleFootprintBytes ?? runtime.idleRssBytes;
             const ramStr = ramBytes != null ? fmtSize(ramBytes).padStart(9) : pc.dim('        —');
             const domCount = runtime.outboundDomains?.length ?? 0;
@@ -299,9 +368,28 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
   }
 
   const useVm = flags.has('--vm');
-  const fetchCasks = flags.has('--fetch') || useVm;
+  const localOnly = flags.has('--local-only');
+  const fetchCasks = !localOnly && (flags.has('--fetch') || useVm);
   const force = flags.has('--force');
+  const refreshStatic = flags.has('--refresh-static');
   const vmCount = flags.has('--vm2') ? 2 : 1;
+  const concArg = Array.from(flags).find((f) => f.startsWith('--concurrency='));
+  const concurrency = Math.max(1, Math.min(16, Number(concArg?.slice('--concurrency='.length) ?? '4') || 4));
+  const catFilterArg = Array.from(flags).find((f) => f.startsWith('--categories='));
+  let filtered = catFilterArg
+    ? selected.filter((c) => new Set(catFilterArg.slice('--categories='.length).split(',')).has(c.id))
+    : selected;
+  const shardArg = Array.from(flags).find((f) => f.startsWith('--shard='));
+  if (shardArg) {
+    const [idxStr, totalStr] = shardArg.slice('--shard='.length).split('/');
+    const shardIdx = Number(idxStr);
+    const shardTotal = Number(totalStr);
+    if (!Number.isInteger(shardIdx) || !Number.isInteger(shardTotal) || shardTotal < 1 || shardIdx < 0 || shardIdx >= shardTotal) {
+      console.error(`${pc.bold(pc.red('Invalid --shard'))} ${shardArg} (expected e.g. --shard=0/10)`);
+      process.exit(1);
+    }
+    filtered = filtered.filter((_, i) => i % shardTotal === shardIdx);
+  }
 
   // Boot the ephemeral Tart VM pool ONCE and reuse across all selected categories
   // so multi-category runs pay the macOS boot cost only once.
@@ -343,15 +431,20 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
     console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} ${activeVms.length} VM(s) ready`);
   }
 
+  const globalMeasured = await loadMeasuredByCask();
+
   try {
-    for (const cat of selected) {
+    for (const cat of filtered) {
       await runCategory(cat, {
         fetchCasks,
         useVm,
         force,
-        concurrency: 10,
+        refreshStatic,
+        localOnly,
+        concurrency,
         sharedVms: activeVms,
-        cleanCacheAfter: target === 'all',
+        cleanCacheAfter: target === 'all' || filtered.length > 1,
+        globalMeasured,
       });
     }
   } finally {

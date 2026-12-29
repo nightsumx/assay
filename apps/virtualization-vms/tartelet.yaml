@@ -1,0 +1,15 @@
+id: tartelet
+category: virtualization-vms
+name: Tartelet
+developer: shapehq
+website: https://github.com/shapehq/tartelet
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: tartelet
+capabilities:
+  apple_vf: true
+  dx_metal: true
+  snapshots: true
+  headless_cli: true

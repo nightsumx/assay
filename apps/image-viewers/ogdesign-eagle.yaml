@@ -1,0 +1,15 @@
+id: ogdesign-eagle
+category: image-viewers
+name: Eagle
+developer: Eagle
+website: https://eagle.cool/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ogdesign-eagle
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

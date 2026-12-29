@@ -1,0 +1,15 @@
+id: textexpander
+category: automation-macros
+name: TextExpander
+developer: Textexpander
+website: https://textexpander.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: textexpander
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

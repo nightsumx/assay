@@ -1,0 +1,15 @@
+id: trezor-suite
+category: crypto-wallets
+name: TREZOR Suite
+developer: Suite
+website: https://suite.trezor.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: trezor-suite
+capabilities:
+  hw_sign: true
+  own_node: true
+  open_source: false
+  coin_control: false

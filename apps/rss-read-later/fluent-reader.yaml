@@ -1,0 +1,15 @@
+id: fluent-reader
+category: rss-read-later
+name: Fluent Reader
+developer: Hyliu
+website: https://hyliu.me/fluent-reader/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: fluent-reader
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: true
+  keyboard_nav: true

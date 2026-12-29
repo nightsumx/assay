@@ -1,0 +1,15 @@
+id: basecamp
+category: web-apps-wrappers
+name: Basecamp
+developer: Basecamp
+website: https://basecamp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: basecamp
+capabilities:
+  isolated_cookies: true
+  hibernation: true
+  badges: false
+  custom_css: false

@@ -1,0 +1,23 @@
+id: social-clients
+name: Social & Community
+domain: Browsers & Web
+tagline: Native Mastodon, Bluesky, Reddit, Hacker News, and social clients.
+capabilities:
+  - id: multi_account
+    label: Multi-Account
+    description: Switch multiple handles seamlessly
+  - id: timeline_sync
+    label: Sync Position
+    description: Preserves reading position
+  - id: no_algo
+    label: Chronological
+    description: Clean chronological feed without ads
+  - id: keyboard_nav
+    label: Keyboard Nav
+    description: Shortcut-driven navigation
+metrics:
+  - id: scroll_fps
+    label: Timeline FPS
+    unit: fps
+    direction: higher-is-better
+    description: Smoothness while scrolling media feeds

@@ -1,0 +1,15 @@
+id: irbis-zen
+category: dns-adblock-tools
+name: Zen
+developer: Irbis
+website: https://irbis.sh/zen/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: irbis-zen
+capabilities:
+  doh_dot: true
+  custom_lists: true
+  hosts_switch: true
+  low_overhead: true

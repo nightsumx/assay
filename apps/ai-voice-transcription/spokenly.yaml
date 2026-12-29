@@ -1,0 +1,15 @@
+id: spokenly
+category: ai-voice-transcription
+name: Spokenly
+developer: Spokenly
+website: https://spokenly.app/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: spokenly
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

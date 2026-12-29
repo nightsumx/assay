@@ -1,0 +1,15 @@
+id: nessie-app
+category: pkm-outliners
+name: Nessie
+developer: Nessielabs
+website: https://nessielabs.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: nessie-app
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: false
+  offline_first: true

@@ -1,0 +1,15 @@
+id: betteraudio
+category: audio-routing-eq
+name: BetterAudio
+developer: Betteraudio
+website: https://betteraudio.pro/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: betteraudio
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: true
+  menubar_ui: true

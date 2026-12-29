@@ -1,0 +1,15 @@
+id: squash
+category: image-optimizers
+name: squash
+developer: Realmacsoftware
+website: https://www.realmacsoftware.com/squash/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: squash
+capabilities:
+  modern_codecs: true
+  batch_drop: true
+  strip_meta: false
+  offline_local: true

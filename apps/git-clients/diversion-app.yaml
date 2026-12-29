@@ -1,0 +1,15 @@
+id: diversion-app
+category: git-clients
+name: Diversion Desktop
+developer: Diversion
+website: https://www.diversion.dev/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: diversion-app
+capabilities:
+  interactive_rebase: true
+  hunk_stage: true
+  three_way_merge: false
+  large_repo: false

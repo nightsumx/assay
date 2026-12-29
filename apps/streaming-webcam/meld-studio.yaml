@@ -1,0 +1,15 @@
+id: meld-studio
+category: streaming-webcam
+name: Meld Studio
+developer: Meldstudio
+website: https://www.meldstudio.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: meld-studio
+capabilities:
+  virtual_cam: true
+  hw_stream: true
+  scenes: false
+  uvc_ctrl: false

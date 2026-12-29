@@ -1,0 +1,15 @@
+id: kekaexternalhelper
+category: archivers-compressors
+name: Keka External Helper
+developer: aonez
+website: https://github.com/aonez/Keka/wiki/Default-application
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: kekaexternalhelper
+capabilities:
+  extract_all: true
+  encrypt_aes: true
+  preview_inside: true
+  offline_local: true

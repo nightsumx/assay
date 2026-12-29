@@ -1,0 +1,15 @@
+id: fastdmg
+category: disk-usb-tools
+name: FastDMG
+developer: Sveinbjorn
+website: https://sveinbjorn.org/fastdmg
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: fastdmg
+capabilities:
+  verify_write: true
+  apfs_ntfs: true
+  smart_health: false
+  offline_local: true

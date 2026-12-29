@@ -1,0 +1,15 @@
+id: phosphene
+category: image-viewers
+name: Phosphene
+developer: Kagerou
+website: https://kagerou.glass/phosphene/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: phosphene
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

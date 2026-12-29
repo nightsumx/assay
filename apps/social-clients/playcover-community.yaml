@@ -1,0 +1,15 @@
+id: playcover-community
+category: social-clients
+name: PlayCover
+developer: PlayCover
+website: https://github.com/PlayCover/PlayCover
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: playcover-community
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: true
+  keyboard_nav: true

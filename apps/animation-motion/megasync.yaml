@@ -1,0 +1,15 @@
+id: megasync
+category: animation-motion
+name: MEGAsync
+developer: Mega
+website: https://mega.nz/sync
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: megasync
+capabilities:
+  timeline_curves: true
+  lottie_svg: true
+  onion_skin: false
+  offline_local: true

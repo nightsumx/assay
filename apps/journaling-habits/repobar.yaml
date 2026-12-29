@@ -1,0 +1,15 @@
+id: repobar
+category: journaling-habits
+name: RepoBar
+developer: Repobar
+website: https://repobar.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: repobar
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

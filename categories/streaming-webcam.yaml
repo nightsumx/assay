@@ -1,0 +1,23 @@
+id: streaming-webcam
+name: Streaming & Webcams
+domain: Media & Audio
+tagline: Live streaming studios, virtual cameras, and webcam enhancers.
+capabilities:
+  - id: virtual_cam
+    label: Virtual Camera
+    description: Exposes clean feed to Zoom/Meet
+  - id: hw_stream
+    label: HW RTMP/SRT
+    description: Hardware-encoded low-CPU streaming
+  - id: scenes
+    label: Scene Switching
+    description: Multi-source scenes and overlays
+  - id: uvc_ctrl
+    label: UVC / Exposure
+    description: Manual exposure, WB, and zoom
+metrics:
+  - id: stream_cpu_pct
+    label: 1080p60 Stream CPU
+    unit: "%"
+    direction: lower-is-better
+    description: CPU load while streaming 1080p60

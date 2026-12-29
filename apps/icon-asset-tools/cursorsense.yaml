@@ -1,0 +1,15 @@
+id: cursorsense
+category: icon-asset-tools
+name: CursorSense
+developer: Plentycom
+website: https://plentycom.jp/en/cursorsense/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cursorsense
+capabilities:
+  svg_copy: true
+  icns_export: true
+  search_fast: false
+  offline_local: true

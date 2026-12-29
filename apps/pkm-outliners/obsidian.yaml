@@ -1,0 +1,15 @@
+id: obsidian
+category: pkm-outliners
+name: Obsidian
+developer: Obsidian
+website: https://obsidian.md/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: obsidian
+capabilities:
+  local_md: true
+  backlinks: true
+  outlining: true
+  offline_first: true

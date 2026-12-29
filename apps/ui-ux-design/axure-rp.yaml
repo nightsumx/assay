@@ -1,0 +1,15 @@
+id: axure-rp
+category: ui-ux-design
+name: Axure RP
+developer: Axure
+website: https://www.axure.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: axure-rp
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

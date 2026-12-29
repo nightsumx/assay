@@ -1,0 +1,15 @@
+id: deckset
+category: social-clients
+name: Deckset
+developer: Decksetapp
+website: https://www.decksetapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deckset
+capabilities:
+  multi_account: true
+  timeline_sync: true
+  no_algo: false
+  keyboard_nav: false

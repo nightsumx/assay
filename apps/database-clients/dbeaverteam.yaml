@@ -1,0 +1,15 @@
+id: dbeaverteam
+category: database-clients
+name: DBeaver Team Edition
+developer: Dbeaver
+website: https://dbeaver.com/dbeaver-team-edition
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dbeaverteam
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: false
+  export_csv: false

@@ -1,0 +1,15 @@
+id: exactscan
+category: pdf-readers-editors
+name: ExactScan
+developer: Exactscan
+website: https://exactscan.com/index.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: exactscan
+capabilities:
+  fast_render: true
+  annotate_sign: true
+  merge_split: false
+  ocr_text: false

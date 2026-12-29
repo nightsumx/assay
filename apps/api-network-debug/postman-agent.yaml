@@ -1,0 +1,15 @@
+id: postman-agent
+category: api-network-debug
+name: Postman Agent
+developer: Postman
+website: https://www.postman.com/downloads/postman-agent/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: postman-agent
+capabilities:
+  git_friendly: true
+  grpc_ws: true
+  tls_mitm: false
+  no_login: false

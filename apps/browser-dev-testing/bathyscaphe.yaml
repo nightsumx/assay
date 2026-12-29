@@ -1,0 +1,15 @@
+id: bathyscaphe
+category: browser-dev-testing
+name: BathyScaphe
+developer: Bathyscaphe
+website: https://bathyscaphe.bitbucket.io/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bathyscaphe
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

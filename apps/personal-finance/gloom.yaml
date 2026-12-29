@@ -1,0 +1,15 @@
+id: gloom
+category: personal-finance
+name: Gloom
+developer: Gloom
+website: https://gloom.sh/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gloom
+capabilities:
+  local_ledger: true
+  ofx_csv: true
+  reports: true
+  multi_currency: true

@@ -1,0 +1,15 @@
+id: hyperframes
+category: video-editors
+name: HyperFrames
+developer: Hyperframes
+website: https://hyperframes.heygen.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hyperframes
+capabilities:
+  hw_encode: true
+  lossless_cut: false
+  multi_track: false
+  no_watermark: false

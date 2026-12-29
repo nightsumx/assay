@@ -1,0 +1,15 @@
+id: dcp-o-matic-disk-writer
+category: distraction-free-writing
+name: DCP-o-matic Disk Writer
+developer: Dcpomatic
+website: https://dcpomatic.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dcp-o-matic-disk-writer
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

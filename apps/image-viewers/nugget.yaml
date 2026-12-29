@@ -1,0 +1,15 @@
+id: nugget
+category: image-viewers
+name: Nugget
+developer: leminlimez
+website: https://github.com/leminlimez/Nugget
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: nugget
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: true
+  keyboard_cull: true

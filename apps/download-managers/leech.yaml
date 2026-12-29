@@ -1,0 +1,15 @@
+id: leech
+category: download-managers
+name: Leech
+developer: Manytricks
+website: https://manytricks.com/leech/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: leech
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: false
+  speed_limit: false

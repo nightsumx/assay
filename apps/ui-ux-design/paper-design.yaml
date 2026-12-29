@@ -1,0 +1,15 @@
+id: paper-design
+category: ui-ux-design
+name: Paper
+developer: Paper
+website: https://paper.design/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: paper-design
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

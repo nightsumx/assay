@@ -1,0 +1,15 @@
+id: aloha-browser
+category: browser-dev-testing
+name: Aloha Browser
+developer: Alohabrowser
+website: https://alohabrowser.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: aloha-browser
+capabilities:
+  multi_viewport: true
+  inspect_http: true
+  a11y_audit: false
+  headless_ci: false

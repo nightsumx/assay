@@ -1,0 +1,15 @@
+id: creative
+category: electronics-cad
+name: Creative
+developer: Support
+website: https://support.creative.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: creative
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

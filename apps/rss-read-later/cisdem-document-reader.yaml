@@ -1,0 +1,15 @@
+id: cisdem-document-reader
+category: rss-read-later
+name: Cisdem Document Reader
+developer: Cisdem
+website: https://www.cisdem.com/document-reader-mac.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: cisdem-document-reader
+capabilities:
+  offline_read: true
+  sync_feeds: true
+  reader_view: false
+  keyboard_nav: false

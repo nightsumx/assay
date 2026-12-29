@@ -1,0 +1,15 @@
+id: ganttproject
+category: project-kanban
+name: GanttProject
+developer: Ganttproject
+website: https://www.ganttproject.biz/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ganttproject
+capabilities:
+  kanban_board: true
+  keyboard_cmd: true
+  offline_queue: true
+  git_sync: true

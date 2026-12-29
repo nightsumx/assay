@@ -1,0 +1,15 @@
+id: beaver-notes
+category: journaling-habits
+name: Beaver Notes
+developer: Beavernotes
+website: https://beavernotes.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: beaver-notes
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: true
+  offline_local: true

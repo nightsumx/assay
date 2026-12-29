@@ -1,0 +1,15 @@
+id: edrawmind
+category: mindmaps-diagrams
+name: EdrawMind
+developer: Edrawsoft
+website: https://www.edrawsoft.com/edrawmind/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: edrawmind
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false

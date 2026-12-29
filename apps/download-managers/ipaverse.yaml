@@ -1,0 +1,15 @@
+id: ipaverse
+category: download-managers
+name: ipaverse
+developer: bahattinkoc
+website: https://github.com/bahattinkoc/ipaverse
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ipaverse
+capabilities:
+  multi_conn: true
+  resume: true
+  magnet_bt: true
+  speed_limit: true

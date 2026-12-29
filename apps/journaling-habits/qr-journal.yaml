@@ -1,0 +1,15 @@
+id: qr-journal
+category: journaling-habits
+name: QR Journal
+developer: Joshjacob
+website: https://www.joshjacob.com/mac-development/qrjournal.php
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: qr-journal
+capabilities:
+  e2ee_lock: true
+  md_export: true
+  media_attach: false
+  offline_local: true

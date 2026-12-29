@@ -1,0 +1,15 @@
+id: macsymbolicator
+category: math-statistics
+name: MacSymbolicator
+developer: inket
+website: https://github.com/inket/MacSymbolicator/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macsymbolicator
+capabilities:
+  natural_lang: true
+  graphing: true
+  programmer: true
+  offline_local: true

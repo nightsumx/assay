@@ -1,0 +1,15 @@
+id: flrig
+category: electronics-cad
+name: flrig
+developer: W1hkj
+website: https://www.w1hkj.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: flrig
+capabilities:
+  schematic_pcb: true
+  simulation: true
+  gerber_3d: false
+  offline_local: true

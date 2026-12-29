@@ -1,0 +1,15 @@
+id: ba-connected
+category: proxy-clash-tools
+name: BrightAuthor:connected
+developer: Brightsign
+website: https://www.brightsign.biz/resources/software-downloads/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: ba-connected
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

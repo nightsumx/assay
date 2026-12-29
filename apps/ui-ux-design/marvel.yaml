@@ -1,0 +1,15 @@
+id: marvel
+category: ui-ux-design
+name: Marvel
+developer: Marvelapp
+website: https://marvelapp.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: marvel
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

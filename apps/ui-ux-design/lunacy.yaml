@@ -1,0 +1,15 @@
+id: lunacy
+category: ui-ux-design
+name: Lunacy
+developer: Icons8
+website: https://icons8.com/lunacy
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: lunacy
+capabilities:
+  components: true
+  interactive_proto: true
+  css_inspect: false
+  offline_edit: true

@@ -1,0 +1,15 @@
+id: furtherance
+category: time-tracking-focus
+name: Furtherance
+developer: Furtherance
+website: https://furtherance.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: furtherance
+capabilities:
+  auto_track: true
+  pomodoro: true
+  local_privacy: true
+  csv_export: true

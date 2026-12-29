@@ -1,0 +1,15 @@
+id: davit
+category: containers-k8s
+name: Davit
+developer: Davit
+website: https://davit.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: davit
+capabilities:
+  apple_virt: true
+  low_idle_cpu: true
+  k8s_dash: true
+  cli_compat: true

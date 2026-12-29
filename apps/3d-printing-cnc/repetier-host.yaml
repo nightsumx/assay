@@ -1,0 +1,15 @@
+id: repetier-host
+category: 3d-printing-cnc
+name: Repetier-Host
+developer: Repetier
+website: https://www.repetier.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: repetier-host
+capabilities:
+  multi_printer: true
+  step_import: true
+  lan_print: false
+  preview_gcode: false

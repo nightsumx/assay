@@ -1,0 +1,15 @@
+id: supercollider
+category: music-production-dj
+name: SuperCollider
+developer: Supercollider
+website: https://supercollider.github.io/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: supercollider
+capabilities:
+  midi_io: true
+  musicxml: true
+  realtime_dsp: true
+  offline_local: true

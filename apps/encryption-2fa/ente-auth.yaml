@@ -1,0 +1,15 @@
+id: ente-auth
+category: encryption-2fa
+name: Ente Auth
+developer: Ente
+website: https://ente.com/auth/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: ente-auth
+capabilities:
+  open_crypto: true
+  secure_enclave: true
+  cross_plat: true
+  offline_local: true

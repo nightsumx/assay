@@ -1,0 +1,23 @@
+id: crypto-wallets
+name: Crypto & Web3 Wallets
+domain: System & Lifestyle
+tagline: Self-custody Bitcoin, Ethereum, hardware wallet companions, and nodes.
+capabilities:
+  - id: hw_sign
+    label: Hardware Wallet
+    description: Pairs with Ledger, Trezor, Coldcard, or Keystone
+  - id: own_node
+    label: Custom Node / RPC
+    description: Connects to your own Bitcoin/ETH node
+  - id: open_source
+    label: Open Source
+    description: Reproducible open-source signing code
+  - id: coin_control
+    label: UTXO / Gas Control
+    description: Manual fee & UTXO privacy controls
+metrics:
+  - id: sync_ready_ms
+    label: Wallet Sync
+    unit: ms
+    direction: lower-is-better
+    description: Time to refresh balances

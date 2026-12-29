@@ -20,3 +20,4 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Resident background memory tax.
+domain: Capture & Desktop

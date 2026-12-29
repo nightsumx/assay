@@ -1,0 +1,15 @@
+id: linkandroid
+category: file-transfer-lan
+name: LinkAndroid
+developer: Linkandroid
+website: https://linkandroid.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: linkandroid
+capabilities:
+  cross_os: true
+  lan_direct: true
+  no_account: true
+  tls_encrypt: true

@@ -1,0 +1,15 @@
+id: disk-diet
+category: app-uninstallers-cleaners
+name: Disk Diet
+developer: Tunabellysoftware
+website: https://www.tunabellysoftware.com/disk_diet/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: disk-diet
+capabilities:
+  deep_uninstall: true
+  disk_map: true
+  safe_preview: false
+  offline_local: true

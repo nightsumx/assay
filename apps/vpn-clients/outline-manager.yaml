@@ -1,0 +1,15 @@
+id: outline-manager
+category: vpn-clients
+name: Outline Manager
+developer: Getoutline
+website: https://getoutline.org/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: outline-manager
+capabilities:
+  wireguard: true
+  kill_switch: true
+  split_tunnel: false
+  no_logs: false

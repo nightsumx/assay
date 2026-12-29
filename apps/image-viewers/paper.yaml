@@ -1,0 +1,15 @@
+id: paper
+category: image-viewers
+name: pap.er
+developer: Paperapp
+website: https://www.paperapp.net/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: paper
+capabilities:
+  instant_open: true
+  modern_formats: true
+  color_managed: false
+  keyboard_cull: false

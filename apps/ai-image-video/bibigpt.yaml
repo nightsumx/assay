@@ -1,0 +1,15 @@
+id: bibigpt
+category: ai-image-video
+name: BibiGPT
+developer: Bibigpt
+website: https://bibigpt.co/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: bibigpt
+capabilities:
+  local_metal: true
+  batch_upscale: true
+  custom_models: false
+  offline_local: true

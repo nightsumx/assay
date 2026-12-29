@@ -1,0 +1,15 @@
+id: celestia
+category: gis-mapping
+name: Celestia
+developer: Celestiaproject
+website: https://celestiaproject.space/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: celestia
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

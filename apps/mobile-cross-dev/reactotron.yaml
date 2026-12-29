@@ -1,0 +1,15 @@
+id: reactotron
+category: mobile-cross-dev
+name: Reactotron
+developer: infinitered
+website: https://github.com/infinitered/reactotron
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: reactotron
+capabilities:
+  device_bridge: true
+  live_debug: true
+  apple_silicon: true
+  offline_local: true

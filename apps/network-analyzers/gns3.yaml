@@ -1,0 +1,15 @@
+id: gns3
+category: network-analyzers
+name: GNS3
+developer: Gns3
+website: https://www.gns3.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: gns3
+capabilities:
+  packet_cap: true
+  lan_scan: true
+  live_graph: true
+  offline_local: true

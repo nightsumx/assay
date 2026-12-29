@@ -1,0 +1,15 @@
+id: kobo
+category: ebook-comic-readers
+name: Kobo
+developer: Kobo
+website: https://www.kobo.com/desktop
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: kobo
+capabilities:
+  multi_format: true
+  library_meta: true
+  notes_export: false
+  offline_local: true

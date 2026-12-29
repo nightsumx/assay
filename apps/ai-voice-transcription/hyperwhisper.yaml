@@ -1,0 +1,15 @@
+id: hyperwhisper
+category: ai-voice-transcription
+name: HyperWhisper
+developer: Hyperwhisper
+website: https://hyperwhisper.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: hyperwhisper
+capabilities:
+  local_whisper: true
+  global_hotkey: true
+  system_audio: false
+  offline_local: true

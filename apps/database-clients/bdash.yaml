@@ -1,0 +1,15 @@
+id: bdash
+category: database-clients
+name: Bdash
+developer: bdash-app
+website: https://github.com/bdash-app/bdash
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: bdash
+capabilities:
+  multi_engine: true
+  ssh_tunnel: true
+  inline_edit: true
+  export_csv: true

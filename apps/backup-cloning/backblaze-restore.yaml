@@ -1,0 +1,15 @@
+id: backblaze-restore
+category: backup-cloning
+name: Backblaze Restore
+developer: Backblaze
+website: https://backblaze.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: backblaze-restore
+capabilities:
+  dedup_enc: true
+  apfs_snap: true
+  verify_restore: false
+  multi_dest: false

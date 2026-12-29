@@ -1,0 +1,15 @@
+id: shapr3d
+category: 3d-modeling-cad
+name: Shapr3D
+developer: Shapr3d
+website: https://www.shapr3d.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: shapr3d
+capabilities:
+  metal_render: true
+  step_stl_gltf: true
+  parametric: false
+  offline_local: true

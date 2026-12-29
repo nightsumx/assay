@@ -1,0 +1,15 @@
+id: geolibre
+category: gis-mapping
+name: GeoLibre Desktop
+developer: Geolibre
+website: https://geolibre.app/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: geolibre
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: true
+  open_data: true

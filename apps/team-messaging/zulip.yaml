@@ -1,0 +1,15 @@
+id: zulip
+category: team-messaging
+name: Zulip
+developer: Zulip
+website: https://zulip.com/
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: zulip
+capabilities:
+  e2ee: true
+  multi_workspace: true
+  threads_search: true
+  low_ram: true

@@ -1,0 +1,15 @@
+id: audio-hijack
+category: audio-routing-eq
+name: Audio Hijack
+developer: Rogueamoeba
+website: https://rogueamoeba.com/audiohijack/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: audio-hijack
+capabilities:
+  per_app_vol: true
+  system_eq: true
+  virtual_bus: false
+  menubar_ui: false

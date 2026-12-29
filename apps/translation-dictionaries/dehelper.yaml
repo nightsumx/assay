@@ -1,0 +1,15 @@
+id: dehelper
+category: translation-dictionaries
+name: Dehelper
+developer: Eudic
+website: https://www.eudic.net/v4/de/app/dehelper
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dehelper
+capabilities:
+  hotkey_pop: true
+  offline_dict: true
+  ocr_capture: false
+  menubar_agent: false

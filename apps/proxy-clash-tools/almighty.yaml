@@ -1,0 +1,15 @@
+id: almighty
+category: proxy-clash-tools
+name: Almighty
+developer: Indiegoodies
+website: https://indiegoodies.com/almighty
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: almighty
+capabilities:
+  tun_mode: true
+  rule_engine: true
+  multi_proto: false
+  low_overhead: false

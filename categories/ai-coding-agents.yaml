@@ -1,0 +1,23 @@
+id: ai-coding-agents
+name: AI Coding & Agents
+domain: AI & Data
+tagline: AI-native code editors, autonomous coding agents, and MCP workspaces.
+capabilities:
+  - id: multi_file_edit
+    label: Multi-File Agent
+    description: Plans and edits across repository files
+  - id: mcp_support
+    label: MCP Tools
+    description: Connects to Model Context Protocol servers
+  - id: byok
+    label: BYOK / Local LLM
+    description: Supports custom API keys or Ollama
+  - id: terminal_run
+    label: Terminal Execution
+    description: Runs builds and tests autonomously
+metrics:
+  - id: idle_ram_mb
+    label: Idle Workspace RAM
+    unit: MB
+    direction: lower-is-better
+    description: Memory with 1 repo open

@@ -1,0 +1,15 @@
+id: macs-fan-control
+category: system-monitors
+name: Macs Fan Control
+developer: Crystalidea
+website: https://crystalidea.com/macs-fan-control
+pricing: free-oss
+priceNote: Free / OSS
+openSource: true
+install:
+  brewCask: macs-fan-control
+capabilities:
+  apple_silicon: true
+  charge_limit: true
+  menubar_live: true
+  low_overhead: true

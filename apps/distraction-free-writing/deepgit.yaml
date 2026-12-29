@@ -1,0 +1,15 @@
+id: deepgit
+category: distraction-free-writing
+name: DeepGit
+developer: Syntevo
+website: https://www.syntevo.com/deepgit/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: deepgit
+capabilities:
+  focus_mode: true
+  export_epub: true
+  word_goals: false
+  offline_local: true

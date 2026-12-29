@@ -1,0 +1,15 @@
+id: dash
+category: automation-macros
+name: Dash
+developer: Kapeli
+website: https://kapeli.com/dash
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: dash
+capabilities:
+  triggers: true
+  text_expand: true
+  scripting: false
+  offline_local: true

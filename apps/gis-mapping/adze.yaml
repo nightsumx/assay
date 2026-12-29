@@ -1,0 +1,15 @@
+id: adze
+category: gis-mapping
+name: Adze
+developer: Getadze
+website: https://getadze.com/
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: adze
+capabilities:
+  offline_maps: true
+  gpx_geojson: true
+  gpu_render: false
+  open_data: false

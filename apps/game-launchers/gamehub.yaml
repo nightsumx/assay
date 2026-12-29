@@ -1,0 +1,15 @@
+id: gamehub
+category: game-launchers
+name: GameHub
+developer: Gamemac
+website: https://www.gamemac.com/en
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: gamehub
+capabilities:
+  multi_store: true
+  rosetta_wine: true
+  offline_play: true
+  low_idle_ram: false

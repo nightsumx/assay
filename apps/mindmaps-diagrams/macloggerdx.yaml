@@ -1,0 +1,15 @@
+id: macloggerdx
+category: mindmaps-diagrams
+name: MacLoggerDX
+developer: Dogparksoftware
+website: https://www.dogparksoftware.com/MacLoggerDX.html
+pricing: freemium
+priceNote: Free / Commercial
+openSource: false
+install:
+  brewCask: macloggerdx
+capabilities:
+  infinite_canvas: true
+  vector_export: true
+  local_files: true
+  keyboard_fast: false
