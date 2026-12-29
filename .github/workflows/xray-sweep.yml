@@ -35,6 +35,9 @@ jobs:
         with:
           bun-version: latest
 
+      - name: Ensure cwebp is installed
+        run: which cwebp || brew install webp
+
       - name: Install dependencies
         run: bun install
 
@@ -53,25 +56,36 @@ jobs:
         run: |
           bun run assay run all --fetch --shard=${{ matrix.shard }}/10 --concurrency=4
 
-      - name: Collect shard results
+      - name: Collect shard results & icons
         run: |
-          mkdir -p /tmp/shard-results
+          mkdir -p /tmp/shard-results/results /tmp/shard-results/icons
           bun -e '
-            import { loadCategories } from "./src/registry/loader.ts";
+            import { loadAppsForCategory, loadCategories } from "./src/registry/loader.ts";
+            import { appIconKey } from "./src/probes/icon.ts";
             import { cpSync, existsSync } from "node:fs";
             const cats = await loadCategories(process.cwd());
             const shard = Number(process.env.SHARD);
             const mine = cats.filter((_, i) => i % 10 === shard);
             let files = 0;
+            let icons = 0;
             for (const c of mine) {
               const src = `results/${c.id}`;
               if (existsSync(src)) {
-                cpSync(src, `/tmp/shard-results/${c.id}`, { recursive: true });
+                cpSync(src, `/tmp/shard-results/results/${c.id}`, { recursive: true });
                 const n = new Bun.Glob("*.json").scanSync(src);
                 for (const _ of n) files++;
               }
+              const apps = await loadAppsForCategory(process.cwd(), c.id);
+              for (const app of apps) {
+                const key = appIconKey(app);
+                const ico = `assets/icons/${key}.webp`;
+                if (existsSync(ico)) {
+                  cpSync(ico, `/tmp/shard-results/icons/${key}.webp`);
+                  icons++;
+                }
+              }
             }
-            console.log(`Shard ${shard}: collected ${mine.length} categories, ${files} JSON reports`);
+            console.log(`Shard ${shard}: collected ${mine.length} categories, ${files} JSON reports, ${icons} icons`);
           '
         env:
           SHARD: ${{ matrix.shard }}

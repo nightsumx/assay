@@ -1,0 +1,31 @@
+id: claude
+category: ai-coding-agents
+name: Claude Desktop
+developer: Anthropic
+website: https://claude.com/download
+pricing: freemium
+priceNote: Free / $20/mo
+openSource: false
+install:
+  brewCask: claude
+  localPaths:
+    - /Applications/Claude.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: true
+expert:
+  summary: Official Anthropic desktop shell with Claude Code sessions, Cowork, and first-class MCP; Electron 1+
+    GB bundle locked to Claude.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: desktop-ai-shell
+    worktree-isolation: native-worktree
+    provider-freedom: vendor-locked
+    diff-review: side-by-side-diff
+    keyboard-flow: standard-ide

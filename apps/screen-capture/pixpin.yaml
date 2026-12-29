@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: true
   screen-recording: true
   clip-trim: false
+expert:
+  summary: Feature-rich Qt screenshot, pin, scrolling, OCR, and GIF tool popular in China; 322 MB Qt bundle with
+    larger RAM footprint.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: qt-native-cpp
+    compression-rdo: standard-codec
+    workflow-friction: zero-chrome-instant
+    annotation-depth: full-markup-ocr
+    privacy-locality: 100-offline-local

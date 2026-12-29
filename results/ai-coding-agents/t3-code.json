@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "t3-code",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T15:57:14.538Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/T3 Code (Beta).app",
+    "bundleId": "com.t3tools.t3code",
+    "version": "0.1.13",
+    "shortVersion": "0.1.13",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 584545969,
+    "physicalBytes": 585093120,
+    "fileCount": 227,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: T3 Tools, Inc. (ARK85ZXQ4Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 97,
+    "idleFootprintBytes": 605752320,
+    "idleRssBytes": 1080983552,
+    "idleCpuPercent": 1.7,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

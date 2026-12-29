@@ -16,3 +16,16 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Native Swift/AppKit plain-text note manager built for instant keyboard search and Git/iCloud folders.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    markdown-fidelity: standard-md
+    large-file-scale: native-100k-plus
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: byo-files-git-icloud
+    extensibility: minimal-closed

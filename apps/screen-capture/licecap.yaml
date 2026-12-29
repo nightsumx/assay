@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: false
+expert:
+  summary: Tiny 2.1 MB open-source direct-to-GIF recorder; ultra-minimal but dated UI with no screenshot or MP4
+    editing.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: zero-chrome-instant
+    annotation-depth: record-only
+    privacy-locality: 100-offline-local

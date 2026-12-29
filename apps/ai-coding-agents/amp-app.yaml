@@ -1,10 +1,10 @@
 id: amp-app
 category: ai-coding-agents
 name: Amp
-developer: Ampcode
+developer: Sourcegraph
 website: https://ampcode.com/app
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: Pay-as-you-go
 openSource: false
 install:
   brewCask: amp-app
@@ -12,4 +12,18 @@ capabilities:
   multi_file_edit: true
   mcp_support: true
   byok: false
-  terminal_run: false
+  terminal_run: true
+expert:
+  summary: Lightweight 32.7 MB native desktop companion for Sourcegraph Amp coding agent threads; opinionated
+    model routing.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: desktop-ai-shell
+    worktree-isolation: branch-manual
+    provider-freedom: vendor-locked
+    diff-review: side-by-side-diff
+    keyboard-flow: command-palette-first

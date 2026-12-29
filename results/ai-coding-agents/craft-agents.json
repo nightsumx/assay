@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "craft-agents",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T04:06:18.471Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Craft Agents.app (cask:craft-agents)",
+    "bundleId": "com.lukilabs.craft-agent",
+    "version": "0.16.5",
+    "shortVersion": "0.16.5",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 920456234,
+    "physicalBytes": 925675520,
+    "fileCount": 2235,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Blockratize Inc (6M3F56SRFC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

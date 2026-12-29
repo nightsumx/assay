@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Cloud-hosted async video messaging recorder; massive 825 MB Electron bundle requiring account and
+    cloud upload.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    capture-engine: electron-web
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: record-only
+    privacy-locality: cloud-centric

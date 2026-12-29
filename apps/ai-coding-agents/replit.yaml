@@ -4,12 +4,26 @@ name: Replit
 developer: Replit
 website: https://replit.com/
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: Free / $20/mo
 openSource: false
 install:
   brewCask: replit
 capabilities:
   multi_file_edit: true
-  mcp_support: true
+  mcp_support: false
   byok: false
-  terminal_run: false
+  terminal_run: true
+expert:
+  summary: Cloud-hosted full-stack AI app builder wrapped in an Electron desktop shell; strong zero-setup
+    deploy, high cloud lock-in.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: desktop-ai-shell
+    worktree-isolation: single-workspace
+    provider-freedom: vendor-locked
+    diff-review: chat-log-only
+    keyboard-flow: mouse-driven

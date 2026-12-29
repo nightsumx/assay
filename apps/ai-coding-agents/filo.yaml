@@ -1,0 +1,30 @@
+id: filo
+category: ai-coding-agents
+name: Filo
+developer: Nightsum
+website: https://github.com/nightsumx
+pricing: freemium
+priceNote: Local BYOK / Multi-Agent
+openSource: false
+install:
+  localPaths:
+    - /Applications/Filo.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Multi-agent desktop workbench uniting Claude Code, Codex, Pi, and Antigravity with parallel Git
+    worktrees, routines, and built-in browser/diff.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: multi-agent-byok
+    diff-review: inline-hunk-revert
+    keyboard-flow: command-palette-first

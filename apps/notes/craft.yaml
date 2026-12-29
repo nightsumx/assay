@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Polished Catalyst document app with strong visual layout and local cache; proprietary block format
+    and subscription upsell.
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: partial-md
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: minimal-closed

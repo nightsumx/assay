@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "opencode-desktop",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:59:21.764Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenCode.app (cask:opencode-desktop)",
+    "bundleId": "ai.opencode.desktop",
+    "version": "20607",
+    "shortVersion": "2.6.7",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 354884657,
+    "physicalBytes": 355049472,
+    "fileCount": 72,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Anomaly Innovations, Inc. (5NZ4Q7NXJ4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

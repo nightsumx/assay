@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Open-source Loom alternative with local + cloud sharing; focuses on video recording rather than quick
+    screenshot workflows.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: record-only
+    privacy-locality: local-optional-cloud

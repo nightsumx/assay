@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Native GIF/video menu-bar recorder with compression controls; ships 2 static telemetry SDKs.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: rdo-optimal
+    workflow-friction: hud-balanced
+    annotation-depth: record-only
+    privacy-locality: local-optional-cloud

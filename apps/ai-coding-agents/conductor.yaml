@@ -1,0 +1,31 @@
+id: conductor
+category: ai-coding-agents
+name: Conductor
+developer: Melty Labs
+website: https://conductor.build/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: conductor
+  localPaths:
+    - /Applications/Conductor.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Native macOS orchestrator for running parallel Claude Code & Codex agents in isolated Git worktrees
+    with PR diff review.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: multi-agent-byok
+    diff-review: side-by-side-diff
+    keyboard-flow: command-palette-first

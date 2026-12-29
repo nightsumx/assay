@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Open-source local-first block-based PKM with strong Chinese search and self-hosted sync; stores JSON
+    blocks, not raw .md.
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    markdown-fidelity: full-gfm-math
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: e2ee-optional
+    extensibility: plugin-ecosystem

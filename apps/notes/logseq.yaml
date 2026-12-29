@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: false
+expert:
+  summary: Open-source local-first outliner and knowledge graph on Markdown/Org files; strong backlinks, heavier
+    on huge files.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: standard-md
+    large-file-scale: sluggish-large
+    keyboard-ergonomics: vim-full-keyboard
+    sync-ownership: byo-files-git-icloud
+    extensibility: plugin-ecosystem

@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: true
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Mature native all-in-one capture & recording suite with polished HUD and scrolling capture; optional
+    CleanShot Cloud.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: full-markup-ocr
+    privacy-locality: local-optional-cloud

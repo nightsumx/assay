@@ -15,3 +15,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Built-in native macOS notes with instant startup and iCloud sync; weak Markdown support and Apple
+    ecosystem lock-in.
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    markdown-fidelity: proprietary-blocks
+    large-file-scale: native-100k-plus
+    keyboard-ergonomics: basic-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: minimal-closed

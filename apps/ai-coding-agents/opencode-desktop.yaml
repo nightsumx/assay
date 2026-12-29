@@ -1,0 +1,31 @@
+id: opencode-desktop
+category: ai-coding-agents
+name: OpenCode
+developer: SST / Anomaly
+website: https://opencode.ai/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: opencode-desktop
+  localPaths:
+    - /Applications/OpenCode.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Open-source provider-agnostic coding agent desktop client supporting 75+ LLM providers, LSP
+    integration, and local sessions.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: multi-agent-byok
+    diff-review: side-by-side-diff
+    keyboard-flow: command-palette-first

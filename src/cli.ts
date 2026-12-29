@@ -4,11 +4,13 @@ import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pc from 'picocolors';
+import { runMcpStdioServer } from './mcp/server.ts';
 import { inspectAppBundle } from './probes/bundle.ts';
 import { fetchAndExtractCaskApp, withCaskAppBundle } from './probes/fetch.ts';
-import { appIconKey, extractAppIconWebp } from './probes/icon.ts';
+import { appIconKey, ensureAppIcon, extractAppIconWebp, extractSiteIconWebp } from './probes/icon.ts';
 import { emptyRuntimeAudit } from './probes/runtime.ts';
 import { EphemeralMacVmSession } from './probes/vm.ts';
+import { buildRecallRecords, recommendFromRecords } from './recall/engine.ts';
 import {
   loadAppsForCategory,
   loadCategories,
@@ -88,15 +90,16 @@ async function stageAppForVm(appId: string, hostPath: string): Promise<string> {
   return staged;
 }
 
-async function cmdInspect(appPath: string, asJson: boolean): Promise<void> {
+async function cmdInspect(appPath: string, asJson: boolean, iconOutPath?: string): Promise<void> {
   const resolved = resolve(appPath);
   if (!existsSync(resolved)) {
     console.error(`${pc.bold(pc.red('Not found'))} ${pc.yellow(resolved)}`);
     process.exit(1);
   }
   const audit = await inspectAppBundle(resolved);
+  const iconExtracted = iconOutPath ? await extractAppIconWebp(resolved, resolve(iconOutPath)) : undefined;
   if (asJson) {
-    console.log(JSON.stringify(audit, null, 2));
+    console.log(JSON.stringify(iconOutPath ? { ...audit, iconOutPath: resolve(iconOutPath), iconExtracted } : audit, null, 2));
     return;
   }
 
@@ -118,6 +121,9 @@ async function cmdInspect(appPath: string, asJson: boolean): Promise<void> {
   console.log(`  Telemetry      ${telSummary}`);
   if (audit.autoUpdaters.length > 0) {
     console.log(`  Auto-updater   ${pc.dim(audit.autoUpdaters.join(', '))}`);
+  }
+  if (iconOutPath) {
+    console.log(`  Icon           ${iconExtracted ? pc.green(resolve(iconOutPath)) : pc.yellow('unavailable')}`);
   }
 }
 
@@ -234,10 +240,13 @@ async function runCategory(
           app.install.brewCask,
           async (extractedPath) => {
             const audit = await inspectAppBundle(extractedPath);
-            const iconOut = join(ICONS_DIR, `${appIconKey(app)}.webp`);
-            if (!existsSync(iconOut)) {
-              await extractAppIconWebp(extractedPath, iconOut).catch(() => {});
-            }
+            await ensureAppIcon({
+              appPath: extractedPath,
+              website: app.website,
+              outWebpPath: join(ICONS_DIR, `${appIconKey(app)}.webp`),
+              force: opts.force,
+              allowSiteFallback: true,
+            }).catch(() => {});
             // Store logical cache label rather than ephemeral temp mount path.
             return { ...audit, appPath: `/Applications/${app.name}.app (cask:${app.install.brewCask})` };
           },
@@ -249,14 +258,25 @@ async function runCategory(
           targetPath = await fetchAndExtractCaskApp(app.id, app.install.brewCask, CACHE_ROOT);
         }
         if (!targetPath) {
+          if (!opts.localOnly) {
+            await ensureAppIcon({
+              website: app.website,
+              outWebpPath: join(ICONS_DIR, `${appIconKey(app)}.webp`),
+              force: opts.force,
+              allowSiteFallback: true,
+            }).catch(() => {});
+          }
           console.log(`  ${pc.dim('○')} ${app.name.padEnd(20)} ${pc.dim('not available locally')}`);
           return;
         }
         bundle = await inspectAppBundle(targetPath);
-        const iconOut = join(ICONS_DIR, `${appIconKey(app)}.webp`);
-        if (!existsSync(iconOut)) {
-          await extractAppIconWebp(targetPath, iconOut).catch(() => {});
-        }
+        await ensureAppIcon({
+          appPath: targetPath,
+          website: app.website,
+          outWebpPath: join(ICONS_DIR, `${appIconKey(app)}.webp`),
+          force: opts.force,
+          allowSiteFallback: !opts.localOnly,
+        }).catch(() => {});
         vmReadyPath = opts.useVm ? await stageAppForVm(app.id, targetPath) : targetPath;
         prepared.push({ app, appPath: vmReadyPath, bundle, isCachedExtract: !localPath });
       }
@@ -290,6 +310,13 @@ async function runCategory(
         );
       }
     } catch (err) {
+      if (!opts.localOnly) {
+        await ensureAppIcon({
+          website: app.website,
+          outWebpPath: join(ICONS_DIR, `${appIconKey(app)}.webp`),
+          allowSiteFallback: true,
+        }).catch(() => {});
+      }
       const msg = err instanceof Error ? err.message : String(err);
       console.log(`  ${pc.yellow('✗')} ${app.name.padEnd(20)} ${pc.dim(msg.slice(0, 80))}`);
     }
@@ -468,9 +495,11 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
 async function cmdExtractIcons(flags: Set<string>): Promise<void> {
   const categories = await loadCategories(REPO_ROOT);
   const localOnly = flags.has('--local-only');
+  const siteOnly = flags.has('--site-only');
+  const allowSiteFallback = siteOnly || (!localOnly && !flags.has('--no-site-fallback'));
   const force = flags.has('--force');
   const concArg = Array.from(flags).find((f) => f.startsWith('--concurrency='));
-  const concurrency = Math.max(1, Math.min(16, Number(concArg?.slice('--concurrency='.length) ?? '6') || 6));
+  const concurrency = Math.max(1, Math.min(16, Number(concArg?.slice('--concurrency='.length) ?? '8') || 8));
   let filtered = categories;
   const shardArg = Array.from(flags).find((f) => f.startsWith('--shard='));
   if (shardArg) {
@@ -496,42 +525,105 @@ async function cmdExtractIcons(flags: Set<string>): Promise<void> {
 
   const todo = [...unique.entries()].filter(([key, app]) => {
     if (!force && existsSync(join(ICONS_DIR, `${key}.webp`))) return false;
-    if (localOnly) return (app.install.localPaths ?? []).some((p) => existsSync(p));
+    if (localOnly && !siteOnly) return (app.install.localPaths ?? []).some((p) => existsSync(p));
     return true;
   });
 
-  console.log(`${pc.bold(pc.magenta('assay'))} extract-icons (${todo.length} pending / ${unique.size} unique, localOnly=${localOnly}, concurrency=${concurrency})`);
-  let ok = 0;
+  console.log(`${pc.bold(pc.magenta('assay'))} extract-icons (${todo.length} pending / ${unique.size} unique, localOnly=${localOnly}, siteOnly=${siteOnly}, siteFallback=${allowSiteFallback}, concurrency=${concurrency})`);
+  let nativeOk = 0;
+  let siteOk = 0;
   let failed = 0;
   await runPool(todo, concurrency, async ([key, app]) => {
     const outPath = join(ICONS_DIR, `${key}.webp`);
     const localPath = (app.install.localPaths ?? []).find((p) => existsSync(p));
     try {
       let extracted = false;
-      if (localPath) {
-        extracted = await extractAppIconWebp(localPath, outPath);
-      } else if (!localOnly && app.install.brewCask) {
-        extracted = await withCaskAppBundle(
-          app.id,
-          app.install.brewCask,
-          async (appPath) => extractAppIconWebp(appPath, outPath),
-          CACHE_ROOT
-        );
+      if (!siteOnly) {
+        if (localPath) {
+          extracted = await extractAppIconWebp(localPath, outPath);
+        } else if (!localOnly && app.install.brewCask) {
+          extracted = await withCaskAppBundle(
+            app.id,
+            app.install.brewCask,
+            async (appPath) => extractAppIconWebp(appPath, outPath),
+            CACHE_ROOT
+          );
+        }
       }
       if (extracted) {
-        ok++;
-        console.log(`  ${pc.green('✓')} ${key}`);
-      } else {
-        failed++;
-        console.log(`  ${pc.dim('○')} ${key} ${pc.dim('no native icon')}`);
+        nativeOk++;
+        console.log(`  ${pc.green('✓')} ${key} ${pc.dim('(native .app)')}`);
+        return;
       }
+      if (allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath))) {
+        siteOk++;
+        console.log(`  ${pc.cyan('✓')} ${key} ${pc.dim('(site fallback)')}`);
+        return;
+      }
+      failed++;
+      console.log(`  ${pc.dim('○')} ${key} ${pc.dim('no icon')}`);
     } catch (err) {
+      if (allowSiteFallback && app.website && (await extractSiteIconWebp(app.website, outPath).catch(() => false))) {
+        siteOk++;
+        console.log(`  ${pc.cyan('✓')} ${key} ${pc.dim('(site fallback after cask error)')}`);
+        return;
+      }
       failed++;
       const msg = err instanceof Error ? err.message : String(err);
       console.log(`  ${pc.yellow('✗')} ${key} ${pc.dim(msg.slice(0, 72))}`);
     }
   });
-  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Extracted ${ok} icons (${failed} skipped/failed)`);
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Extracted ${nativeOk} native + ${siteOk} site icons (${failed} skipped/failed)`);
+}
+
+async function cmdAsk(query: string, flags: Set<string>): Promise<void> {
+  const categories = await loadCategories(REPO_ROOT);
+  const appsByCat = new Map<string, AppSpec[]>();
+  const reportsByCat = new Map<string, Map<string, AssayReport>>();
+  await Promise.all(
+    categories.map(async (cat) => {
+      const [apps, reports] = await Promise.all([
+        loadAppsForCategory(REPO_ROOT, cat.id),
+        loadReportsForCategory(REPO_ROOT, cat.id),
+      ]);
+      appsByCat.set(cat.id, apps);
+      reportsByCat.set(cat.id, reports);
+    })
+  );
+  const records = buildRecallRecords(categories, appsByCat, reportsByCat);
+  const catArg = Array.from(flags).find((f) => f.startsWith('--cat='));
+  const categoryId = catArg ? catArg.slice('--cat='.length) : null;
+  const res = recommendFromRecords(query, records, { categoryId, limit: 5 });
+
+  if (flags.has('--json')) {
+    console.log(JSON.stringify(res, null, 2));
+    return;
+  }
+  if (flags.has('--prompt')) {
+    console.log(res.groundedPrompt);
+    return;
+  }
+
+  console.log(`${pc.bold(pc.magenta('assay ask'))} ${pc.dim(res.parsed.categoryId ?? 'all categories')}`);
+  if (res.parsed.constraints.length > 0) {
+    console.log(`  Constraints: ${res.parsed.constraints.map((c) => pc.cyan(c.label)).join(' · ')}`);
+  }
+  for (const [idx, m] of res.matches.entries()) {
+    const { app, report, pareto, lockIn } = m.record;
+    const ram = pareto.idleMemoryMB != null ? `${pareto.idleMemoryMB} MB RAM` : 'RAM —';
+    const lock = lockIn ? `lock-in:${lockIn.level}` : '';
+    console.log(
+      `\n${pc.bold(`#${idx + 1} ${app.name}`)} ${pc.dim(`[${app.category}]`)}  ${pc.green(fmtSize(report.bundle.logicalBytes))}  ${fmtStack(report.bundle.runtimeStack)}  ${pc.dim(ram)}  ${pc.dim(lock)}`
+    );
+    if (app.expert?.summary) console.log(`  ${pc.dim(app.expert.summary)}`);
+    if (m.checks.length > 0) {
+      for (const ck of m.checks) {
+        const mark = ck.status === 'pass' ? pc.green('✓') : ck.status === 'partial' ? pc.yellow('~') : pc.red('✗');
+        console.log(`  ${mark} ${ck.label}: ${pc.dim(ck.evidence)}`);
+      }
+    }
+    if (app.install.brewCask) console.log(`  ${pc.dim(`brew install --cask ${app.install.brewCask}`)}`);
+  }
 }
 
 async function cmdBuildSite(): Promise<void> {
@@ -543,11 +635,13 @@ async function cmdBuildSite(): Promise<void> {
 
 function printHelp(): void {
   console.log(`${pc.bold(pc.magenta('assay'))} — empirical software purity & bloat benchmark engine`);
-  console.log(`  assay inspect <path.app> [--json]            Read-only X-ray on any macOS .app`);
-  console.log(`  assay validate                               Validate all category & app YAML specs`);
-  console.log(`  assay run <category|all> [--fetch] [--vm]    Run static (+ optional Tart VM) assay`);
-  console.log(`  assay extract-icons [--shard=I/N] [--local-only]  Extract native 64x64 WebP app icons`);
-  console.log(`  assay build-site                             Generate static leaderboard into dist/`);
+  console.log(`  assay inspect <path.app> [--json] [--icon-out=<file.webp>]   Read-only X-ray + optional icon extract`);
+  console.log(`  assay validate                                               Validate all category & app YAML specs`);
+  console.log(`  assay run <category|all> [--fetch] [--vm]                    Run static (+ optional Tart VM) assay + icons`);
+  console.log(`  assay ask "<query>" [--cat=<id>] [--json] [--prompt]         Grounded AI constraint recall over verified truth`);
+  console.log(`  assay mcp                                                    Start stdio MCP server for external AI agents`);
+  console.log(`  assay extract-icons [--shard=I/N] [--site-only] [--local-only]  Harvest native .app + Tier-2 site icons`);
+  console.log(`  assay build-site                                             Generate static leaderboard into dist/`);
 }
 
 const args = process.argv.slice(2);
@@ -559,13 +653,20 @@ if (!cmd || cmd === '-h' || cmd === '--help') {
 } else if (cmd === 'inspect') {
   const target = args[1];
   if (!target) { printHelp(); process.exit(1); }
-  await cmdInspect(target, flags.has('--json'));
+  const iconOutArg = Array.from(flags).find((f) => f.startsWith('--icon-out='));
+  await cmdInspect(target, flags.has('--json'), iconOutArg?.slice('--icon-out='.length));
 } else if (cmd === 'validate') {
   await cmdValidate();
 } else if (cmd === 'run') {
   const target = args[1];
   if (!target) { printHelp(); process.exit(1); }
   await cmdRun(target, flags);
+} else if (cmd === 'ask') {
+  const query = args.slice(1).filter((a) => !a.startsWith('--')).join(' ');
+  if (!query) { printHelp(); process.exit(1); }
+  await cmdAsk(query, flags);
+} else if (cmd === 'mcp') {
+  await runMcpStdioServer(REPO_ROOT);
 } else if (cmd === 'extract-icons') {
   await cmdExtractIcons(flags);
 } else if (cmd === 'build-site') {

@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: false
+expert:
+  summary: Native screenshot & file uploader supporting BYO S3/R2/SCP storage; focuses on instant link sharing.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: basic-markup
+    privacy-locality: local-optional-cloud

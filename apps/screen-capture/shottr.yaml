@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: true
   screen-recording: false
   clip-trim: false
+expert:
+  summary: Ultra-fast native 6.9 MB screenshot & scrolling tool with offline OCR and pixel ruler; lacks
+    video/GIF recording.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: zero-chrome-instant
+    annotation-depth: full-markup-ocr
+    privacy-locality: 100-offline-local

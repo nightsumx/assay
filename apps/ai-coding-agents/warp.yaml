@@ -1,0 +1,29 @@
+id: warp
+category: ai-coding-agents
+name: Warp
+developer: Warp
+website: https://www.warp.dev/terminal
+pricing: freemium
+priceNote: Free / $15/mo
+openSource: false
+install:
+  brewCask: warp
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: true
+expert:
+  summary: Native Rust GPU terminal evolved into an agentic development environment; fast rendering but
+    account-gated AI credits.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: terminal-agent-mux
+    worktree-isolation: branch-manual
+    provider-freedom: vendor-locked
+    diff-review: side-by-side-diff
+    keyboard-flow: command-palette-first

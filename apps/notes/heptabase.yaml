@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Visual whiteboard card PKM for deep research; strong spatial thinking, subscription-only with
+    Electron overhead.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: standard-md
+    large-file-scale: sluggish-large
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: minimal-closed

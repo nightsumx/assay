@@ -4,12 +4,27 @@ name: Capy
 developer: Capy
 website: https://capy.ai/
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: Free / Pro
 openSource: false
 install:
   brewCask: capy
+  localPaths:
+    - /Applications/Capy.app
 capabilities:
   multi_file_edit: true
   mcp_support: true
   byok: false
-  terminal_run: false
+  terminal_run: true
+expert:
+  summary: Desktop control plane for launching parallel coding agent tasks with diff review and workspace tabs.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: vendor-locked
+    diff-review: side-by-side-diff
+    keyboard-flow: command-palette-first

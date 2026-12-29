@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Open-source Electron GIF/MP4 screen recorder with plugin exports; 323 MB bundle with telemetry SDK.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: electron-web
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: record-only
+    privacy-locality: 100-offline-local

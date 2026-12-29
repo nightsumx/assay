@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Local-first plain Markdown vault with unmatched plugin ecosystem and Vim mode; trades Electron
+    disk/RAM overhead.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    markdown-fidelity: full-gfm-math
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: vim-full-keyboard
+    sync-ownership: byo-files-git-icloud
+    extensibility: plugin-ecosystem

@@ -16,3 +16,17 @@ capabilities:
   backlinks: false
   wysiwyg-md: false
   export-pdf: false
+expert:
+  summary: Minimal cross-platform plain-text sync notes; free but Electron-heavy (600+ MB) with mandatory
+    account and telemetry.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: standard-md
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: basic-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: minimal-closed

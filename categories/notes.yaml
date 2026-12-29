@@ -1,7 +1,8 @@
 id: notes
 name: Notes & Markdown
-tagline: Knowledge bases and Markdown editors audited for local-first ownership
-  and bloat.
+domain: Writing & Knowledge
+deepBenchmarked: true
+tagline: Knowledge bases and Markdown editors audited for local-first ownership, large-file fluency, keyboard flow, and lock-in risk.
 capabilities:
   - id: local-files
     label: Plain Local Files
@@ -19,9 +20,80 @@ capabilities:
     label: PDF / HTML Export
     description: Built-in document export.
 metrics:
-  - id: search-10k-notes-ms
-    label: 10K Notes Search
-    unit: ms
+  - id: large-md-ram-mb
+    label: 150K-Line MD RAM
+    unit: MB
     direction: lower-is-better
-    description: Full-text query latency across 10,000 Markdown files.
-domain: Writing & Knowledge
+    description: Process-tree phys_footprint when opening a 150,000-line (10 MB) Markdown stress file in a clean macOS VM.
+expertDimensions:
+  - id: markdown-fidelity
+    label: Markdown Fidelity
+    description: Support depth for CommonMark, GFM tables/tasks, LaTeX math, and diagrams.
+    options:
+      - value: full-gfm-math
+        label: Full GFM + Math/Mermaid
+        score: 3
+      - value: standard-md
+        label: Standard GFM
+        score: 2
+      - value: partial-md
+        label: Partial / Import-Export
+        score: 1
+      - value: proprietary-blocks
+        label: Proprietary Blocks
+        score: 0
+  - id: large-file-scale
+    label: Large-File Scale
+    description: Architecture and measured responsiveness on 100k–1M line documents.
+    options:
+      - value: native-100k-plus
+        label: Native / Smooth 100K+
+        score: 3
+      - value: virtualized-10k
+        label: Virtualized 10K–100K
+        score: 2
+      - value: sluggish-large
+        label: Slow on Huge Files
+        score: 1
+      - value: cloud-paginated
+        label: Cloud-Paginated Blocks
+        score: 1
+  - id: keyboard-ergonomics
+    label: Keyboard & Vim
+    description: Vim keybindings, command palette, and full mouse-free navigation.
+    options:
+      - value: vim-full-keyboard
+        label: Vim + Full Keyboard
+        score: 3
+      - value: rich-shortcuts
+        label: Rich Shortcuts / Palette
+        score: 2
+      - value: basic-shortcuts
+        label: Basic Shortcuts
+        score: 1
+  - id: sync-ownership
+    label: Sync & Ownership
+    description: How notes sync and whether you keep full filesystem control.
+    options:
+      - value: byo-files-git-icloud
+        label: BYO Folder / Git / iCloud
+        score: 3
+      - value: e2ee-optional
+        label: Optional E2EE / Self-Host
+        score: 2
+      - value: vendor-cloud
+        label: Vendor Cloud Primary
+        score: 0
+  - id: extensibility
+    label: Extensibility
+    description: Plugin ecosystem, scripting, or theme customization.
+    options:
+      - value: plugin-ecosystem
+        label: Rich Plugin API
+        score: 3
+      - value: css-scripts
+        label: CSS / Scripts / Themes
+        score: 2
+      - value: minimal-closed
+        label: Minimal / Closed
+        score: 1

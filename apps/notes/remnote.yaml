@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Outliner with built-in spaced-repetition flashcards; cloud-centric Electron bundle with high disk
+    footprint and telemetry.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: partial-md
+    large-file-scale: sluggish-large
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: plugin-ecosystem

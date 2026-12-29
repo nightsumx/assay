@@ -1,0 +1,31 @@
+id: cmux
+category: ai-coding-agents
+name: cmux
+developer: cmux
+website: https://www.cmux.dev/
+pricing: free-oss
+priceNote: Free (OSS)
+openSource: true
+install:
+  brewCask: cmux
+  localPaths:
+    - /Applications/cmux.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Native Swift/Ghostty GPU terminal multiplexer purpose-built for parallel CLI coding agents with
+    vertical tabs and completion alerts.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    workbench-type: terminal-agent-mux
+    worktree-isolation: branch-manual
+    provider-freedom: multi-agent-byok
+    diff-review: chat-log-only
+    keyboard-flow: command-palette-first

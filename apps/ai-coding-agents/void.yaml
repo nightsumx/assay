@@ -4,7 +4,7 @@ name: Void
 developer: Voideditor
 website: https://voideditor.com/
 pricing: free-oss
-priceNote: Free / OSS
+priceNote: Free (Apache-2.0)
 openSource: true
 install:
   brewCask: void
@@ -13,3 +13,17 @@ capabilities:
   mcp_support: true
   byok: true
   terminal_run: true
+expert:
+  summary: Open-source Cursor alternative on VS Code with direct BYOK and local Ollama/vLLM routing; zero forced
+    cloud proxy.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: single-workspace
+    provider-freedom: byok-models
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

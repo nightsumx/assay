@@ -1,0 +1,29 @@
+id: trae
+category: ai-coding-agents
+name: Trae
+developer: ByteDance
+website: https://www.trae.ai/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: trae
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: ByteDance VS Code-forked AI IDE with Builder multi-file agent mode and MCP; heavy Electron footprint
+    with cloud account.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: single-workspace
+    provider-freedom: byok-models
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

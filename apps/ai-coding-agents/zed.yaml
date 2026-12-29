@@ -1,0 +1,31 @@
+id: zed
+category: ai-coding-agents
+name: Zed
+developer: Zed Industries
+website: https://zed.dev/
+pricing: free-oss
+priceNote: OSS / Pro AI
+openSource: true
+install:
+  brewCask: zed
+  localPaths:
+    - /Applications/Zed.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Native Rust GPUI editor with built-in Agent Panel, MCP, external ACP coding agents, and instant
+    latency on huge repos.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: branch-manual
+    provider-freedom: multi-agent-byok
+    diff-review: inline-hunk-revert
+    keyboard-flow: command-palette-first

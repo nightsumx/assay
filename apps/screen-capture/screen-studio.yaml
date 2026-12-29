@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Auto-zoom demo video studio for marketing screencasts; heavy 641 MB Electron app, 272 MB idle RAM,
+    subscription pricing.
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: electron-web
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: record-only
+    privacy-locality: local-optional-cloud

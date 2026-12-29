@@ -195,3 +195,129 @@ export async function extractAppIconWebp(appPath: string, outWebpPath: string): 
     await rm(tmpPng, { force: true }).catch(() => {});
   }
 }
+
+async function fetchSiteImageBytes(url: string): Promise<{ bytes: Uint8Array; ext: string } | null> {
+  try {
+    const res = await fetch(url, {
+      redirect: 'follow',
+      signal: AbortSignal.timeout(12_000),
+      headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) AppleWebKit/605.1.15' },
+    });
+    if (!res.ok) return null;
+    const ct = (res.headers.get('content-type') ?? '').toLowerCase();
+    if (ct.includes('text/html') || ct.includes('svg')) return null;
+    const buf = new Uint8Array(await res.arrayBuffer());
+    if (buf.byteLength < 250) return null;
+    const ext = ct.includes('png')
+      ? '.png'
+      : ct.includes('webp')
+        ? '.webp'
+        : ct.includes('jpeg') || ct.includes('jpg')
+          ? '.jpg'
+          : ct.includes('icon') || url.toLowerCase().endsWith('.ico')
+            ? '.ico'
+            : '.png';
+    return { bytes: buf, ext };
+  } catch {
+    return null;
+  }
+}
+
+async function discoverSiteIconUrls(website: string): Promise<string[]> {
+  const urls: string[] = [];
+  let parsed: URL;
+  try {
+    parsed = new URL(website);
+  } catch {
+    return urls;
+  }
+  const host = parsed.hostname;
+
+  if (host === 'github.com' || host === 'www.github.com') {
+    const parts = parsed.pathname.split('/').filter(Boolean);
+    if (parts[0]) urls.push(`https://github.com/${parts[0]}.png?size=128`);
+  }
+
+  try {
+    const res = await fetch(website, {
+      redirect: 'follow',
+      signal: AbortSignal.timeout(8_000),
+      headers: { 'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 15_0) AppleWebKit/605.1.15' },
+    });
+    if (res.ok) {
+      const html = (await res.text()).slice(0, 60_000);
+      const linkMatches = html.matchAll(/<link\b[^>]*rel=["']([^"']*icon[^"']*)["'][^>]*>/gi);
+      const found: Array<{ prio: number; href: string }> = [];
+      for (const m of linkMatches) {
+        const tag = m[0];
+        const rel = (m[1] ?? '').toLowerCase();
+        const hrefM = tag.match(/href=["']([^"']+)["']/i);
+        if (!hrefM?.[1]) continue;
+        const href = hrefM[1];
+        if (href.toLowerCase().endsWith('.svg') || href.startsWith('data:')) continue;
+        const prio = rel.includes('apple-touch-icon') ? 0 : href.toLowerCase().endsWith('.png') ? 1 : 2;
+        try {
+          found.push({ prio, href: new URL(href, res.url).toString() });
+        } catch {}
+      }
+      found.sort((a, b) => a.prio - b.prio);
+      for (const f of found.slice(0, 3)) urls.push(f.href);
+    }
+  } catch {}
+
+  urls.push(`${parsed.origin}/apple-touch-icon.png`);
+  urls.push(`https://www.google.com/s2/favicons?domain=${encodeURIComponent(host)}&sz=128`);
+  return [...new Set(urls)];
+}
+
+/**
+ * Tier-2 fallback: harvests official app icon from GitHub org avatar / `apple-touch-icon` /
+ * high-res site favicon and encodes as 64×64 WebP.
+ */
+export async function extractSiteIconWebp(website: string, outWebpPath: string): Promise<boolean> {
+  const urls = await discoverSiteIconUrls(website);
+  for (const url of urls) {
+    const img = await fetchSiteImageBytes(url);
+    if (!img) continue;
+    const tmp = join('/tmp', `assay-site-ico-${basename(outWebpPath)}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}${img.ext}`);
+    try {
+      await writeFile(tmp, img.bytes);
+      let inputForWebp = tmp;
+      if (img.ext === '.ico') {
+        const pngTmp = `${tmp}.png`;
+        const code = await runCmd(['sips', '-s', 'format', 'png', tmp, '--out', pngTmp], 10_000);
+        if (code === 0 && existsSync(pngTmp)) inputForWebp = pngTmp;
+      }
+      const ok = await encodeIconWebp(inputForWebp, outWebpPath);
+      await rm(`${tmp}.png`, { force: true }).catch(() => {});
+      if (ok) return true;
+    } finally {
+      await rm(tmp, { force: true }).catch(() => {});
+    }
+  }
+  return false;
+}
+
+export type IconSource = 'cached' | 'native' | 'site' | 'none';
+
+/**
+ * First-class Assay engine icon probe:
+ * Tier 1: real macOS `.app` bundle icon (`.icns` / `Assets.car` / non-generic NSWorkspace)
+ * Tier 2: official website / GitHub avatar fallback (when `allowSiteFallback` is enabled)
+ */
+export async function ensureAppIcon(opts: {
+  appPath?: string | null;
+  website?: string;
+  outWebpPath: string;
+  force?: boolean;
+  allowSiteFallback?: boolean;
+}): Promise<IconSource> {
+  if (!opts.force && existsSync(opts.outWebpPath)) return 'cached';
+  if (opts.appPath && existsSync(opts.appPath)) {
+    if (await extractAppIconWebp(opts.appPath, opts.outWebpPath)) return 'native';
+  }
+  if (opts.allowSiteFallback !== false && opts.website) {
+    if (await extractSiteIconWebp(opts.website, opts.outWebpPath)) return 'site';
+  }
+  return 'none';
+}

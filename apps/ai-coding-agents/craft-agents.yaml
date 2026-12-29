@@ -1,0 +1,29 @@
+id: craft-agents
+category: ai-coding-agents
+name: Craft Agents
+developer: Craft
+website: https://agents.craft.do/
+pricing: free-oss
+priceNote: Free (OSS)
+openSource: true
+install:
+  brewCask: craft-agents
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Open-source desktop agent workspace connecting local tools, files, and MCP sources with structured
+    session management.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: desktop-ai-shell
+    worktree-isolation: branch-manual
+    provider-freedom: byok-models
+    diff-review: chat-log-only
+    keyboard-flow: command-palette-first

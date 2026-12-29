@@ -1,23 +1,93 @@
 id: ai-coding-agents
-name: AI Coding & Agents
+name: AI Coding Workbenches
 domain: AI & Data
-tagline: AI-native code editors, autonomous coding agents, and MCP workspaces.
+deepBenchmarked: true
+tagline: Multi-agent coding workbenches (T3 Code, Filo, Conductor, cmux) and agentic IDEs audited for RAM footprint, worktree isolation, and provider freedom.
 capabilities:
   - id: multi_file_edit
     label: Multi-File Agent
-    description: Plans and edits across repository files
+    description: Plans and edits across repository files.
   - id: mcp_support
     label: MCP Tools
-    description: Connects to Model Context Protocol servers
+    description: Connects to Model Context Protocol servers.
   - id: byok
     label: BYOK / Local LLM
-    description: Supports custom API keys or Ollama
+    description: Supports custom API keys, CLI agents, or local models.
   - id: terminal_run
     label: Terminal Execution
-    description: Runs builds and tests autonomously
+    description: Runs builds and tests autonomously.
 metrics:
   - id: idle_ram_mb
     label: Idle Workspace RAM
     unit: MB
     direction: lower-is-better
-    description: Memory with 1 repo open
+    description: Process-tree phys_footprint measured in a clean macOS VM.
+expertDimensions:
+  - id: workbench-type
+    label: Workbench Archetype
+    description: Core interaction model for managing AI coding agents.
+    options:
+      - value: multi-agent-orchestrator
+        label: Multi-Agent Orchestrator
+        score: 3
+      - value: agentic-ide
+        label: Agentic IDE
+        score: 2
+      - value: terminal-agent-mux
+        label: Native Terminal Mux
+        score: 3
+      - value: desktop-ai-shell
+        label: Desktop AI Shell
+        score: 1
+  - id: worktree-isolation
+    label: Parallel Worktrees
+    description: Native Git worktree or isolated workspace per parallel agent.
+    options:
+      - value: native-worktree
+        label: Built-in Git Worktrees
+        score: 3
+      - value: branch-manual
+        label: Multi-Tab / Manual Branch
+        score: 2
+      - value: single-workspace
+        label: Single Workspace
+        score: 1
+  - id: provider-freedom
+    label: Provider Freedom
+    description: Ability to run multiple CLI agents (Claude Code, Codex) and BYOK models.
+    options:
+      - value: multi-agent-byok
+        label: Multi-Agent CLI + BYOK
+        score: 3
+      - value: byok-models
+        label: BYOK / Custom Endpoints
+        score: 2
+      - value: vendor-locked
+        label: Vendor-Locked Stack
+        score: 0
+  - id: diff-review
+    label: Diff & Checkpoint UX
+    description: Built-in hunk diff review and safe rollback before committing.
+    options:
+      - value: inline-hunk-revert
+        label: Inline Hunk + Checkpoint
+        score: 3
+      - value: side-by-side-diff
+        label: Side-by-Side Diff
+        score: 2
+      - value: chat-log-only
+        label: Terminal / Chat Log Only
+        score: 1
+  - id: keyboard-flow
+    label: Keyboard Speed
+    description: Command palette, agent switching, and keyboard-first workflow.
+    options:
+      - value: command-palette-first
+        label: Command Palette First
+        score: 3
+      - value: standard-ide
+        label: Standard IDE Shortcuts
+        score: 2
+      - value: mouse-driven
+        label: Mouse-Heavy UI
+        score: 1

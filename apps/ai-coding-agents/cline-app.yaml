@@ -4,7 +4,7 @@ name: Cline
 developer: Cline
 website: https://cline.bot/
 pricing: free-oss
-priceNote: Free / OSS
+priceNote: Free (OSS)
 openSource: true
 install:
   brewCask: cline-app
@@ -13,3 +13,17 @@ capabilities:
   mcp_support: true
   byok: true
   terminal_run: true
+expert:
+  summary: Open-source autonomous coding agent desktop app with explicit approval diffs, MCP tools, and
+    unrestricted BYOK providers.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: branch-manual
+    provider-freedom: byok-models
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

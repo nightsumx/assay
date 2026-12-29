@@ -7,7 +7,8 @@ import {
   loadCategories,
   loadReportsForCategory,
 } from '../registry/loader.ts';
-import type { AppSpec, AssayReport, CategorySpec, ParetoEntry, RuntimeStack } from '../schema/types.ts';
+import type { AppSpec, AssayReport, CategorySpec, LockInRiskLevel, ParetoEntry, RuntimeStack } from '../schema/types.ts';
+import { assessLockInRisk, type LockInAssessment } from '../scoring/lockin.ts';
 import { computeParetoFrontier } from '../scoring/pareto.ts';
 
 export interface SiteIndexCategory {
@@ -15,6 +16,7 @@ export interface SiteIndexCategory {
   name: string;
   domain: string;
   tagline: string;
+  deep?: boolean;
   measured: number;
   total: number;
   vmMeasured: number;
@@ -47,6 +49,11 @@ export interface SiteIndexRow {
   web: string;
   arch: string;
   vm: boolean;
+  lockIn?: LockInRiskLevel;
+  lockFactors?: string[];
+  summary?: string;
+  rubric?: Record<string, string>;
+  capMap?: Record<string, boolean>;
 }
 
 export interface SiteCategoryDetail {
@@ -57,6 +64,7 @@ export interface SiteCategoryDetail {
       app: AppSpec;
       report: AssayReport;
       pareto: ParetoEntry;
+      lockIn: LockInAssessment | null;
     }
   >;
 }
@@ -217,8 +225,8 @@ function buildHtmlShell(meta: {
 
   /* Two-column airy workspace */
   .layout {
-    max-width: 1360px; margin: 0 auto; padding: 18px 20px 64px;
-    display: grid; grid-template-columns: 244px minmax(0, 1fr); gap: 22px; align-items: start;
+    max-width: 1380px; margin: 0 auto; padding: 18px 20px 64px;
+    display: grid; grid-template-columns: 222px minmax(0, 1fr); gap: 18px; align-items: start;
   }
 
   /* Left 100-category rail */
@@ -253,6 +261,84 @@ function buildHtmlShell(meta: {
   .cat-btn .cn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .cat-btn .cc { font-size: 11px; color: var(--muted); flex: 0 0 auto; font-variant-numeric: tabular-nums; }
   .cat-btn.on .cc { color: var(--accent); opacity: 0.85; }
+  .deep-dot {
+    font-size: 9.5px; font-weight: 650; letter-spacing: 0.03em; text-transform: uppercase;
+    padding: 1px 5px; border-radius: 4px; background: var(--accent-bg); color: var(--accent);
+    margin-left: 5px; vertical-align: middle; flex: 0 0 auto;
+  }
+
+  /* Unified Ask Assay Grounded AI Recall Strip */
+  .ask-box {
+    background: var(--surface); border-radius: 14px; box-shadow: var(--shadow);
+    padding: 12px 14px; margin-bottom: 14px;
+  }
+  .ask-row { display: flex; align-items: center; gap: 8px; }
+  .ask-ico { width: 16px; height: 16px; color: var(--accent); flex: 0 0 auto; }
+  .ask-in {
+    flex: 1; min-width: 0; appearance: none; border: none; outline: none;
+    background: var(--surface-2); color: var(--text);
+    padding: 9px 13px; border-radius: 9px; font: inherit; font-size: 13px;
+  }
+  .ask-in::placeholder { color: var(--muted); }
+  .ask-in:focus { outline: none; background: var(--hover); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 32%, transparent); }
+  .ask-go {
+    appearance: none; border: none; background: var(--accent); color: #fff;
+    font: inherit; font-size: 12.5px; font-weight: 580; padding: 8px 14px; border-radius: 9px;
+    cursor: pointer; white-space: nowrap;
+  }
+  .ask-go:hover { filter: brightness(1.06); }
+  .ask-clr {
+    appearance: none; border: none; background: var(--surface-2); color: var(--muted);
+    font: inherit; font-size: 12px; padding: 8px 10px; border-radius: 9px; cursor: pointer;
+  }
+  .ask-clr:hover { color: var(--text); }
+  .ask-presets { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .ask-preset {
+    appearance: none; border: none; background: var(--surface-2); color: var(--text-2);
+    font: inherit; font-size: 11.5px; padding: 4px 9px; border-radius: 7px; cursor: pointer;
+  }
+  .ask-preset:hover { background: var(--accent-bg); color: var(--accent); }
+  .ask-panel { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .ask-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .ask-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .ask-chip {
+    font-size: 11px; font-weight: 520; padding: 2px 8px; border-radius: 6px;
+    background: var(--accent-bg); color: var(--accent);
+  }
+  .ask-tools { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .ask-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .ask-card {
+    background: var(--surface-2); border-radius: 11px; padding: 12px 13px;
+    display: flex; flex-direction: column; gap: 7px;
+  }
+  .ask-card-top { display: flex; align-items: center; gap: 9px; }
+  .ask-rank { font-size: 11px; font-weight: 700; color: var(--accent); flex: 0 0 auto; }
+  .ask-card-name { font-weight: 640; font-size: 13.5px; color: var(--text); }
+  .ask-card-stats { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11.5px; }
+  .ask-card-sum { font-size: 12px; color: var(--text-2); line-height: 1.42; margin: 0; }
+  .ask-checks { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; }
+  .ask-ck { display: flex; align-items: baseline; gap: 5px; line-height: 1.35; }
+  .ask-ck.pass b { color: var(--good); }
+  .ask-ck.partial b { color: var(--warn); }
+  .ask-ck.fail b { color: var(--danger); }
+  .ask-card-foot { margin-top: auto; padding-top: 6px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .llm-bar {
+    margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .llm-inputs { display: grid; grid-template-columns: 1.3fr 1.1fr 0.9fr auto; gap: 6px; }
+  .llm-in {
+    appearance: none; border: none; outline: none; background: var(--surface); color: var(--text);
+    padding: 6px 9px; border-radius: 7px; font: inherit; font-size: 12px;
+  }
+  .llm-out { font-size: 12.5px; color: var(--text-2); white-space: pre-wrap; line-height: 1.55; margin: 0; }
+  .expert-box {
+    background: var(--surface); border-radius: 10px; padding: 12px 14px; margin-bottom: 14px;
+    display: flex; flex-direction: column; gap: 9px;
+  }
+  .expert-summary { font-size: 12.5px; color: var(--text); margin: 0; line-height: 1.45; }
+  .expert-rubric { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 16px; }
+  .data-row.ask-hit { background: color-mix(in srgb, var(--accent-bg) 55%, var(--surface)); }
 
   /* Right content pane */
   .main { min-width: 0; }
@@ -287,12 +373,14 @@ function buildHtmlShell(meta: {
   table { width: 100%; border-collapse: collapse; }
   thead th {
     text-align: left; font-weight: 550; font-size: 11.5px; color: var(--muted);
-    padding: 11px 14px; background: var(--surface); border-bottom: 1px solid var(--line);
+    padding: 10px 10px; background: var(--surface); border-bottom: 1px solid var(--line);
     user-select: none; white-space: nowrap;
   }
+  thead th:first-child, td:first-child { padding-left: 14px; }
+  thead th:last-child, td:last-child { padding-right: 14px; }
   th.sortable { cursor: pointer; }
   th.sortable:hover, th.sortable.active { color: var(--text); }
-  td { padding: 11px 14px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--line); }
+  td { padding: 10px 10px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--line); }
   tbody tr:last-child td { border-bottom: none; }
   .num { text-align: right; }
 
@@ -328,8 +416,8 @@ function buildHtmlShell(meta: {
   }
 
   /* Proportional disk bar */
-  .disk-cell { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; }
-  .bar-bg { width: 42px; height: 4px; border-radius: 99px; background: var(--bar-track); overflow: hidden; display: inline-block; }
+  .disk-cell { display: inline-flex; align-items: center; gap: 7px; justify-content: flex-end; }
+  .bar-bg { width: 32px; height: 4px; border-radius: 99px; background: var(--bar-track); overflow: hidden; display: inline-block; }
   .bar-fg { height: 100%; border-radius: 99px; display: block; }
   .bar-good { background: var(--good); }
   .bar-sky { background: var(--sky); }
@@ -344,7 +432,8 @@ function buildHtmlShell(meta: {
   .pill-good { background: var(--good-bg); color: var(--good); }
   .pill-sky { background: var(--sky-bg); color: var(--sky); }
   .pill-warn { background: var(--warn-bg); color: var(--warn); }
-  .pill-danger { background: var(--danger-bg); color: var(--danger); }
+  .pill-danger { background: var(--danger-bg); color: var(--danger); max-width: 158px; overflow: hidden; text-overflow: ellipsis; }
+  .pill-txt { overflow: hidden; text-overflow: ellipsis; }
   .pill-muted { background: var(--surface-2); color: var(--muted); }
 
   .act-cell { display: inline-flex; justify-content: flex-end; align-items: center; gap: 5px; }
@@ -393,6 +482,7 @@ function buildHtmlShell(meta: {
     .rail.open { display: flex; }
     .xray-grid { grid-template-columns: 1fr; }
     .xray-grid .span-3 { grid-column: span 1; }
+    .ask-cards, .expert-rubric, .llm-inputs { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -428,6 +518,22 @@ function buildHtmlShell(meta: {
   </aside>
 
   <main class="main">
+    <section class="ask-box" aria-label="Grounded AI Software Recall">
+      <form class="ask-row" id="askForm">
+        <svg class="ask-ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.8l1.5 4.3L13.8 7.6 9.5 9.1 8 13.4 6.5 9.1 2.2 7.6l4.3-1.5L8 1.8z"/></svg>
+        <input class="ask-in" id="askInput" type="text" placeholder="Ask AI over pure verified truth (EN / 中文) — e.g. 本地 markdown 笔记，大文件不卡，支持 vim，防锁死" autocomplete="off"/>
+        <button class="ask-go" type="submit">Ask AI</button>
+        <button class="ask-clr" id="askClear" type="button" hidden>Clear</button>
+      </form>
+      <div class="ask-presets">
+        <button class="ask-preset" type="button" data-ask="本地 markdown 笔记，大文件不卡，支持 vim 快捷键，未来不可能收费锁死">Notes · 本地MD / 大文件 / Vim / 防锁死</button>
+        <button class="ask-preset" type="button" data-ask="最轻原生截图录屏，0遥测，支持离线OCR和长图，不要订阅">Capture · 最轻原生 / 离线OCR / 长图 / 买断</button>
+        <button class="ask-preset" type="button" data-ask="多agent并行写代码工作台，支持 git worktree 和 BYOK，开源">AI Workbench · 多Agent / Worktree / BYOK / 开源</button>
+        <button class="ask-preset" type="button" data-ask="T3 Code vs Cursor vs Filo">Compare · T3 Code vs Cursor vs Filo</button>
+      </div>
+      <div class="ask-panel" id="askPanel" hidden></div>
+    </section>
+
     <div class="cat-header">
       <div>
         <h1 class="cat-h1" id="catTitle">${meta.defaultCatName}</h1>
@@ -448,8 +554,9 @@ function buildHtmlShell(meta: {
       <button class="flt-btn" data-flt="native">Native / Rust</button>
       <button class="flt-btn" data-flt="clean">0 telemetry</button>
       <button class="flt-btn" data-flt="free">Free / OSS</button>
+      <button class="flt-btn" data-flt="lowlock">Low lock-in</button>
       ${meta.vmMeasuredApps > 0 ? '<button class="flt-btn" data-flt="vm">VM RAM</button>' : ''}
-      <span class="flt-hint">Click any row for X-Ray · <span style="color:var(--good)">●</span> Pareto optimal</span>
+      <span class="flt-hint">Click any row for X-Ray · <span style="color:var(--good)">●</span> Pareto · <a class="ext-link" href="./llms.txt" target="_blank" rel="noreferrer">llms.txt</a> · <a class="ext-link" href="./kb-expert.json" target="_blank" rel="noreferrer">kb.json</a></span>
     </div>
 
     <section class="sheet" id="viewTable">
@@ -599,6 +706,11 @@ const CAT_CACHE = new Map();
 let state = {
   cat: '${meta.defaultCatId}',
   q: '',
+  ask: '',
+  askTopIds: new Set(),
+  askResult: null,
+  llmOpen: false,
+  llmAnswer: '',
   catQ: '',
   flt: 'all',
   mode: 'table',
@@ -611,6 +723,7 @@ function parseHash() {
   const p = new URLSearchParams(location.hash.replace(/^#/, ''));
   if (p.get('cat')) state.cat = p.get('cat');
   if (p.get('q')) { state.q = p.get('q'); document.getElementById('q').value = state.q; }
+  if (p.get('ask')) { state.ask = p.get('ask'); document.getElementById('askInput').value = state.ask; }
   if (p.get('flt')) state.flt = p.get('flt');
 }
 
@@ -618,6 +731,7 @@ function syncHash() {
   const p = new URLSearchParams();
   if (state.cat) p.set('cat', state.cat);
   if (state.q.trim()) p.set('q', state.q.trim());
+  if (state.ask.trim()) p.set('ask', state.ask.trim());
   if (state.flt !== 'all') p.set('flt', state.flt);
   history.replaceState(null, '', '#' + p.toString());
 }
@@ -627,8 +741,341 @@ function matchesFilter(r) {
   if (state.flt === 'native' && r.stack !== 'native-swift-objc' && r.stack !== 'native-rust') return false;
   if (state.flt === 'clean' && r.tel.length > 0) return false;
   if (state.flt === 'free' && !r.oss && r.pricing !== 'free-oss' && r.pricing !== 'free-closed' && r.pricing !== 'built-in') return false;
+  if (state.flt === 'lowlock' && r.lockIn !== 'low') return false;
   if (state.flt === 'vm' && !r.vm) return false;
   return true;
+}
+
+const RUBRIC_LABELS = {
+  'full-gfm-math': 'Full GFM + Math/Mermaid',
+  'standard-md': 'Standard GFM',
+  'partial-md': 'Partial / Import-Export',
+  'proprietary-blocks': 'Proprietary Blocks',
+  'native-100k-plus': 'Native / Smooth 100K+',
+  'virtualized-10k': 'Virtualized 10K–100K',
+  'sluggish-large': 'Slow on Huge Files',
+  'cloud-paginated': 'Cloud-Paginated Blocks',
+  'vim-full-keyboard': 'Vim + Full Keyboard',
+  'rich-shortcuts': 'Rich Shortcuts / Palette',
+  'basic-shortcuts': 'Basic Shortcuts',
+  'byo-files-git-icloud': 'BYO Folder / Git / iCloud',
+  'e2ee-optional': 'Optional E2EE / Self-Host',
+  'vendor-cloud': 'Vendor Cloud Primary',
+  'plugin-ecosystem': 'Rich Plugin API',
+  'css-scripts': 'CSS / Scripts / Themes',
+  'minimal-closed': 'Minimal / Closed',
+  'native-sck-metal': 'Native SCK + Metal',
+  'native-avfoundation': 'Native AppKit / AVFoundation',
+  'qt-native-cpp': 'Qt / C++ Cross-Platform',
+  'electron-web': 'Electron / Chromium',
+  'rdo-optimal': 'RDO Tiny PNG/GIF/MP4',
+  'standard-codec': 'Standard PNG / H.264',
+  'heavy-raw': 'Unoptimized / Heavy',
+  'zero-chrome-instant': '2-Step Zero-Chrome',
+  'hud-balanced': 'Fast HUD + Editor',
+  'studio-heavy': 'Multi-Step Studio',
+  'full-ocr-translate': 'Vector + Mosaic + OCR + Translate',
+  'full-markup-ocr': 'Vector + Mosaic + OCR',
+  'basic-markup': 'Basic Shapes / Arrows',
+  'record-only': 'Recording / Share Focus',
+  '100-offline-local': '100% Offline Local',
+  'local-optional-cloud': 'Local + Optional Cloud',
+  'cloud-centric': 'Cloud / Account Centric',
+  'multi-agent-orchestrator': 'Multi-Agent Orchestrator',
+  'agentic-ide': 'Agentic IDE',
+  'terminal-agent-mux': 'Native Terminal Mux',
+  'desktop-ai-shell': 'Desktop AI Shell',
+  'native-worktree': 'Built-in Git Worktrees',
+  'branch-manual': 'Multi-Tab / Manual Branch',
+  'single-workspace': 'Single Workspace',
+  'multi-agent-byok': 'Multi-Agent CLI + BYOK',
+  'byok-models': 'BYOK / Custom Endpoints',
+  'vendor-locked': 'Vendor-Locked Stack',
+  'inline-hunk-revert': 'Inline Hunk + Checkpoint',
+  'side-by-side-diff': 'Side-by-Side Diff',
+  'chat-log-only': 'Terminal / Chat Log Only',
+  'command-palette-first': 'Command Palette First',
+  'standard-ide': 'Standard IDE Shortcuts',
+  'mouse-driven': 'Mouse-Heavy UI',
+};
+function fmtRubric(v) { return RUBRIC_LABELS[v] || v || '—'; }
+
+const ASK_CAT_HINTS = [
+  { id: 'notes', re: /(笔记|markdown|\\bmd\\b|写作|知识库|双链|大纲|\\bpkm\\b|\\bnote\\b|\\bnotes\\b|obsidian|typora|markedit|notion|logseq|siyuan|joplin)/i },
+  { id: 'screen-capture', re: /(截图|录屏|滚屏|长图|\\bgif\\b|\\bocr\\b|贴图|打码|screenshot|screen[\\s-]?capture|screen[\\s-]?record|snip|\\bflick\\b|cleanshot|shottr|pixpin|snipaste)/i },
+  { id: 'ai-coding-agents', re: /(工作台|写代码|编程|多\\s*agent|智能体|worktree|ai\\s*ide|coding\\s*agent|workbench|t3[\\s-]?code|\\bfilo\\b|conductor|\\bcmux\\b|\\bcursor\\b|opencode|antigravity|devin|windsurf|\\bkiro\\b|\\btrae\\b|\\bzed\\b|claude\\s*code|codex)/i },
+];
+
+function runAskRecall(rawQuery) {
+  const raw = String(rawQuery || '').trim();
+  if (!raw || !INDEX) return null;
+  const lower = raw.toLowerCase();
+  const rows = INDEX.rows;
+  const compareIds = [];
+  if (/(?:\\bvs\\b|对比|比较|pk)/i.test(raw)) {
+    const seen = new Set();
+    for (const r of rows) {
+      const n = r.name.toLowerCase(), id = r.id.toLowerCase();
+      if (n.length >= 3 && (lower.includes(n) || lower.includes(id)) && !seen.has(r.id)) {
+        seen.add(r.id); compareIds.push(r.id);
+      }
+    }
+  }
+  let catId = null;
+  for (const h of ASK_CAT_HINTS) { if (h.re.test(raw)) { catId = h.id; break; } }
+  if (!catId && compareIds.length) {
+    const first = rows.find(r => r.id === compareIds[0]);
+    if (first) catId = first.cat;
+  }
+  if (!catId) {
+    for (const c of INDEX.categories) {
+      if (lower.includes(c.id) || lower.includes(c.name.toLowerCase())) { catId = c.id; break; }
+    }
+  }
+  let maxSizeMB = null, maxRamMB = null;
+  const constraints = [];
+  const flags = {};
+  const sm = raw.match(/(?:体积|大小|包|disk|size|<|小于|不超过)\\s*[<≤]?\\s*(\\d+(?:\\.\\d+)?)\\s*(mb|m|gb|g)/i)
+    || raw.match(/(\\d+(?:\\.\\d+)?)\\s*(mb|m|gb|g)\\s*(?:以内|以下)/i);
+  if (sm && !/(内存|ram|memory)/i.test(sm[0])) {
+    maxSizeMB = sm[2].toLowerCase().startsWith('g') ? Number(sm[1]) * 1024 : Number(sm[1]);
+    constraints.push({ id: 'maxSizeMB', label: 'Disk ≤ ' + maxSizeMB + ' MB' });
+  }
+  const rm = raw.match(/(?:内存|ram|memory)\\s*(?:小于|不超过|<|≤)?\\s*(\\d+(?:\\.\\d+)?)\\s*(mb|m|gb|g)/i);
+  if (rm) {
+    maxRamMB = rm[2].toLowerCase().startsWith('g') ? Number(rm[1]) * 1024 : Number(rm[1]);
+    constraints.push({ id: 'maxRamMB', label: 'Idle RAM ≤ ' + maxRamMB + ' MB' });
+  }
+  const addF = (id, label, re) => { if (re.test(raw)) { flags[id] = true; constraints.push({ id, label }); } };
+  addF('nativeOnly', 'Native Swift / Rust', /(原生|native|swift|rust|不要\\s*electron|非\\s*electron|拒[绝]?electron|no\\s*electron)/i);
+  addF('lightweight', 'Lightweight / Low RAM', /(最轻|轻快|轻量|不吃内存|省内存|低内存|小体积|lightweight|lightest|tiny|low\\s*ram|low\\s*memory|minimal)/i);
+  addF('zeroTelemetry', '0 Telemetry SDKs', /(0\\s*遥测|零遥测|无遥测|隐私|干净|不偷跑|zero\\s*telemetry|no\\s*telemetry|clean|private)/i);
+  addF('openSource', 'Open Source', /(开源|open[\\s-]?source|\\boss\\b|\\bmit\\b|\\bgpl\\b)/i);
+  addF('noSubscription', 'No Subscription', /(不要订阅|非订阅|买断|一次性|免费|no\\s*sub|one-time|buyout|free)/i);
+  addF('lowLockIn', 'Low Lock-in', /(未来.*收费|收费.*概率|不锁死|防锁死|不割韭菜|数据所有权|可迁移|永不跑路|low\\s*lock[\\s-]?in|no\\s*lock[\\s-]?in|future[\\s-]?proof)/i);
+  addF('offline', '100% Offline / No Account', /(离线|免登录|不登录|不用账号|纯本地|offline|no\\s*account|no\\s*login|local[\\s-]?only)/i);
+  if (catId === 'notes' || !catId) {
+    addF('notes_plain_files', 'Plain Local Files', /(本地\\s*markdown|本地文件|纯本地|本地\\s*md|plain\\s*files|local\\s*files|local\\s*markdown)/i);
+    addF('notes_full_md', 'Full Markdown', /(markdown|\\bmd\\b|语法|latex|公式|mermaid|\\bgfm\\b)/i);
+    addF('notes_large_file', '100K+ Large File', /(大文件|百万行|100\\s*万|10\\s*万|不卡|卡顿|流畅|large\\s*file|huge\\s*file|100k|1m\\s*lines)/i);
+    addF('notes_keyboard_vim', 'Vim & Keyboard', /(vim|键盘|快捷键|手感|keyboard|shortcut)/i);
+    addF('notes_backlinks', 'Backlinks', /(双链|图谱|backlink|wiki[\\s-]?link|graph)/i);
+  }
+  if (catId === 'screen-capture' || !catId) {
+    addF('cap_scroll', 'Scrolling Capture', /(长图|滚屏|滚动|scroll)/i);
+    addF('cap_ocr', 'Offline OCR / Translate', /(ocr|提字|文字识别|翻译|translate)/i);
+    addF('cap_record', 'Video / GIF', /(录屏|录像|视频|gif|mp4|record)/i);
+    addF('cap_pin', 'Desktop Pin', /(贴图|置顶|pin)/i);
+    addF('cap_rdo', 'RDO Compression', /(体积小|压缩|rdo|small\\s*gif|small\\s*mp4|compact)/i);
+  }
+  if (catId === 'ai-coding-agents' || !catId) {
+    addF('ai_multi_agent', 'Multi-Agent', /(多\\s*agent|多智能体|并行|编排|orchestrat|parallel|multi[\\s-]?agent)/i);
+    addF('ai_worktree', 'Git Worktrees', /(worktree|分支隔离|隔离)/i);
+    addF('ai_byok', 'BYOK / Provider Freedom', /(byok|自带\\s*key|自定义模型|本地模型|ollama|不锁厂商|多模型|claude\\s*code|codex|provider)/i);
+    addF('ai_diff', 'Inline Diff', /(diff|回滚|审阅|checkpoint|review)/i);
+    addF('ai_mcp', 'MCP Support', /(\\bmcp\\b)/i);
+    addF('ai_terminal', 'Terminal-First', /(终端|terminal|ghostty|tmux|\\bmux\\b)/i);
+  }
+
+  let pool = rows;
+  if (compareIds.length >= 2) {
+    const s = new Set(compareIds);
+    pool = rows.filter(r => s.has(r.id) && (!catId || r.cat === catId));
+    if (!pool.length) pool = rows.filter(r => s.has(r.id));
+  } else if (catId) {
+    pool = rows.filter(r => r.cat === catId);
+  } else {
+    const toks = lower.split(/\\s+/).filter(Boolean);
+    const filtered = rows.filter(r => toks.some(t => (r.name + ' ' + r.catName + ' ' + (r.summary || '') + ' ' + r.priceNote).toLowerCase().includes(t)));
+    if (filtered.length) pool = filtered;
+  }
+
+  const scored = pool.map(r => {
+    const checks = [];
+    const rub = r.rubric || {};
+    const cm = r.capMap || {};
+    const push = (label, status, evidence) => checks.push({ label, status, evidence });
+    if (maxSizeMB != null) push('Disk ≤ ' + maxSizeMB + ' MB', r.mb <= maxSizeMB ? 'pass' : 'fail', fmtMB(r.mb));
+    if (maxRamMB != null) push('RAM ≤ ' + maxRamMB + ' MB', r.ram == null ? 'partial' : r.ram <= maxRamMB ? 'pass' : 'fail', r.ram != null ? fmtMB(r.ram) : 'unmeasured');
+    if (flags.nativeOnly) {
+      const ok = r.stack === 'native-swift-objc' || r.stack === 'native-rust';
+      push('Native', ok ? 'pass' : (r.stack === 'tauri' || r.stack === 'qt') ? 'partial' : 'fail', (STACK_INFO[r.stack] || [r.stack])[0] + ' · ' + fmtMB(r.mb));
+    }
+    if (flags.lightweight) {
+      const ok = r.mb <= 60 && (r.ram == null || r.ram <= 90);
+      const part = r.mb <= 200 && (r.ram == null || r.ram <= 200);
+      push('Lightweight', ok ? 'pass' : part ? 'partial' : 'fail', fmtMB(r.mb) + (r.ram != null ? ' · ' + fmtMB(r.ram) + ' RAM' : ''));
+    }
+    if (flags.zeroTelemetry) push('0 Telemetry', r.tel.length === 0 ? 'pass' : 'fail', r.tel.length === 0 ? '0 static SDKs' : r.tel.length + ' SDKs');
+    if (flags.openSource) push('Open Source', r.oss ? 'pass' : 'fail', r.oss ? r.priceNote : 'Closed');
+    if (flags.noSubscription) {
+      const ok = r.pricing === 'free-oss' || r.pricing === 'free-closed' || r.pricing === 'one-time-buyout' || r.pricing === 'built-in';
+      push('No Subscription', ok ? 'pass' : r.pricing === 'freemium' ? 'partial' : 'fail', r.priceNote);
+    }
+    if (flags.lowLockIn) {
+      const lv = r.lockIn || (r.oss ? 'low' : 'medium');
+      push('Lock-in Risk', lv === 'low' ? 'pass' : lv === 'medium' ? 'partial' : 'fail', lv.toUpperCase() + (r.lockFactors ? ' · ' + r.lockFactors.slice(0, 2).join(', ') : ''));
+    }
+    if (flags.offline) {
+      const noAcct = !(r.lockFactors || []).includes('Account required');
+      push('Offline / No Account', noAcct ? 'pass' : 'fail', noAcct ? 'No account required' : 'Account required');
+    }
+    if (flags.notes_plain_files) push('Plain Local Files', cm['local-files'] ? 'pass' : 'fail', cm['local-files'] ? 'Plain .md files' : 'Non-plain DB/Cloud');
+    if (flags.notes_full_md) { const v = rub['markdown-fidelity']; push('Markdown', v === 'full-gfm-math' ? 'pass' : v === 'standard-md' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.notes_large_file) { const v = rub['large-file-scale']; push('100K+ Large File', v === 'native-100k-plus' ? 'pass' : v === 'virtualized-10k' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.notes_keyboard_vim) { const v = rub['keyboard-ergonomics']; push('Vim & Keyboard', v === 'vim-full-keyboard' ? 'pass' : v === 'rich-shortcuts' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.notes_backlinks) push('Backlinks', cm['backlinks'] ? 'pass' : 'fail', cm['backlinks'] ? 'Supported' : 'No backlinks');
+    if (flags.cap_scroll) push('Scrolling Capture', cm['scrolling-capture'] ? 'pass' : 'fail', cm['scrolling-capture'] ? 'Supported' : 'No');
+    if (flags.cap_ocr) push('Offline OCR', cm['offline-ocr'] ? 'pass' : 'fail', rub['annotation-depth'] === 'full-ocr-translate' ? 'OCR + Translate' : cm['offline-ocr'] ? 'Offline OCR' : 'No');
+    if (flags.cap_record) push('Video / GIF', cm['screen-recording'] ? 'pass' : 'fail', cm['screen-recording'] ? 'MP4 / GIF' : 'Screenshot only');
+    if (flags.cap_pin) push('Desktop Pin', cm['desktop-pin'] ? 'pass' : 'fail', cm['desktop-pin'] ? 'Supported' : 'No');
+    if (flags.cap_rdo) { const v = rub['compression-rdo']; push('RDO Compression', v === 'rdo-optimal' ? 'pass' : v === 'standard-codec' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.ai_multi_agent) { const v = rub['workbench-type']; push('Multi-Agent', (v === 'multi-agent-orchestrator' || v === 'terminal-agent-mux') ? 'pass' : v === 'agentic-ide' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.ai_worktree) { const v = rub['worktree-isolation']; push('Git Worktrees', v === 'native-worktree' ? 'pass' : v === 'branch-manual' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.ai_byok) { const v = rub['provider-freedom']; push('BYOK / Freedom', v === 'multi-agent-byok' ? 'pass' : (v === 'byok-models' || cm['byok']) ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.ai_diff) { const v = rub['diff-review']; push('Diff & Revert', v === 'inline-hunk-revert' ? 'pass' : v === 'side-by-side-diff' ? 'partial' : 'fail', fmtRubric(v)); }
+    if (flags.ai_mcp) push('MCP Tools', cm['mcp_support'] ? 'pass' : 'fail', cm['mcp_support'] ? 'Supported' : 'No');
+    if (flags.ai_terminal) { const v = rub['workbench-type']; push('Terminal-First', v === 'terminal-agent-mux' ? 'pass' : 'partial', fmtRubric(v)); }
+
+    let cScore = 0;
+    for (const c of checks) cScore += c.status === 'pass' ? 100 : c.status === 'partial' ? 45 : -55;
+    const norm = checks.length ? cScore / checks.length : 50;
+    const score = norm + (r.pareto ? 12 : 0) + (r.caps / Math.max(1, r.capsTotal)) * 14
+      + Math.max(0, 12 - Math.log10(Math.max(1, r.mb)) * 3.5)
+      + (r.ram != null ? Math.max(0, 8 - Math.log10(Math.max(10, r.ram)) * 2.5) : 0)
+      + (r.lockIn === 'low' ? 6 : r.lockIn === 'medium' ? 2 : r.lockIn === 'high' ? -4 : 0)
+      - r.tel.length * 8;
+    return { row: r, score, checks };
+  });
+  scored.sort((a, b) => b.score - a.score || a.row.bytes - b.row.bytes);
+  const top = scored.slice(0, 6);
+  const promptLines = [
+    'Answer strictly from these verified macOS .app X-Ray, Tart VM RAM, and expert rubric facts (zero web noise):',
+    'User request: ' + raw,
+    'Parsed constraints: ' + (constraints.map(c => c.label).join(' | ') || 'Best overall'),
+    '',
+    ...top.map(m => {
+      const r = m.row;
+      return '- ' + r.name + ' [' + r.cat + '] | ' + r.stack + ' | ' + fmtMB(r.mb)
+        + ' | ' + (r.ram != null ? fmtMB(r.ram) + ' VM RAM' : 'RAM unmeasured')
+        + ' | ' + (r.tel.length ? r.tel.length + ' SDKs (' + r.tel.join(',') + ')' : '0 SDKs')
+        + ' | ' + r.priceNote + (r.lockIn ? ' | lock-in:' + r.lockIn : '')
+        + (r.summary ? ' | ' + r.summary : '')
+        + (m.checks.length ? ' | Checks: ' + m.checks.map(c => c.status.toUpperCase() + ':' + c.label + '=' + c.evidence).join('; ') : '');
+    }),
+  ];
+  return { raw, catId, compareIds, constraints, matches: top, groundedPrompt: promptLines.join('\\n') };
+}
+
+function renderAskPanel() {
+  const panel = document.getElementById('askPanel');
+  const clearBtn = document.getElementById('askClear');
+  const res = state.askResult;
+  clearBtn.hidden = !res;
+  if (!res) { panel.hidden = true; panel.innerHTML = ''; return; }
+  panel.hidden = false;
+  const chipsHtml = (res.catId ? '<span class="ask-chip">Category: ' + esc(res.catId) + '</span>' : '')
+    + res.constraints.map(c => '<span class="ask-chip">' + esc(c.label) + '</span>').join('');
+  const cardsHtml = res.matches.slice(0, 3).map((m, idx) => {
+    const r = m.row;
+    const [stLabel, stTone] = STACK_INFO[r.stack] || ['—', 'muted'];
+    const lockTone = r.lockIn === 'low' ? 'good' : r.lockIn === 'medium' ? 'sky' : 'warn';
+    const cmd = r.brew ? 'brew install --cask ' + r.brew : '';
+    const cks = m.checks.slice(0, 5).map(c =>
+      '<div class="ask-ck ' + c.status + '"><b>' + (c.status === 'pass' ? '✓' : c.status === 'partial' ? '~' : '✗') + '</b><span>' + esc(c.label) + ': <span class="muted">' + esc(c.evidence) + '</span></span></div>'
+    ).join('');
+    return '<div class="ask-card">'
+      + '<div class="ask-card-top"><span class="ask-rank mono">#' + (idx + 1) + '</span>'
+      + appIconHtml(r.icon, r.name, r.id, r.pareto, r.dominatedBy)
+      + '<span class="ask-card-name">' + esc(r.name) + '</span></div>'
+      + '<div class="ask-card-stats">'
+      + '<span class="pill pill-' + stTone + '">' + (STACK_SVGS[r.stack] || '') + esc(stLabel) + '</span>'
+      + '<span class="mono">' + fmtMB(r.mb) + '</span>'
+      + (r.ram != null ? '<span class="mono muted">' + fmtMB(r.ram) + ' RAM</span>' : '')
+      + (r.lockIn ? '<span class="pill pill-' + lockTone + '">lock-in: ' + esc(r.lockIn) + '</span>' : '')
+      + '</div>'
+      + (r.summary ? '<p class="ask-card-sum">' + esc(r.summary) + '</p>' : '')
+      + (cks ? '<div class="ask-checks">' + cks + '</div>' : '')
+      + '<div class="ask-card-foot">'
+      + '<button class="act-btn" data-jump="' + esc(r.cat + ':' + r.id) + '" data-jcat="' + esc(r.cat) + '">Inspect X-Ray ↓</button>'
+      + '<div class="act-cell">'
+      + (cmd ? '<button class="act-btn" data-copy="' + esc(cmd) + '">brew</button>' : '')
+      + '<a class="act-link" href="' + esc(r.web) + '" target="_blank" rel="noreferrer">↗</a>'
+      + '</div></div></div>';
+  }).join('');
+
+  const savedBase = localStorage.getItem('assay-llm-base') || 'https://api.openai.com/v1';
+  const savedModel = localStorage.getItem('assay-llm-model') || 'gpt-4o-mini';
+  const savedKey = localStorage.getItem('assay-llm-key') || '';
+  const llmHtml = state.llmOpen
+    ? '<div class="llm-bar"><div class="llm-inputs">'
+      + '<input class="llm-in" id="llmBase" placeholder="OpenAI-compatible Base URL" value="' + esc(savedBase) + '"/>'
+      + '<input class="llm-in" id="llmKey" type="password" placeholder="API Key (browser localStorage only)" value="' + esc(savedKey) + '"/>'
+      + '<input class="llm-in" id="llmModel" placeholder="Model" value="' + esc(savedModel) + '"/>'
+      + '<button class="ask-go" type="button" id="llmRunBtn">Synthesize</button>'
+      + '</div>'
+      + (state.llmAnswer ? '<p class="llm-out">' + esc(state.llmAnswer) + '</p>' : '<span class="muted" style="font-size:11.5px">Feeds ONLY verified assay truth above to your own LLM endpoint. Zero proxy, zero key storage on server.</span>')
+      + '</div>'
+    : '';
+
+  panel.innerHTML = '<div class="ask-meta"><div class="ask-chips">' + (chipsHtml || '<span class="ask-chip">Best verified picks</span>') + '</div>'
+    + '<div class="ask-tools">'
+    + '<button class="act-btn" type="button" id="copyPromptBtn">Copy Pure Context for AI</button>'
+    + '<button class="act-btn" type="button" id="toggleLlmBtn">' + (state.llmOpen ? 'Hide BYOK LLM' : 'BYOK LLM ▾') + '</button>'
+    + '</div></div>'
+    + (cardsHtml ? '<div class="ask-cards">' + cardsHtml + '</div>' : '<div class="empty">No matching apps found.</div>')
+    + llmHtml;
+
+  panel.querySelector('#copyPromptBtn')?.addEventListener('click', (e) => {
+    navigator.clipboard?.writeText(res.groundedPrompt);
+    const b = e.currentTarget;
+    b.textContent = 'Copied pure truth ✓';
+    setTimeout(() => { b.textContent = 'Copy Pure Context for AI'; }, 1400);
+  });
+  panel.querySelector('#toggleLlmBtn')?.addEventListener('click', () => {
+    state.llmOpen = !state.llmOpen;
+    renderAskPanel();
+  });
+  panel.querySelector('#llmRunBtn')?.addEventListener('click', async () => {
+    const base = (panel.querySelector('#llmBase').value || '').replace(/\\/+$/, '');
+    const key = panel.querySelector('#llmKey').value || '';
+    const model = panel.querySelector('#llmModel').value || 'gpt-4o-mini';
+    localStorage.setItem('assay-llm-base', base);
+    localStorage.setItem('assay-llm-model', model);
+    if (key) localStorage.setItem('assay-llm-key', key);
+    if (!base || !key) { state.llmAnswer = 'Enter your OpenAI-compatible Base URL and API key first.'; renderAskPanel(); return; }
+    state.llmAnswer = 'Synthesizing from pure verified data...';
+    renderAskPanel();
+    try {
+      const resp = await fetch(base + '/chat/completions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key },
+        body: JSON.stringify({ model, temperature: 0.1, messages: [{ role: 'user', content: res.groundedPrompt }] }),
+      });
+      const data = await resp.json();
+      state.llmAnswer = data?.choices?.[0]?.message?.content || ('API error: ' + JSON.stringify(data).slice(0, 200));
+    } catch (err) {
+      state.llmAnswer = 'Request failed: ' + (err && err.message ? err.message : String(err));
+    }
+    renderAskPanel();
+  });
+  panel.querySelectorAll('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      navigator.clipboard?.writeText(btn.dataset.copy || '');
+      const prev = btn.textContent; btn.textContent = 'copied';
+      setTimeout(() => { btn.textContent = prev; }, 1000);
+    });
+  });
+  panel.querySelectorAll('[data-jump]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetKey = btn.dataset.jump;
+      const targetCat = btn.dataset.jcat;
+      if (targetCat && state.cat !== targetCat) { state.cat = targetCat; state.q = ''; document.getElementById('q').value = ''; }
+      renderAll();
+      const row = document.querySelector('.data-row[data-key="' + CSS.escape(targetKey) + '"]');
+      if (row) { row.scrollIntoView({ behavior: 'smooth', block: 'center' }); row.click(); }
+    });
+  });
 }
 
 function matchesQuery(r, term) {
@@ -680,7 +1127,7 @@ function renderRail() {
     for (const c of cats) {
       const cnt = (term || state.flt !== 'all') ? (matchCounts.get(c.id) || 0) : c.measured;
       html += '<button class="cat-btn ' + (c.id === state.cat && !term ? 'on' : '') + '" data-cat="' + esc(c.id) + '">'
-        + '<span class="cn">' + esc(c.name) + '</span>'
+        + '<span class="cn">' + esc(c.name) + (c.deep ? '<span class="deep-dot">DEEP</span>' : '') + '</span>'
         + '<span class="cc">' + cnt + '</span></button>';
     }
     html += '</div>';
@@ -771,6 +1218,23 @@ function renderXrayHtml(detail, appId, iconKey) {
     ? '<img class="app-ico" src="./icons/' + encodeURIComponent(iconKey) + '.webp" width="36" height="36" decoding="async" alt="" onerror="this.outerHTML=this.dataset.fb" data-fb="' + esc(monogramHtml(a.name, a.id)) + '"/>'
     : monogramHtml(a.name, a.id);
   const [stLabel, stTone] = STACK_INFO[b.runtimeStack] || ['—', 'muted'];
+  const exp = a.expert;
+  const lk = entry.lockIn;
+  let expertHtml = '';
+  if (exp) {
+    const lkTone = lk && lk.level === 'low' ? 'good' : lk && lk.level === 'medium' ? 'sky' : 'warn';
+    const dimLookup = new Map((detail.category.expertDimensions || []).map(d => [d.id, d]));
+    const rubCells = Object.entries(exp.rubric || {}).map(([k, v]) => {
+      const def = dimLookup.get(k);
+      const opt = def && def.options ? def.options.find(o => o.value === v) : null;
+      return '<div><span class="xk">' + esc(def ? def.label : k) + '</span><span class="xv">' + esc(opt ? opt.label : v) + '</span></div>';
+    }).join('');
+    expertHtml = '<div class="expert-box">'
+      + '<p class="expert-summary">' + esc(exp.summary) + '</p>'
+      + (lk ? '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="pill pill-' + lkTone + '">Lock-in / Paywall Risk: ' + esc(lk.level.toUpperCase()) + '</span><span class="muted" style="font-size:12px">' + esc(lk.factors.join(' · ')) + '</span></div>' : '')
+      + (rubCells ? '<div class="expert-rubric">' + rubCells + '</div>' : '')
+      + '</div>';
+  }
   return '<div class="xray">'
     + '<div class="xray-head">'
     + headIco
@@ -780,6 +1244,7 @@ function renderXrayHtml(detail, appId, iconKey) {
     + (p && p.isParetoOptimal ? '<span class="pill pill-good">● Pareto pick</span>' : '')
     + '</div><div class="xray-head-sub">' + esc(a.developer) + ' · ' + esc(a.priceNote) + '</div></div>'
     + '</div>'
+    + expertHtml
     + '<div class="xray-grid">'
     + '<div><span class="xk">Bundle ID</span><span class="xv mono">' + esc(b.bundleId || '—') + '</span></div>'
     + '<div><span class="xk">Files / Arch / Min macOS</span><span class="xv mono">' + b.fileCount.toLocaleString() + ' files · ' + esc(b.arch) + ' · macOS ' + esc(b.minMacOS || '—') + '</span></div>'
@@ -831,12 +1296,14 @@ function renderTable() {
     const key = r.cat + ':' + r.id;
     const [stLabel, stTone] = STACK_INFO[r.stack] || ['—', 'muted'];
     const stIcon = STACK_SVGS[r.stack] || '';
+    const shortSdk = r.tel.length ? r.tel[0].replace('Firebase / Google Analytics', 'Firebase/GA').replace('AppCenter / Visual Studio', 'AppCenter') : '';
     const telHtml = r.tel.length === 0
       ? '<span class="pill pill-good">' + TEL_CLEAN_SVG + '0 SDKs</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' net</span>' : '')
-      : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + r.tel.length + ' (' + esc(r.tel[0]) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span>';
+      : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + '<span class="pill-txt">' + r.tel.length + ' (' + esc(shortSdk) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span></span>';
     const cmd = r.brew ? 'brew install --cask ' + r.brew : '';
     const isOpen = state.openKey === key;
-    return '<tr class="data-row ' + (isOpen ? 'open' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '" data-icon="' + esc(r.icon || '') + '">'
+    const isHit = state.askTopIds && state.askTopIds.has(key);
+    return '<tr class="data-row ' + (isOpen ? 'open' : '') + (isHit ? ' ask-hit' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '" data-icon="' + esc(r.icon || '') + '">'
       + '<td><div class="col-app">'
       + appIconHtml(r.icon, r.name, r.id, r.pareto, r.dominatedBy)
       + '<span class="app-title">' + esc(r.name) + '</span>'
@@ -950,10 +1417,44 @@ document.querySelectorAll('th.sortable').forEach(th => {
   });
 });
 
+function applyAsk(query) {
+  state.ask = String(query || '').trim();
+  state.llmAnswer = '';
+  document.getElementById('askInput').value = state.ask;
+  if (!state.ask) {
+    state.askResult = null;
+    state.askTopIds = new Set();
+    syncHash();
+    renderAskPanel();
+    renderAll();
+    return;
+  }
+  const res = runAskRecall(state.ask);
+  state.askResult = res;
+  state.askTopIds = new Set((res ? res.matches.slice(0, 3) : []).map(m => m.row.cat + ':' + m.row.id));
+  if (res && res.catId && INDEX.categories.some(c => c.id === res.catId)) {
+    state.cat = res.catId;
+    state.q = '';
+    document.getElementById('q').value = '';
+  }
+  syncHash();
+  renderAskPanel();
+  renderAll();
+}
+
+document.getElementById('askForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  applyAsk(document.getElementById('askInput').value);
+});
+document.getElementById('askClear').addEventListener('click', () => applyAsk(''));
+document.querySelectorAll('.ask-preset').forEach(btn => {
+  btn.addEventListener('click', () => applyAsk(btn.dataset.ask || ''));
+});
+
 document.getElementById('brandHome').addEventListener('click', (e) => {
   e.preventDefault();
-  state.cat = '${meta.defaultCatId}'; state.q = ''; state.flt = 'all'; state.sort = 'default'; state.openKey = null;
-  qEl.value = ''; syncHash(); renderAll();
+  state.cat = '${meta.defaultCatId}'; state.q = ''; state.ask = ''; state.askResult = null; state.askTopIds = new Set(); state.flt = 'all'; state.sort = 'default'; state.openKey = null;
+  qEl.value = ''; document.getElementById('askInput').value = ''; syncHash(); renderAskPanel(); renderAll();
 });
 
 (async () => {
@@ -963,7 +1464,11 @@ document.getElementById('brandHome').addEventListener('click', (e) => {
   if (!INDEX.categories.some(c => c.id === state.cat) && INDEX.categories[0]) {
     state.cat = INDEX.categories[0].id;
   }
-  renderAll();
+  if (state.ask) {
+    applyAsk(state.ask);
+  } else {
+    renderAll();
+  }
 })();
 </script>
 </body>
@@ -1024,6 +1529,7 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       const r = reports.get(app.id);
       if (!r) continue;
       const p = paretoById.get(app.id)!;
+      const lk = assessLockInRisk(app);
       const isNative = r.bundle.runtimeStack === 'native-swift-objc' || r.bundle.runtimeStack === 'native-rust';
       const isClean = r.bundle.staticTelemetrySdks.length === 0;
       if (isNative) { nativeApps++; catNative++; }
@@ -1031,7 +1537,7 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       if (r.runtime.measuredInVm) { vmMeasuredApps++; catVm++; }
 
       const iconKey = appIconKey(app);
-      indexRows.push({
+      const row: SiteIndexRow = {
         id: app.id,
         cat: cat.id,
         catName: cat.name,
@@ -1056,9 +1562,17 @@ export async function buildStaticSite(repoRoot: string): Promise<{
         web: app.website,
         arch: r.bundle.arch,
         vm: r.runtime.measuredInVm,
-      });
+      };
+      if (app.expert && lk) {
+        row.lockIn = lk.level;
+        row.lockFactors = lk.factors;
+        row.summary = app.expert.summary;
+        row.rubric = app.expert.rubric;
+        row.capMap = app.capabilities;
+      }
+      indexRows.push(row);
 
-      catDetailApps[app.id] = { app, report: r, pareto: p };
+      catDetailApps[app.id] = { app, report: r, pareto: p, lockIn: lk };
     }
 
     indexCategories.push({
@@ -1066,6 +1580,7 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       name: cat.name,
       domain: cat.domain ?? 'Other',
       tagline: cat.tagline,
+      ...(cat.deepBenchmarked ? { deep: true } : {}),
       measured: reports.size,
       total: apps.length,
       vmMeasured: catVm,
@@ -1108,9 +1623,49 @@ export async function buildStaticSite(repoRoot: string): Promise<{
   const htmlPath = join(distDir, 'index.html');
   const indexPath = join(distDir, 'index.json');
   const dataPath = join(distDir, 'data.json');
+  const kbExpertPath = join(distDir, 'kb-expert.json');
+  const llmsTxtPath = join(distDir, 'llms.txt');
+
+  const deepCats = categories.filter((c) => c.deepBenchmarked);
+  const expertKb = {
+    schemaVersion: 1,
+    generatedAt: new Date().toISOString(),
+    description: 'Pure verified macOS software truth database (real .app X-Ray, Tart VM phys_footprint RAM, static telemetry SDKs, objective lock-in risk, and expert domain rubrics).',
+    deepCategories: deepCats.map((c) => ({
+      id: c.id,
+      name: c.name,
+      tagline: c.tagline,
+      capabilities: c.capabilities,
+      expertDimensions: c.expertDimensions ?? [],
+      apps: indexRows.filter((r) => r.cat === c.id),
+    })),
+  };
+
+  const llmsTxt = [
+    '# assay — Verified macOS Software Ground-Truth Database',
+    '',
+    '> Pure empirical macOS .app X-Ray (disk bytes, Swift/Rust/Electron stack, signing, telemetry SDKs), ephemeral Tart macOS VM runtime probes (phys_footprint RAM, cold start, outbound domains), objective lock-in risk factors, and domain-expert rubrics.',
+    '',
+    `## Coverage`,
+    `- ${measuredApps} / ${totalApps} macOS apps measured across ${categories.length} categories (${vmMeasuredApps} with real macOS VM RAM probes).`,
+    `- Deep expert-audited flagship categories: ${deepCats.map((c) => `${c.name} (${c.id})`).join(', ')}.`,
+    '',
+    '## Machine-Readable Endpoints',
+    '- `/kb-expert.json` — Compact ground-truth knowledge base for all deep expert-audited flagship categories (notes, screen-capture, ai-coding-agents).',
+    '- `/index.json` — Full 100-category summary table across all measured macOS apps.',
+    '- `/cat/<category-id>.json` — Complete per-category static X-Ray, VM runtime audit, lock-in risk, and expert rubric details.',
+    '',
+    '## Local CLI & MCP Server',
+    '- `bun run assay ask "<natural language requirements>"` — Instant constraint-grounded recall.',
+    '- `bun run assay mcp` — Stdio MCP server (`recommend_software`, `inspect_software`, `compare_software`, `list_categories`).',
+    '',
+  ].join('\n');
+
   await writeFile(htmlPath, html, 'utf8');
   await writeFile(indexPath, indexJson, 'utf8');
   await writeFile(dataPath, `${JSON.stringify(dataPayload)}\n`, 'utf8');
+  await writeFile(kbExpertPath, `${JSON.stringify(expertKb, null, 2)}\n`, 'utf8');
+  await writeFile(llmsTxtPath, llmsTxt, 'utf8');
 
   return {
     htmlPath,

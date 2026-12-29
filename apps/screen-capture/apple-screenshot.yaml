@@ -17,3 +17,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Built-in zero-install macOS capture & basic screen recording; no scrolling capture, mosaic redaction,
+    or GIF export.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: heavy-raw
+    workflow-friction: zero-chrome-instant
+    annotation-depth: basic-markup
+    privacy-locality: 100-offline-local

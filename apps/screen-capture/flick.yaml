@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: true
   screen-recording: true
   clip-trim: true
+expert:
+  summary: "Pure native Swift/Metal/Rust 3.9 MB daemon: 2-step zero-chrome capture, scrolling stitch, offline
+    OCR + in-place translate, RDO PNG/GIF/MP4."
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: rdo-optimal
+    workflow-friction: zero-chrome-instant
+    annotation-depth: full-ocr-translate
+    privacy-locality: 100-offline-local

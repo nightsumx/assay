@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "kiro",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T04:08:01.127Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kiro.app (cask:kiro)",
+    "bundleId": "dev.kiro.desktop",
+    "version": "1.7.76",
+    "shortVersion": "1.7.76",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 956673643,
+    "physicalBytes": 972701696,
+    "fileCount": 6127,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AMZN Mobile LLC (94KV3E626L)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

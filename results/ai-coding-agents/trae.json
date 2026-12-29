@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "trae",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T04:08:17.727Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Trae.app (cask:trae)",
+    "bundleId": "com.trae.app",
+    "version": "3.6.38",
+    "shortVersion": "3.6.38",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1214663451,
+    "physicalBytes": 1238028288,
+    "fileCount": 8416,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SPRING (SG) PTE. LTD. (79M8227NKH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework",
+      "TTPDesktopHelper.framework",
+      "TTPDesktopHost.framework",
+      "TTPOrbuService.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

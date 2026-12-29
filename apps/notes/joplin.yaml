@@ -16,3 +16,17 @@ capabilities:
   backlinks: false
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Open-source E2EE notebook with Markdown + WebDAV/S3 sync; stores notes in local SQLite rather than
+    raw folder trees.
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    markdown-fidelity: full-gfm-math
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: vim-full-keyboard
+    sync-ownership: e2ee-optional
+    extensibility: plugin-ecosystem

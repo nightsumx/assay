@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Object-based cloud PKM with daily notes and backlinks; requires account and vendor cloud with
+    subscription tiers.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: partial-md
+    large-file-scale: cloud-paginated
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: minimal-closed

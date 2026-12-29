@@ -84,6 +84,24 @@ export async function validateRegistry(repoRoot: string): Promise<{ categories: 
           errors.push(`App '${app.id}' has unknown capability '${extraCap}'`);
         }
       }
+
+      if (cat.expertDimensions && cat.expertDimensions.length > 0 && app.expert) {
+        const dimMap = new Map(cat.expertDimensions.map((d) => [d.id, new Set(d.options.map((o) => o.value))]));
+        for (const [dimId, validValues] of dimMap) {
+          const val = app.expert.rubric?.[dimId];
+          if (!val || !validValues.has(val)) {
+            errors.push(`App '${app.id}' has invalid or missing expert rubric '${dimId}': '${val ?? ''}'`);
+          }
+        }
+        for (const extraDim of Object.keys(app.expert.rubric ?? {})) {
+          if (!dimMap.has(extraDim)) {
+            errors.push(`App '${app.id}' has unknown expert rubric '${extraDim}'`);
+          }
+        }
+        if (!app.expert.lockIn?.storageFormat || !app.expert.lockIn?.exportPortability || !app.expert.lockIn?.fundingModel) {
+          errors.push(`App '${app.id}' has incomplete expert.lockIn profile`);
+        }
+      }
     }
   }
 

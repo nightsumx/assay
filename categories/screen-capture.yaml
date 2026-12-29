@@ -1,6 +1,8 @@
 id: screen-capture
 name: Screen Capture
-tagline: macOS screenshot, scrolling capture, OCR, and screen recording tools.
+domain: Capture & Desktop
+deepBenchmarked: true
+tagline: macOS screenshot, scrolling capture, OCR, and screen recording tools audited for native speed, output compression, and zero chrome.
 capabilities:
   - id: region-screenshot
     label: Region Capture
@@ -34,4 +36,75 @@ metrics:
     unit: KB
     direction: lower-is-better
     description: Encoded MP4 size for a 10s 1080p UI workflow.
-domain: Capture & Desktop
+expertDimensions:
+  - id: capture-engine
+    label: Capture Pipeline
+    description: Underlying macOS graphics and video capture stack.
+    options:
+      - value: native-sck-metal
+        label: Native SCK + Metal
+        score: 3
+      - value: native-avfoundation
+        label: Native AppKit / AVFoundation
+        score: 2
+      - value: qt-native-cpp
+        label: Qt / C++ Cross-Platform
+        score: 1
+      - value: electron-web
+        label: Electron / Chromium
+        score: 0
+  - id: compression-rdo
+    label: Output Compression
+    description: Rate-distortion efficiency for PNG, GIF, and MP4 sharing.
+    options:
+      - value: rdo-optimal
+        label: RDO Tiny PNG/GIF/MP4
+        score: 3
+      - value: standard-codec
+        label: Standard PNG / H.264
+        score: 2
+      - value: heavy-raw
+        label: Unoptimized / Heavy
+        score: 1
+  - id: workflow-friction
+    label: Workflow Friction
+    description: Steps and cognitive load from hotkey to clipboard paste.
+    options:
+      - value: zero-chrome-instant
+        label: 2-Step Zero-Chrome
+        score: 3
+      - value: hud-balanced
+        label: Fast HUD + Editor
+        score: 2
+      - value: studio-heavy
+        label: Multi-Step Studio
+        score: 1
+  - id: annotation-depth
+    label: Annotation & OCR
+    description: Vector markup, redaction, offline OCR, and in-place translation.
+    options:
+      - value: full-ocr-translate
+        label: Vector + Mosaic + OCR + Translate
+        score: 3
+      - value: full-markup-ocr
+        label: Vector + Mosaic + OCR
+        score: 2
+      - value: basic-markup
+        label: Basic Shapes / Arrows
+        score: 1
+      - value: record-only
+        label: Recording / Share Focus
+        score: 0
+  - id: privacy-locality
+    label: Offline Locality
+    description: Whether captures, OCR, and exports stay 100% local on device.
+    options:
+      - value: 100-offline-local
+        label: 100% Offline Local
+        score: 3
+      - value: local-optional-cloud
+        label: Local + Optional Cloud
+        score: 2
+      - value: cloud-centric
+        label: Cloud / Account Centric
+        score: 0

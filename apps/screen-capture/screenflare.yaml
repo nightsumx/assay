@@ -17,3 +17,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Compact 16.1 MB native macOS screen recorder with smooth zoom effects; recording-focused.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: record-only
+    privacy-locality: 100-offline-local

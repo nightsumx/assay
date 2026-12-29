@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: false
+expert:
+  summary: Industry-standard open-source streaming & multi-scene recorder; 480 MB studio powerhouse, overkill
+    for quick screenshots.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: record-only
+    privacy-locality: 100-offline-local

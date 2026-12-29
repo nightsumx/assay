@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: false
   screen-recording: false
   clip-trim: false
+expert:
+  summary: Lightweight 12.8 MB native screen drawing & cursor highlight tool for presentations; not a full
+    capture/recording suite.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: zero-chrome-instant
+    annotation-depth: basic-markup
+    privacy-locality: 100-offline-local

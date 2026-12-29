@@ -1,0 +1,29 @@
+id: kiro
+category: ai-coding-agents
+name: Kiro
+developer: AWS
+website: https://kiro.dev/
+pricing: freemium
+priceNote: Free / Pro
+openSource: false
+install:
+  brewCask: kiro
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: false
+  terminal_run: true
+expert:
+  summary: AWS spec-driven agentic IDE turning requirements into structured tasks, hooks, and diffs on a VS Code
+    Electron base.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: branch-manual
+    provider-freedom: vendor-locked
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

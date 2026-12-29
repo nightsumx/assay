@@ -16,3 +16,16 @@ capabilities:
   backlinks: false
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Classic minimal native split-pane Markdown editor; lightweight and offline but lightly maintained.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    markdown-fidelity: full-gfm-math
+    large-file-scale: virtualized-10k
+    keyboard-ergonomics: basic-shortcuts
+    sync-ownership: byo-files-git-icloud
+    extensibility: css-scripts

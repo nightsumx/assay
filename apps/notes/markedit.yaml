@@ -16,3 +16,17 @@ capabilities:
   backlinks: false
   wysiwyg-md: false
   export-pdf: false
+expert:
+  summary: Ultra-light native Swift/CodeMirror 6 Markdown editor on plain files; fastest native choice for huge
+    single .md files.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    markdown-fidelity: full-gfm-math
+    large-file-scale: native-100k-plus
+    keyboard-ergonomics: vim-full-keyboard
+    sync-ownership: byo-files-git-icloud
+    extensibility: css-scripts

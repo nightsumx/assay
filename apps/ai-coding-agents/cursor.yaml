@@ -1,0 +1,31 @@
+id: cursor
+category: ai-coding-agents
+name: Cursor
+developer: Anysphere
+website: https://www.cursor.com/
+pricing: freemium
+priceNote: Free / $20/mo
+openSource: false
+install:
+  brewCask: grok-build-app
+  localPaths:
+    - /Applications/Cursor.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Flagship VS Code-based agentic IDE with background/worktree agents, Tab autocomplete, and inline diff
+    checkpoints; heavy Electron footprint.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: native-worktree
+    provider-freedom: byok-models
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

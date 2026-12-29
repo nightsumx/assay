@@ -16,3 +16,17 @@ capabilities:
   backlinks: true
   wysiwyg-md: true
   export-pdf: true
+expert:
+  summary: Industry-standard cloud relational wiki and team workspace; high lock-in, mandatory cloud account,
+    sluggish offline.
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    markdown-fidelity: partial-md
+    large-file-scale: cloud-paginated
+    keyboard-ergonomics: rich-shortcuts
+    sync-ownership: vendor-cloud
+    extensibility: plugin-ecosystem

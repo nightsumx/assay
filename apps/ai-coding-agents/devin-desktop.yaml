@@ -1,10 +1,10 @@
 id: devin-desktop
 category: ai-coding-agents
 name: Devin Desktop
-developer: Devin
+developer: Cognition
 website: https://devin.ai/desktop
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: Free / Subscription
 openSource: false
 install:
   brewCask: devin-desktop
@@ -12,4 +12,18 @@ capabilities:
   multi_file_edit: true
   mcp_support: true
   byok: false
-  terminal_run: false
+  terminal_run: true
+expert:
+  summary: Cognition agentic IDE (successor to Windsurf) combining Cascade edits with autonomous agent command
+    center; 1.1 GB Electron bundle.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    workbench-type: agentic-ide
+    worktree-isolation: native-worktree
+    provider-freedom: vendor-locked
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

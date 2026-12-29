@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "cursor",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T15:57:07.266Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/Cursor.app",
+    "bundleId": "com.todesktop.230313mzl4w4u92",
+    "version": "3.30.14",
+    "shortVersion": "3.30.14",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 981815226,
+    "physicalBytes": 1017655296,
+    "fileCount": 13443,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hilary Stout (VDXQ22DGB9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 126,
+    "idleFootprintBytes": 2040400896,
+    "idleRssBytes": 2852552704,
+    "idleCpuPercent": 8.5,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [
+      "104.18.18.125",
+      "104.21.77.42",
+      "a5ed1f62d2db4427e.awsglobalaccelerator.com"
+    ],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

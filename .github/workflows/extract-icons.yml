@@ -2,10 +2,6 @@ name: Extract macOS App Icons
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/extract-icons.yml'
 
 concurrency:
   group: extract-icons-${{ github.ref }}

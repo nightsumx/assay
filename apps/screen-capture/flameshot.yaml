@@ -18,3 +18,17 @@ capabilities:
   desktop-pin: true
   screen-recording: false
   clip-trim: false
+expert:
+  summary: Open-source cross-platform Qt screenshot annotator; reliable offline markup but lacks scrolling
+    capture, OCR, and recording.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: qt-native-cpp
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: basic-markup
+    privacy-locality: 100-offline-local

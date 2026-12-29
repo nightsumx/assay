@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: true
   screen-recording: false
   clip-trim: false
+expert:
+  summary: Classic Qt screenshot & desktop pin tool with crisp markup; no scrolling capture, OCR, or screen recording.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: qt-native-cpp
+    compression-rdo: standard-codec
+    workflow-friction: zero-chrome-instant
+    annotation-depth: basic-markup
+    privacy-locality: 100-offline-local

@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: false
   clip-trim: false
+expert:
+  summary: Lightweight 14.1 MB native screenshot beautifier with auto-balance backdrops and OCR; no video recording.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: hud-balanced
+    annotation-depth: full-markup-ocr
+    privacy-locality: 100-offline-local

@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Veteran native 60fps macOS screen recorder with keystroke overlay and trim; dedicated to video capture.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: native-sck-metal
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: record-only
+    privacy-locality: 100-offline-local

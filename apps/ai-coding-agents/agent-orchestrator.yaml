@@ -4,7 +4,7 @@ name: Agent Orchestrator
 developer: Orchestrator
 website: https://orchestrator.inc/
 pricing: free-oss
-priceNote: Free / OSS
+priceNote: Free (OSS)
 openSource: true
 install:
   brewCask: agent-orchestrator
@@ -13,3 +13,17 @@ capabilities:
   mcp_support: true
   byok: true
   terminal_run: true
+expert:
+  summary: Open-source Electron dashboard coordinating multiple local coding agents in parallel branches with
+    status tracking.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: multi-agent-byok
+    diff-review: side-by-side-diff
+    keyboard-flow: standard-ide

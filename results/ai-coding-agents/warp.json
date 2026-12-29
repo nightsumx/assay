@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "warp",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T04:04:27.040Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Warp.app (cask:warp)",
+    "bundleId": "dev.warp.Warp-Stable",
+    "version": "0.2026.12.16.08.18.00",
+    "shortVersion": "0.2026.12.16.08.18.00",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 918576967,
+    "physicalBytes": 919158784,
+    "fileCount": 257,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Denver Technologies, Inc (2BBY89MBSN)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Sentry.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

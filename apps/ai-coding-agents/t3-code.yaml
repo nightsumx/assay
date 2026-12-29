@@ -1,0 +1,32 @@
+id: t3-code
+category: ai-coding-agents
+name: T3 Code
+developer: Ping Labs
+website: https://t3.codes/
+pricing: free-oss
+priceNote: Free (MIT)
+openSource: true
+install:
+  brewCask: t3-code
+  localPaths:
+    - /Applications/T3 Code (Beta).app
+    - /Applications/T3 Code.app
+capabilities:
+  multi_file_edit: true
+  mcp_support: true
+  byok: true
+  terminal_run: true
+expert:
+  summary: Open-source minimal GUI workbench orchestrating local Claude Code & Codex CLI agents with Git
+    worktree isolation and clean diff review.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: multi-agent-byok
+    diff-review: inline-hunk-revert
+    keyboard-flow: command-palette-first

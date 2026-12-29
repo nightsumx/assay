@@ -1,15 +1,31 @@
 id: antigravity
 category: ai-coding-agents
 name: Google Antigravity
-developer: Antigravity
+developer: Google
 website: https://antigravity.google/product/antigravity-2
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: Free / Google AI
 openSource: false
 install:
   brewCask: antigravity
+  localPaths:
+    - /Applications/Antigravity.app
 capabilities:
   multi_file_edit: true
   mcp_support: true
   byok: false
-  terminal_run: false
+  terminal_run: true
+expert:
+  summary: Google agent-first IDE and multi-agent mission control with browser subagent, artifacts, and parallel
+    workspace execution.
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    workbench-type: multi-agent-orchestrator
+    worktree-isolation: native-worktree
+    provider-freedom: vendor-locked
+    diff-review: inline-hunk-revert
+    keyboard-flow: standard-ide

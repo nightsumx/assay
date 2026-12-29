@@ -18,3 +18,16 @@ capabilities:
   desktop-pin: false
   screen-recording: true
   clip-trim: true
+expert:
+  summary: Enterprise capture & documentation suite with templates; heavy 447 MB install and recurring subscription.
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    capture-engine: native-avfoundation
+    compression-rdo: standard-codec
+    workflow-friction: studio-heavy
+    annotation-depth: full-markup-ocr
+    privacy-locality: local-optional-cloud

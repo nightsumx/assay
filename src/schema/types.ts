@@ -22,6 +22,52 @@ export type PricingModel =
   | 'subscription'
   | 'built-in';
 
+export type StorageFormat =
+  | 'plain-files'
+  | 'local-db-open'
+  | 'local-db-proprietary'
+  | 'cloud-first';
+
+export type ExportPortability =
+  | 'lossless-standard'
+  | 'partial-export'
+  | 'locked';
+
+export type FundingModel =
+  | 'oss-community'
+  | 'indie-bootstrapped'
+  | 'public-corp'
+  | 'vc-backed';
+
+export type LockInRiskLevel = 'low' | 'medium' | 'high';
+
+export interface LockInProfile {
+  storageFormat: StorageFormat;
+  exportPortability: ExportPortability;
+  accountRequired: boolean;
+  fundingModel: FundingModel;
+  note?: string;
+}
+
+export interface ExpertDimensionOption {
+  value: string;
+  label: string;
+  score: number; // 0..3 monotonic ordinal for constraint ranking
+}
+
+export interface ExpertDimensionDef {
+  id: string;
+  label: string;
+  description: string;
+  options: ExpertDimensionOption[];
+}
+
+export interface ExpertProfile {
+  summary: string;
+  lockIn: LockInProfile;
+  rubric: Record<string, string>;
+}
+
 export interface CapabilityDef {
   id: string;
   label: string;
@@ -41,8 +87,10 @@ export interface CategorySpec {
   name: string;
   domain?: string;
   tagline: string;
+  deepBenchmarked?: boolean;
   capabilities: CapabilityDef[];
   metrics: CategoryMetricDef[];
+  expertDimensions?: ExpertDimensionDef[];
 }
 
 export interface AppInstallSpec {
@@ -62,6 +110,7 @@ export interface AppSpec {
   openSource: boolean;
   install: AppInstallSpec;
   capabilities: Record<string, boolean>;
+  expert?: ExpertProfile;
 }
 
 export interface StaticBundleAudit {
