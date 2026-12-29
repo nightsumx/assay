@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "jollysfastvnc",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:53.364Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/JollysFastVNC.app (cask:jollysfastvnc)",
+    "bundleId": "de.jinx.JollysFastVNC",
+    "version": "26010802",
+    "shortVersion": "1.66",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 23265631,
+    "physicalBytes": 23650304,
+    "fileCount": 194,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Patrick Stein (5V8J7476Q9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "OpenSSL.framework",
+      "Sparkle.framework",
+      "TCMPortMapper.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

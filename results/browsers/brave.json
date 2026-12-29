@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "brave",
   "category": "browsers",
-  "measuredAt": "2026-12-28T18:09:37.476Z",
+  "measuredAt": "2026-12-29T04:38:51.290Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/brave.app",
+    "appPath": "/Applications/Brave.app (cask:brave-browser)",
     "bundleId": "com.brave.Browser",
     "version": "201.68",
     "shortVersion": "159.1.101.68",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 646379800,
-    "physicalBytes": 659898368,
+    "physicalBytes": 647585792,
     "fileCount": 1065,
     "arch": "arm64",
     "runtimeStack": "chromium-cef",
@@ -32,6 +32,10 @@
     "embeddedFrameworks": [
       "Brave Browser Framework.framework",
       "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.brave.Browser.UpdaterPrivilegedHelper"
     ]
   },
   "runtime": {

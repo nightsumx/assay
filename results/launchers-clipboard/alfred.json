@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "alfred",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:10:59.748Z",
+  "measuredAt": "2026-12-29T04:06:37.354Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/alfred.app",
     "bundleId": "com.runningwithcrayons.Alfred",
@@ -29,18 +29,20 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Alfred Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 4364,
+    "idleFootprintBytes": 5751808,
+    "idleRssBytes": 10960896,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

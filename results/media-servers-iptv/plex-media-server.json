@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "plex-media-server",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:02.624Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Plex Media Server.app (cask:plex-media-server)",
+    "bundleId": "com.plexapp.plexmediaserver",
+    "version": "1.43.6.11212",
+    "shortVersion": "1.43.6",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 322896221,
+    "physicalBytes": 327208960,
+    "fileCount": 1629,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Plex Inc. (K4QJ56KR4A)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

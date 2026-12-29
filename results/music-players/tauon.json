@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "tauon",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:42.776Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tauon.app (cask:tauon)",
+    "bundleId": "com.github.taiko2k.tauonmb",
+    "version": "15.2.0",
+    "shortVersion": "15.2.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 506466360,
+    "physicalBytes": 531308544,
+    "fileCount": 9992,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JAMES BRANDON DAVIES (5RVSSQ9A88)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

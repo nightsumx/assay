@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "taskexplorer",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:55.549Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TaskExplorer.app (cask:taskexplorer)",
+    "bundleId": "com.objective-see.taskexplorer",
+    "version": "3.1.1",
+    "shortVersion": "3.1.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 4968606,
+    "physicalBytes": 5124096,
+    "fileCount": 76,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "bambu-studio",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:56.981Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bambu Studio.app (cask:bambu-studio)",
+    "bundleId": "com.bambulab.bambu-studio",
+    "version": "",
+    "shortVersion": "02.09.02.65",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 699107430,
+    "physicalBytes": 718548992,
+    "fileCount": 7644,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shanghai Lunkuo Technology Co., Ltd (T3UBR9Y3B2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

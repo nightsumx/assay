@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "loaf",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:57.362Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Loaf.app (cask:loaf)",
+    "bundleId": "com.loaf.studio",
+    "version": "1",
+    "shortVersion": "2.0.9",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 206161193,
+    "physicalBytes": 206594048,
+    "fileCount": 196,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Philip Ardeljan (TZ2NAL8X3Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

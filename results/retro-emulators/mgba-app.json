@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "mgba-app",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:06.563Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/mGBA.app (cask:mgba-app)",
+    "bundleId": "com.endrift.mgba-qt",
+    "version": "0.11.0",
+    "shortVersion": "0.11.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 76125306,
+    "physicalBytes": 76210176,
+    "fileCount": 33,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jeffrey Pfau (VY3RGA6GFN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

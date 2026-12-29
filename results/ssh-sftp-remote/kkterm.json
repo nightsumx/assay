@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "kkterm",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:58.795Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KKTerm.app (cask:kkterm)",
+    "bundleId": "com.kkterm.app",
+    "version": "3000.0.31",
+    "shortVersion": "3000.0.31",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 109041080,
+    "physicalBytes": 109129728,
+    "fileCount": 42,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: WEN TSUNG TSAI (H7G9LTR6ND)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

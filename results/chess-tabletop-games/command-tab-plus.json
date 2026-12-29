@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "command-tab-plus",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:30.897Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Command-Tab Plus.app (cask:command-tab-plus)",
+    "bundleId": "com.sergey-gerasimenko.Command-Tab-Plus-2",
+    "version": "304",
+    "shortVersion": "2.9.14",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 16477912,
+    "physicalBytes": 17338368,
+    "fileCount": 381,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sergii Gerasimenko (ZCQ7H77CA9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CCNStatusItem.framework",
+      "MASPreferences.framework",
+      "MASShortcut.framework",
+      "OpinionatedC.framework",
+      "Paddle.framework",
+      "PureLayout.framework",
+      "SYFlatButton.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

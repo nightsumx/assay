@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "kdenlive",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:11:37.232Z",
+  "measuredAt": "2026-12-29T05:32:23.913Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/kdenlive.app",
+    "appPath": "/Applications/Kdenlive.app (cask:kdenlive)",
     "bundleId": "org.kde.Kdenlive",
     "version": "26.12.0",
     "shortVersion": "26.12",
@@ -109,7 +109,9 @@
       "QtWidgets.framework",
       "QtXml.framework",
       "png.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

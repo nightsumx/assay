@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "chatglm",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:22:19.196Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ChatGLM.app (cask:chatglm)",
+    "bundleId": "com.zhipu.chatglm",
+    "version": "2.0.9",
+    "shortVersion": "2.0.9",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 529999651,
+    "physicalBytes": 530939904,
+    "fileCount": 302,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing Knowledge Atlas Technology Joint Stock Company Limited (8A5X4JJ39T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "Parfait.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

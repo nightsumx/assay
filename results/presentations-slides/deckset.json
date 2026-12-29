@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "deckset",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:49.676Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Deckset.app (cask:deckset)",
+    "bundleId": "com.unsignedinteger.Deckset-Paddle",
+    "version": "2836",
+    "shortVersion": "2.1.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 173832637,
+    "physicalBytes": 177029120,
+    "fileCount": 1459,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pawel Dudek (287LWMYEQ7)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DecksetCore.framework",
+      "DecksetCoreUI_-31D1155F5E82B709_PackageProduct.framework",
+      "DecksetLogging_-73F6B45B63983468_PackageProduct.framework",
+      "DecksetRenderProtocol_7FF12E1F1335128A_PackageProduct.framework",
+      "HTMLString_3664EE03C7A4FB6_PackageProduct.framework",
+      "MarkdownParser.framework",
+      "MathJaxSwift_6E4731435B96EEC6_PackageProduct.framework",
+      "Paddle.framework",
+      "RNCryptor_217D40480465959C_PackageProduct.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

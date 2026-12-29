@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "tunetag",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:11.530Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TuneTag.app (cask:tunetag)",
+    "bundleId": "com.sweetpproductions.TuneTag",
+    "version": "1.14",
+    "shortVersion": "1.14",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 8715427,
+    "physicalBytes": 8900608,
+    "fileCount": 94,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: SweetP Productions, Inc. (U928YCMMNK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "tag.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

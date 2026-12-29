@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "vellum",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:34.998Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vellum.app (cask:vellum)",
+    "bundleId": "co.180g.Vellum",
+    "version": "42300",
+    "shortVersion": "4.2.3",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 212525539,
+    "physicalBytes": 214478848,
+    "fileCount": 786,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 180g LLC (5KKYLJ96NW)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

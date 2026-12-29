@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-calculator",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T03:48:44.476Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Calculator.app",
+    "bundleId": "com.apple.calculator",
+    "version": "224",
+    "shortVersion": "11.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 4538407,
+    "physicalBytes": 2256896,
+    "fileCount": 19,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 145,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 82984960,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

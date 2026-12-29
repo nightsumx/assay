@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "progressive-downloader",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:18.871Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Progressive Downloader.app (cask:progressive-downloader)",
+    "bundleId": "com.PS.PSD",
+    "version": "10.2.14271",
+    "shortVersion": "10.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 59156771,
+    "physicalBytes": 59801600,
+    "fileCount": 262,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Maxim Trushin (E67296UX9N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "PSLib.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

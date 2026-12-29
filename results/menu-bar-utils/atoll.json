@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "atoll",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:54.419Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Atoll.app (cask:atoll)",
+    "bundleId": "com.Ebullioscopic.Atoll",
+    "version": "20261128003",
+    "shortVersion": "3.1.0",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 52765959,
+    "physicalBytes": 53374976,
+    "fileCount": 231,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hariharan Mudaliar (9Y64TRM77N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Lottie.framework",
+      "MediaRemoteAdapter.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

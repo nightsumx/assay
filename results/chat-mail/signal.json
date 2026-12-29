@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "signal",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T17:58:06.508Z",
+  "measuredAt": "2026-12-29T04:10:18.704Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/signal.app",
+    "appPath": "/Applications/Signal.app (cask:signal)",
     "bundleId": "org.whispersystems.signal-desktop",
     "version": "1",
     "shortVersion": "8.39.3",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 343637440,
-    "physicalBytes": 344530944,
+    "physicalBytes": 353292288,
     "fileCount": 285,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "redot",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:30.655Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Redot Engine.app (cask:redot)",
+    "bundleId": "org.redotengine.redot",
+    "version": "26.2",
+    "shortVersion": "26.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 369156560,
+    "physicalBytes": 379953152,
+    "fileCount": 80,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Andrew Martin (X67J453G7J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

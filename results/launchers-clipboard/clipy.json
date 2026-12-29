@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "clipy",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:17.138Z",
+  "measuredAt": "2026-12-29T04:07:13.752Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/clipy.app",
     "bundleId": "com.clipy-app.Clipy",
@@ -38,18 +38,20 @@
       "FirebaseAnalytics.framework",
       "GoogleAppMeasurement.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 10662,
+    "idleFootprintBytes": 16777216,
+    "idleRssBytes": 54607872,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

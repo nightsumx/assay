@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "input-source-pro",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:25.892Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Input Source Pro.app (cask:input-source-pro)",
+    "bundleId": "com.runjuu.Input-Source-Pro",
+    "version": "1182",
+    "shortVersion": "2.14.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 17656675,
+    "physicalBytes": 18022400,
+    "fileCount": 145,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Runju Huang (468WY4C4MA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

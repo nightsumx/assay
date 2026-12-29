@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "ghostex",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:24.426Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ghostex.app (cask:ghostex)",
+    "bundleId": "com.madda.ghostex.host",
+    "version": "140300",
+    "shortVersion": "14.3.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 374493581,
+    "physicalBytes": 374976512,
+    "fileCount": 242,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mohamad Youssef (KTKP595G3B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.madda.ghostex.host.LidSleepHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

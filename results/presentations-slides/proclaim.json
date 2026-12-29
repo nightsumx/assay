@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "proclaim",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:51.522Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Proclaim.app (cask:proclaim)",
+    "bundleId": "com.logos.proclaim",
+    "version": "423.0.140",
+    "shortVersion": "4.23.0.0140",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 748887815,
+    "physicalBytes": 750129152,
+    "fileCount": 663,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Faithlife Corporation (G2ET27DGDP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ApplicationBundle.framework",
+      "Chromium Embedded Framework.framework",
+      "CrashReporter.framework",
+      "FaithlifeDesktop.framework",
+      "LayoutKit.framework",
+      "LibronixUtilityMacintosh.framework",
+      "LibronixUtilityViewModels.framework",
+      "LogosOwnerDrawn.framework",
+      "LogosWebBrowser.framework",
+      "MonoHost.framework",
+      "ProclaimWrappers.framework",
+      "SinaiClient.framework",
+      "SlideUtility.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

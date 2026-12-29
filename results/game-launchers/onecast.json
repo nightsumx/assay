@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "onecast",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:57.815Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OneCast.app (cask:onecast)",
+    "bundleId": "com.onecast.macos",
+    "version": "51",
+    "shortVersion": "3.6.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 32596962,
+    "physicalBytes": 33144832,
+    "fileCount": 215,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitwise Solutions Limited (EWTKEF4ZXR)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "PostHog",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

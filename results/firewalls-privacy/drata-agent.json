@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "drata-agent",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:54.123Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Drata Agent.app (cask:drata-agent)",
+    "bundleId": "com.drata.agent",
+    "version": "3.9.0",
+    "shortVersion": "3.9.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 605461914,
+    "physicalBytes": 606371840,
+    "fileCount": 285,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Drata Inc. (DRRUF49NQ2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

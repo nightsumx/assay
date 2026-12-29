@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "freeplane",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T04:40:39.405Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Freeplane.app (cask:freeplane)",
+    "bundleId": "org.freeplane.launcher",
+    "version": "1.13.3",
+    "shortVersion": "1.13.3",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 268249809,
+    "physicalBytes": 270217216,
+    "fileCount": 919,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dimitry Polivaev (CSHVD99Y7K)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

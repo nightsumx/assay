@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "chiri",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:26.557Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Chiri.app (cask:chiri)",
+    "bundleId": "garden.chiri.Chiri",
+    "version": "1.0.0",
+    "shortVersion": "1.0.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 10774377,
+    "physicalBytes": 10797056,
+    "fileCount": 8,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Thomas May (VEKQNNJN69)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

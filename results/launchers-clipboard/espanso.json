@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "espanso",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:19.231Z",
+  "measuredAt": "2026-12-29T04:08:28.211Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/espanso.app",
     "bundleId": "com.federicoterzi.espanso",
@@ -17,9 +17,9 @@
     "physicalBytes": 39542784,
     "fileCount": 5,
     "arch": "universal",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "native-rust",
     "stackEvidence": [
-      "AppKit/Swift + embedded Rust core"
+      "Rust Mach-O binary"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -27,18 +27,20 @@
     "signerAuthority": "Developer ID Application: Auca Coyan Maillot (6424323YUH)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 15122,
+    "idleFootprintBytes": 7750656,
+    "idleRssBytes": 18317312,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

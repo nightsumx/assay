@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "motty",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:25.868Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Motty.app (cask:motty)",
+    "bundleId": "dev.motty.app",
+    "version": "0.5.15",
+    "shortVersion": "0.5.15",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 76616118,
+    "physicalBytes": 76623872,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: xianbin yin (TVDM965TDL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

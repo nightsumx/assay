@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "shop-different",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:49.365Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Apple Store Time Machine.app (cask:shop-different)",
+    "bundleId": "com.MichaelSteeber.ShopDifferent",
+    "version": "0",
+    "shortVersion": "1.0.1",
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1724070548,
+    "physicalBytes": 1724213248,
+    "fileCount": 158,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michael Steeber (69C5E2WVU3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "meteorologist",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:51.964Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Meteorologist.app (cask:meteorologist)",
+    "bundleId": "com.heat.MeteorologistSwiftUI",
+    "version": "1",
+    "shortVersion": "5.1.4",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 15211948,
+    "physicalBytes": 15245312,
+    "fileCount": 18,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Edward Danley (7WNRPT262U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

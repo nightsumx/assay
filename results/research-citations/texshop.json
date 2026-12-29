@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "texshop",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:30.920Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TeXShop.app (cask:texshop)",
+    "bundleId": "TeXShop",
+    "version": "4811",
+    "shortVersion": "6.01",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 112773621,
+    "physicalBytes": 117501952,
+    "fileCount": 2003,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yusuke Terada (86GWZ48925)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "OgreKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

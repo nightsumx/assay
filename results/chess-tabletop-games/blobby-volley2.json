@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "blobby-volley2",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:22.193Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blobby Volley 2.app (cask:blobby-volley2)",
+    "bundleId": null,
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "13.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 8013862,
+    "physicalBytes": 8060928,
+    "fileCount": 25,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Knobe (Y638MU7Z89)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

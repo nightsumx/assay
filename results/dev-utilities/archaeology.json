@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "archaeology",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:41.389Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Archaeology.app (cask:archaeology)",
+    "bundleId": "com.mothersruin.Archaeology",
+    "version": "357",
+    "shortVersion": "1.8",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 13280491,
+    "physicalBytes": 13631488,
+    "fileCount": 158,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Randy Saldinger (936EB786NH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MRSAppKit.framework",
+      "MRSFoundation.framework",
+      "MRSGraphics.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

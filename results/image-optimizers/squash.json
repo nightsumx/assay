@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "squash",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:48.190Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/squash.app (cask:squash)",
+    "bundleId": "com.realmacsoftware.squash3",
+    "version": "1140",
+    "shortVersion": "4.0.10",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 80602328,
+    "physicalBytes": 81002496,
+    "fileCount": 192,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Realmac Software Limited (P97H7FTHWN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CrashKit.framework",
+      "CrashReporter.framework",
+      "Sparkle.framework",
+      "SquashCore.framework",
+      "SquashKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

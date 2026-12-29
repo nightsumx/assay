@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "pokemon-tcg-live",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:16.500Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pokemon Trading Card Game Live.app (cask:pokemon-tcg-live)",
+    "bundleId": "com.pokemon.pokemontcgl",
+    "version": "1340455",
+    "shortVersion": "1.45.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 677082633,
+    "physicalBytes": 678014976,
+    "fileCount": 495,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE POKEMON COMPANY INTERNATIONAL, INC. (XNV747WW2F)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

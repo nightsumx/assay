@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "inkscape",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:33.343Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Inkscape.app (cask:inkscape)",
+    "bundleId": "org.inkscape.Inkscape",
+    "version": "34085",
+    "shortVersion": "1.4.4",
+    "minMacOS": "11.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 646332964,
+    "physicalBytes": 675966976,
+    "fileCount": 12487,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rene de Hesselle (SW3D6BB6A6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

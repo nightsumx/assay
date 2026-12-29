@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "languagetool-desktop",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:30.389Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LanguageTool for Desktop.app (cask:languagetool-desktop)",
+    "bundleId": "org.languagetool.desktop",
+    "version": "436",
+    "shortVersion": "3.4.2",
+    "minMacOS": "12.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 42939445,
+    "physicalBytes": 43343872,
+    "fileCount": 180,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LanguageTooler GmbH (N6PF5J2JR8)",
+    "staticTelemetrySdks": [
+      "Amplitude",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AmplitudeCore.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LauncherApplication.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

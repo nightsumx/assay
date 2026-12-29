@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "gitfox",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:33.062Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gitfox.app (cask:gitfox)",
+    "bundleId": "com.bytieful.Gitfox-retail",
+    "version": "12624",
+    "shortVersion": "5.4.4",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 150745966,
+    "physicalBytes": 151617536,
+    "fileCount": 445,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Erik Aigner (MCZZULX74P)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Sentry.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

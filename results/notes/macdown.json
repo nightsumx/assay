@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "macdown",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:25.367Z",
+  "measuredAt": "2026-12-29T05:32:49.401Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/macdown.app",
+    "appPath": "/Applications/MacDown.app (cask:macdown)",
     "bundleId": "com.uranusjr.macdown",
     "version": "1008",
     "shortVersion": "0.7.2",
@@ -31,7 +31,9 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

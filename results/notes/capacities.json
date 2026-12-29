@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "capacities",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:43.682Z",
+  "measuredAt": "2026-12-29T05:32:50.715Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/capacities.app",
+    "appPath": "/Applications/Capacities.app (cask:capacities)",
     "bundleId": "io.capacities.app",
     "version": "1.75.3",
     "shortVersion": "1.75.3",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

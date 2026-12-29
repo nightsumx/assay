@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "battery",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:56.435Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Battery.app (cask:battery)",
+    "bundleId": "co.palokaj.battery",
+    "version": "1.4.0",
+    "shortVersion": "1.4.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 236085471,
+    "physicalBytes": 244121600,
+    "fileCount": 580,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mentor Palokaj (CAWM399GFD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

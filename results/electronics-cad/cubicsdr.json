@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cubicsdr",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:12.953Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CubicSDR.app (cask:cubicsdr)",
+    "bundleId": "com.cubicproductions.cubicsdr",
+    "version": "0.2.5",
+    "shortVersion": "0.2.5",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 36951470,
+    "physicalBytes": 37101568,
+    "fileCount": 64,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Charles Cliffe (6329UW8D79)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

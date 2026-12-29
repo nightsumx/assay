@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dhs",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:47.996Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dylib Hijack Scanner.app (cask:dhs)",
+    "bundleId": "com.objective-see.DHS",
+    "version": "1.6.0",
+    "shortVersion": "1.6.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1365384,
+    "physicalBytes": 1433600,
+    "fileCount": 32,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

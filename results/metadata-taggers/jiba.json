@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "jiba",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:02.784Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/JiBA.app (cask:jiba)",
+    "bundleId": "ink.hee.jibapplemusic",
+    "version": "81",
+    "shortVersion": "2.0.4",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 27231238,
+    "physicalBytes": 27660288,
+    "fileCount": 193,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jingwei Zhao (53P843JPD4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "microsoft-edge",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:57:37.818Z",
+  "measuredAt": "2026-12-29T04:38:34.190Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/microsoft-edge.app",
+    "appPath": "/Applications/Microsoft Edge.app",
     "bundleId": "com.microsoft.edgemac",
-    "version": "159.0.4402.72",
-    "shortVersion": "159.0.4402.72",
+    "version": "159.0.4402.55",
+    "shortVersion": "159.0.4402.55",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
-    "logicalBytes": 1004975609,
-    "physicalBytes": 1025691648,
+    "logicalBytes": 1002574857,
+    "physicalBytes": 1004560384,
     "fileCount": 637,
     "arch": "universal",
     "runtimeStack": "chromium-cef",
@@ -30,6 +30,10 @@
     "embeddedFrameworks": [
       "Microsoft Edge Framework.framework",
       "OneAuth.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.microsoft.EdgeUpdater.helper"
     ]
   },
   "runtime": {

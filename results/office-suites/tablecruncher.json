@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "tablecruncher",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:45.849Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tablecruncher.app (cask:tablecruncher)",
+    "bundleId": "com.tablecruncher.Tablecruncher",
+    "version": "1.8",
+    "shortVersion": "1.8",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 4737372,
+    "physicalBytes": 4751360,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stefan Fischerlaender (QUD74JYY93)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

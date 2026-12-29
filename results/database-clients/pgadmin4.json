@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "pgadmin4",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:41.584Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/pgAdmin4.app (cask:pgadmin4)",
+    "bundleId": "org.pgadmin.pgadmin4",
+    "version": "4280.88",
+    "shortVersion": "9.20",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 582857130,
+    "physicalBytes": 620605440,
+    "fileCount": 14809,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: David Page (TCHGL2R7C5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "Python.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework",
+      "Tcl.framework",
+      "Tk.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

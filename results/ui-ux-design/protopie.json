@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "protopie",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:19:01.465Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProtoPie.app (cask:protopie)",
+    "bundleId": "io.protopie",
+    "version": "10.7.0",
+    "shortVersion": "10.7.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 609525194,
+    "physicalBytes": 612429824,
+    "fileCount": 1321,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Studio XID, Inc (24V7JB28L6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

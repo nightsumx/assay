@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "genesys-cloud",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:35.371Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Genesys Cloud for macOS.app (cask:genesys-cloud)",
+    "bundleId": "com.inin.purecloud.directory",
+    "version": "2.58.68",
+    "shortVersion": "2.58.68",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 652471229,
+    "physicalBytes": 654438400,
+    "fileCount": 699,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Genesys Telecommunications Laboratories, Inc. (9U57N843V9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

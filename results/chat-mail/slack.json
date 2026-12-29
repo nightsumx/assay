@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "slack",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T17:58:36.447Z",
+  "measuredAt": "2026-12-29T04:10:18.353Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/slack.app",
+    "appPath": "/Applications/Slack.app (cask:slack)",
     "bundleId": "com.tinyspeck.slackmacgap",
     "version": "451000191",
     "shortVersion": "4.51.191",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 325928205,
-    "physicalBytes": 336203776,
+    "physicalBytes": 326971392,
     "fileCount": 336,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

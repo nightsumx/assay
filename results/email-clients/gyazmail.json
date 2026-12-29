@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "gyazmail",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:55.550Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GyazMail.app (cask:gyazmail)",
+    "bundleId": "jp.gyazsquare.GyazMail",
+    "version": "443",
+    "shortVersion": "1.8",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 26075507,
+    "physicalBytes": 28762112,
+    "fileCount": 1110,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Goichi Hirakawa (4D4JE46N42)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "GAppKit.framework",
+      "GBasic.framework",
+      "GIMAP.framework",
+      "GLocal.framework",
+      "GMbox.framework",
+      "GMessage.framework",
+      "GNet.framework",
+      "GPOP.framework",
+      "GSLOAuth2Client.framework",
+      "GSMTP.framework",
+      "LibreSSL.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

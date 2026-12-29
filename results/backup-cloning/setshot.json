@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "setshot",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:32.230Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SetShot.app (cask:setshot)",
+    "bundleId": "com.tidbits.SetShot",
+    "version": "50",
+    "shortVersion": "1.1.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 14785842,
+    "physicalBytes": 14929920,
+    "fileCount": 78,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TidBITS Publishing Inc. (6SCP2R96HY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

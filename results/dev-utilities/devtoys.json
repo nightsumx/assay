@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "devtoys",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:45.306Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DevToys.app (cask:devtoys)",
+    "bundleId": "com.devtoys",
+    "version": "2.0.9",
+    "shortVersion": "2.0.9",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 146811974,
+    "physicalBytes": 147550208,
+    "fileCount": 501,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Etienne Baudoux (V6QF45RK9R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

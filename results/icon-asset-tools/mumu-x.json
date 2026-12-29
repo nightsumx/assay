@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mumu-x",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:42.958Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mumu X.app (cask:mumu-x)",
+    "bundleId": "com.wilbertliu.mumu-x",
+    "version": "1.4.3",
+    "shortVersion": "1.4.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 20615772,
+    "physicalBytes": 21286912,
+    "fileCount": 288,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wilbert S.Kom (9PCAZJDB4X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

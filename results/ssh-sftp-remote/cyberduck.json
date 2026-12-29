@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "cyberduck",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:53.746Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cyberduck.app (cask:cyberduck)",
+    "bundleId": "ch.sudo.cyberduck",
+    "version": "46636",
+    "shortVersion": "9.7.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 294965859,
+    "physicalBytes": 300167168,
+    "fileCount": 2181,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: David Kocher (G69SCX94XU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "JavaNativeFoundation.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

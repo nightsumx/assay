@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "brave-origin",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:54.138Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Brave Origin.app (cask:brave-origin)",
+    "bundleId": "com.brave.Browser.origin",
+    "version": "201.68",
+    "shortVersion": "159.1.101.68",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 492543930,
+    "physicalBytes": 493754368,
+    "fileCount": 1065,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Native macOS bundle"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Brave Software, Inc. (KL8N8XSYF4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Brave Origin Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.brave.Browser.origin.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

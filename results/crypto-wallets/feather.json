@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "feather",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:07.837Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Feather.app (cask:feather)",
+    "bundleId": "org.monero-project.feather",
+    "version": "2.9.1",
+    "shortVersion": "2.9.1",
+    "minMacOS": "14",
+    "isAgentDaemon": false,
+    "logicalBytes": 72448560,
+    "physicalBytes": 72462336,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SMART CODE SP Z O O (48W3886PAT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

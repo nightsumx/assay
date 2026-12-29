@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "010-editor",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:41.390Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/010 Editor.app (cask:010-editor)",
+    "bundleId": "com.SweetScape.010Editor",
+    "version": "17.0.3",
+    "shortVersion": "17.0.3",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 139669257,
+    "physicalBytes": 139886592,
+    "fileCount": 101,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SweetScape Software Inc. (252VCA66Z8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

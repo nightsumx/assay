@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "connectiq",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:57.489Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Garmin Connect IQ SDK.app (cask:connectiq)",
+    "bundleId": "com.garmin.connectiq.simulator",
+    "version": "9.3.1",
+    "shortVersion": "9.3.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 58533485,
+    "physicalBytes": 58892288,
+    "fileCount": 124,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Garmin International (72ES32VZUA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

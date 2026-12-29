@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "kubecontext",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:53.231Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KubeContext.app (cask:kubecontext)",
+    "bundleId": "com.ht.kubecontext",
+    "version": "22",
+    "shortVersion": "2.0.2",
+    "minMacOS": "11.1",
+    "isAgentDaemon": true,
+    "logicalBytes": 3483627,
+    "physicalBytes": 3514368,
+    "fileCount": 14,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Hasan Turken (3PCRTYAP3C)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

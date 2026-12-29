@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "keepassxc",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:05.323Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KeePassXC.app (cask:keepassxc)",
+    "bundleId": "org.keepassxc.keepassxc",
+    "version": "",
+    "shortVersion": "2.8.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 125100143,
+    "physicalBytes": 125411328,
+    "fileCount": 154,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Janek Bevendorff (G2S7P7J672)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

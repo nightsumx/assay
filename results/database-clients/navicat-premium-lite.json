@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "navicat-premium-lite",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:48.696Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Navicat Premium Lite.app (cask:navicat-premium-lite)",
+    "bundleId": "com.navicat.NavicatPremiumLite",
+    "version": "285",
+    "shortVersion": "17.3.13",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1186218320,
+    "physicalBytes": 1190498304,
+    "fileCount": 1852,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PremiumSoft CyberTech Ltd. (VH7G2MRF27)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "EE.framework",
+      "FileMonitor.framework",
+      "HexFiend.framework",
+      "NAVTabBarView.framework",
+      "Sparkle.framework",
+      "qb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

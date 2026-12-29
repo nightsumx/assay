@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "boop",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:50.226Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Boop.app (cask:boop)",
+    "bundleId": "com.okatbest.boop",
+    "version": "14",
+    "shortVersion": "1.4.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 13691148,
+    "physicalBytes": 14032896,
+    "fileCount": 116,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ivan Mathy (RLZ8XBTX7G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SavannaKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

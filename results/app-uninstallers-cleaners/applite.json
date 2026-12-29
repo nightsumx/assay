@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "applite",
+  "category": "app-uninstallers-cleaners",
+  "measuredAt": "2026-12-29T04:33:09.838Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Applite.app (cask:applite)",
+    "bundleId": "dev.aerolite.Applite",
+    "version": "21",
+    "shortVersion": "1.4.2",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 16303467,
+    "physicalBytes": 16482304,
+    "fileCount": 85,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Milán Várady (9CLTNBW4Z3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_speed_s": null
+  }
+}

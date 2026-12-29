@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "cookie",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:51.533Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cookie.app (cask:cookie)",
+    "bundleId": "com.sweetpproductions.cookie.app",
+    "version": "8.8.2",
+    "shortVersion": "8.8.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 14694590,
+    "physicalBytes": 15638528,
+    "fileCount": 438,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: SweetP Productions, Inc. (U928YCMMNK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Objective_LevelDB.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "meshlab",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:54.931Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MeshLab.app (cask:meshlab)",
+    "bundleId": "com.vcg.meshlab",
+    "version": "2025.07",
+    "shortVersion": "2025.07",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 108997985,
+    "physicalBytes": 109678592,
+    "fileCount": 334,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Visual Computing Lab - ISTI - CNR (UD5NTZR656)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPdf.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

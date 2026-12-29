@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "keychron-assistant",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:27.133Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Keychron Assistant.app (cask:keychron-assistant)",
+    "bundleId": "com.keychron.assist",
+    "version": "1.1.7",
+    "shortVersion": "1.1.7",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 37865984,
+    "physicalBytes": 37875712,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: rensong xu (62FJ3WKN77)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

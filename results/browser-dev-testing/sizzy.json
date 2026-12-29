@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "sizzy",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:23.824Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sizzy.app (cask:sizzy)",
+    "bundleId": "com.kitze.sizzy",
+    "version": "79.0.0",
+    "shortVersion": "79.0.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 391787389,
+    "physicalBytes": 394235904,
+    "fileCount": 849,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kristijan Ristovski (XMX5E4C3QC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

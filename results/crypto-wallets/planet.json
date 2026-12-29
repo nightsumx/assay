@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "planet",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:16.124Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Planet.app (cask:planet)",
+    "bundleId": "xyz.planetable.Planet",
+    "version": "2844",
+    "shortVersion": "0.22.6",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 211558624,
+    "physicalBytes": 213979136,
+    "fileCount": 966,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Xin Liu (66KP7KX9MX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CodeMirror-SwiftUI.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

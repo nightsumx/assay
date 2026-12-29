@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "capacities",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:34.553Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Capacities.app (cask:capacities)",
+    "bundleId": "io.capacities.app",
+    "version": "1.75.3",
+    "shortVersion": "1.75.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 489737608,
+    "physicalBytes": 490852352,
+    "fileCount": 387,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Steffen Bleher (4KZF53XCGH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "bibigpt",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:25.657Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BibiGPT.app (cask:bibigpt)",
+    "bundleId": "co.bibigpt.desktop",
+    "version": "4.900.0",
+    "shortVersion": "4.900.0",
+    "minMacOS": "14.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 461860155,
+    "physicalBytes": 461910016,
+    "fileCount": 24,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jia Chen (42YFUSDNR2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

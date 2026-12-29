@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "macs-fan-control",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:55.164Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Macs Fan Control.app (cask:macs-fan-control)",
+    "bundleId": "com.crystalidea.macsfancontrol",
+    "version": "91",
+    "shortVersion": "1.5.23",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 55964627,
+    "physicalBytes": 56188928,
+    "fileCount": 111,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ilya Parniuk (ACC5R6RH47)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.crystalidea.macsfancontrol.smcwrite"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

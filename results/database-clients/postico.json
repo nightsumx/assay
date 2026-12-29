@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "postico",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:40.013Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Postico.app (cask:postico)",
+    "bundleId": "at.eggerapps.Postico",
+    "version": "9828",
+    "shortVersion": "2.3.6",
+    "minMacOS": "14",
+    "isAgentDaemon": false,
+    "logicalBytes": 27256795,
+    "physicalBytes": 27885568,
+    "fileCount": 266,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jakob Egger (ZF84SJ5A3G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

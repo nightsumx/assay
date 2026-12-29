@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "helpwire-operator",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:52.246Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HelpWire Operator.app (cask:helpwire-operator)",
+    "bundleId": "us.electronic.hw2.operator",
+    "version": "180.238",
+    "shortVersion": "2.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 30970221,
+    "physicalBytes": 31469568,
+    "fileCount": 200,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

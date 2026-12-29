@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "airstats",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:55.136Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirStats.app (cask:airstats)",
+    "bundleId": "com.airstat.AirStats",
+    "version": "13",
+    "shortVersion": "1.7.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 8292711,
+    "physicalBytes": 8425472,
+    "fileCount": 67,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Byren Cheema (L77LA4GLFN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

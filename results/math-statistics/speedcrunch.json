@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "speedcrunch",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:19.965Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SpeedCrunch.app (cask:speedcrunch)",
+    "bundleId": "org.speedcrunch",
+    "version": "1.2.0",
+    "shortVersion": "1.2.0",
+    "minMacOS": "14.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 74747479,
+    "physicalBytes": 75071488,
+    "fileCount": 155,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Helder Humberto Pereira Correia (LL3YR2LX39)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtHelp.framework",
+      "QtNetwork.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

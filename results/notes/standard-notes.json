@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "standard-notes",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:14.851Z",
+  "measuredAt": "2026-12-29T05:33:03.037Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/standard-notes.app",
+    "appPath": "/Applications/Standard Notes.app (cask:standard-notes)",
     "bundleId": "org.standardnotes.standardnotes",
     "version": "3.203.0",
     "shortVersion": "3.203.0",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

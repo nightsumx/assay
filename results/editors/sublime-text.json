@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "sublime-text",
   "category": "editors",
-  "measuredAt": "2026-12-28T17:59:26.392Z",
+  "measuredAt": "2026-12-29T04:07:51.223Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/sublime-text.app",
+    "appPath": "/Applications/Sublime Text.app (cask:sublime-text)",
     "bundleId": "com.sublimetext.4",
     "version": "4215",
     "shortVersion": "Build 4215",
@@ -27,7 +27,9 @@
     "signerAuthority": "Developer ID Application: Sublime HQ Pty Ltd (Z6D26JE4Y4)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

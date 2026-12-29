@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "privadovpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:38.501Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PrivadoVPN.app (cask:privadovpn)",
+    "bundleId": "io.privado.main",
+    "version": "3162824743",
+    "shortVersion": "4.4.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 152156883,
+    "physicalBytes": 152616960,
+    "fileCount": 226,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PRIVADO NETWORKS LLC (4D7YV49724)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "Snowplow"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AccessibilityIdentifiersKit.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "openssl.framework"
+    ],
+    "loginItems": [
+      "Launcher.app"
+    ],
+    "privilegedHelpers": [
+      "io.privado.main.hive",
+      "io.privado.main.installer"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

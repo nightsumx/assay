@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "macbreakz",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T03:59:59.271Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacBreakZ.app (cask:macbreakz)",
+    "bundleId": "net.publicspace.mb5",
+    "version": "5.48",
+    "shortVersion": "5.48",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 40000389,
+    "physicalBytes": 41009152,
+    "fileCount": 440,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Frank Reiff (7Y9KW4ND8W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

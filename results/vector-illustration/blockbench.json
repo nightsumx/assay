@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "blockbench",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:20.214Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blockbench.app (cask:blockbench)",
+    "bundleId": "blockbench",
+    "version": "5.2.4",
+    "shortVersion": "5.2.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 322006094,
+    "physicalBytes": 322932736,
+    "fileCount": 285,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jannis Petersen (5QMG7G7462)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "metamer",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:04.594Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Metamer.app (cask:metamer)",
+    "bundleId": "co.eclecticlight.Metamer",
+    "version": "25",
+    "shortVersion": "1.6",
+    "minMacOS": "11.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 2121491,
+    "physicalBytes": 2154496,
+    "fileCount": 15,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Howard Oakley (QWY4LRW926)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

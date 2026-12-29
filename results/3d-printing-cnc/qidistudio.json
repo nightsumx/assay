@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "qidistudio",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:44:16.035Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/QIDI Studio.app (cask:qidistudio)",
+    "bundleId": "com.qiditech.qidi-studio",
+    "version": "",
+    "shortVersion": "02.07.02.73",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 440066259,
+    "physicalBytes": 455376896,
+    "fileCount": 4942,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: diliang xue (5J4Z7YXY79)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

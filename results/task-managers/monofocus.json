@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "monofocus",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:52.001Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MonoFocus.app (cask:monofocus)",
+    "bundleId": "com.zbudniewek.WorkingOn",
+    "version": "508",
+    "shortVersion": "1.0.beta36 (2bb2b0c)",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 57924398,
+    "physicalBytes": 58388480,
+    "fileCount": 192,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Krzysztof Zbudniewek (TLAE2U4YCM)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Mixpanel",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

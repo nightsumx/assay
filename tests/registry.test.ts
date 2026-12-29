@@ -25,6 +25,10 @@ describe('registry & static leaderboard generation', () => {
     expect(html).toContain('Screen Capture');
     expect(html).toContain('class="detail-row"');
     expect(html).toContain('data-mode="pareto"');
+    const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
+    expect(scriptMatch).not.toBeNull();
+    // Parse the emitted inline JS to catch any template-literal escape/syntax errors at test time.
+    expect(() => new Function(scriptMatch![1]!)).not.toThrow();
     const idx = JSON.parse(await readFile(out.indexPath, 'utf8')) as { categories: unknown[]; rows: unknown[] };
     expect(idx.categories.length).toBeGreaterThanOrEqual(100);
     expect(idx.rows.length).toBeGreaterThan(200);

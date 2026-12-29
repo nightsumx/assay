@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "tunnelblick",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:25.802Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tunnelblick.app (cask:tunnelblick)",
+    "bundleId": "net.tunnelblick.tunnelblick",
+    "version": "6610",
+    "shortVersion": "10.0.3 (build 6610)",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 66560815,
+    "physicalBytes": 67252224,
+    "fileCount": 286,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jonathan Bullard (Z2SG5H3HC8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "Tunnelblick Launcher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

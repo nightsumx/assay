@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "macparakeet",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:20.786Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacParakeet.app (cask:macparakeet)",
+    "bundleId": "com.macparakeet.MacParakeet",
+    "version": "20261014033417",
+    "shortVersion": "0.8.10",
+    "minMacOS": "14.2",
+    "isAgentDaemon": true,
+    "logicalBytes": 442237532,
+    "physicalBytes": 442699776,
+    "fileCount": 200,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Moon (FYAF2ZD7RM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

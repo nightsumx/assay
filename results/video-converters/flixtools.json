@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "flixtools",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:13.075Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenSubtitles FlixTools Lite.app (cask:flixtools)",
+    "bundleId": "com.flixtools.flixtools",
+    "version": "3.3.1.3.667",
+    "shortVersion": "3.3.1",
+    "minMacOS": "10.8",
+    "isAgentDaemon": false,
+    "logicalBytes": 241511910,
+    "physicalBytes": 241963008,
+    "fileCount": 211,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marco Hof (P9HM7L69EL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "XojoFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

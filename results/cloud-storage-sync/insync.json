@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "insync",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:48.204Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Insync.app (cask:insync)",
+    "bundleId": "com.insynchq.insync",
+    "version": "3.9.9.60038",
+    "shortVersion": "3.9.9.60038",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 76711233,
+    "physicalBytes": 78729216,
+    "fileCount": 928,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Insynchq Pte. Ltd. (43JHJAB3U2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [
+      "InsyncLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

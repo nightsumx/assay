@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "cadreader",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:11:47.499Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CADReader.app (cask:cadreader)",
+    "bundleId": "com.glodonyuntu.cadreadermac",
+    "version": "5.2.5.17",
+    "shortVersion": "5.2.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 269994283,
+    "physicalBytes": 270188544,
+    "fileCount": 117,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing glodon yuntu dream technology co., LTD (8W3V44ACRN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

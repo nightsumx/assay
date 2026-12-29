@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "vocaster-hub",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:33.924Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vocaster Hub.app (cask:vocaster-hub)",
+    "bundleId": "com.focusrite.vocaster-hub",
+    "version": "1.6.0",
+    "shortVersion": "1.6.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 113657873,
+    "physicalBytes": 114147328,
+    "fileCount": 205,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Focusrite Audio Engineering Ltd. (7VYBQV3T2Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

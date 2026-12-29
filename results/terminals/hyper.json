@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "hyper",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:05:07.024Z",
+  "measuredAt": "2026-12-29T04:04:12.478Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/hyper.app",
+    "appPath": "/Applications/Hyper.app (cask:hyper)",
     "bundleId": "co.zeit.hyper",
     "version": "3.4.1",
     "shortVersion": "3.4.1",
     "minMacOS": "10.13",
     "isAgentDaemon": false,
     "logicalBytes": 240316997,
-    "physicalBytes": 240939008,
+    "physicalBytes": 242184192,
     "fileCount": 282,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "quicken",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:14.662Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Quicken.app (cask:quicken)",
+    "bundleId": "com.quicken.Quicken",
+    "version": "904.62943.100",
+    "shortVersion": "9.4.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 256140367,
+    "physicalBytes": 259108864,
+    "fileCount": 1328,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Quicken Inc. (MQ5W46QNFN)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Bugsnag.framework",
+      "CobrowseIO.framework",
+      "QFramework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

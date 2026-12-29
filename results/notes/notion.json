@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "notion",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:32.756Z",
+  "measuredAt": "2026-12-29T05:32:57.316Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/notion.app",
+    "appPath": "/Applications/Notion.app (cask:notion)",
     "bundleId": "notion.id",
     "version": "7.48.0",
     "shortVersion": "7.48.0",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

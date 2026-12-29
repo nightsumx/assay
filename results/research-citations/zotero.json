@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "zotero",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:30.409Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Zotero.app (cask:zotero)",
+    "bundleId": "org.zotero.zotero",
+    "version": "11.0",
+    "shortVersion": "11.0",
+    "minMacOS": "10.9.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 471768754,
+    "physicalBytes": 472952832,
+    "fileCount": 1018,
+    "arch": "universal",
+    "runtimeStack": "gecko",
+    "stackEvidence": [
+      "Mozilla Gecko / XUL"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Corporation for Digital Scholarship (8LAYR367YV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ChannelPrefs.framework",
+      "UpdateSettings.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

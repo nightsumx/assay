@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "altar-ai",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:07.655Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Altar AI.app (cask:altar-ai)",
+    "bundleId": "com.electron.altar-app",
+    "version": "3.0.0",
+    "shortVersion": "3.0.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 417699568,
+    "physicalBytes": 419123200,
+    "fileCount": 460,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Changbai Li (HNH668J7M9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

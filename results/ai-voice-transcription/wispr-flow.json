@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "wispr-flow",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:26.098Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Wispr Flow.app (cask:wispr-flow)",
+    "bundleId": "com.electron.wispr-flow",
+    "version": "1.6.1959",
+    "shortVersion": "1.6.1959",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 650040536,
+    "physicalBytes": 653139968,
+    "fileCount": 1191,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wispr AI INC (C9VQZ78H85)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "MediaRemoteAdapter.framework",
+      "ReactiveObjC.framework",
+      "Sentry.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "shortcat",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:34:03.522Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sproutcube Shortcat.app (cask:shortcat)",
+    "bundleId": "com.sproutcube.Shortcat",
+    "version": "189",
+    "shortVersion": "0.12.2",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 17487839,
+    "physicalBytes": 18112512,
+    "fileCount": 259,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jousting Sticks Pty Ltd (Q4A8V3F9CY)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

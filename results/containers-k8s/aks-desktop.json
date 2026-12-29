@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "aks-desktop",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:27:03.293Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AKS desktop.app (cask:aks-desktop)",
+    "bundleId": "com.microsoft.aksdesktop",
+    "version": "0.11.0",
+    "shortVersion": "0.11.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 852180420,
+    "physicalBytes": 903200768,
+    "fileCount": 20813,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

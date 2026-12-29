@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "leapp",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:18.267Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Leapp.app (cask:leapp)",
+    "bundleId": "com.leapp.app",
+    "version": "0.26.1",
+    "shortVersion": "0.26.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 463873088,
+    "physicalBytes": 464109568,
+    "fileCount": 128,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: beSharp srl (Y7VXPFNFNZ)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

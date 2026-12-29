@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "session",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:48.194Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Session.app (cask:session)",
+    "bundleId": "com.loki-project.messenger-desktop",
+    "version": "refs/heads/master",
+    "shortVersion": "1.19.2",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 433081520,
+    "physicalBytes": 434102272,
+    "fileCount": 325,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rangeproof PTY LTD (SUQ8J2PCT7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

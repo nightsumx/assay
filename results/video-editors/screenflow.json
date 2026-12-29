@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "screenflow",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:40.701Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ScreenFlow.app (cask:screenflow)",
+    "bundleId": "net.telestream.screenflow10",
+    "version": "32103",
+    "shortVersion": "10.5.2",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 205911536,
+    "physicalBytes": 209883136,
+    "fileCount": 1523,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Telestream LLC (WSG985FR47)",
+    "staticTelemetrySdks": [
+      "Snowplow"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Dib.framework",
+      "MediaCatalog.framework",
+      "MediaDelivery.framework",
+      "Sparkle.framework",
+      "mc_dec_avc.framework",
+      "mc_dec_dv100.framework"
+    ],
+    "loginItems": [
+      "ScreenFlowHelper.app"
+    ],
+    "privilegedHelpers": [
+      "net.telestream.LicensingHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

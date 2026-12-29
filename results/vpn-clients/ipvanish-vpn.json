@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "ipvanish-vpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:36.264Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IPVanish.app (cask:ipvanish-vpn)",
+    "bundleId": "com.ipvanish.IPVanish",
+    "version": "180453",
+    "shortVersion": "5.5.3",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 230713783,
+    "physicalBytes": 329125888,
+    "fileCount": 43858,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: IPVanish, Inc. (J6DC9F6B59)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "OpenSSL.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "VPKOpenVPNAdapter.framework",
+      "VPKOpenVPNNetworkExtension.framework",
+      "VPKWireGuardAdapter.framework",
+      "VPKWireGuardExtension.framework",
+      "VPNKit.framework",
+      "VPNV3APIAdapter.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": [
+      "com.ipvanish.osx.tpagenthelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

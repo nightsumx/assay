@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "kid3",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:05.129Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kid3.app (cask:kid3)",
+    "bundleId": "org.kde.kid3",
+    "version": "",
+    "shortVersion": "3.10.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 84554828,
+    "physicalBytes": 85065728,
+    "fileCount": 293,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: K Desktop Environment e.V. (5433B4KXM8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickLayouts.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

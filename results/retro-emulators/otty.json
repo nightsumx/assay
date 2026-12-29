@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "otty",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:00.684Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Otty.app (cask:otty)",
+    "bundleId": "io.appmakes.otty",
+    "version": "1.6.5",
+    "shortVersion": "1.6.5",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 57816204,
+    "physicalBytes": 58490880,
+    "fileCount": 247,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Abner Lee (9HWK5273G4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

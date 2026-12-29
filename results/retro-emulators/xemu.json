@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "xemu",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:05.885Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Xemu.app (cask:xemu)",
+    "bundleId": "xemu.app.0",
+    "version": "0.8.141",
+    "shortVersion": "0.8.141",
+    "minMacOS": "10.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 56114276,
+    "physicalBytes": 56168448,
+    "fileCount": 27,
+    "arch": "universal",
+    "runtimeStack": "native-rust",
+    "stackEvidence": [
+      "Rust Mach-O binary"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Matthew Borgerson (YB6695UN77)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

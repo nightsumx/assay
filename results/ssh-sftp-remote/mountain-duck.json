@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mountain-duck",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:59.959Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mountain Duck.app (cask:mountain-duck)",
+    "bundleId": "io.mountainduck",
+    "version": "30172",
+    "shortVersion": "5.5.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 344051693,
+    "physicalBytes": 348917760,
+    "fileCount": 2061,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: David Kocher (G69SCX94XU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaAsyncSocket.framework",
+      "JavaNativeFoundation.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Mountain Duck Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

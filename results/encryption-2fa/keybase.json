@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "keybase",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:25.913Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Keybase.app (cask:keybase)",
+    "bundleId": "keybase.Electron",
+    "version": "6.6.3-20260603142618+f60f2ff97e",
+    "shortVersion": "6.6.3-20260603142618+f60f2ff97e",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 488810677,
+    "physicalBytes": 497893376,
+    "fileCount": 3622,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Keybase, Inc. (99229SGT5K)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "CocoaLumberjack.framework",
+      "Electron Framework.framework",
+      "GBCli.framework",
+      "GHKeychain.framework",
+      "GHKit.framework",
+      "GHODictionary.framework",
+      "KBKit.framework",
+      "MDPSplitView.framework",
+      "MPMessagePack.framework",
+      "Mantle.framework",
+      "ObjectiveSugar.framework",
+      "ReactiveObjC.framework",
+      "Slash.framework",
+      "Squirrel.framework",
+      "Tikppa.framework",
+      "YOLayout.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

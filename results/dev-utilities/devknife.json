@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "devknife",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:45.396Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DevKnife.app (cask:devknife)",
+    "bundleId": "com.solotuna.devknife",
+    "version": "43",
+    "shortVersion": "1.20.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 139715448,
+    "physicalBytes": 140505088,
+    "fileCount": 313,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Solo Tuna, MB (RTL2SHG8YB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

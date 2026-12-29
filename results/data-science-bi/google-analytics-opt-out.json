@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "google-analytics-opt-out",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:16.166Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Google Analytics Opt Out.app (cask:google-analytics-opt-out)",
+    "bundleId": "com.google.AnalyticsOptOutSafari",
+    "version": "1.0.2",
+    "shortVersion": "1.0.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 17345351,
+    "physicalBytes": 17620992,
+    "fileCount": 84,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Google LLC (EQHXZ8M8AV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "KeystoneRegistration.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

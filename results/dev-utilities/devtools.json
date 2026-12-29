@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "devtools",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:45.367Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DevTools.app (cask:devtools)",
+    "bundleId": "com.meshaon.devtoolsapp",
+    "version": "2.13.0",
+    "shortVersion": "2.13.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 15002625,
+    "physicalBytes": 15015936,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MS. DECIMA LAB (28Q2B9X3Q7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

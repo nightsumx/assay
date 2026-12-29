@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "black-ink",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:22.530Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Black Ink.app (cask:black-ink)",
+    "bundleId": "com.red-sweater.blackink2",
+    "version": "4533",
+    "shortVersion": "2.4.8",
+    "minMacOS": "10.15.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 32242300,
+    "physicalBytes": 32641024,
+    "fileCount": 190,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Red Sweater Software (493CVA9A35)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BlackInkFoundation.framework",
+      "BlackInkUI.framework",
+      "PuzzleKit.framework",
+      "RSCrashReporter.framework",
+      "RSFoundation.framework",
+      "RSUIKit.framework",
+      "RSWebClientCore.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

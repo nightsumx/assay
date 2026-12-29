@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "vorta",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:35.595Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vorta.app (cask:vorta)",
+    "bundleId": "com.borgbase.client.macos",
+    "version": "0.12.3",
+    "shortVersion": "0.12.3",
+    "minMacOS": "14.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 117585770,
+    "physicalBytes": 118710272,
+    "fileCount": 542,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Manuel Riel (CNMSCAXT48)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

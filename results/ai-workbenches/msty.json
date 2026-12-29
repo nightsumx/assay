@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "msty",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:52:06.188Z",
+  "measuredAt": "2026-12-29T03:59:20.790Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/msty.app",
+    "appPath": "/Applications/Msty.app (cask:msty)",
     "bundleId": "app.msty.app",
     "version": "1.9.2",
     "shortVersion": "1.9.2",
     "minMacOS": "10.15",
     "isAgentDaemon": false,
     "logicalBytes": 1207046993,
-    "physicalBytes": 1236365312,
+    "physicalBytes": 1207791616,
     "fileCount": 336,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

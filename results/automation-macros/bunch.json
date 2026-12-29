@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "bunch",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:33:53.825Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bunch.app (cask:bunch)",
+    "bundleId": "com.brettterpstra.Bunch",
+    "version": "205",
+    "shortVersion": "1.4.34",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 13463498,
+    "physicalBytes": 14024704,
+    "fileCount": 242,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Brett Terpstra (47TRS7H4BH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ArchDirectoryObserver.framework",
+      "CocoaLumberjack.framework",
+      "MASShortcut.framework",
+      "MDPSplitView.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

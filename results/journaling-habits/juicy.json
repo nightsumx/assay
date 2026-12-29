@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "juicy",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:48.794Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Juicy.app (cask:juicy)",
+    "bundleId": "io.sevendegrees.juicy.direct",
+    "version": "2612182159",
+    "shortVersion": "1.6.4",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 53324655,
+    "physicalBytes": 53628928,
+    "fileCount": 145,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Seven Degrees Labs LLC (2BCW334S4D)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

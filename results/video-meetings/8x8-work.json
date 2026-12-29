@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "8x8-work",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:12.055Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/8x8_work.app (cask:8x8-work)",
+    "bundleId": "com.electron.8x8---virtual-office",
+    "version": "8.38.5.1",
+    "shortVersion": "8.38.5",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 773232054,
+    "physicalBytes": 774316032,
+    "fileCount": 371,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 8x8, Inc. (FC967L3QRG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework",
+      "VOClient.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "colorsnapper",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:08.514Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ColorSnapper 2.app (cask:colorsnapper)",
+    "bundleId": "com.koolesache.ColorSnapper2",
+    "version": "1.7.1",
+    "shortVersion": "1.7.1",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 10186114,
+    "physicalBytes": 10547200,
+    "fileCount": 167,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alexander Danmayer (6U325Z8W3G)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "ColorSnapper2Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

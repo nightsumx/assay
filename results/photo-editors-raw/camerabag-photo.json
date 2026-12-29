@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "camerabag-photo",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:05.456Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CameraBag.app (cask:camerabag-photo)",
+    "bundleId": "com.nevercenter.camerabagphoto",
+    "version": "381",
+    "shortVersion": "2027.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 170636246,
+    "physicalBytes": 170815488,
+    "fileCount": 98,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtPrintSupport.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Nevercenter Ltd. Co. (78VB29KV6W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtPrintSupport.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

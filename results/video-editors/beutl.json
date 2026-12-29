@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "beutl",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:15.336Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Beutl.app (cask:beutl)",
+    "bundleId": "net.beditor.beutl",
+    "version": "1.1.0.1",
+    "shortVersion": "1.1.0.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 238584069,
+    "physicalBytes": 239316992,
+    "fileCount": 402,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yuto Terada (5P64Y5958G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

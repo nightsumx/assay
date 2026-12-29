@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "disk-drill",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:57.124Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Disk Drill.app (cask:disk-drill)",
+    "bundleId": "com.cleverfiles.DiskDrill",
+    "version": "6.4.2420",
+    "shortVersion": "6.4",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 159627464,
+    "physicalBytes": 161472512,
+    "fileCount": 724,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CleverFiles Inc. (Z6C22PNU8R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FeedbackReporter.framework",
+      "HexFiend.framework",
+      "KFS.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "SmartDaemon.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

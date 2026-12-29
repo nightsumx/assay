@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "lectrote",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:31.059Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lectrote.app (cask:lectrote)",
+    "bundleId": "com.eblong.lectrote",
+    "version": "1",
+    "shortVersion": "1.5.6",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 272452024,
+    "physicalBytes": 272867328,
+    "fileCount": 203,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Andrew Plotkin (BK75QRDQ9E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

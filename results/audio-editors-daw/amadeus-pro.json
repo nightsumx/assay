@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "amadeus-pro",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:28.702Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Amadeus Pro.app (cask:amadeus-pro)",
+    "bundleId": "com.HairerSoft.AmadeusPro3",
+    "version": "3254",
+    "shortVersion": "3.0.5",
+    "minMacOS": "13",
+    "isAgentDaemon": false,
+    "logicalBytes": 42485009,
+    "physicalBytes": 44802048,
+    "fileCount": 986,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Martin Hairer (FWDH9W45C2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AmadeusInterface.framework",
+      "MTCoreAudio.framework",
+      "ObjectiveFlickr.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

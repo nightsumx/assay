@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ftop",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:51.266Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ftop.app (cask:ftop)",
+    "bundleId": "dev.ftop.app",
+    "version": "15",
+    "shortVersion": "0.2.12",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 3850247,
+    "physicalBytes": 3866624,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Meng Xiang (YHQ2HJF58N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

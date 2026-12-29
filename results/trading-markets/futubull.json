@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "futubull",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:31.025Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Futubull.app (cask:futubull)",
+    "bundleId": "cn.futu.niuniu.nx",
+    "version": "202612241412",
+    "shortVersion": "16.45.28108",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 1841800996,
+    "physicalBytes": 1847619584,
+    "fileCount": 2288,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shenzhen Futu Network Technology Company Limited (6HE4ZULJ45)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "F3CBasis.framework",
+      "F3CLog.framework",
+      "F3CLogUploader.framework",
+      "F3CLogin.framework",
+      "F3CNet.framework",
+      "F3CReport.framework",
+      "ImSDKForMac_Plus.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "TXFFmpeg.framework",
+      "TXLiteAVSDK_TRTC_Mac.framework",
+      "TXSoundTouch.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

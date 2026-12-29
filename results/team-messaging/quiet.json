@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "quiet",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:48.195Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Quiet.app (cask:quiet)",
+    "bundleId": "Quiet",
+    "version": "11.3.1",
+    "shortVersion": "11.3.1",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 787769746,
+    "physicalBytes": 788717568,
+    "fileCount": 298,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: A Quiet LLC (CTYKSWN9T4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

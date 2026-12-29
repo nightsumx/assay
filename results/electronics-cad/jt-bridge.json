@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "jt-bridge",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:24.313Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/JT-Bridge.app (cask:jt-bridge)",
+    "bundleId": "nu.eller.JT-Bridge",
+    "version": "753",
+    "shortVersion": "3.4.3",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 38129376,
+    "physicalBytes": 38309888,
+    "fileCount": 93,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Anders Ostlund (28R92U7J3X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AEXML.framework",
+      "ObjcExceptionBridging.framework",
+      "XCGLogger.framework",
+      "Zip.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

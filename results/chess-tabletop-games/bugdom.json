@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "bugdom",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:22.739Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bugdom.app (cask:bugdom)",
+    "bundleId": "io.jor.bugdom",
+    "version": null,
+    "shortVersion": "1.3.4",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 73067608,
+    "physicalBytes": 73560064,
+    "fileCount": 225,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Iliyas Jorio (RVNL7XC27G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SDL2.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

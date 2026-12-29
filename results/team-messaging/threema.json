@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "threema",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:34:00.298Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Threema.app (cask:threema)",
+    "bundleId": "threema-consumer-web",
+    "version": "1.2.50",
+    "shortVersion": "1.2.50",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 506658672,
+    "physicalBytes": 506888192,
+    "fileCount": 118,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Threema GmbH (DL5SR3PBJC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

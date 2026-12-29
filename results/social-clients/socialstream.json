@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "socialstream",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:26.175Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Social Stream.app (cask:socialstream)",
+    "bundleId": "socialstream.electron",
+    "version": "0.4.73",
+    "shortVersion": "0.4.73",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1157540107,
+    "physicalBytes": 1168691200,
+    "fileCount": 5194,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Steve Seguin (H3CKR5XB3J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

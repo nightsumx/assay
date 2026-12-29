@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "ableton-live-standard",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T04:00:25.923Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ableton Live Standard.app (cask:ableton-live-standard)",
+    "bundleId": "com.ableton.live",
+    "version": "12.4.17 (2026-11-19_19ef3b958b)",
+    "shortVersion": "12.4.17 (2026-11-19_19ef3b958b)",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 6324220324,
+    "physicalBytes": 6446854144,
+    "fileCount": 51885,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ableton AG (MWR434WD94)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "JitterAPI.framework",
+      "JitterAPIImpl.framework",
+      "MaxAudioAPI.framework",
+      "MaxAudioAPIImpl.framework",
+      "MaxLua.framework",
+      "MaxLuaImpl.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "REX Shared Library.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

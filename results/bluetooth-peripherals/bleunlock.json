@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "bleunlock",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:24.555Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BLEUnlock.app (cask:bleunlock)",
+    "bundleId": "jp.sone.BLEUnlock",
+    "version": "795",
+    "shortVersion": "1.12.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 13696155,
+    "physicalBytes": 13824000,
+    "fileCount": 52,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Takeshi Sone (42LGPQYC7M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "Launcher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

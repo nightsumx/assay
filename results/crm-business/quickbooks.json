@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "quickbooks",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:55.400Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/QuickBooks Desktop.app (cask:quickbooks)",
+    "bundleId": "com.intuit.QuickBooks2023",
+    "version": "22.0.8.906",
+    "shortVersion": "22.0.8.906 R9.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 383151543,
+    "physicalBytes": 391536640,
+    "fileCount": 3467,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Intuit Inc. (G4SSPX3CBL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CoverFlow.framework",
+      "IntelMath.framework",
+      "MailCore.framework",
+      "Segment.framework",
+      "Sparkle.framework",
+      "TrustDefender.framework",
+      "cindex.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

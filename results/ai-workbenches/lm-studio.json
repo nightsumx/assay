@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "lm-studio",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T18:08:14.717Z",
+  "measuredAt": "2026-12-29T03:59:23.790Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/lm-studio.app",
+    "appPath": "/Applications/LM Studio.app (cask:lm-studio)",
     "bundleId": "ai.elementlabs.lmstudio",
     "version": "0.4.32+3",
     "shortVersion": "0.4.32+3",
@@ -34,7 +34,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

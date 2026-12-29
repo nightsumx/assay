@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "airsync",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:02.393Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirSync.app (cask:airsync)",
+    "bundleId": "sameerasw.airsync-mac",
+    "version": "34",
+    "shortVersion": "4.3.0",
+    "minMacOS": "14.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 41967305,
+    "physicalBytes": 42340352,
+    "fileCount": 164,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sameera Sandakelum (WCB4HTANA6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Lottie.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "appId": "cockatrice",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:37.329Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cockatrice.app (cask:cockatrice)",
+    "bundleId": "com.cockatrice.Cockatrice",
+    "version": "3.1.2",
+    "shortVersion": "3.1.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 115751887,
+    "physicalBytes": 116322304,
+    "fileCount": 288,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Zachary Halpern (STKV3NKYBF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtShaderTools.framework",
+      "QtSvg.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

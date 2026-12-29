@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "scene-maestro",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:29.114Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Scene Maestro.app (cask:scene-maestro)",
+    "bundleId": "ca.sceni.SceneMaestro",
+    "version": "66",
+    "shortVersion": "1.3.3",
+    "minMacOS": "11.2",
+    "isAgentDaemon": false,
+    "logicalBytes": 40039003,
+    "physicalBytes": 40505344,
+    "fileCount": 222,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michel Fortin (R5LCPCXJPZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

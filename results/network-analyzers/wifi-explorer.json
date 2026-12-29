@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "wifi-explorer",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:38.679Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/WiFi Explorer.app (cask:wifi-explorer)",
+    "bundleId": "wifiexplorer",
+    "version": "83",
+    "shortVersion": "3.8",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 16249458,
+    "physicalBytes": 16920576,
+    "fileCount": 282,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Intuitibits LLC (2B9R362QNU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework",
+      "VendorDatabase.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

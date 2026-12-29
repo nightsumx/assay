@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dbeaver-enterprise",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:24.930Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DBeaver Enterprise Edition.app (cask:dbeaver-enterprise)",
+    "bundleId": "com.dbeaver.product.enterprise",
+    "version": "26.3.0",
+    "shortVersion": "26.3.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 483938324,
+    "physicalBytes": 487620608,
+    "fileCount": 1664,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DBeaver Corporation (42B6MDKMW8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

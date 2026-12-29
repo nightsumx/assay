@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "exactscan",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:32.930Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ExactScan.app (cask:exactscan)",
+    "bundleId": "de.exactcode.ExactScan",
+    "version": "26.6",
+    "shortVersion": "26.6",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 9784690,
+    "physicalBytes": 9924608,
+    "fileCount": 61,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ExactCODE GmbH (629D9Z928T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

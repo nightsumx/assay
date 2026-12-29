@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "accordance",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:11.357Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Accordance Bible Software.app (cask:accordance)",
+    "bundleId": "com.OakTree.Accordance",
+    "version": "14.2.0",
+    "shortVersion": "14.2.0",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 121887861,
+    "physicalBytes": 126509056,
+    "fileCount": 1779,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: OakTree Software, Inc. (RVS387QN32)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

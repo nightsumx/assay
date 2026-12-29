@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "lattice",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:20.760Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lattice.app (cask:lattice)",
+    "bundleId": "app.leo1oel.researchwriter",
+    "version": "0.40.1",
+    "shortVersion": "0.40.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 502215886,
+    "physicalBytes": 534315008,
+    "fileCount": 11032,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yiming Liu (4UN5Q3ZX42)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

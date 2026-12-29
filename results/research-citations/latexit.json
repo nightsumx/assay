@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "latexit",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:14.761Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LaTeXiT.app (cask:latexit)",
+    "bundleId": "fr.chachatelier.pierre.LaTeXiT",
+    "version": "2.16.6",
+    "shortVersion": "2.16.6",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 20889675,
+    "physicalBytes": 23007232,
+    "fileCount": 858,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pierre Chatelier (7SFX84GNR7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LinkBack.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

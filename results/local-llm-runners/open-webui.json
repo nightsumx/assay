@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "open-webui",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:26.145Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Open WebUI.app (cask:open-webui)",
+    "bundleId": "com.openwebui.desktop",
+    "version": "0.1.4",
+    "shortVersion": "0.1.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 310930508,
+    "physicalBytes": 312291328,
+    "fileCount": 458,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Open WebUI Inc. (5943X3W722)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

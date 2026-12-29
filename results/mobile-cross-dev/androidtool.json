@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "androidtool",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:34:59.695Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AndroidTool.app (cask:androidtool)",
+    "bundleId": "com.mortenjust.AndroidTool",
+    "version": "1",
+    "shortVersion": "1.66",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 35035353,
+    "physicalBytes": 35196928,
+    "fileCount": 59,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Morten Petersen (UDGLB23X37)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

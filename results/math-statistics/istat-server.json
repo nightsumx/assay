@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "istat-server",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:10.211Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iStat Server.app (cask:istat-server)",
+    "bundleId": "com.bjango.iStatServer",
+    "version": "270",
+    "shortVersion": "3.03",
+    "minMacOS": "10.8",
+    "isAgentDaemon": false,
+    "logicalBytes": 9962515,
+    "physicalBytes": 10149888,
+    "fileCount": 101,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bjango Pty Ltd (Y93TK974AT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.bjango.istatserver.installerhelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

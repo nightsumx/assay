@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "replit",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:59:10.539Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Replit.app (cask:replit)",
+    "bundleId": "com.electron.replit",
+    "version": "1.1.39",
+    "shortVersion": "1.1.39",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 361291814,
+    "physicalBytes": 363806720,
+    "fileCount": 299,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Replit, Inc (DHGAN2LN9Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "MediaRemoteAdapter.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "fluidvoice",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:13.913Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FluidVoice.app (cask:fluidvoice)",
+    "bundleId": "com.FluidApp.app",
+    "version": "37",
+    "shortVersion": "1.6.16",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 216398880,
+    "physicalBytes": 216854528,
+    "fileCount": 180,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Barathwaj Anandan (V4J43B279J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CTranscribe.framework",
+      "MediaRemoteAdapter.framework",
+      "llama.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

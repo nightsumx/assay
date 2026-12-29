@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "arcbox",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:57.860Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ArcBox.app (cask:arcbox)",
+    "bundleId": "com.arcboxlabs.desktop",
+    "version": "668",
+    "shortVersion": "1.39.3",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 487733210,
+    "physicalBytes": 488263680,
+    "fileCount": 246,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ArcBox, Inc. (422ACSY6Y5)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

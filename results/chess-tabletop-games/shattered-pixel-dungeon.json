@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "shattered-pixel-dungeon",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:35.876Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Shattered Pixel Dungeon.app (cask:shattered-pixel-dungeon)",
+    "bundleId": "com.shatteredpixel.shatteredpixeldungeon.apple",
+    "version": "4.0.4",
+    "shortVersion": "4.0.4",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 131892630,
+    "physicalBytes": 132300800,
+    "fileCount": 193,
+    "arch": "x86_64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Evan Debenham (4VQU88TJ6P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

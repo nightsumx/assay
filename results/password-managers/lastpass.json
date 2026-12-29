@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "lastpass",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:12.263Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LastPass.app (cask:lastpass)",
+    "bundleId": "com.lastpass.lastpassmacdesktop",
+    "version": "1321",
+    "shortVersion": "4.116.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 187814475,
+    "physicalBytes": 199442432,
+    "fileCount": 4533,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marvasol, Inc DBA LastPass (N24REP3BMN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Magnet.framework",
+      "Sauce.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

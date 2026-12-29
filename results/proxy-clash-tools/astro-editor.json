@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "astro-editor",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:13.724Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Astro Editor.app (cask:astro-editor)",
+    "bundleId": "is.danny.astroeditor",
+    "version": "1.2.3",
+    "shortVersion": "1.2.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 40412519,
+    "physicalBytes": 40423424,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Smith (XT349SJG9U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

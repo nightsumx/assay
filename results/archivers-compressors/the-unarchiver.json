@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "the-unarchiver",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:56.018Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/The Unarchiver.app (cask:the-unarchiver)",
+    "bundleId": "com.macpaw.site.theunarchiver",
+    "version": "147",
+    "shortVersion": "4.3.9",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 49162695,
+    "physicalBytes": 50368512,
+    "fileCount": 534,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MacPaw Way Ltd (S8EX82NJP6)",
+    "staticTelemetrySdks": [
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Analytics.framework",
+      "DevMateKit.framework",
+      "Sentry.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

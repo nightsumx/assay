@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "duplicacy-web-edition",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:46.938Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Duplicacy Web Edition.app (cask:duplicacy-web-edition)",
+    "bundleId": "com.duplicacy.web",
+    "version": "1.8.3",
+    "shortVersion": "1.8.3",
+    "minMacOS": null,
+    "isAgentDaemon": true,
+    "logicalBytes": 38699868,
+    "physicalBytes": 38707200,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Acrosync LLC (A7TE8F9T82)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

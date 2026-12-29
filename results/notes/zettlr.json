@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "zettlr",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:26.994Z",
+  "measuredAt": "2026-12-29T05:33:02.718Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/zettlr.app",
+    "appPath": "/Applications/Zettlr.app (cask:zettlr)",
     "bundleId": "com.zettlr.app",
     "version": "4.11.1",
     "shortVersion": "4.11.1",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

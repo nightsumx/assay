@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "digiexam",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:14.794Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/digiexam.app (cask:digiexam)",
+    "bundleId": "com.digiexam.student",
+    "version": "26.4.7",
+    "shortVersion": "26.4.7",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 100747764,
+    "physicalBytes": 100765696,
+    "fileCount": 10,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DigiExam Solutions Sweden AB (73T9H7VE4P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

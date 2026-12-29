@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdfsam-basic",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:43.386Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PDFsam Basic.app (cask:pdfsam-basic)",
+    "bundleId": "org.pdfsam.basic",
+    "version": "6.0.11",
+    "shortVersion": "6.0.11",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 122416811,
+    "physicalBytes": 122818560,
+    "fileCount": 237,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Andrea Vacondio (8XM3GHX436)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

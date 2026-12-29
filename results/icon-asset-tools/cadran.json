@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "cadran",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:36.492Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cadran.app (cask:cadran)",
+    "bundleId": "ilyomix.Cadran",
+    "version": "83",
+    "shortVersion": "2.0.3",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 48159832,
+    "physicalBytes": 48517120,
+    "fileCount": 179,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ilyes Abd-Lillah (M9M8ULNAB2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MediaRemoteAdapter.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

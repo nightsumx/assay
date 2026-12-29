@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mrbizarro-phosphene",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:34.390Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Phosphene.app (cask:mrbizarro-phosphene)",
+    "bundleId": "app.phosphene.mac",
+    "version": "50406",
+    "shortVersion": "5.2.21",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 78504131,
+    "physicalBytes": 78819328,
+    "fileCount": 160,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Salomon Ptasevich (4493668YC2)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

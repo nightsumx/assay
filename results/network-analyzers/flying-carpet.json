@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "flying-carpet",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:24.432Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flying Carpet.app (cask:flying-carpet)",
+    "bundleId": "dev.spiegl.FlyingCarpet",
+    "version": "1",
+    "shortVersion": "10.0.4",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 1347114,
+    "physicalBytes": 1372160,
+    "fileCount": 11,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Theron Spiegl (LL5P432GT8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

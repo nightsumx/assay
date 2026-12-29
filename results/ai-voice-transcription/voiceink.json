@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "voiceink",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:22.484Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VoiceInk.app (cask:voiceink)",
+    "bundleId": "com.prakashjoshipax.VoiceInk",
+    "version": "231",
+    "shortVersion": "2.31",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 129381925,
+    "physicalBytes": 129687552,
+    "fileCount": 144,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Prakash Joshi (V6J6A3VWY2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CTranscribe.framework",
+      "MediaRemoteAdapter.framework",
+      "Sparkle.framework",
+      "whisper.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

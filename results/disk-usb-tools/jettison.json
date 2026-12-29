@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "jettison",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:58.545Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Jettison.app (cask:jettison)",
+    "bundleId": "com.stclairsoft.Jettison",
+    "version": "4437",
+    "shortVersion": "1.9.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 8826633,
+    "physicalBytes": 9510912,
+    "fileCount": 299,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: St. Clair Software (7HK42V8R9D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "PTHotKey.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "TCCAssistant.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mobirise",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:19.533Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mobirise.app (cask:mobirise)",
+    "bundleId": "com.mobirise.Mobirise",
+    "version": "6.3.0.62",
+    "shortVersion": "6.3.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 339633130,
+    "physicalBytes": 339873792,
+    "fileCount": 119,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mobirise Ltd (UD4494E573)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "appId": "postbox",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T17:57:55.513Z",
+  "measuredAt": "2026-12-29T04:10:11.887Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/postbox.app",
+    "appPath": "/Applications/Postbox.app (cask:postbox)",
     "bundleId": "com.postbox-inc.postbox",
     "version": "7.0.65",
     "shortVersion": "7.0.65",
     "minMacOS": "10.9.0",
     "isAgentDaemon": false,
     "logicalBytes": 106642039,
-    "physicalBytes": 108707840,
+    "physicalBytes": 106829824,
     "fileCount": 155,
     "arch": "x86_64",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "gecko",
     "stackEvidence": [
-      "Foundation"
+      "Mozilla Gecko / XUL"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -31,7 +31,9 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Crashlytics.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

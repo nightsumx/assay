@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "plaud",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:26.784Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Plaud.app (cask:plaud)",
+    "bundleId": "ai.plaud.desktop.plaud",
+    "version": "1.3.14",
+    "shortVersion": "1.3.14",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 351896515,
+    "physicalBytes": 352153600,
+    "fileCount": 129,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PLAUD LLC (83GA966S9H)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

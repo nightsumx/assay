@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "crypt",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:51.691Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Crypt.app (cask:crypt)",
+    "bundleId": "ly.anoma.inbox",
+    "version": "81",
+    "shortVersion": "0.3.3",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 15989994,
+    "physicalBytes": 16015360,
+    "fileCount": 12,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Anomaly Innovations, Inc. (5NZ4Q7NXJ4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

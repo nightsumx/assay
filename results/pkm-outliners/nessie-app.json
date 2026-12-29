@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "nessie-app",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:16.140Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Nessie.app (cask:nessie-app)",
+    "bundleId": "com.nessielabs.Nessie",
+    "version": "6820",
+    "shortVersion": "1.4.6740",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 136339166,
+    "physicalBytes": 136675328,
+    "fileCount": 150,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jiahua Wang (PD9UHXHAGH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

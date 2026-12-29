@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "shifty",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:12.808Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Shifty.app (cask:shifty)",
+    "bundleId": "io.natethompson.Shifty",
+    "version": "66",
+    "shortVersion": "1.2",
+    "minMacOS": "10.12",
+    "isAgentDaemon": true,
+    "logicalBytes": 44962406,
+    "physicalBytes": 45809664,
+    "fileCount": 387,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Nate Thompson (3Q7XKEDZ36)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AXSwift.framework",
+      "LetsMove.framework",
+      "MASPreferences_Shifty.framework",
+      "MASShortcut.framework",
+      "PublicSuffix.framework",
+      "Sparkle.framework",
+      "SwiftLog.framework"
+    ],
+    "loginItems": [
+      "ShiftyHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

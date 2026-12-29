@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "unity-hub",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:21.584Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Unity Hub.app (cask:unity-hub)",
+    "bundleId": "com.unity3d.unityhub",
+    "version": "4.0.4",
+    "shortVersion": "4.0.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 129953284,
+    "physicalBytes": 131211264,
+    "fileCount": 471,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Unity Technologies SF (9QW8UQUTAA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

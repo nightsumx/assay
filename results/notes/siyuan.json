@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "siyuan",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:28.170Z",
+  "measuredAt": "2026-12-29T05:33:02.718Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/siyuan.app",
+    "appPath": "/Applications/SiYuan.app (cask:siyuan)",
     "bundleId": "org.b3log.siyuan",
     "version": "3.9.1",
     "shortVersion": "3.9.1",
@@ -34,7 +34,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

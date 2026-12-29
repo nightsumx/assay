@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "maintenance",
+  "category": "app-uninstallers-cleaners",
+  "measuredAt": "2026-12-29T04:33:15.700Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Maintenance.app (cask:maintenance)",
+    "bundleId": "com.titanium.Maintenance",
+    "version": "260914",
+    "shortVersion": "3.5.3",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 5841489,
+    "physicalBytes": 7180288,
+    "fileCount": 574,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Joel BARRIERE (T49MRBL8UL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_speed_s": null
+  }
+}

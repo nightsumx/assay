@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "folx",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:12.622Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Folx.app (cask:folx)",
+    "bundleId": "com.eltima.Folx3",
+    "version": "14042",
+    "shortVersion": "5.34",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 59828429,
+    "physicalBytes": 61820928,
+    "fileCount": 784,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Appstatico.framework",
+      "FeedbackReporter.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "FolxScheduleHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "jellybox",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:32.264Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/JellyBox.app (cask:jellybox)",
+    "bundleId": "com.prodigytech.jellybox",
+    "version": "225",
+    "shortVersion": "2.14.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 88554139,
+    "physicalBytes": 88993792,
+    "fileCount": 201,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Oleksandr Synelnykov (RVM9F3VSHV)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "MediaKeyTap.framework",
+      "Sentry.framework",
+      "media_kit_video.framework",
+      "mediakeys_proxy.framework",
+      "native_route_picker.framework",
+      "objective_c.framework",
+      "sqlite3.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

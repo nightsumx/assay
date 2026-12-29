@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "lody",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T03:59:59.269Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lody.app (cask:lody)",
+    "bundleId": "ai.lody.desktop",
+    "version": "0.126.1",
+    "shortVersion": "0.126.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 680789310,
+    "physicalBytes": 685109248,
+    "fileCount": 1796,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shanghai Zhouchan Information Technology Co., Ltd. (YTRMX32C99)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Sparkle.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

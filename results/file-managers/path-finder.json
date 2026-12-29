@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "appId": "path-finder",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:18.748Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Path Finder.app (cask:path-finder)",
+    "bundleId": "com.cocoatech.PathFinder",
+    "version": "2669",
+    "shortVersion": "26.1.10",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 77031561,
+    "physicalBytes": 88014848,
+    "fileCount": 3957,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Distant Future Corp (5GM4WX237V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaTechAppKit.framework",
+      "CocoaTechBase.framework",
+      "CocoaTechFileServer.framework",
+      "CocoaTechFoundation.framework",
+      "CocoaTechPathFinderModels.framework",
+      "CocoaTechSecurity.framework",
+      "CocoatechAnimation.framework",
+      "CocoatechAppleScript.framework",
+      "CocoatechCore.framework",
+      "CocoatechFile.framework",
+      "CocoatechPluginClient.framework",
+      "CocoatechPluginHost.framework",
+      "CocoatechPluginLoader.framework",
+      "CocoatechPreferences.framework",
+      "CocoatechSearch.framework",
+      "CocoatechTools.framework",
+      "HexFiend.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "PathFinderAppKit.framework",
+      "PathFinderCoreData.framework",
+      "PathFinderFileOperation.framework",
+      "PathFinderFoundation.framework",
+      "PathFinderLicense.framework",
+      "PathFinderMobile.framework",
+      "PathFinderNetwork.framework",
+      "PathFinderOperations.framework",
+      "PathFinderPlugins.framework",
+      "PathFinderTerminal.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.cocoatech.HexFiend.PrivilegedHelper",
+      "com.cocoatech.PathFinder.PrivilegedHelper",
+      "com.cocoatech.PathFinder.SMFHelper7"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

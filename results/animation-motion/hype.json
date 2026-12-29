@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "hype",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:36.220Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tumult Hype.app (cask:hype)",
+    "bundleId": "com.tumult.Hype4",
+    "version": "786",
+    "shortVersion": "4.1.22",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 59596663,
+    "physicalBytes": 62771200,
+    "fileCount": 1292,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tumult Inc. (8J356DM772)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FsprgEmbeddedStore.framework",
+      "KSCrash.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

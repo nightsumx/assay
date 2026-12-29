@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "get-backup-pro",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:47.504Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Get Backup Pro 3.app (cask:get-backup-pro)",
+    "bundleId": "com.belightsoft.GetBackupPro3",
+    "version": "1798",
+    "shortVersion": "3.7.3",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 21891559,
+    "physicalBytes": 23269376,
+    "fileCount": 590,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Belight Software, ltd (7TJZ7EZWM6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "GBP3Launcher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

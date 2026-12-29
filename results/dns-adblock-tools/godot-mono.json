@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "godot-mono",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:26.201Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Godot Engine.app (cask:godot-mono)",
+    "bundleId": "org.godotengine.godot",
+    "version": "4.8",
+    "shortVersion": "4.8",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 220588090,
+    "physicalBytes": 223232000,
+    "fileCount": 153,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Prehensile Tales B.V. (6K46PWY5DM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

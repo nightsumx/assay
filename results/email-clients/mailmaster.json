@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "mailmaster",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:15.428Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/NetEase Mail Master.app (cask:mailmaster)",
+    "bundleId": "com.netease.macmail",
+    "version": "1556",
+    "shortVersion": "5.7.5",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 225258876,
+    "physicalBytes": 231751680,
+    "fileCount": 2422,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: NetEase (Hangzhou) Network Co., Ltd. (J669Y64Z9Y)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sentry.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

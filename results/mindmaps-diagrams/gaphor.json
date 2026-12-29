@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "gaphor",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T04:40:37.635Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gaphor.app (cask:gaphor)",
+    "bundleId": "org.gaphor.gaphor",
+    "version": "3.4.0",
+    "shortVersion": "3.4.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 174660399,
+    "physicalBytes": 187592704,
+    "fileCount": 4791,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Yeaw (Z7V37BLNR9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

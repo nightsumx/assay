@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "mcreator",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:56.092Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MCreator.app (cask:mcreator)",
+    "bundleId": "net.mcreator",
+    "version": "2026.3.51715",
+    "shortVersion": "2026.3",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 668913876,
+    "physicalBytes": 670531584,
+    "fileCount": 867,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pylo d.o.o. (4C448V5K7M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

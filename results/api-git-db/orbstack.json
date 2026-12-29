@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "orbstack",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T18:08:55.502Z",
+  "measuredAt": "2026-12-29T04:06:05.895Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/orbstack.app",
+    "appPath": "/Applications/OrbStack.app (cask:orbstack)",
     "bundleId": "dev.kdrag0n.MacVirt",
     "version": "25458",
     "shortVersion": "2.3.2",
@@ -36,6 +36,12 @@
     "embeddedFrameworks": [
       "Sentry.framework",
       "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": [
+      "dev.orbstack.OrbStack.privhelper"
     ]
   },
   "runtime": {

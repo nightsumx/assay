@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "jottacloud",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:01:02.726Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Jottacloud.app (cask:jottacloud)",
+    "bundleId": "no.jotta.Jottacloud",
+    "version": "26.11.12.190350",
+    "shortVersion": "26.11.12.190350",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 421181982,
+    "physicalBytes": 421851136,
+    "fileCount": 249,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jotta AS (24E3HDHLK5)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

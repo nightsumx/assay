@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "blender",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:22.132Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blender.app (cask:blender)",
+    "bundleId": "org.blenderfoundation.blender",
+    "version": "5.3.1",
+    "shortVersion": "5.3.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 982452419,
+    "physicalBytes": 998903808,
+    "fileCount": 6632,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stichting Blender Foundation (68UA947AUU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

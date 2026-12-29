@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "copyclip",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:14.278Z",
+  "measuredAt": "2026-12-29T04:08:01.637Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/copyclip.app",
     "bundleId": "com.fiplab.copyclip2",
@@ -34,18 +34,22 @@
       "Paddle.framework",
       "ShortcutRecorder.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "CopyClipHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 34392,
+    "idleFootprintBytes": 7178240,
+    "idleRssBytes": 10911744,
+    "idleCpuPercent": 15.4,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

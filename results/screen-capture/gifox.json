@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "gifox",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:46.057Z",
+  "measuredAt": "2026-12-29T04:19:58.962Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/gifox.app",
+    "appPath": "/Applications/Gifox.app (cask:gifox)",
     "bundleId": "com.gifox.gifox2",
     "version": "021100.00",
     "shortVersion": "2.11.0",
@@ -40,7 +40,11 @@
       "GoogleAppMeasurementIdentitySupport.framework",
       "Paddle.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "Agent.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

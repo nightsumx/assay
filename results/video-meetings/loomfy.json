@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "loomfy",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:20.264Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Loomfy.app (cask:loomfy)",
+    "bundleId": "ai.loomfy.app",
+    "version": "2.0.5",
+    "shortVersion": "2.0.5",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 305582150,
+    "physicalBytes": 306122752,
+    "fileCount": 294,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Felipe Celestino (8DQ4LFT86G)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

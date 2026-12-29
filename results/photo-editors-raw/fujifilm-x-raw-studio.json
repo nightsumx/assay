@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "fujifilm-x-raw-studio",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:11.520Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FUJIFILM X RAW STUDIO.app (cask:fujifilm-x-raw-studio)",
+    "bundleId": "com.fujifilm.denji.X-RAW-STUDIO",
+    "version": "3",
+    "shortVersion": "1.29.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 19422057,
+    "physicalBytes": 20049920,
+    "fileCount": 289,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: FUJIFILM Corporation (34LRP8AV2M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

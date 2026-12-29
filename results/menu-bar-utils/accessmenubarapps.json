@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "accessmenubarapps",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:55.841Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AccessMenuBarApps.app (cask:accessmenubarapps)",
+    "bundleId": "de.ortisoft.AccessMenubarApps",
+    "version": "15",
+    "shortVersion": "2.6.1",
+    "minMacOS": "10.10",
+    "isAgentDaemon": true,
+    "logicalBytes": 14909713,
+    "physicalBytes": 15360000,
+    "fileCount": 197,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JOERG ORTMANN (75LWT2Y35F)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

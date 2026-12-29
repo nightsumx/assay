@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "lyn",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:25.922Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lyn.app (cask:lyn)",
+    "bundleId": "com.lynapp.lyn",
+    "version": "2.4.12",
+    "shortVersion": "2.4.12",
+    "minMacOS": "10.13.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 106130228,
+    "physicalBytes": 108249088,
+    "fileCount": 776,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mirko Viviani (99X63HRUK9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FMDB.framework",
+      "OLAppKit.framework",
+      "OLFoundation.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "ObjectiveFlickr.framework",
+      "SVGKit.framework",
+      "Sparkle.framework",
+      "iMedia.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

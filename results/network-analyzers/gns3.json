@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "gns3",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:32.089Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GNS3.app (cask:gns3)",
+    "bundleId": "com.gns3.gns3",
+    "version": "GNS3 v3.0.6",
+    "shortVersion": "3.0.6",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 387029080,
+    "physicalBytes": 398782464,
+    "fileCount": 5201,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SolarWinds Inc. (5C3VHX9RG5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

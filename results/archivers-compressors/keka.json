@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "keka",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:53.945Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Keka.app (cask:keka)",
+    "bundleId": "com.aone.keka",
+    "version": "5748",
+    "shortVersion": "1.6.8",
+    "minMacOS": "10.10",
+    "isAgentDaemon": true,
+    "logicalBytes": 53029167,
+    "physicalBytes": 38281216,
+    "fileCount": 749,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jorge Garcia Armero (4FG648TM2A)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

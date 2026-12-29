@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "vidl",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:38:04.316Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ViDL for Mac.app (cask:vidl)",
+    "bundleId": "com.omz-software.ViDL",
+    "version": "102000",
+    "shortVersion": "1.0.2",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 48151713,
+    "physicalBytes": 48603136,
+    "fileCount": 219,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ole Zorn (KE4EN5DA4H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FMDB.framework",
+      "LetsMove.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

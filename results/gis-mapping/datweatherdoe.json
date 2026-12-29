@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "datweatherdoe",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:42.986Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DatWeatherDoe.app (cask:datweatherdoe)",
+    "bundleId": "com.inderdhir.DatWeatherDoe",
+    "version": "36",
+    "shortVersion": "3.3.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 1240058,
+    "physicalBytes": 1298432,
+    "fileCount": 26,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Inder Dhir (Q8X4D3A8MT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "prismlauncher",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:58.789Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Prism Launcher.app (cask:prismlauncher)",
+    "bundleId": "org.prismlauncher.PrismLauncher",
+    "version": "11.1.1",
+    "shortVersion": "11.1.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 110956741,
+    "physicalBytes": 118345728,
+    "fileCount": 2525,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sefa Eyeoglu (MZM5U2NVNH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtNetworkAuth.framework",
+      "QtOpenGL.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

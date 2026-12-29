@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "fixkey",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:25.034Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/fixkey.app (cask:fixkey)",
+    "bundleId": "fixkey",
+    "version": "91",
+    "shortVersion": "2.9.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 13740652,
+    "physicalBytes": 14184448,
+    "fileCount": 171,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Niklas Jansen (783XM7HP4U)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

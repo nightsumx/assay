@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "appId": "opencat",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:38.129Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenCat.app (cask:opencat)",
+    "bundleId": "tech.baye.OpenCat",
+    "version": "2528",
+    "shortVersion": "26.8.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 121601374,
+    "physicalBytes": 122269696,
+    "fileCount": 343,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Early Moon, LLC (67Q6744L7B)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Mixpanel",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FBLPromises.framework",
+      "FirebaseAnalytics.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreExtension.framework",
+      "FirebaseCoreInternal.framework",
+      "FirebaseCrashlytics.framework",
+      "FirebaseInstallations.framework",
+      "FirebaseRemoteConfigInterop.framework",
+      "FirebaseSessions.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "GoogleDataTransport.framework",
+      "GoogleUtilities.framework",
+      "Promises.framework",
+      "RevenueCat.framework",
+      "Sparkle.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

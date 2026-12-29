@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "multitouch",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:27.682Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Multitouch.app (cask:multitouch)",
+    "bundleId": "com.brassmonkery.Multitouch",
+    "version": "239",
+    "shortVersion": "2.4",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 30654328,
+    "physicalBytes": 31223808,
+    "fileCount": 264,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ryan Hanson (XSYZ3E4B7D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "MultitouchHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

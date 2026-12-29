@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "neat-reader",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:07.214Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Neat Reader.app (cask:neat-reader)",
+    "bundleId": "com.reader.neat",
+    "version": "9.0.10",
+    "shortVersion": "9.0.10",
+    "minMacOS": "10.11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 207961785,
+    "physicalBytes": 208236544,
+    "fileCount": 131,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Neat Reader Solution, Inc. (S4EKWGQFGB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

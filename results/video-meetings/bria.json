@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "bria",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:21.782Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bria.app (cask:bria)",
+    "bundleId": "com.CounterPath_Corporation.Bria",
+    "version": "131593",
+    "shortVersion": "6.8.8.2",
+    "minMacOS": "14.6.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 264977217,
+    "physicalBytes": 266428416,
+    "fileCount": 626,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alianza, Inc. (9WJ3F6R925)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AppCenter.framework",
+      "AppCenterCrashes.framework",
+      "CPCAPI2.framework",
+      "CrashReporter.framework",
+      "DSCapture.framework",
+      "GTLR.framework",
+      "MSAL.framework",
+      "Sentry.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

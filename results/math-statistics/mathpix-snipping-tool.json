@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "mathpix-snipping-tool",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:12.547Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mathpix Snipping Tool.app (cask:mathpix-snipping-tool)",
+    "bundleId": "com.mathpix.snipping-tool-noappstore",
+    "version": "3400022.3",
+    "shortVersion": "3.4.22",
+    "minMacOS": "10.14",
+    "isAgentDaemon": true,
+    "logicalBytes": 61006565,
+    "physicalBytes": 62300160,
+    "fileCount": 557,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mathpix, Inc. (WSZWGJRE79)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "PureLayout.framework",
+      "Sparkle.framework",
+      "ZIPFoundation.framework"
+    ],
+    "loginItems": [
+      "com.mathpix.snipping-tool-noappstore.helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "softorino-youtube-converter",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:38:03.532Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Softorino YouTube Converter.app (cask:softorino-youtube-converter)",
+    "bundleId": "com.softorino.syc2",
+    "version": "4.0.22",
+    "shortVersion": "4.0.22",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 34758179,
+    "physicalBytes": 35430400,
+    "fileCount": 303,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Softorino Inc. (7D85YS7677)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "XCDYouTubeKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

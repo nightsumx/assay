@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "goland",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:49.984Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Goland.app (cask:goland)",
+    "bundleId": "com.jetbrains.goland",
+    "version": "GO-263.9005.82",
+    "shortVersion": "2026.3.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 4383864256,
+    "physicalBytes": 4390825984,
+    "fileCount": 3181,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JetBrains s.r.o. (2ZEFAR8TH3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

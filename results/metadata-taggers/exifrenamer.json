@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "exifrenamer",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:05.129Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ExifRenamer.app (cask:exifrenamer)",
+    "bundleId": "de.qdev.ExifRenamer",
+    "version": "15",
+    "shortVersion": "2.4.0",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 3085640,
+    "physicalBytes": 3178496,
+    "fileCount": 39,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stefan Robl (MLF9FE35AM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

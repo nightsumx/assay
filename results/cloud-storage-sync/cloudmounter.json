@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "cloudmounter",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:45.893Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Eltima CloudMounter.app (cask:cloudmounter)",
+    "bundleId": "com.eltima.cloudmounter",
+    "version": "2622",
+    "shortVersion": "4.19",
+    "minMacOS": "12.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 227519950,
+    "physicalBytes": 228093952,
+    "fileCount": 304,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AWSCore.framework",
+      "AWSS3.framework",
+      "Appstatico.framework",
+      "CURLHandle.framework",
+      "FeedbackReporter.framework",
+      "KFS.framework",
+      "MSAL.framework",
+      "MSGraphClientSDK.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "PCloudSDKSwift.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "CloudMounterLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "burp-suite",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:16.384Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Burp Suite Community Edition.app (cask:burp-suite)",
+    "bundleId": "com.install4j.6592-1155-2163-3973.70",
+    "version": "20261216124245",
+    "shortVersion": "2026.12.4",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 744103066,
+    "physicalBytes": 745537536,
+    "fileCount": 644,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PortSwigger Ltd (N82YM748DZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Burp Browser Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "appId": "plezy",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:06.641Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Plezy.app (cask:plezy)",
+    "bundleId": "com.edde746.plezy",
+    "version": "160",
+    "shortVersion": "2.26.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 233945046,
+    "physicalBytes": 234819584,
+    "fileCount": 485,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Edvard Wikhall (G88U5B5783)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "Libass.framework",
+      "Libavcodec.framework",
+      "Libavdevice.framework",
+      "Libavfilter.framework",
+      "Libavformat.framework",
+      "Libavutil.framework",
+      "Libbluray.framework",
+      "Libcrypto.framework",
+      "Libdav1d.framework",
+      "Libdovi.framework",
+      "Libfreetype.framework",
+      "Libfribidi.framework",
+      "Libharfbuzz.framework",
+      "Libluajit.framework",
+      "Libmpv.framework",
+      "Libplacebo.framework",
+      "Libshaderc_combined.framework",
+      "Libssl.framework",
+      "Libswresample.framework",
+      "Libswscale.framework",
+      "Libuavs3d.framework",
+      "Libuchardet.framework",
+      "Libunibreak.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "auto_updater_macos.framework",
+      "lcms2.framework",
+      "objective_c.framework",
+      "sqlite3.framework",
+      "universal_gamepad.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

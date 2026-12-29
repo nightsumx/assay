@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "boltai",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:52.107Z",
+  "measuredAt": "2026-12-29T03:59:02.049Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/boltai.app",
+    "appPath": "/Applications/BoltAI.app (cask:boltai)",
     "bundleId": "co.podzim.boltai-mobile",
     "version": "309",
     "shortVersion": "3.2.2",
@@ -36,7 +36,9 @@
     "embeddedFrameworks": [
       "Sentry.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

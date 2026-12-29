@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "axure-rp",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:46.972Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Axure RP.app (cask:axure-rp)",
+    "bundleId": "com.axure.AxureRP11",
+    "version": "11.0.0.4150",
+    "shortVersion": null,
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 306358097,
+    "physicalBytes": 307826688,
+    "fileCount": 705,
+    "arch": "x86_64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Axure Software Solutions, Inc. (HUMW6UU796)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

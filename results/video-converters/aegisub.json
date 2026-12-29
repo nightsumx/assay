@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "aegisub",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:06.044Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aegisub.app (cask:aegisub)",
+    "bundleId": "com.aegisub.aegisub",
+    "version": "1",
+    "shortVersion": "3.5.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 75703333,
+    "physicalBytes": 75857920,
+    "fileCount": 71,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ryan Lucia (7NZK26BU3C)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

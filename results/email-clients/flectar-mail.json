@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "flectar-mail",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:55.664Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flectar Mail.app (cask:flectar-mail)",
+    "bundleId": "com.flectar.mail",
+    "version": "0.1.0",
+    "shortVersion": "0.1.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 263523966,
+    "physicalBytes": 263622656,
+    "fileCount": 43,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TOMAS ROMERO ROMERO (WT9TRY7PP7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "magic-switch",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:34.246Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Magic Switch.app (cask:magic-switch)",
+    "bundleId": "com.megamansec.magic-switch",
+    "version": "3005001",
+    "shortVersion": "3.5.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 7392577,
+    "physicalBytes": 7536640,
+    "fileCount": 71,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Joshua Rogers (LA3A27SJGR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

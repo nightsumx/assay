@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "op-studio",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:46.972Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OP Studio.app (cask:op-studio)",
+    "bundleId": "com.zseven-w.openpencil",
+    "version": "20261224.200524",
+    "shortVersion": "0.11.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 204306194,
+    "physicalBytes": 204333056,
+    "fileCount": 10,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shanghai Yixing Intelligence Technology Co., Ltd. (CYHUA8SZF6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

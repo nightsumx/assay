@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "bespoke",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:33.425Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bespoke Synth.app (cask:bespoke)",
+    "bundleId": "com.ryanchallinor.bespokesynth",
+    "version": "1.3.0",
+    "shortVersion": "1.3.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 237452691,
+    "physicalBytes": 252739584,
+    "fileCount": 6313,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ryan Challinor (J5RJ562GN5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

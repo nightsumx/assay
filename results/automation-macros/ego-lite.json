@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "ego-lite",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:34:03.673Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ego lite.app (cask:ego-lite)",
+    "bundleId": "com.citrolabs.ego.lite",
+    "version": "6.6.28",
+    "shortVersion": "0.6.6.28",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 461926694,
+    "physicalBytes": 462950400,
+    "fileCount": 829,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CITRO LABS PTE. LIMITED (JGQLC6YQYJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ego Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.citrolabs.ego.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "fido2-manage",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:53.302Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FIDO2.1 Security Key Management Tool.app (cask:fido2-manage)",
+    "bundleId": "com.token2.fido2-manager",
+    "version": null,
+    "shortVersion": "0.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 37953322,
+    "physicalBytes": 38547456,
+    "fileCount": 278,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: TOKEN2 MULTIFACTOR AUTHENTICATION PRODUCTS AND SERVICES LTD (BWF2GDTZ48)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

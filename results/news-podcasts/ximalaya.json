@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "ximalaya",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:26.971Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ximalaya.app (cask:ximalaya)",
+    "bundleId": "com.gemd.iting",
+    "version": "1789710648",
+    "shortVersion": "4.0.15",
+    "minMacOS": "10.11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 380655630,
+    "physicalBytes": 380940288,
+    "fileCount": 139,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Xi Da (Shanghai) Network Technology Co., Ltd. (AS4ANJJUVM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

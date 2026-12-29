@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "stability-matrix",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:35.273Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Stability Matrix.app (cask:stability-matrix)",
+    "bundleId": "ai.lykos.stabilitymatrix",
+    "version": "2.17.1",
+    "shortVersion": "2.17.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 297442949,
+    "physicalBytes": 298270720,
+    "fileCount": 450,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Lykos LLC (78LBV9V26G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

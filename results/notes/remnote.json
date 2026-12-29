@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "remnote",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:42.369Z",
+  "measuredAt": "2026-12-29T05:33:03.286Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/remnote.app",
+    "appPath": "/Applications/RemNote.app (cask:remnote)",
     "bundleId": "io.remnote",
-    "version": "1.30.24.662172",
-    "shortVersion": "1.30.24",
+    "version": "1.30.29.664187",
+    "shortVersion": "1.30.29",
     "minMacOS": "13.0.0",
     "isAgentDaemon": false,
-    "logicalBytes": 745016816,
-    "physicalBytes": 746389504,
+    "logicalBytes": 745385163,
+    "physicalBytes": 776286208,
     "fileCount": 458,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -37,7 +37,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "appId": "cleanmymac-zh",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:55.182Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CleanMyMac X Chinese.app (cask:cleanmymac-zh)",
+    "bundleId": "com.macpaw.zh.CleanMyMac4",
+    "version": "41515.0.2611111726",
+    "shortVersion": "4.15.15",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 274710455,
+    "physicalBytes": 277336064,
+    "fileCount": 1437,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MacPaw Way Ltd (S8EX82NJP6)",
+    "staticTelemetrySdks": [
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Analytics.framework",
+      "Announcements.framework",
+      "CMMCoreModule.framework",
+      "CMMFoundation.framework",
+      "CMMMainAppUI.framework",
+      "CMMNotifications.framework",
+      "CMMSharedResources.framework",
+      "CMMStorage.framework",
+      "CMMUIKit.framework",
+      "CMMemory.framework",
+      "CocoaLumberjack.framework",
+      "DatabaseKit.framework",
+      "DevMateKit.framework",
+      "DifferenceKit.framework",
+      "FMPFeedbackForm.framework",
+      "GRDB.framework",
+      "HealthService.framework",
+      "IssuesReporter.framework",
+      "LoggerKit.framework",
+      "MacPawAccount.framework",
+      "MacPawAccountForDevMate.framework",
+      "MalwareMailboxRoutines.framework",
+      "MalwareMonitoringRoutines.framework",
+      "MalwareRulesRoutines.framework",
+      "MalwareScanningRoutines.framework",
+      "NFRMetrics.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "PANEngine.framework",
+      "PANMalwareDatabase.framework",
+      "PermissionsKit.framework",
+      "PreferencesUI.framework",
+      "PrivilegedRoutines.framework",
+      "SQLCipher.framework",
+      "Sentry.framework",
+      "SnapKit.framework",
+      "Sparkle.framework",
+      "SystemPermissionsKit.framework",
+      "SystemReporting.framework",
+      "ToolsKit.framework",
+      "ToolsKitObjc.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework",
+      "YaraObjective.framework"
+    ],
+    "loginItems": [
+      "CleanMyMac X HealthMonitor.app",
+      "CleanMyMac-X Menu.app"
+    ],
+    "privilegedHelpers": [
+      "com.macpaw.zh.CleanMyMac4.Agent"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

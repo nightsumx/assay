@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "reflector",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:02.629Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Reflector.app (cask:reflector)",
+    "bundleId": "com.squirrels.Reflector-4",
+    "version": "353",
+    "shortVersion": "4.1.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 109003835,
+    "physicalBytes": 110411776,
+    "fileCount": 615,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Squirrels LLC (67X2M9MT5G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Reflector 4 Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

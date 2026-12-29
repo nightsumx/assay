@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "block-buzz",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:44.830Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Buzz.app (cask:block-buzz)",
+    "bundleId": "xyz.block.buzz.app",
+    "version": "0.5.30",
+    "shortVersion": "0.5.30",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 253200589,
+    "physicalBytes": 253222912,
+    "fileCount": 11,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Block, Inc. (EYF346PHUG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

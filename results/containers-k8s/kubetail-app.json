@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "kubetail-app",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:27:00.846Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kubetail.app (cask:kubetail-app)",
+    "bundleId": "com.kubetail.desktop",
+    "version": "0.1.2",
+    "shortVersion": "0.1.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 175438770,
+    "physicalBytes": 175448064,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Andres Morey (4QSJQLWU67)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

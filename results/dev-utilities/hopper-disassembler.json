@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "hopper-disassembler",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:51.739Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hopper Disassembler.app (cask:hopper-disassembler)",
+    "bundleId": "com.cryptic-apps.hopper-web-4",
+    "version": "42.6320128",
+    "shortVersion": "6.7.0-demo",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 72381643,
+    "physicalBytes": 72945664,
+    "fileCount": 259,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cryptic Apps (2AMA2753NF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "framer",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:47.017Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Framer.app (cask:framer)",
+    "bundleId": "com.framer.electron",
+    "version": "2026.48.1",
+    "shortVersion": "2026.48.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 324488315,
+    "physicalBytes": 337395712,
+    "fileCount": 318,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Framer B.V. (JZ2M63CZ28)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

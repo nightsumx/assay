@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "commander-one",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:17.358Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Commander One.app (cask:commander-one)",
+    "bundleId": "com.eltima.cmd1",
+    "version": "4006",
+    "shortVersion": "3.18",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 145692400,
+    "physicalBytes": 147070976,
+    "fileCount": 739,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AWSCore.framework",
+      "AWSS3.framework",
+      "Appstatico.framework",
+      "CURLHandle.framework",
+      "FeedbackReporter.framework",
+      "HexFiend.framework",
+      "KFS.framework",
+      "MSAL.framework",
+      "MSGraphClientSDK.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "PCloudSDKSwift.framework",
+      "PSMTabBarControl.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "TCXCore.framework",
+      "UniversalDetector.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

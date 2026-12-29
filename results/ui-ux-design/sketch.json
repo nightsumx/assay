@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "appId": "sketch",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:19:01.014Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sketch.app (cask:sketch)",
+    "bundleId": "com.bohemiancoding.sketch3",
+    "version": "231087",
+    "shortVersion": "2026.2.1",
+    "minMacOS": "14.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 196176171,
+    "physicalBytes": 198037504,
+    "fileCount": 913,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Bohemian Coding (WUGMZZ5K46)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Algorithms_-79BF82D738C97CDC_PackageProduct.framework",
+      "BCFoundation.framework",
+      "BCLayerList.framework",
+      "Bugsnag.framework",
+      "Chocolat.framework",
+      "Clipper.framework",
+      "CocoaScript.framework",
+      "Collections_47BB0D94F2814A8A_PackageProduct.framework",
+      "CombineSchedulers_-54F188414C11E20_PackageProduct.framework",
+      "ConcurrencyExtras_-2B4B167800F2E3ED_PackageProduct.framework",
+      "Flex_5CCDA29C3_PackageProduct.framework",
+      "GCDWebServers.framework",
+      "MarinaCore_6D6E4F76717E27EB_PackageProduct.framework",
+      "PeertalkMac.framework",
+      "RealModule_20918C39686D2FF4_PackageProduct.framework",
+      "SecureReceiptKit.framework",
+      "SharedEditing.framework",
+      "ShortcutRecorder.framework",
+      "SketchAnnotations.framework",
+      "SketchCloudKit.framework",
+      "SketchControllers.framework",
+      "SketchFeatureFlags.framework",
+      "SketchMirrorServerKit.framework",
+      "SketchMirrorTalk.framework",
+      "SketchModel.framework",
+      "SketchPDF.framework",
+      "SketchPluginManager.framework",
+      "SketchPrototyping.framework",
+      "SketchQL.framework",
+      "SketchRendering.framework",
+      "SketchSVG.framework",
+      "Sparkle.framework",
+      "SparseSetModule_-897CEF4B6B50FF1_PackageProduct.framework",
+      "XCTestDynamicOverlay_6187313334988FF6_PackageProduct.framework",
+      "Zxcvbn.framework",
+      "yoga_93A40DCF4_PackageProduct.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

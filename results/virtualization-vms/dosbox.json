@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dosbox",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:30.933Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DOSBox.app (cask:dosbox)",
+    "bundleId": "com.dosbox.dosbox",
+    "version": "0.74-3-3",
+    "shortVersion": ".74-3-3",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 11038263,
+    "physicalBytes": 11055104,
+    "fileCount": 6,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dominik Reichardt (5PRK96AWD5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

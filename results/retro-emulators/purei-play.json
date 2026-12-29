@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "purei-play",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:06.560Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Play!.app (cask:purei-play)",
+    "bundleId": "com.virtualapplications.Play",
+    "version": "01-01-2026",
+    "shortVersion": "0.72",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 76337681,
+    "physicalBytes": 76660736,
+    "fileCount": 114,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtSvg.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Les Logiciels RedoApps Inc. (YXKF5365BY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

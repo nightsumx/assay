@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dcp-o-matic-combiner",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:06.391Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DCP-o-matic-combiner.app (cask:dcp-o-matic-combiner)",
+    "bundleId": "com.dcpomatic.combiner",
+    "version": "2.18.53",
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 380225493,
+    "physicalBytes": 380985344,
+    "fileCount": 436,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Carl Hetherington (R82DXSR997)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "arctic",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:06.321Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Arctic.app (cask:arctic)",
+    "bundleId": "video.hedge.Arctic.Mac",
+    "version": "76",
+    "shortVersion": "26.2.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 24836070,
+    "physicalBytes": 26001408,
+    "fileCount": 585,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The Sync Factory (A43D9X8EYU)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CDEvents.framework",
+      "CocoaLumberjack.framework",
+      "DCOAboutWindow.framework",
+      "DCOTransparentScroller.framework",
+      "FMDB.framework",
+      "HSDLicenseController.framework",
+      "HSDSharedCategories.framework",
+      "HSDUpdateController.framework",
+      "Keys.framework",
+      "LetsMove.framework",
+      "MASPreferences.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

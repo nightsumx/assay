@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "fanbar",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:52.804Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FanBar.app (cask:fanbar)",
+    "bundleId": "local.fanbar.app",
+    "version": "48",
+    "shortVersion": "0.16.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 38616543,
+    "physicalBytes": 38903808,
+    "fileCount": 131,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: JiangLin He (64S5F787T9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "local.fanbar.helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

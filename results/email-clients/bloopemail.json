@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "bloopemail",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:55.144Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bloop.email.app (cask:bloopemail)",
+    "bundleId": "email.bloop.app",
+    "version": "168",
+    "shortVersion": "1.8.30",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 149866716,
+    "physicalBytes": 150704128,
+    "fileCount": 316,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Pranav Patel (RC74LQ8PFR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BloopMailFFI.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

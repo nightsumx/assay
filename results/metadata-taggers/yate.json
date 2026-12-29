@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "yate",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:12.111Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Yate.app (cask:yate)",
+    "bundleId": "com.2manyrobots.Yate",
+    "version": "13141",
+    "shortVersion": "10.2",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 41864584,
+    "physicalBytes": 44474368,
+    "fileCount": 1206,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 2ManyRobots (KJ378JWA8Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

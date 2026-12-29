@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "mochi-diffusion",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:25.698Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mochi Diffusion.app (cask:mochi-diffusion)",
+    "bundleId": "com.joshua-park.Mochi-Diffusion",
+    "version": "1056",
+    "shortVersion": "7.0",
+    "minMacOS": "15.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 24295137,
+    "physicalBytes": 24530944,
+    "fileCount": 106,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Graham Bing (9VV558X8J3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

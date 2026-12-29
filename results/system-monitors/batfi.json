@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "batfi",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:50.915Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BatFi.app (cask:batfi)",
+    "bundleId": "software.micropixels.BatFi",
+    "version": "286",
+    "shortVersion": "4.2.1",
+    "minMacOS": "14.8",
+    "isAgentDaemon": true,
+    "logicalBytes": 17705503,
+    "physicalBytes": 18161664,
+    "fileCount": 213,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adam Rozynski (YL78V8PY6H)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LetsMove.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

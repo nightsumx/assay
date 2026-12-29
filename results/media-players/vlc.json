@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "vlc",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:12:37.623Z",
+  "measuredAt": "2026-12-29T05:32:30.951Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/vlc.app",
+    "appPath": "/Applications/VLC.app (cask:vlc)",
     "bundleId": "org.videolan.vlc",
     "version": "3.0.24",
     "shortVersion": "3.0.24",
@@ -33,7 +33,9 @@
       "Breakpad.framework",
       "Growl.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

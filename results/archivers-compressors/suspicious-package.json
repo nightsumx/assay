@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "suspicious-package",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:57.376Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Suspicious Package.app (cask:suspicious-package)",
+    "bundleId": "com.mothersruin.SuspiciousPackageApp",
+    "version": "1311.4",
+    "shortVersion": "4.6.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 18266056,
+    "physicalBytes": 19091456,
+    "fileCount": 350,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Randy Saldinger (936EB786NH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MRSAppKit.framework",
+      "MRSFoundation.framework",
+      "MRSGraphics.framework",
+      "SuspiciousPackageCore.framework",
+      "SuspiciousPackageCoreUI.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

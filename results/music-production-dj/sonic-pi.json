@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "sonic-pi",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:26.647Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sonic Pi.app (cask:sonic-pi)",
+    "bundleId": "net.sonic-pi.app",
+    "version": "4.6.0",
+    "shortVersion": "4.6.0",
+    "minMacOS": "13",
+    "isAgentDaemon": false,
+    "logicalBytes": 454316169,
+    "physicalBytes": 510984192,
+    "fileCount": 21397,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Samuel Aaron (MM65S3L4NG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

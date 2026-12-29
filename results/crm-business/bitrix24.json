@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "bitrix24",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:47.375Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bitrix24.app (cask:bitrix24)",
+    "bundleId": "com.bitrixsoft.bitrix24desktop",
+    "version": "24.0.37.92",
+    "shortVersion": "24.0.37",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 851247500,
+    "physicalBytes": 852207616,
+    "fileCount": 798,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Native macOS bundle"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitrix, Inc. (5B3T3A994N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Bitrix24 Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

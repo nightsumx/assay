@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "free42-decimal",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:13.804Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Free42 Decimal.app (cask:free42-decimal)",
+    "bundleId": "com.thomasokken.Free42b",
+    "version": "3.5.7",
+    "shortVersion": "35.7",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 8020982,
+    "physicalBytes": 8056832,
+    "fileCount": 25,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Thomas Okken (F4D88K2P5W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

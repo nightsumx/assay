@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "changes",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:26.492Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Changes.app (cask:changes)",
+    "bundleId": "dev.aoyama.changes",
+    "version": "1",
+    "shortVersion": "2.5",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 5780906,
+    "physicalBytes": 5795840,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Makoto Aoyama (JRA6VW2DG4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "goodsync",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:48.957Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GoodSync.app (cask:goodsync)",
+    "bundleId": "com.sibersystems.goodsyncmac2000",
+    "version": "12.12.1.1",
+    "shortVersion": "12.12.1.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 153716394,
+    "physicalBytes": 156213248,
+    "fileCount": 972,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Siber Systems (924KXEUXP3)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "gs-sm-launcher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

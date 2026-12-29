@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "freedom",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:50.395Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Freedom.app (cask:freedom)",
+    "bundleId": "com.80pct.FreedomPlatform",
+    "version": "2452",
+    "shortVersion": "2.26.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 34583425,
+    "physicalBytes": 34910208,
+    "fileCount": 156,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Eighty Percent Solutions Corporation (G9EM2MUFVT)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FastSocket.framework",
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "SocketIO.framework",
+      "Sparkle.framework",
+      "Starscream.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.80pct.FreedomHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

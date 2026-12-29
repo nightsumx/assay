@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "vivaldi",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:57:22.628Z",
+  "measuredAt": "2026-12-29T04:39:12.044Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/vivaldi.app",
+    "appPath": "/Applications/Vivaldi.app (cask:vivaldi)",
     "bundleId": "com.vivaldi.Vivaldi",
     "version": "8.3.4191.64",
     "shortVersion": "8.3.4191.64",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 743165242,
-    "physicalBytes": 746872832,
+    "physicalBytes": 758693888,
     "fileCount": 1440,
     "arch": "universal",
     "runtimeStack": "chromium-cef",
@@ -32,7 +32,9 @@
     "embeddedFrameworks": [
       "Sparkle.framework",
       "Vivaldi Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

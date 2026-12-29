@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "android-performance-analyzer",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:20.652Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Android Performance Analyzer.app (cask:android-performance-analyzer)",
+    "bundleId": "com.google.android.performance.analyzer",
+    "version": "IC-263.7307.200",
+    "shortVersion": "1.0.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 1570057805,
+    "physicalBytes": 1572782080,
+    "fileCount": 1255,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Google LLC (EQHXZ8M8AV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "plus42-binary",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:16.355Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Plus42 Binary.app (cask:plus42-binary)",
+    "bundleId": "com.thomasokken.Plus42",
+    "version": "1.5.7",
+    "shortVersion": "15.7",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 13225227,
+    "physicalBytes": 13254656,
+    "fileCount": 23,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Thomas Okken (F4D88K2P5W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

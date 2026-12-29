@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "orion",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:57:01.593Z",
+  "measuredAt": "2026-12-29T04:39:02.988Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/orion.app",
+    "appPath": "/Applications/Orion.app (cask:orion)",
     "bundleId": "com.kagi.kagimacOS",
-    "version": "155",
-    "shortVersion": "1.1.6",
+    "version": "156",
+    "shortVersion": "1.1.7",
     "minMacOS": "15.0",
     "isAgentDaemon": false,
-    "logicalBytes": 610712172,
-    "physicalBytes": 614354944,
+    "logicalBytes": 611718779,
+    "physicalBytes": 615362560,
     "fileCount": 1439,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
@@ -38,7 +38,9 @@
       "WebKit.framework",
       "WebKitLegacy.framework",
       "ZIPFoundation.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

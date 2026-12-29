@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "xbar",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:34:05.517Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/xbar.app (cask:xbar)",
+    "bundleId": "com.xbarapp.app",
+    "version": "v2.1.7-beta",
+    "shortVersion": "v2.1.7-beta",
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 25142255,
+    "physicalBytes": 25149440,
+    "fileCount": 4,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mat Ryer (N3H5B92L5N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

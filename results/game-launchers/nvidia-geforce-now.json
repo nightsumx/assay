@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "nvidia-geforce-now",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:59.849Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/NVIDIA GeForce NOW.app (cask:nvidia-geforce-now)",
+    "bundleId": "com.nvidia.gfnpc.mall",
+    "version": "2.0.91.121",
+    "shortVersion": "2.0.91.121",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 911288664,
+    "physicalBytes": 912265216,
+    "fileCount": 430,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NVIDIA Corporation (6KR3T733EC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "SDL2.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

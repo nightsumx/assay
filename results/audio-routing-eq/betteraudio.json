@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "betteraudio",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:26.397Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BetterAudio.app (cask:betteraudio)",
+    "bundleId": "pro.betteraudio.BetterAudio",
+    "version": "20",
+    "shortVersion": "26.6.2",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 19965263,
+    "physicalBytes": 20013056,
+    "fileCount": 20,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Artur Rok (N529W98U62)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

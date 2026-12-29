@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "cate",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:24.015Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cate.app (cask:cate)",
+    "bundleId": "com.cate.app",
+    "version": "2.1.3",
+    "shortVersion": "2.1.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1057207800,
+    "physicalBytes": 1059606528,
+    "fileCount": 781,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Paul Horn (F7PH54XQ6J)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "amazon-photos",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:35:54.390Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Amazon Photos.app (cask:amazon-photos)",
+    "bundleId": "com.amazon.clouddrive.mac",
+    "version": "36",
+    "shortVersion": "11.3.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 148416433,
+    "physicalBytes": 151056384,
+    "fileCount": 1016,
+    "arch": "x86_64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AMZN Mobile LLC (94KV3E626L)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

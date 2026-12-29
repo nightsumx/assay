@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "rize",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:33.138Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Rize.app (cask:rize)",
+    "bundleId": "io.rize",
+    "version": "3.0.183",
+    "shortVersion": "3.0.183",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 338360169,
+    "physicalBytes": 342126592,
+    "fileCount": 1352,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rize Labs, Inc (3Y3295MGQ6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

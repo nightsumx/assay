@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "finicky",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:54.714Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Finicky.app (cask:finicky)",
+    "bundleId": "se.johnste.finicky",
+    "version": "4.2.2",
+    "shortVersion": "4.2.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 58442603,
+    "physicalBytes": 58449920,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: John Sterling (C3XWNKDP3M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

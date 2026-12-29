@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "protonvpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:26.926Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProtonVPN.app (cask:protonvpn)",
+    "bundleId": "ch.protonvpn.mac",
+    "version": "3624198.2610060731",
+    "shortVersion": "6.5.2",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 244764559,
+    "physicalBytes": 248549376,
+    "fileCount": 1393,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: ProtonVPN AG (J6S6Q257EK)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "GoLibs.framework",
+      "Lottie.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "ProtonVPNStarter.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

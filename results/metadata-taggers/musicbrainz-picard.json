@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "musicbrainz-picard",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:27.607Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MusicBrainz Picard.app (cask:musicbrainz-picard)",
+    "bundleId": "org.musicbrainz.Picard",
+    "version": "3.0.6",
+    "shortVersion": "3.0.6",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 140195241,
+    "physicalBytes": 141455360,
+    "fileCount": 685,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MetaBrainz Foundation Inc. (8D89TSJ88H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtPdf.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

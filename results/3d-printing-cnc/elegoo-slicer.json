@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "elegoo-slicer",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:43:54.587Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ElegooSlicer.app (cask:elegoo-slicer)",
+    "bundleId": "com.elegoo3d.elegoo-slicer",
+    "version": "",
+    "shortVersion": "1.5.3.5",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 389291096,
+    "physicalBytes": 431902720,
+    "fileCount": 15240,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shenzhen Elegoo Technology Co.,ltd (C7W64RUDX8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AgoraRtmKit.framework",
+      "aosl.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

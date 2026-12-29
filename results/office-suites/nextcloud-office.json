@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "nextcloud-office",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:02:04.281Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Nextcloud Office.app (cask:nextcloud-office)",
+    "bundleId": "asc.nextcloud-office.Nextcloud-Office",
+    "version": "9.3.10",
+    "shortVersion": "9.3.10",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1531164425,
+    "physicalBytes": 1569529856,
+    "fileCount": 19167,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nextcloud GmbH (NKUJUXUJ3B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "Sparkle.framework",
+      "ascdocumentscore.framework",
+      "ooxmlsignature.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

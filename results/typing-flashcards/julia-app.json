@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "julia-app",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:23.482Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Julia.app (cask:julia-app)",
+    "bundleId": "org.julialang.launcherapp",
+    "version": "1.13.6",
+    "shortVersion": "1.13.6",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 811134009,
+    "physicalBytes": 827080704,
+    "fileCount": 5733,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Julia Computing LLC (A427R7F42H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "reqable",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:53:20.280Z",
+  "measuredAt": "2026-12-29T03:45:36.688Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Reqable.app",
     "bundleId": "com.reqable.macosx",
@@ -63,18 +63,20 @@
       "tray_manager.framework",
       "url_launcher_macos.framework",
       "window_size.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 111,
+    "idleFootprintBytes": 227787776,
+    "idleRssBytes": 165380096,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "cold-start-ms": null

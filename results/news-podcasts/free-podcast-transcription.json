@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "free-podcast-transcription",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:12.820Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Free Podcast Transcription.app (cask:free-podcast-transcription)",
+    "bundleId": "com.spreaker.freepodcasttranscription",
+    "version": "20230417.152948",
+    "shortVersion": "0.0.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 31879265,
+    "physicalBytes": 31891456,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Spreaker Inc (GG64U8YQ23)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

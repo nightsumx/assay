@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "atlas-app",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:58:56.950Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Atlas.app (cask:atlas-app)",
+    "bundleId": "dev.atlas.ide",
+    "version": "0.6.0",
+    "shortVersion": "0.6.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 187744106,
+    "physicalBytes": 187772928,
+    "fileCount": 12,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adib Mohsin (PLKDA3WBJJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

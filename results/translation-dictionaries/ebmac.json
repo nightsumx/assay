@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ebmac",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:42:49.438Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/EBMac.app (cask:ebmac)",
+    "bundleId": "info.ebstudio.EBMac",
+    "version": "1",
+    "shortVersion": "1.47.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 27690271,
+    "physicalBytes": 27959296,
+    "fileCount": 127,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hirohisa Ishida (BH8N9EVJ8V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

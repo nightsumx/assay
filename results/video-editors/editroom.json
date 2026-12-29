@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "editroom",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:11.374Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Editroom.app (cask:editroom)",
+    "bundleId": "com.wonderassembly.Editroom",
+    "version": "50",
+    "shortVersion": "1.7.2",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 28166659,
+    "physicalBytes": 28295168,
+    "fileCount": 68,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wonder Assembly LLC (3E4X3B9Z9T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

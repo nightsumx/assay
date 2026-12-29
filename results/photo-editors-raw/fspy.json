@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "fspy",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:04.883Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/fSpy.app (cask:fspy)",
+    "bundleId": "com.stuffmatic.fspy",
+    "version": "1.0.3",
+    "shortVersion": "1.0.3",
+    "minMacOS": "10.9.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 139101893,
+    "physicalBytes": 139505664,
+    "fileCount": 191,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Per Gantelius (9EZNG47GFC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

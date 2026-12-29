@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "livebook",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:21.418Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Livebook.app (cask:livebook)",
+    "bundleId": "dev.livebook.Livebook",
+    "version": "0.19.13",
+    "shortVersion": "0.19.13",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 147401255,
+    "physicalBytes": 158130176,
+    "fileCount": 4989,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: José Valim (TMUUX657FU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

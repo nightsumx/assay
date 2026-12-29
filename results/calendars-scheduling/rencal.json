@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "rencal",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:31.409Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/renCal.app (cask:rencal)",
+    "bundleId": "org.ren.rencal",
+    "version": "0.10.1",
+    "shortVersion": "0.10.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 36073475,
+    "physicalBytes": 36093952,
+    "fileCount": 11,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tristan Henriksson Edwards (32B4PT2579)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

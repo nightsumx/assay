@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "stremio",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:07.903Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Stremio.app (cask:stremio)",
+    "bundleId": "com.westbridge.stremio5-mac",
+    "version": "5.1.26",
+    "shortVersion": "5.1.26",
+    "minMacOS": "10.13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 271700174,
+    "physicalBytes": 271900672,
+    "fileCount": 83,
+    "arch": "arm64",
+    "runtimeStack": "native-rust",
+    "stackEvidence": [
+      "Rust Mach-O binary"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: West Bridge Ltd (BH62GT22G7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

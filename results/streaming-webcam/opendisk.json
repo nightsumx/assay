@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "opendisk",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:48.979Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenDisk.app (cask:opendisk)",
+    "bundleId": "ideals.OpenDisk",
+    "version": "46",
+    "shortVersion": "1.7",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 11897876,
+    "physicalBytes": 12271616,
+    "fileCount": 175,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Andrei Golli (3NT3PH4U3S)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

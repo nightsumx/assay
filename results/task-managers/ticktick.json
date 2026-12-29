@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "appId": "ticktick",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:39:05.499Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TickTick.app (cask:ticktick)",
+    "bundleId": "com.TickTick.task.mac",
+    "version": "930",
+    "shortVersion": "8.2.70",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 333891016,
+    "physicalBytes": 337203200,
+    "fileCount": 1583,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Appest Limited (75TY9UT8AY)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "AppAuth.framework",
+      "AppestKit.framework",
+      "Bugsnag.framework",
+      "CocoaLumberjack.framework",
+      "Crossroad.framework",
+      "DataCompression.framework",
+      "GRDB.framework",
+      "GTMAppAuth.framework",
+      "GTMSessionFetcher.framework",
+      "Highlightr.framework",
+      "KotlinMultiplatform.framework",
+      "KotlinMultiplatformAll.framework",
+      "MASShortcut.framework",
+      "PromiseKit.framework",
+      "SDWebImage.framework",
+      "SSZipArchive.framework",
+      "SnapKit.framework",
+      "Sparkle.framework",
+      "Starscream.framework",
+      "SwiftyBeaver.framework",
+      "SwiftyJSON.framework",
+      "SwiftyStoreKit.framework",
+      "Swinject.framework",
+      "TTBaseKit.framework",
+      "TTCalendarKit.framework",
+      "TTCoreDataPod.framework",
+      "TTFilterKit.framework",
+      "TTGRDBPod.framework",
+      "TTJSONMappingPod.framework",
+      "TTModelsPod.framework",
+      "TTRecurrenceKit.framework",
+      "TTiCalKit.framework",
+      "TickTickKit.framework",
+      "TickTickSiriKit.framework",
+      "dsBridge.framework",
+      "nlp_macOS.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

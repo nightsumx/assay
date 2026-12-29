@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "clarc",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:45.954Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clarc.app (cask:clarc)",
+    "bundleId": "com.idealapp.Clarc",
+    "version": "44",
+    "shortVersion": "2.1.1",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 16392589,
+    "physicalBytes": 16568320,
+    "fileCount": 88,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TNEAR inc. (27WJDMWS6V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "ardia",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:50.364Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ardia.app (cask:ardia)",
+    "bundleId": "com.ardia.browser",
+    "version": "177",
+    "shortVersion": "0.2.53",
+    "minMacOS": "14",
+    "isAgentDaemon": false,
+    "logicalBytes": 472920157,
+    "physicalBytes": 476626944,
+    "fileCount": 1320,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: mantra patel (U5L5T3NGVV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

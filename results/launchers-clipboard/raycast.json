@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "raycast",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:17.361Z",
+  "measuredAt": "2026-12-29T03:48:34.195Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Raycast.app",
     "bundleId": "com.raycast.macos",
@@ -34,18 +34,22 @@
     "embeddedFrameworks": [
       "SoulverCore.framework",
       "SplineRuntime.framework"
-    ]
+    ],
+    "loginItems": [
+      "RaycastLauncher.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 293,
+    "idleFootprintBytes": 65011712,
+    "idleRssBytes": 187957248,
+    "idleCpuPercent": 8.5,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

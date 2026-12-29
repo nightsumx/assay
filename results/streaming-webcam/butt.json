@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "butt",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:44.461Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Broadcast Using This Tool.app (cask:butt)",
+    "bundleId": "de.danielnoethen.butt",
+    "version": "1.47.0",
+    "shortVersion": "1.47.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 25511335,
+    "physicalBytes": 25542656,
+    "fileCount": 14,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Noethen (HA7C97NQBT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "quicktune",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:30.194Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/QuickTune.app (cask:quicktune)",
+    "bundleId": "com.marioaguzman.QuickTune",
+    "version": "17",
+    "shortVersion": "7.7.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 11787287,
+    "physicalBytes": 12218368,
+    "fileCount": 190,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mario Guzman (4N3K4K49FN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

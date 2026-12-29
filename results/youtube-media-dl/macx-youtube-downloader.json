@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "macx-youtube-downloader",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:37:56.991Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacX YouTube Downloader.app (cask:macx-youtube-downloader)",
+    "bundleId": "com.digiarty.youtubedownloader5",
+    "version": "2026121001",
+    "shortVersion": "5.5.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 64642189,
+    "physicalBytes": 65777664,
+    "fileCount": 583,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Digiarty Software, Inc. (Q5K8LAV554)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CocoaHTTPServer.framework",
+      "CocoaLumberjack.framework",
+      "DigiartyPublic.framework",
+      "VideoDownloader.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

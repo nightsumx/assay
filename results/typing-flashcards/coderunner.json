@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "coderunner",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:11.553Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CodeRunner.app (cask:coderunner)",
+    "bundleId": "com.krill.CodeRunner",
+    "version": "68412",
+    "shortVersion": "4.6",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 326414873,
+    "physicalBytes": 338956288,
+    "fileCount": 630,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nikolai Krill (R4GD98AJF9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

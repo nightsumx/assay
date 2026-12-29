@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "asset-catalog-tinkerer",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:35.024Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Asset Catalog Tinkerer.app (cask:asset-catalog-tinkerer)",
+    "bundleId": "br.com.guilhermerambo.Asset-Catalog-Tinkerer",
+    "version": "290",
+    "shortVersion": "2.9",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 6601901,
+    "physicalBytes": 7069696,
+    "fileCount": 202,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: GUILHERME RAMBO (8C7439RJLG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ACS.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

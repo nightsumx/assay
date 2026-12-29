@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "douyin",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:40.241Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Douyin.app (cask:douyin)",
+    "bundleId": "com.bytedance.douyin.desktop",
+    "version": "014320",
+    "shortVersion": "8.8.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 823835750,
+    "physicalBytes": 826388480,
+    "fileCount": 859,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Beijing Bytedance Network Technology Co., Ltd. (JH23ZR9LF5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "Parfait.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework",
+      "TTFFmpeg.framework",
+      "UniPlayer.framework",
+      "boringssl.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

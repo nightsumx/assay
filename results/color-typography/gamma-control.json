@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "gamma-control",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:12.129Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gamma Control.app (cask:gamma-control)",
+    "bundleId": "ca.michelf.GammaControl.6",
+    "version": "6051",
+    "shortVersion": "6.3.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 2300236,
+    "physicalBytes": 2433024,
+    "fileCount": 51,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Michel Fortin (R5LCPCXJPZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "Gamma Control Launcher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

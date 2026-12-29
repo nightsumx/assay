@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "spokenly",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:25.939Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Spokenly.app (cask:spokenly)",
+    "bundleId": "app.spokenly",
+    "version": "11080",
+    "shortVersion": "2.36.19",
+    "minMacOS": "13.3",
+    "isAgentDaemon": true,
+    "logicalBytes": 57190150,
+    "physicalBytes": 57417728,
+    "fileCount": 115,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vadim Akhmerov (E225268FKL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MediaRemoteAdapter.framework",
+      "Sparkle.framework",
+      "whisper.framework"
+    ],
+    "loginItems": [
+      "SpokenlyMacAutolaunch.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

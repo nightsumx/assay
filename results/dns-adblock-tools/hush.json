@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "hush",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:22.517Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hush.app (cask:hush)",
+    "bundleId": "se.oblador.Hush",
+    "version": "8",
+    "shortVersion": "1.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2289098,
+    "physicalBytes": 2314240,
+    "fileCount": 11,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Oblador AB (H28Z7NT4JR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

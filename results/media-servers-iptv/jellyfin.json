@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "jellyfin",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:00:56.406Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Jellyfin.app (cask:jellyfin)",
+    "bundleId": "Jellyfin.Server",
+    "version": "12.4",
+    "shortVersion": "12.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 365979852,
+    "physicalBytes": 372068352,
+    "fileCount": 2840,
+    "arch": "universal",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Anthony Lavado (6YC6EAV7ES)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

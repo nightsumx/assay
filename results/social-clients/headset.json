@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "headset",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:12.396Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Headset.app (cask:headset)",
+    "bundleId": "co.headsetapp.app",
+    "version": "4.2.1",
+    "shortVersion": "4.2.1",
+    "minMacOS": "10.11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 265764547,
+    "physicalBytes": 278958080,
+    "fileCount": 117,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Ravina (4BJNEK4V69)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

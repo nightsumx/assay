@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "charles",
+  "category": "api-network-debug",
+  "measuredAt": "2026-12-29T04:38:13.250Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Charles.app (cask:charles)",
+    "bundleId": "com.xk72.Charles",
+    "version": "5.2.4",
+    "shortVersion": "5.2.4",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 131074728,
+    "physicalBytes": 131354624,
+    "fileCount": 124,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: XK72 Limited (9A5PCU4FSD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.xk72.charles.ProxyHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "req_overhead_ms": null
+  }
+}

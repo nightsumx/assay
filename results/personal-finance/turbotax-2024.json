@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "turbotax-2024",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:24.504Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TurboTax 2024.app (cask:turbotax-2024)",
+    "bundleId": "com.intuit.turbotax.2024",
+    "version": "2024.r60.087",
+    "shortVersion": "2024.r60.087",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 772108360,
+    "physicalBytes": 790302720,
+    "fileCount": 9014,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Intuit Inc. (G4SSPX3CBL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "AnalyticsSDK.framework",
+      "KSCrash.framework",
+      "MacDesktopAppShell.framework",
+      "SBJson.framework",
+      "ScreenShare.framework",
+      "ScreenShareUX.framework",
+      "Sparkle.framework",
+      "TrustDefender.framework",
+      "ZMVideoSDK.framework",
+      "ZoomTask.framework",
+      "ZoomVideoSDKMeetingBridge.framework",
+      "cmmbiz.framework",
+      "cmmlib.framework",
+      "curl64.framework",
+      "libcmlFramework.framework",
+      "nydus.framework",
+      "protobuf.framework",
+      "tp.framework",
+      "util.framework",
+      "viper.framework",
+      "zEventTracker.framework",
+      "zNetUtils.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

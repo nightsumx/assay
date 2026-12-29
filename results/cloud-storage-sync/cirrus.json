@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cirrus",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:40.879Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cirrus.app (cask:cirrus)",
+    "bundleId": "co.eclecticlight.CirrusMac",
+    "version": "44",
+    "shortVersion": "1.17",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 9521141,
+    "physicalBytes": 9695232,
+    "fileCount": 74,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Howard Oakley (QWY4LRW926)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "cloud189",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:51.933Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cloud189.app (cask:cloud189)",
+    "bundleId": "21cn.cloud.dist",
+    "version": "1.1.0",
+    "shortVersion": "1.1.0",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 219139335,
+    "physicalBytes": 233701376,
+    "fileCount": 5024,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 21CN Corporation Limited (Z429JQWA8Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

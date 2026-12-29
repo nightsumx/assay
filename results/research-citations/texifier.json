@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "texifier",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:28.643Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Texifier.app (cask:texifier)",
+    "bundleId": "com.vallettaventures.Texpad",
+    "version": "855",
+    "shortVersion": "1.9.33",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 69138727,
+    "physicalBytes": 72089600,
+    "fileCount": 1085,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Valletta Ventures (UK) Ltd (4R4V82SR58)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

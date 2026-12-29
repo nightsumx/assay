@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "focusrite-control-2",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:30.193Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Focusrite Control 2.app (cask:focusrite-control-2)",
+    "bundleId": "com.focusrite.control",
+    "version": "1.1250.0.0",
+    "shortVersion": "1.1250.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 202213515,
+    "physicalBytes": 202416128,
+    "fileCount": 96,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Focusrite Audio Engineering Ltd. (7VYBQV3T2Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

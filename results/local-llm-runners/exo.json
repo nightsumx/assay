@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "exo",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:25.851Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/EXO.app (cask:exo)",
+    "bundleId": "exolabs.EXO",
+    "version": "1000071999",
+    "shortVersion": "1.0.71",
+    "minMacOS": "15.1",
+    "isAgentDaemon": true,
+    "logicalBytes": 959699520,
+    "physicalBytes": 973438976,
+    "fileCount": 6156,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Exo Technologies Ltd (AF25623428)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

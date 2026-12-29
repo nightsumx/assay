@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "android-studio",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:48.187Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Android Studio.app (cask:android-studio)",
+    "bundleId": "com.google.android.studio",
+    "version": "AI-262.10968.63.2623.17261753",
+    "shortVersion": "2026.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 3466756794,
+    "physicalBytes": 3475214336,
+    "fileCount": 3748,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Google LLC (EQHXZ8M8AV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

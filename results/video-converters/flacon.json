@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "flacon",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:09.010Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flacon.app (cask:flacon)",
+    "bundleId": "io.github.flacon",
+    "version": "13.0.1",
+    "shortVersion": "13.0.1",
+    "minMacOS": "11.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 85976920,
+    "physicalBytes": 86650880,
+    "fileCount": 314,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alex Sokolov (635H9TYSZJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

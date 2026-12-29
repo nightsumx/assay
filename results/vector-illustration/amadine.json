@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "amadine",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:22.211Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Amadine.app (cask:amadine)",
+    "bundleId": "com.belightsoft.Amadine",
+    "version": "428",
+    "shortVersion": "1.8.7",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 90419254,
+    "physicalBytes": 95498240,
+    "fileCount": 2529,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Belight Software, ltd (7TJZ7EZWM6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework",
+      "libwx_base_macos.framework",
+      "wxsvgnorender_macos.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

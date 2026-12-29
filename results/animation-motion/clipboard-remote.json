@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "clipboard-remote",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:30.979Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clipboard Remote.app (cask:clipboard-remote)",
+    "bundleId": "com.ntwind.remote.clipboard",
+    "version": "22",
+    "shortVersion": "2.0.3",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 64382452,
+    "physicalBytes": 64720896,
+    "fileCount": 233,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: NTWIND, MChJ (38G42XKPST)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "app_settings.framework",
+      "bonsoir_darwin.framework",
+      "clipboard_watcher.framework",
+      "connectivity_plus.framework",
+      "croppy.framework",
+      "desktop_drop.framework",
+      "device_info_plus.framework",
+      "dynamic_system_colors.framework",
+      "file_selector_macos.framework",
+      "flutter_desktop_sleep.framework",
+      "flutter_image_compress_macos.framework",
+      "irondash_engine_context.framework",
+      "network_info_plus.framework",
+      "objective_c.framework",
+      "package_info_plus.framework",
+      "screen_retriever_macos.framework",
+      "share_plus.framework",
+      "shared_preferences_foundation.framework",
+      "super_native_extensions.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

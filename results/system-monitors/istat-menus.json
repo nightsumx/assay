@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "istat-menus",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:57.444Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iStats Menus.app (cask:istat-menus)",
+    "bundleId": "com.bjango.istatmenus",
+    "version": "2395",
+    "shortVersion": "7.50",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 60863572,
+    "physicalBytes": 65191936,
+    "fileCount": 2025,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bjango Pty Ltd (Y93TK974AT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "BBRAstronomicalKit.framework",
+      "BBRDiagnosticsKit.framework",
+      "BBRLayout.framework",
+      "BBRLocalization.framework",
+      "BBRLogger.framework",
+      "BBRMenuKit.framework",
+      "BBRMenubarKit.framework",
+      "BBRNetworkUtilities.framework",
+      "BBRSettings.framework",
+      "BBRStatisticsKit.framework",
+      "BBRUpdater.framework",
+      "BBRUtilities.framework",
+      "BBRWeatherKit.framework",
+      "IJSVG.framework",
+      "Locations.framework",
+      "Paddle.framework",
+      "PocketSocket.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

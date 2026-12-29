@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "vscode",
   "category": "editors",
-  "measuredAt": "2026-12-28T17:58:57.234Z",
+  "measuredAt": "2026-12-29T03:47:52.524Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Visual Studio Code.app",
     "bundleId": "com.microsoft.VSCode",
@@ -34,18 +34,20 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 234,
+    "idleFootprintBytes": 679477248,
+    "idleRssBytes": 1235566592,
+    "idleCpuPercent": 409.7,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "open-100mb-file-ms": null

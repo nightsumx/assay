@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cryptomator",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:16.427Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cryptomator.app (cask:cryptomator)",
+    "bundleId": "org.cryptomator",
+    "version": "6755",
+    "shortVersion": "1.20.0",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 137361996,
+    "physicalBytes": 137723904,
+    "fileCount": 248,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Skymatic GmbH (YZQJQUHA3L)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

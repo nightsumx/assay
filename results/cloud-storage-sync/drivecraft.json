@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "drivecraft",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:42.833Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DriveCraft.app (cask:drivecraft)",
+    "bundleId": "io.github.fballiano.drivecraft",
+    "version": "0.34.1",
+    "shortVersion": "0.34.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 122022202,
+    "physicalBytes": 122052608,
+    "fileCount": 13,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Fabrizio Balliano (H95XQBELRP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

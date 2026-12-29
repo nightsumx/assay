@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "carbon-copy-cloner",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:30.497Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Carbon Copy Cloner.app (cask:carbon-copy-cloner)",
+    "bundleId": "com.bombich.ccc",
+    "version": "8491",
+    "shortVersion": "7.2.3",
+    "minMacOS": "13.1",
+    "isAgentDaemon": false,
+    "logicalBytes": 71813454,
+    "physicalBytes": 73084928,
+    "fileCount": 572,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bombich Software, Inc. (L4F2DED5Q7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "BSArchiverKit.framework",
+      "BSUtilitySuite.framework",
+      "CloneKit.framework"
+    ],
+    "loginItems": [
+      "CCC Dashboard.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "flrig",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:21.119Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/flrig.app (cask:flrig)",
+    "bundleId": "com.w1hkj.flrig",
+    "version": "2.1.00",
+    "shortVersion": "2.1.00",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 14138847,
+    "physicalBytes": 14155776,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: David Freese (N2D5K4987Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

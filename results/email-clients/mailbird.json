@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "mailbird",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:00.085Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mailbird.app (cask:mailbird)",
+    "bundleId": "com.getmailbird.Mailbird",
+    "version": "4.39.0.22543",
+    "shortVersion": "4.39.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1119527011,
+    "physicalBytes": 1122680832,
+    "fileCount": 4710,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mailbird, Inc. (542369YKYY)",
+    "staticTelemetrySdks": [
+      "Mixpanel"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

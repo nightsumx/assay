@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "task-manager-tmog",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:57.358Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Task Manager TMOG.app (cask:task-manager-tmog)",
+    "bundleId": "com.tmog.taskmanager",
+    "version": "20261026015153",
+    "shortVersion": "1.1.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 55036197,
+    "physicalBytes": 55128064,
+    "fileCount": 41,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: David Plummer (25BPDA4NQ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "TMOG Hotkey.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

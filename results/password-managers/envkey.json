@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "envkey",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:06.103Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/EnvKey.app (cask:envkey)",
+    "bundleId": "com.envkey.EnvKeyApp",
+    "version": "1.5.10",
+    "shortVersion": "1.5.10",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 139546294,
+    "physicalBytes": 139943936,
+    "fileCount": 180,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Envkey, Inc. (46FT6LU68C)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

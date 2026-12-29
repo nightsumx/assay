@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "monarch",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:18.224Z",
+  "measuredAt": "2026-12-29T04:09:17.254Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/monarch.app",
     "bundleId": "com.monarch.macos",
@@ -27,18 +27,20 @@
     "signerAuthority": "Developer ID Application: Eat Vittles, LLC (334XP5YABY)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 5855,
+    "idleFootprintBytes": 22020096,
+    "idleRssBytes": 72892416,
+    "idleCpuPercent": 12.5,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

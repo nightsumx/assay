@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "boxy-suite",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:27.989Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Boxy Suite.app (cask:boxy-suite)",
+    "bundleId": "com.boxysuite.calendar",
+    "version": "65",
+    "shortVersion": "3.0.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 22346906,
+    "physicalBytes": 22921216,
+    "fileCount": 284,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adzdata, LLC (VN2R73WBUW)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "BXStorage.framework",
+      "BoxyKit.framework",
+      "BoxySuiteAuthManager.framework",
+      "CryptoSwift.framework",
+      "DebugMenu.framework",
+      "KZFileWatchers.framework",
+      "Kingfisher.framework",
+      "Moya.framework",
+      "Result.framework",
+      "SnapKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

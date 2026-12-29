@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "kiri",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:57.744Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kiri.app (cask:kiri)",
+    "bundleId": "dev.kiri.app",
+    "version": "0.3.4",
+    "shortVersion": "0.3.4",
+    "minMacOS": "12.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 210543768,
+    "physicalBytes": 210579456,
+    "fileCount": 15,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PRECIOUS CHIGOZIE OKWU (Z44N5GDT9Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

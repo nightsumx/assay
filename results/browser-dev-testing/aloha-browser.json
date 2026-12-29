@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "appId": "aloha-browser",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:07.339Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aloha Browser.app (cask:aloha-browser)",
+    "bundleId": "com.alohabrowser.alohabrowser",
+    "version": "4.23.0",
+    "shortVersion": "4.23.0.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 549388161,
+    "physicalBytes": 552964096,
+    "fileCount": 1409,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Aloha Mobile Ltd. (DBVBNXAA55)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Aloha Framework.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtQml.framework",
+      "QtQmlLocalStorage.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQmlXmlListModel.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickControls2Impl.framework",
+      "QtQuickDialogs2.framework",
+      "QtQuickDialogs2QuickImpl.framework",
+      "QtQuickDialogs2Utils.framework",
+      "QtQuickEffects.framework",
+      "QtQuickLayouts.framework",
+      "QtQuickParticles.framework",
+      "QtQuickShapes.framework",
+      "QtQuickTemplates2.framework",
+      "QtShaderTools.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

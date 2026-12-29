@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "geolibre",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:45.964Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GeoLibre Desktop.app (cask:geolibre)",
+    "bundleId": "org.geolibre.desktop",
+    "version": "3.16.0",
+    "shortVersion": "3.16.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 61578367,
+    "physicalBytes": 61771776,
+    "fileCount": 104,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Qiusheng Wu (Z6ABKZWLA7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

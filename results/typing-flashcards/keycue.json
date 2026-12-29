@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "keycue",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:21.046Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KeyCue.app (cask:keycue)",
+    "bundleId": "com.macility.keycue",
+    "version": "11.2.1",
+    "shortVersion": "11.2.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 8733792,
+    "physicalBytes": 8994816,
+    "fileCount": 102,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ergonis Software GmbH (TU7D9Y7GTQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

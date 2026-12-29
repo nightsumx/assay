@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "data-science-studio",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:18.068Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dataiku Data Science Studio.app (cask:data-science-studio)",
+    "bundleId": "com.dataiku.datasciencestudio",
+    "version": "15.0.1",
+    "shortVersion": "15.0.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 290788724,
+    "physicalBytes": 295481344,
+    "fileCount": 369,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dataiku (5KP9F667SJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

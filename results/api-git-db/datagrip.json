@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "datagrip",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:53:19.716Z",
+  "measuredAt": "2026-12-29T03:45:36.897Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/DataGrip.app",
     "bundleId": "com.jetbrains.datagrip",
@@ -17,9 +17,9 @@
     "physicalBytes": 2714071040,
     "fileCount": 1750,
     "arch": "arm64",
-    "runtimeStack": "chromium-cef",
+    "runtimeStack": "jvm",
     "stackEvidence": [
-      "Chromium Embedded Framework.framework"
+      "Embedded JVM"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -29,18 +29,20 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Chromium Embedded Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 125,
+    "idleFootprintBytes": 526959616,
+    "idleRssBytes": 762413056,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "cold-start-ms": null

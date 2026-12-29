@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "eaglefiler",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:51.081Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/EagleFiler.app (cask:eaglefiler)",
+    "bundleId": "com.c-command.EagleFiler",
+    "version": "1911028.13.5",
+    "shortVersion": "1.9.23",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 51673300,
+    "physicalBytes": 53305344,
+    "fileCount": 806,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: C-Command Software, LLC (2XNHYXYT45)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MJTApplication.framework",
+      "MJTFoundation.framework",
+      "Python.framework",
+      "SkimNotes.framework",
+      "WashFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

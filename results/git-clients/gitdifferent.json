@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "gitdifferent",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:29.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GitDifferent.app (cask:gitdifferent)",
+    "bundleId": "com.vheissulabs.gitdifferent",
+    "version": "2.3.0",
+    "shortVersion": "2.3.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 25484121,
+    "physicalBytes": 25493504,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Karl Murray (3V5KS8GEJU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

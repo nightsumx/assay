@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "devutils",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:47.145Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DevUtils.app (cask:devutils)",
+    "bundleId": "tonyapp.devutils",
+    "version": "142",
+    "shortVersion": "1.17.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 52819355,
+    "physicalBytes": 54382592,
+    "fileCount": 680,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dinh Quang Trung (432TM87K7L)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DiffMatchPatch.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DevUtilsLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "mmex",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:14.010Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Money Manager Ex.app (cask:mmex)",
+    "bundleId": "org.moneymanagerex.mmex",
+    "version": "1.9.515",
+    "shortVersion": "1.9.5",
+    "minMacOS": "10.7.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 73613788,
+    "physicalBytes": 74403840,
+    "fileCount": 367,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mark Whalley (86W4FUALX9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

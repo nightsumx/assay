@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "openin",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:52.160Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenIn.app (cask:openin)",
+    "bundleId": "app.loshadki.OpenIn",
+    "version": "26120801",
+    "shortVersion": "4.5.3",
+    "minMacOS": "15.1",
+    "isAgentDaemon": true,
+    "logicalBytes": 26107443,
+    "physicalBytes": 26628096,
+    "fileCount": 256,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Loshadki, LLC (4QE86VV38D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

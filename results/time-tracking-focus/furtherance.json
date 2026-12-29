@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "furtherance",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:50.368Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Furtherance.app (cask:furtherance)",
+    "bundleId": "io.unobserved.furtherance",
+    "version": "42bc89b",
+    "shortVersion": "26.7.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 41576462,
+    "physicalBytes": 41590784,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-rust",
+    "stackEvidence": [
+      "Rust Mach-O binary"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Richard Kresslein (Z5MKQX2NCZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

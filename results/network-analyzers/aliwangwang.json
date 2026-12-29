@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "aliwangwang",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:10:14.663Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AliWangwang.app (cask:aliwangwang)",
+    "bundleId": "com.taobao.Aliwangwang",
+    "version": "20240424111137",
+    "shortVersion": "10.01.06",
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 450778592,
+    "physicalBytes": 456384512,
+    "fileCount": 1791,
+    "arch": "x86_64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zhejiang Taobao Network Co.,Ltd (VJGTV94XY8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ALBBAccount4MacOS.framework",
+      "ALBBAccountCore4MacOS.framework",
+      "ALBBAccountExtTB4MacOS.framework",
+      "Chromium Embedded Framework.framework",
+      "GZIP.framework",
+      "LEUpdater.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtWidgets.framework",
+      "SecurityGuardSDKMac.framework",
+      "TBRest.framework",
+      "UTDID.framework",
+      "UTMac.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

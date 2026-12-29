@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "transcribe",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:23.913Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Transcribe!.app (cask:transcribe)",
+    "bundleId": "com.seventhstring.transcribe",
+    "version": "9.21.0",
+    "shortVersion": "9.21.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 115498621,
+    "physicalBytes": 117415936,
+    "fileCount": 1019,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Seventh String Ltd (BLF9LDX5CW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "GStreamer.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

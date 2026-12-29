@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "numi",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:17.375Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Numi.app (cask:numi)",
+    "bundleId": "com.dmitrynikolaev.numi",
+    "version": "750",
+    "shortVersion": "3.37",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 30231169,
+    "physicalBytes": 34578432,
+    "fileCount": 1478,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DMITRY NIKOLAEV (4BT8G3UCSZ)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DevMateKit.framework",
+      "NumiUI.framework",
+      "Paddle.framework",
+      "Sentry.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "Swifter.framework"
+    ],
+    "loginItems": [
+      "NumiHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

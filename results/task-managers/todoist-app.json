@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "appId": "todoist-app",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:39:03.522Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Todoist.app (cask:todoist-app)",
+    "bundleId": "com.todoist.mac.Todoist",
+    "version": "12392",
+    "shortVersion": "9.37.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 313603097,
+    "physicalBytes": 315518976,
+    "fileCount": 781,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Todoist Inc. (S3DD273774)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "CocoaSecurity.framework",
+      "Dateist.framework",
+      "Electron Framework.framework",
+      "FBLPromises.framework",
+      "GoogleUtilities.framework",
+      "Mantle.framework",
+      "PromiseKit.framework",
+      "ReactiveObjC.framework",
+      "Require.framework",
+      "SecureNSUserDefaults.framework",
+      "Squirrel.framework",
+      "SwiftyJSON.framework",
+      "TDAPIClient.framework",
+      "TDFoundation.framework",
+      "TDInAppPurchase.framework",
+      "Textist.framework",
+      "TextistFilters.framework",
+      "TodoistCommon.framework",
+      "TodoistExtensionBridge.framework",
+      "TodoistWidgetsBridge.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

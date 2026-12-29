@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "gitcomet",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:31.823Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GitComet.app (cask:gitcomet)",
+    "bundleId": "ai.autoexplore.gitcomet",
+    "version": "0.4.0",
+    "shortVersion": "0.4.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 191614881,
+    "physicalBytes": 191627264,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sampo Kivistö (S9VC7VBH5H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

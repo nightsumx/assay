@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "ua-midi-control",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:22.470Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/UA Midi Control.app (cask:ua-midi-control)",
+    "bundleId": "raduvarga.UA-Midi-Control",
+    "version": "372",
+    "shortVersion": "5.12.1",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 21094049,
+    "physicalBytes": 21811200,
+    "fileCount": 310,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Antonio-Radu Varga (2459T5GMZ7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework",
+      "SwiftSocket.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

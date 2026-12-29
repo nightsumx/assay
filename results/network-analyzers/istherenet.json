@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "istherenet",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:35.371Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IsThereNet.app (cask:istherenet)",
+    "bundleId": "com.lowtechguys.IsThereNet",
+    "version": "1.7.3",
+    "shortVersion": "1.7.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 3736195,
+    "physicalBytes": 3866624,
+    "fileCount": 69,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE LOW-TECH GUYS SRL (RDDXV84A73)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

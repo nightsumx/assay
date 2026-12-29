@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "cmd",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:41.648Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/cmd.app (cask:cmd)",
+    "bundleId": "dev.getcmd.command",
+    "version": "0.2.3",
+    "shortVersion": "0.2.3",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 135117953,
+    "physicalBytes": 135868416,
+    "fileCount": 283,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Papero Inc (GP78T2GNXD)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Ifrit.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "XcodeKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

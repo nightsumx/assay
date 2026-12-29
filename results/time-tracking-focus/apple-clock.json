@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-clock",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T03:51:45.376Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Clock.app",
+    "bundleId": "com.apple.clock",
+    "version": "62",
+    "shortVersion": "1.1",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 8409267,
+    "physicalBytes": 6139904,
+    "fileCount": 55,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 37,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 162086912,
+    "idleCpuPercent": 0.2,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

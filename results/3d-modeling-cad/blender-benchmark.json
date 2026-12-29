@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "blender-benchmark",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:51.518Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blender Open Data Benchmark.app (cask:blender-benchmark)",
+    "bundleId": "org.blenderfoundation.benchmark.release",
+    "version": "3.3.0",
+    "shortVersion": "3.3.0",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 33787623,
+    "physicalBytes": 33796096,
+    "fileCount": 4,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stichting Blender Foundation (68UA947AUU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

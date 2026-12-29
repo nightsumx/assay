@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "aqua-data-studio",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:58.824Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aquafold Aqua Data Studio.app (cask:aqua-data-studio)",
+    "bundleId": "com.aquafold.datastudio.DataStudio",
+    "version": "26.1.0",
+    "shortVersion": "26.1.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 1058042271,
+    "physicalBytes": 1072381952,
+    "fileCount": 678,
+    "arch": "x86_64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Idera, Incorporated (9A24T5X23Y)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

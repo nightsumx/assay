@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "macshot",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:38.793Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/macshot.app (cask:macshot)",
+    "bundleId": "com.sw33tlie.macshot.macshot",
+    "version": "119",
+    "shortVersion": "4.4.0",
+    "minMacOS": "12.3",
+    "isAgentDaemon": true,
+    "logicalBytes": 26026904,
+    "physicalBytes": 26251264,
+    "fileCount": 110,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: PAOLO ARNOLFO (J4XGH8RFS8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

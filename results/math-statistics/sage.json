@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "sage",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:38.675Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sage.app (cask:sage)",
+    "bundleId": "org.computop.SageMath",
+    "version": "1787765037",
+    "shortVersion": "10.9.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 2551283914,
+    "physicalBytes": 2871951360,
+    "fileCount": 123650,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marc Culler (A3LBEGBB69)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Sage.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

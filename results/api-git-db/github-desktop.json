@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "github-desktop",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:54:33.132Z",
+  "measuredAt": "2026-12-29T04:05:55.873Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/github-desktop.app",
+    "appPath": "/Applications/GitHub Desktop.app (cask:github)",
     "bundleId": "com.github.GitHubClient",
     "version": "4.0.1",
     "shortVersion": "4.0.1",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 1207962486,
-    "physicalBytes": 1211613184,
+    "physicalBytes": 1217761280,
     "fileCount": 1348,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -34,7 +34,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

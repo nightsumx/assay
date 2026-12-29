@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "pencil2d",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:37.040Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pencil2D.app (cask:pencil2d)",
+    "bundleId": "org.pencil2d.Pencil2D",
+    "version": "0.7.2",
+    "shortVersion": "0.7.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 130769271,
+    "physicalBytes": 131026944,
+    "fileCount": 156,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Chia-wen Chang (XSY55CHRP5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

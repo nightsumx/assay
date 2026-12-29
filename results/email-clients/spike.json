@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "spike",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:20.988Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lego SPIKE.app (cask:spike)",
+    "bundleId": "com.lego.education.spikenext",
+    "version": "1795596583",
+    "shortVersion": "3.6.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 789702313,
+    "physicalBytes": 815730688,
+    "fileCount": 9987,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: LEGO Education (9YZJD9MXPZ)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AnyCodable.framework",
+      "NanoID.framework",
+      "PocketSocket.framework",
+      "Sentry.framework",
+      "SwiftSocket.framework",
+      "ZIPFoundation.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

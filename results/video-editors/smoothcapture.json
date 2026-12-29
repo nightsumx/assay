@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "smoothcapture",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:41.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Smooth Capture.app (cask:smoothcapture)",
+    "bundleId": "com.vu.SmoothCapture",
+    "version": "97",
+    "shortVersion": "1.4.7",
+    "minMacOS": "15.2",
+    "isAgentDaemon": false,
+    "logicalBytes": 68015811,
+    "physicalBytes": 68632576,
+    "fileCount": 295,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vu Nguyen (265D4PG79J)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

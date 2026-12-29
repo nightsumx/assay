@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "avtouchbar",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:21.607Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AVTouchBar.app (cask:avtouchbar)",
+    "bundleId": "com.jakefishman.TouchBarVisualizer",
+    "version": "11",
+    "shortVersion": "3.0.7",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 12855452,
+    "physicalBytes": 13463552,
+    "fileCount": 308,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jake Fishman (H3SDMQK942)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AMCoreAudio.framework",
+      "DFRFoundation.framework",
+      "HotKey.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

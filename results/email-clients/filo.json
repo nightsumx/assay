@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "filo",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:57.058Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FiloMail.app (cask:filo)",
+    "bundleId": "com.filo.client",
+    "version": "1912222327",
+    "shortVersion": "2.5.6",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 322710773,
+    "physicalBytes": 323018752,
+    "fileCount": 146,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: FILO AI PTE. LTD. (X99J66Y5YN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

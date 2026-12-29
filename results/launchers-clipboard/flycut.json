@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "flycut",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:13.768Z",
+  "measuredAt": "2026-12-29T04:08:12.249Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/flycut.app",
     "bundleId": "com.generalarcade.flycut",
@@ -29,18 +29,22 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "MJCloudKitUserDefaultsSync.framework"
-    ]
+    ],
+    "loginItems": [
+      "FlycutHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 18988,
+    "idleFootprintBytes": 4834304,
+    "idleRssBytes": 9109504,
+    "idleCpuPercent": 26.3,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

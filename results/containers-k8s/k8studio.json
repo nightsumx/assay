@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "k8studio",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:59.880Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/K8studio.app (cask:k8studio)",
+    "bundleId": "ide.k8studio.io",
+    "version": "4.0.4",
+    "shortVersion": "4.0.4",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 289400690,
+    "physicalBytes": 290054144,
+    "fileCount": 294,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Guillermo Quiros (G69G625B57)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

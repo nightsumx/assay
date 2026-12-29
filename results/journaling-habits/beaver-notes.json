@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "beaver-notes",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:48.699Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Beaver Notes.app (cask:beaver-notes)",
+    "bundleId": "com.beavernotes.beaver-notes",
+    "version": "5.0.2",
+    "shortVersion": "5.0.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 40065789,
+    "physicalBytes": 40079360,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniele Rolli (F8U6VTU2DJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

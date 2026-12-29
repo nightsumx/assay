@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "airserver",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:00:52.122Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirServer.app (cask:airserver)",
+    "bundleId": "com.pratikkumar.airserver-mac",
+    "version": "7.3.3",
+    "shortVersion": "7.3.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 61506855,
+    "physicalBytes": 62058496,
+    "fileCount": 257,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtNetwork.framework",
+      "QtWebSockets.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: App Dynamic (6C755KS5W3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtNetwork.framework",
+      "QtWebSockets.framework",
+      "Sparkle.framework",
+      "Syphon.framework",
+      "qp.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

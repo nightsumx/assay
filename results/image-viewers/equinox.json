@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "equinox",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:21.829Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Equinox.app (cask:equinox)",
+    "bundleId": "com.rlxone.equinox",
+    "version": "20",
+    "shortVersion": "7.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 11684513,
+    "physicalBytes": 11796480,
+    "fileCount": 53,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: DZMITRY MIADZIUKHA (ANWX99972B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "EquinoxAssets.framework",
+      "EquinoxCore.framework",
+      "EquinoxUI.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

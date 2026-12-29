@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "decentr",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:05.293Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Decentr.app (cask:decentr)",
+    "bundleId": "com.Decentr.Decentr",
+    "version": "6668.1",
+    "shortVersion": "129.0.6668.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 364670938,
+    "physicalBytes": 365125632,
+    "fileCount": 186,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nikita Anikeev (6FTDXZ346N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Decentr Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.Decentr.Decentr.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

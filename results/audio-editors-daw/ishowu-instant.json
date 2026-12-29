@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "appId": "ishowu-instant",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:34.694Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iShowU Instant.app (cask:ishowu-instant)",
+    "bundleId": "com.shinywhitebox.iShowU-Instant",
+    "version": "1502",
+    "shortVersion": "1.4.21",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 107744472,
+    "physicalBytes": 109649920,
+    "fileCount": 954,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shiny White Box Limited (PMJ275ZTUX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "AppAuth.framework",
+      "CocoaLumberjack.framework",
+      "CrashReporter.framework",
+      "GTMAppAuth.framework",
+      "GTMSessionFetcher.framework",
+      "GoogleAPIClientForREST.framework",
+      "MicroHTTPD.framework",
+      "NXOAuth2Client.framework",
+      "OpenThreads.framework",
+      "Paddle.framework",
+      "PureLayout.framework",
+      "SFBPopovers.framework",
+      "SWBAVFoundation.framework",
+      "SWBAudioCaptureAPI.framework",
+      "SWBShared.framework",
+      "SWBSharedEditing.framework",
+      "SWBSharedModern.framework",
+      "SWBSharedSwift.framework",
+      "SWBUpgrading.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "iShowUAudioCapture.framework",
+      "osg.framework",
+      "osgAnimation.framework",
+      "osgDB.framework",
+      "osgGA.framework",
+      "osgManipulator.framework",
+      "osgText.framework",
+      "osgUtil.framework",
+      "osgViewer.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.shinywhitebox.SWBAudioHelperTool"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

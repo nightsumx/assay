@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "pagico",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:55.007Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pagico.app (cask:pagico)",
+    "bundleId": "com.pagico.mac",
+    "version": "20261122",
+    "shortVersion": "10",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 151489889,
+    "physicalBytes": 154042368,
+    "fileCount": 1146,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NOTES17 LLC (N523DVXZEM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

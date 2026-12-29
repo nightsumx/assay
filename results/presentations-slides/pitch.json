@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "pitch",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:52.874Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pitch.app (cask:pitch)",
+    "bundleId": "io.pitch.pitch-macos",
+    "version": "2.159.0-stable.5+ci8790452",
+    "shortVersion": "2.159.0-stable.5",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 665891137,
+    "physicalBytes": 666079232,
+    "fileCount": 84,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pitch Software GmbH (KUCN8NUU6Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

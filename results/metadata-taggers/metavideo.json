@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "metavideo",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:10.624Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MetaVideo.app (cask:metavideo)",
+    "bundleId": "com.jeremyvizzini.metavideo-paddle",
+    "version": "6307",
+    "shortVersion": "1.1.6",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 183261464,
+    "physicalBytes": 190152704,
+    "fileCount": 3011,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: VIZZINI JEREMY (JVTX6KC453)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BetterKit.framework",
+      "ExifToolKit.framework",
+      "LibRawKit.framework",
+      "MacOverlayKit.framework",
+      "MacPreferencesKit.framework",
+      "MetadataKit.framework",
+      "MetadataStore.framework",
+      "Paddle.framework",
+      "PaddleReleaseKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

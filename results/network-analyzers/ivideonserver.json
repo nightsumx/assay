@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "ivideonserver",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:39.461Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ivideon Client.app (cask:ivideonserver)",
+    "bundleId": "com.ivideon.IvideonServer",
+    "version": "3.14.0.11543",
+    "shortVersion": "3.14.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 117020250,
+    "physicalBytes": 117342208,
+    "fileCount": 182,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mobile Video Solutions CJSS (U2K4UUA6MA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

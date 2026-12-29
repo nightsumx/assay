@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "mia-for-gmail",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:39:57.440Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mia for Gmail.app (cask:mia-for-gmail)",
+    "bundleId": "com.sovapps.gmailnotifier",
+    "version": "112",
+    "shortVersion": "3.0.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 11920676,
+    "physicalBytes": 12939264,
+    "fileCount": 531,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stephane Queraud (M4SHPKKZYD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelperApp.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "4k-slideshow-maker",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:36.014Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/4K Slideshow Maker.app (cask:4k-slideshow-maker)",
+    "bundleId": "com.openmedia.4kslideshowmaker",
+    "version": "2.0.1",
+    "shortVersion": "2.0",
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 99847431,
+    "physicalBytes": 101068800,
+    "fileCount": 567,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Open Media OOO (GHQ37VJF83)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickTemplates2.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

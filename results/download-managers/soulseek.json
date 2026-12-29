@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "soulseek",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:23.040Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Soulseek.app (cask:soulseek)",
+    "bundleId": "com.yourcompany.SoulseekQt",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "13",
+    "isAgentDaemon": false,
+    "logicalBytes": 116247493,
+    "physicalBytes": 116486144,
+    "fileCount": 151,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: nir arbel (5LXL7667Z7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPdf.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtVirtualKeyboardQml.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "backblaze-restore",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:30.547Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Backblaze Restore.app (cask:backblaze-restore)",
+    "bundleId": "com.backblaze.BackblazeRestore",
+    "version": "2026-12-15 11:28:00",
+    "shortVersion": "10.0.5.1088",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 29431186,
+    "physicalBytes": 29511680,
+    "fileCount": 36,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Backblaze (G4K4BQ7S8J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

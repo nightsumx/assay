@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "appId": "cog-app",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:36.680Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cog.app (cask:cog-app)",
+    "bundleId": null,
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 142497256,
+    "physicalBytes": 144171008,
+    "fileCount": 863,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Christopher Snowhill (N6E749HJ2X)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CogAudio.framework",
+      "CogPlaylist.framework",
+      "CogRemoteControl.framework",
+      "File_Extractor.framework",
+      "GME.framework",
+      "HighlyExperimental.framework",
+      "HighlyQuixotic.framework",
+      "HighlyTheoretical.framework",
+      "HivelyPlayer.framework",
+      "MASShortcut.framework",
+      "SSEQPlayer.framework",
+      "Sentry.framework",
+      "Shorten.framework",
+      "Sparkle.framework",
+      "Syntrax_c.framework",
+      "lazyusf2.framework",
+      "libAdPlug.framework",
+      "libOpenMPT.framework",
+      "libbinio.framework",
+      "libcelt_0061.framework",
+      "libcelt_0110.framework",
+      "libvgmstream.framework",
+      "mGBA.framework",
+      "mpcdec.framework",
+      "nuked_sc55.framework",
+      "psflib.framework",
+      "sidplayfp.framework",
+      "snes9x.framework",
+      "spessasynth_core.framework",
+      "tag.framework",
+      "vio2sf.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

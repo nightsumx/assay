@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "microblog",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:10.952Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Micro.blog.app (cask:microblog)",
+    "bundleId": "blog.micro.mac",
+    "version": "273",
+    "shortVersion": "4.4",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 56906823,
+    "physicalBytes": 57470976,
+    "fileCount": 256,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Micro.blog, LLC (3F9MDJ6K4E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

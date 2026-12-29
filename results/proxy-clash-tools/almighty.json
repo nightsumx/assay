@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "almighty",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:08.273Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Almighty.app (cask:almighty)",
+    "bundleId": "com.onmyway133.Almighty",
+    "version": "99",
+    "shortVersion": "2.10.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 50472677,
+    "physicalBytes": 51175424,
+    "fileCount": 277,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Khuong Pham (555LCL8R2S)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

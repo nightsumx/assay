@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "libation",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:13.297Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Libation.app (cask:libation)",
+    "bundleId": "org.libation.macos",
+    "version": "14.6.0",
+    "shortVersion": "14.6.0",
+    "minMacOS": "14.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 235454599,
+    "physicalBytes": 236068864,
+    "fileCount": 333,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: MICHAEL PAUL BUCARI-TOVO (5TUHF7W9P9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

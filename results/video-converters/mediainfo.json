@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "mediainfo",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:14.375Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MediaInfo.app (cask:mediainfo)",
+    "bundleId": "net.mediaarea.mediainfo.mac-old",
+    "version": "26.12",
+    "shortVersion": "26.12",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 34709134,
+    "physicalBytes": 34721792,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MediaArea.net (C2SZ4M9843)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

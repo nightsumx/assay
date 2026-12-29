@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "memory",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:53.460Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Memory Tracker by Timely.app (cask:memory)",
+    "bundleId": "com.timeapp.devlpmp.Timely-Mac-Tracker",
+    "version": "448",
+    "shortVersion": "2023.11",
+    "minMacOS": "10.14",
+    "isAgentDaemon": true,
+    "logicalBytes": 33421640,
+    "physicalBytes": 34095104,
+    "fileCount": 363,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Memory AS (NGR7G7F269)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "CocoaLumberjackSwift.framework",
+      "PusherSwift.framework",
+      "Reachability.framework",
+      "SDWebImage.framework",
+      "Segment.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "Starscream.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "appId": "grids",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:12.234Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Grids.app (cask:grids)",
+    "bundleId": "com.thinktimecreations.Grids",
+    "version": "298",
+    "shortVersion": "8.5.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 200397086,
+    "physicalBytes": 200667136,
+    "fileCount": 166,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtAV.framework",
+      "QtAVWidgets.framework",
+      "QtCharts.framework",
+      "QtCore.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ThinkTime Creations LLC (VB4H5S2BXR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtAV.framework",
+      "QtAVWidgets.framework",
+      "QtCharts.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtPurchasing.framework",
+      "QtSerialPort.framework",
+      "QtSvg.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

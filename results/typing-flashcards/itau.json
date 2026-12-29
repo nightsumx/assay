@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "itau",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:23.036Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Itau.app (cask:itau)",
+    "bundleId": "br.com.itau.aplicativoitau",
+    "version": "2.3.2.22",
+    "shortVersion": "2.3.2.22",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 262976368,
+    "physicalBytes": 263245824,
+    "fileCount": 120,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Banco Itau S.A. (FWR8CJ7249)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "midi-monitor",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:14.856Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MIDI Monitor.app (cask:midi-monitor)",
+    "bundleId": "com.snoize.MIDIMonitor",
+    "version": "1.5.4",
+    "shortVersion": "1.5.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 21597972,
+    "physicalBytes": 22065152,
+    "fileCount": 199,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kurt Revis (YDJAW5GX9U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HexFiend.framework",
+      "SnoizeMIDI.framework",
+      "SnoizeMIDISpy.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

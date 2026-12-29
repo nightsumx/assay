@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "downie",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:37:55.598Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Downie.app (cask:downie)",
+    "bundleId": "com.charliemonroe.Downie-4",
+    "version": "5333",
+    "shortVersion": "4.13.10",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 176831826,
+    "physicalBytes": 178376704,
+    "fileCount": 658,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Charlie Monroe Software, s.r.o. (D43XN356JM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DownieCore.framework",
+      "DownmuteCore.framework",
+      "DownmuteUI.framework",
+      "Licensing.framework",
+      "Sparkle.framework",
+      "WKCompatibility.framework",
+      "XUAboutWindow.framework",
+      "XUCore.framework",
+      "XUCoreUI.framework",
+      "tag.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

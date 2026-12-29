@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "kobo",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T03:59:56.858Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kobo.app (cask:kobo)",
+    "bundleId": "com.kobo.desktop.Kobo",
+    "version": "",
+    "shortVersion": "",
+    "minMacOS": "10.9.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 107704118,
+    "physicalBytes": 107945984,
+    "fileCount": 170,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kobo Inc. (LH6JV2ZBQ7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQuick.framework",
+      "QtScript.framework",
+      "QtSensors.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWebKit.framework",
+      "QtWebKitWidgets.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

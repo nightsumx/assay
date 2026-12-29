@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "backuploupe",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:30.402Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BackupLoupe.app (cask:backuploupe)",
+    "bundleId": "com.soma-zone.BackupLoupe",
+    "version": "2828",
+    "shortVersion": "3.15.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 21169824,
+    "physicalBytes": 21446656,
+    "fileCount": 136,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Robby Pahlig (H665B6EEXC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LicenseWindow.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.soma-zone.BackupLoupe.Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

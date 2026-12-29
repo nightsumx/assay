@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "clickup",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:23.114Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ClickUp.app (cask:clickup)",
+    "bundleId": "com.clickup.desktop-app",
+    "version": "261209ais40n9kx",
+    "shortVersion": "3.5.484",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 486304140,
+    "physicalBytes": 489783296,
+    "fileCount": 1029,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mango Technologies, Inc. (5RJWFAUGXQ)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

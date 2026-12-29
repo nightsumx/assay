@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "kilohearts-installer",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:33.344Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kilohearts Installer.app (cask:kilohearts-installer)",
+    "bundleId": "com.kiloHearts.Installer",
+    "version": "1.1.69",
+    "shortVersion": "1.1.69",
+    "minMacOS": "10.10",
+    "isAgentDaemon": true,
+    "logicalBytes": 26138617,
+    "physicalBytes": 26832896,
+    "fileCount": 198,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kilohearts AB (GKA3B8J2B5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

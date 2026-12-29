@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "claude",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:23.911Z",
+  "measuredAt": "2026-12-29T03:59:02.292Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/Claude.app",
+    "appPath": "/Applications/Claude.app (cask:claude)",
     "bundleId": "com.anthropic.claudefordesktop",
-    "version": "1.9659.2",
-    "shortVersion": "1.9659.2",
-    "minMacOS": "12.0",
+    "version": "20.3155.1",
+    "shortVersion": "20.3155.1",
+    "minMacOS": "13.0",
     "isAgentDaemon": false,
-    "logicalBytes": 700163003,
-    "physicalBytes": 703004672,
-    "fileCount": 1229,
+    "logicalBytes": 1140087544,
+    "physicalBytes": 1175351296,
+    "fileCount": 335,
     "arch": "universal",
     "runtimeStack": "electron",
     "stackEvidence": [
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

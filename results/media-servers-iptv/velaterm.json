@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "velaterm",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:07.901Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VelaTerm.app (cask:velaterm)",
+    "bundleId": "io.vlinx.vlxterm.release",
+    "version": "0.3.12",
+    "shortVersion": "0.3.12",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 94707705,
+    "physicalBytes": 94715904,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vlinx Software, Inc. (6B4JF464PW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

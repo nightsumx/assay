@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "mixin",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:34.009Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mixin Messenger Desktop.app (cask:mixin)",
+    "bundleId": "one.mixin.messenger.desktop",
+    "version": "637",
+    "shortVersion": "7.1.6",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 138464366,
+    "physicalBytes": 140242944,
+    "fileCount": 685,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Mixin Ltd. (5EL4S7LCG6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "CSQLite.framework",
+      "FlutterFramework_-35AC8DEE1728A85C_PackageProduct.framework",
+      "FlutterMacOS.framework",
+      "Sparkle.framework",
+      "cnativeapi.framework",
+      "desktop_drop.framework",
+      "flutter_app_icon_badge.framework",
+      "irondash_engine_context.framework",
+      "mixin-logger.framework",
+      "objective_c.framework",
+      "protocol_handler_macos.framework",
+      "rhttp.framework",
+      "sqlite3.framework",
+      "super_native_extensions.framework",
+      "video_compress.framework",
+      "window_size.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

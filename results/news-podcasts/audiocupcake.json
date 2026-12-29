@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "audiocupcake",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:12.615Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AudioCupcake.app (cask:audiocupcake)",
+    "bundleId": "com.sottovoce.AudioCupcake",
+    "version": "61",
+    "shortVersion": "1.0.19",
+    "minMacOS": "11.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 7226566,
+    "physicalBytes": 7565312,
+    "fileCount": 162,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sotto Voce Filmworks, Inc. (NX65F4P6Q9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LAME.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "mp3tag",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:09.944Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mp3tag.app (cask:mp3tag)",
+    "bundleId": "app.mp3tag.Mp3tag",
+    "version": "150",
+    "shortVersion": "1.15.3",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 30077244,
+    "physicalBytes": 32329728,
+    "fileCount": 735,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Florian Heidenreich (SX5YR25689)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

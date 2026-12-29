@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "heptabase",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:38.999Z",
+  "measuredAt": "2026-12-29T05:32:51.257Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/heptabase.app",
+    "appPath": "/Applications/Heptabase.app (cask:heptabase)",
     "bundleId": "app.projectmeta.projectmeta",
     "version": "1.120.2",
     "shortVersion": "1.120.2",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 508749828,
-    "physicalBytes": 513085440,
+    "physicalBytes": 531726336,
     "fileCount": 1497,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

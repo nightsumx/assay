@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "hazeover",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:12.540Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HazeOver.app (cask:hazeover)",
+    "bundleId": "com.pointum.hazeover",
+    "version": "1540",
+    "shortVersion": "1.10",
+    "minMacOS": "14",
+    "isAgentDaemon": true,
+    "logicalBytes": 7265023,
+    "physicalBytes": 8724480,
+    "fileCount": 466,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Maxim Ananov (5C8K7Y3PE6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

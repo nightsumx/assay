@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "music-decoy",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:23.656Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Music Decoy.app (cask:music-decoy)",
+    "bundleId": "com.apple.Music",
+    "version": "2",
+    "shortVersion": "1.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 539158,
+    "physicalBytes": 561152,
+    "fileCount": 9,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE LOW-TECH GUYS SRL (RDDXV84A73)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

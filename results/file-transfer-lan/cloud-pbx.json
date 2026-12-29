@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "cloud-pbx",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:53:03.336Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cloud PBX.app (cask:cloud-pbx)",
+    "bundleId": "Cisco-Systems.Spark",
+    "version": "35631",
+    "shortVersion": "46.8.0.35631",
+    "minMacOS": "13",
+    "isAgentDaemon": false,
+    "logicalBytes": 655542679,
+    "physicalBytes": 664973312,
+    "fileCount": 4225,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cisco (DE8Y96K9QP)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AudioDriverHost.framework",
+      "CoreUtilities.framework",
+      "LadonSDK.framework",
+      "Lottie.framework",
+      "MediaSession.framework",
+      "PluginInstall.framework",
+      "SCFUtilities.framework",
+      "Sentry.framework",
+      "UIToolkit.framework",
+      "appshare.framework",
+      "cwsinterface.framework",
+      "mediaconverter.framework",
+      "mediastores.framework",
+      "sqlite3.framework",
+      "tp.framework",
+      "util.framework",
+      "wbxaecodec.framework",
+      "wbxaudioengine.framework",
+      "wmeclient.framework",
+      "wmeutil.framework",
+      "wmos.framework",
+      "wqos.framework",
+      "wrtp.framework",
+      "wseclient.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

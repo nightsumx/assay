@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "contexts",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:36.181Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Contexts.app (cask:contexts)",
+    "bundleId": "com.contextsformac.Contexts",
+    "version": "390",
+    "shortVersion": "3.9.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 21387434,
+    "physicalBytes": 21880832,
+    "fileCount": 205,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Usman Khalid (RZ7E748ZSC)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Mixpanel"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "touchosc",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:23.134Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/touchosc.app (cask:touchosc)",
+    "bundleId": "net.hexler.lex",
+    "version": "272",
+    "shortVersion": "1.5.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 88140899,
+    "physicalBytes": 88563712,
+    "fileCount": 191,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hexler LLC (Y64UWYBYQF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BugSplat.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

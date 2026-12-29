@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "downie",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:11:18.697Z",
+  "measuredAt": "2026-12-29T05:32:18.149Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/downie.app",
+    "appPath": "/Applications/Downie.app (cask:downie)",
     "bundleId": "com.charliemonroe.Downie-4",
     "version": "5333",
     "shortVersion": "4.13.10",
@@ -41,7 +41,9 @@
       "XUCore.framework",
       "XUCoreUI.framework",
       "tag.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

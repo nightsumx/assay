@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "heaven",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:38.834Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Heaven Benchmark.app (cask:heaven)",
+    "bundleId": "com.Unigine.Heaven",
+    "version": "4.0",
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 325887011,
+    "physicalBytes": 326012928,
+    "fileCount": 52,
+    "arch": "unknown",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": false,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

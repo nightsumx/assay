@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "fetch-app",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:16.443Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Fetch.app (cask:fetch-app)",
+    "bundleId": "com.fetchsoftworks.Fetch",
+    "version": "5.8.1506",
+    "shortVersion": "5.8.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 21012074,
+    "physicalBytes": 22388736,
+    "fileCount": 643,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Fetch Softworks (BXJFHF532H)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "KVOController.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

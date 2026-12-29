@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "claudebar",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:10.794Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ClaudeBar.app (cask:claudebar)",
+    "bundleId": "com.tddworks.claudebar",
+    "version": "260",
+    "shortVersion": "0.5.43",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 45617702,
+    "physicalBytes": 46043136,
+    "fileCount": 188,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: renwei han (Y5856NSDZU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "SwiftTerm.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

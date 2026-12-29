@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "115browser",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:00.886Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/115Browser.app (cask:115browser)",
+    "bundleId": "org.115browser.115Browser",
+    "version": "6422.61",
+    "shortVersion": "125.0.6422.61",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 315391978,
+    "physicalBytes": 316119040,
+    "fileCount": 725,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 115 Technology Co., Ltd. (5QTX4F9G92)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "115Browser Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

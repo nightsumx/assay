@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "inky",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:24.248Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Inky.app (cask:inky)",
+    "bundleId": "com.inkle.inky",
+    "version": "0.15.2",
+    "shortVersion": "0.15.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 854614265,
+    "physicalBytes": 854958080,
+    "fileCount": 157,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: inkle Ltd (PYV563M94N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

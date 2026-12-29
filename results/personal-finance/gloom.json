@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "gloom",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:09.711Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gloom.app (cask:gloom)",
+    "bundleId": "com.vincelwt.gloomberb",
+    "version": "0.21.9",
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 252912993,
+    "physicalBytes": 254758912,
+    "fileCount": 785,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cold Start Ventures Limited (3XQML3UV65)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

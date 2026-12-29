@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "pinwheel",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:52.081Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pinwheel.app (cask:pinwheel)",
+    "bundleId": "com.bjango.pinwheel",
+    "version": "120",
+    "shortVersion": "1.12.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 66486484,
+    "physicalBytes": 66957312,
+    "fileCount": 209,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bjango Pty Ltd (Y93TK974AT)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

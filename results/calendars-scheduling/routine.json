@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "routine",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:35.990Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Routine.app (cask:routine)",
+    "bundleId": "co.routine.desktop",
+    "version": "3.2.1.35337",
+    "shortVersion": "3.2.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 808578031,
+    "physicalBytes": 808849408,
+    "fileCount": 136,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Routine (YMZXQGP887)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

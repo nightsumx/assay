@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "labymod",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:48.754Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LabyMod Launcher.app (cask:labymod)",
+    "bundleId": "net.labymod.launcher",
+    "version": "3.1.20",
+    "shortVersion": "3.1.20",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 234839962,
+    "physicalBytes": 237584384,
+    "fileCount": 352,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LabyMedia GmbH (J5FPW6NV2Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

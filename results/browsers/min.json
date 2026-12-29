@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "min",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:55:41.132Z",
+  "measuredAt": "2026-12-29T03:46:17.240Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Min.app",
     "bundleId": "com.electron.min",
@@ -34,18 +34,20 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 85,
+    "idleFootprintBytes": 243991552,
+    "idleRssBytes": 617725952,
+    "idleCpuPercent": 13.3,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "tabs-20-ram-mb": null

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "boosteroid",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:45.664Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Boosteroid.app (cask:boosteroid)",
+    "bundleId": "com.boosteroid.macclient",
+    "version": "1.10.27",
+    "shortVersion": "1.10.27",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 120206894,
+    "physicalBytes": 120221696,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Boosteroid Europe, LTD (9S94QHGN9J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

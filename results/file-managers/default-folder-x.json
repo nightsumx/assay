@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "default-folder-x",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:17.358Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Default Folder X.app (cask:default-folder-x)",
+    "bundleId": "com.stclairsoft.DefaultFolderX5",
+    "version": "12932",
+    "shortVersion": "6.3.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 55882170,
+    "physicalBytes": 58793984,
+    "fileCount": 1093,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: St. Clair Software (7HK42V8R9D)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BlocksKit.framework",
+      "CCNPreferencesWindowController.framework",
+      "Chronos.framework",
+      "PTHotKey.framework",
+      "ReactiveObjC.framework",
+      "Sentry.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "TCCAssistant.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

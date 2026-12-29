@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "audio-hijack",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:20.099Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Audio Hijack.app (cask:audio-hijack)",
+    "bundleId": "com.rogueamoeba.audiohijack",
+    "version": "4.6.1",
+    "shortVersion": "4.6.1",
+    "minMacOS": "14.4.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 58770398,
+    "physicalBytes": 59944960,
+    "fileCount": 612,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rogue Amoeba Software, Inc. (7266XEXAPM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ACENode.framework",
+      "ACP.framework",
+      "AudioHijackKit2.framework",
+      "Permissions.framework",
+      "Protein.framework",
+      "QuickTour.framework",
+      "RAAudioUnit.framework",
+      "RemoteAU.framework",
+      "ScheduleHelper.framework",
+      "Sparkle.framework",
+      "TrackTitles.framework",
+      "auverse.framework",
+      "jtr.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "tree-outliner",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:30.830Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tree Outliner.app (cask:tree-outliner)",
+    "bundleId": "com.macplus-software.treeoutliner",
+    "version": "13",
+    "shortVersion": "1.0.12",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 11813924,
+    "physicalBytes": 12189696,
+    "fileCount": 179,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sergii Gerasimenko (ZCQ7H77CA9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

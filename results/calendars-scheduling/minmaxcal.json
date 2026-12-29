@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "minmaxcal",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:29.047Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MinMaxCal.app (cask:minmaxcal)",
+    "bundleId": "com.mikemcquaid.MinMaxCal",
+    "version": "140",
+    "shortVersion": "1.0.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 15005806,
+    "physicalBytes": 15032320,
+    "fileCount": 11,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Mike McQuaid (6248TWFRH6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

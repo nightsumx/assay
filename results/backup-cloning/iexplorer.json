@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "iexplorer",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:32.268Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iExplorer.app (cask:iexplorer)",
+    "bundleId": "com.macroplant.iExplorer",
+    "version": "4.6.0",
+    "shortVersion": "4.6.0",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 56641553,
+    "physicalBytes": 58134528,
+    "fileCount": 722,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Macroplant LLC (H2C3XE4Q3U)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "CHCSVParser.framework",
+      "CryptoSwift.framework",
+      "Dollar.framework",
+      "GRDB.framework",
+      "Godzippa.framework",
+      "HTMLString.framework",
+      "HexColors.framework",
+      "JRSwizzle.framework",
+      "KSCrash.framework",
+      "KeychainAccess.framework",
+      "ProtocolBuffers.framework",
+      "Regex.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "SwiftDate.framework",
+      "SwiftyJSON.framework",
+      "UTIKit.framework",
+      "iDeviceFramework.framework",
+      "libPhoneNumber_iOS.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

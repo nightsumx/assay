@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "preference-manager",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:26.277Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Preference Manager.app (cask:preference-manager)",
+    "bundleId": "com.digitalrebellion.PreferenceManager",
+    "version": "4540",
+    "shortVersion": "4.5.4",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 14875572,
+    "physicalBytes": 15077376,
+    "fileCount": 88,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Digital Rebellion, LLC (7F8QJ989JE)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "retroarch",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:06.563Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/RetroArch.app (cask:retroarch)",
+    "bundleId": "com.libretro.RetroArch",
+    "version": "1.22.2",
+    "shortVersion": "1.22.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 179235629,
+    "physicalBytes": 179253248,
+    "fileCount": 8,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel De Matteis (UK699V5ZS8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

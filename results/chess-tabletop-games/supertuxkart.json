@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "supertuxkart",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:46.201Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SuperTuxKart.app (cask:supertuxkart)",
+    "bundleId": "net.sourceforge.supertuxkart",
+    "version": "1.5",
+    "shortVersion": "1.5",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 886765585,
+    "physicalBytes": 900042752,
+    "fileCount": 5608,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MultiCraft Studio OU (R3RLJ9TW52)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

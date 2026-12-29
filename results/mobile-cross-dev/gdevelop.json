@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "gdevelop",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:13.609Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GDevelop.app (cask:gdevelop)",
+    "bundleId": "com.gdevelop-app.ide",
+    "version": "5.7.290.46403",
+    "shortVersion": "5.7.290",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 781057487,
+    "physicalBytes": 787443712,
+    "fileCount": 2443,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: GDEVELOP FRANCE (5CG65LEVUK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

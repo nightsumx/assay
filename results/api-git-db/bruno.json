@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "bruno",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:53:18.834Z",
+  "measuredAt": "2026-12-29T04:05:56.833Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/Bruno.app",
+    "appPath": "/Applications/Bruno.app (cask:bruno)",
     "bundleId": "com.usebruno.app",
-    "version": "3.4.2",
-    "shortVersion": "3.4.2",
-    "minMacOS": "11.0",
+    "version": "4.4.0",
+    "shortVersion": "4.4.0",
+    "minMacOS": "12.0",
     "isAgentDaemon": false,
-    "logicalBytes": 471342480,
-    "physicalBytes": 471605248,
-    "fileCount": 126,
+    "logicalBytes": 565316488,
+    "physicalBytes": 566312960,
+    "fileCount": 314,
     "arch": "arm64",
     "runtimeStack": "electron",
     "stackEvidence": [
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

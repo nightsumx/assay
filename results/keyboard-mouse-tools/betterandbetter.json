@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "betterandbetter",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:27.850Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Better And Better.app (cask:betterandbetter)",
+    "bundleId": "cn.better365.BetterAndBetter",
+    "version": "2026102601",
+    "shortVersion": "2.8.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 30341994,
+    "physicalBytes": 31232000,
+    "fileCount": 385,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ningbo Shangguan Technology Co.,Ltd. (4K6FWZU8C4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "GraphicsServices.framework",
+      "PTHotKey.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "BetterAndBetterHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

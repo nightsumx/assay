@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "lunatask",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:51.997Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lunatask.app (cask:lunatask)",
+    "bundleId": "com.mikekreeki.tasks",
+    "version": "2.1.29",
+    "shortVersion": "2.1.29",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 513554337,
+    "physicalBytes": 514486272,
+    "fileCount": 285,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michal Krejci (24KNYM7WQY)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

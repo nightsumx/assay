@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "devpod",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:49.273Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DevPod.app (cask:devpod)",
+    "bundleId": "sh.loft.devpod",
+    "version": "20250310.144345",
+    "shortVersion": "0.6.15",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 111104315,
+    "physicalBytes": 111116288,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Loft Labs, Inc. (KRRZK5TGX6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

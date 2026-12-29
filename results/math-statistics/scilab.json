@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "scilab",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:56.119Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Scilab.app (cask:scilab)",
+    "bundleId": "org.scilab.modules.jvm.Scilab",
+    "version": "2027.0.0",
+    "shortVersion": "2027.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 1269420955,
+    "physicalBytes": 1345089536,
+    "fileCount": 30245,
+    "arch": "unknown",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dassault Systemes SE (AYR48YN343)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

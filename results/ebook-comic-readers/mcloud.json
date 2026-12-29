@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "mcloud",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:12.698Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/mcloud.app (cask:mcloud)",
+    "bundleId": "com.cmic.mcloudForMacOSV2",
+    "version": "4.3.3",
+    "shortVersion": "4.3.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 407536855,
+    "physicalBytes": 408166400,
+    "fileCount": 357,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shenzhen Richinfo Technology Inc. (MFJCTVDYG8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

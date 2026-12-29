@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "appId": "localsend",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:20.462Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LocalSend.app (cask:localsend)",
+    "bundleId": "org.localsend.localsendApp",
+    "version": "66",
+    "shortVersion": "1.19.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 154552519,
+    "physicalBytes": 154939392,
+    "fileCount": 241,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tien Do Nam (3W7H4PYMCV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "Defaults.framework",
+      "FlutterMacOS.framework",
+      "connectivity_plus.framework",
+      "desktop_drop.framework",
+      "device_info_plus.framework",
+      "dynamic_color.framework",
+      "file_picker.framework",
+      "file_selector_macos.framework",
+      "gal.framework",
+      "in_app_purchase_storekit.framework",
+      "network_info_plus.framework",
+      "objective_c.framework",
+      "open_file_mac.framework",
+      "package_info_plus.framework",
+      "pasteboard.framework",
+      "photo_manager.framework",
+      "rust_lib_localsend_app.framework",
+      "screen_retriever_macos.framework",
+      "shared_preferences_foundation.framework",
+      "system_date_time_format.framework",
+      "tray_manager.framework",
+      "uri_content.framework",
+      "url_launcher_macos.framework",
+      "video_player_avfoundation.framework",
+      "wakelock_plus.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

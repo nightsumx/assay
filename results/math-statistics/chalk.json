@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "chalk",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:15.441Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Chalk.app (cask:chalk)",
+    "bundleId": "fr.chachatelier.pierre.Chalk",
+    "version": "1.7.5",
+    "shortVersion": "1.7.5",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 78302317,
+    "physicalBytes": 79417344,
+    "fileCount": 487,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pierre Chatelier (7SFX84GNR7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

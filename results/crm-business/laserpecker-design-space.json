@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "laserpecker-design-space",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:53.520Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LaserPecker Design Space.app (cask:laserpecker-design-space)",
+    "bundleId": "com.laserpecker.pc",
+    "version": "2.12.1",
+    "shortVersion": "2.12.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 426547509,
+    "physicalBytes": 429129728,
+    "fileCount": 1308,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shenzhen Hingin Tech Co., Ltd. (76BA555MU3)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

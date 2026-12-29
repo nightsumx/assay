@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "bettercmdtab",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:50.326Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BetterCmdTab.app (cask:bettercmdtab)",
+    "bundleId": "pro.bettercmdtab.BetterCmdTab",
+    "version": "20261129211504",
+    "shortVersion": "26.8",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 11238156,
+    "physicalBytes": 11329536,
+    "fileCount": 34,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Artur Rok (N529W98U62)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

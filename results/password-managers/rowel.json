@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "rowel",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:18.282Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Rowel.app (cask:rowel)",
+    "bundleId": "app.rowel.desktop",
+    "version": "1.3.0",
+    "shortVersion": "1.3.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 139962358,
+    "physicalBytes": 140402688,
+    "fileCount": 208,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Oleksandr Chaplinsky (UFBL3F444A)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "appId": "thunderbird",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T18:09:54.954Z",
+  "measuredAt": "2026-12-29T04:10:20.747Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/thunderbird.app",
+    "appPath": "/Applications/Thunderbird.app (cask:thunderbird)",
     "bundleId": "org.mozilla.thunderbird",
     "version": "16226.12.3",
     "shortVersion": "162.0",
     "minMacOS": "10.15.0",
     "isAgentDaemon": false,
     "logicalBytes": 581412536,
-    "physicalBytes": 588873728,
+    "physicalBytes": 581722112,
     "fileCount": 109,
     "arch": "universal",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "gecko",
     "stackEvidence": [
-      "Foundation"
+      "Mozilla Gecko / XUL"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -30,6 +30,10 @@
     "embeddedFrameworks": [
       "ChannelPrefs.framework",
       "UpdateSettings.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "org.mozilla.updater"
     ]
   },
   "runtime": {

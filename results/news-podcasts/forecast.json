@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "forecast",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:10.938Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Forecast.app (cask:forecast)",
+    "bundleId": "fm.overcast.forecast-encoder",
+    "version": "142",
+    "shortVersion": "0.9.7",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 7800390,
+    "physicalBytes": 8253440,
+    "fileCount": 191,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Overcast Radio, LLC (7QXYLT27C4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

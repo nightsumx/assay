@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "backblaze-downloader",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:16.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Backblaze Downloader.app (cask:backblaze-downloader)",
+    "bundleId": "com.backblaze.BackblazeDownloader",
+    "version": "2026-10-06 12:24:00",
+    "shortVersion": "10.0.4.1082",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 188398025,
+    "physicalBytes": 188448768,
+    "fileCount": 24,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Backblaze (G4K4BQ7S8J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

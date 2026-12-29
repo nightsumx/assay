@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "mailplane",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:17.059Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mailplane.app (cask:mailplane)",
+    "bundleId": "com.mailplaneapp.Mailplane3",
+    "version": "4968",
+    "shortVersion": "4.3.17",
+    "minMacOS": "10.12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 210472549,
+    "physicalBytes": 217272320,
+    "fileCount": 511,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Buzzard AG (D2D2E3WLFW)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Brave Framework.framework",
+      "CocoaLumberjack.framework",
+      "LetsMove.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "RepliesSDK.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

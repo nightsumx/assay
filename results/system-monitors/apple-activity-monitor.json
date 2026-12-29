@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-activity-monitor",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T03:50:51.262Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Utilities/Activity Monitor.app",
+    "bundleId": "com.apple.ActivityMonitor",
+    "version": "1040",
+    "shortVersion": "10.14",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 4885831,
+    "physicalBytes": 2723840,
+    "fileCount": 34,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 481,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 80986112,
+    "idleCpuPercent": 2.1,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

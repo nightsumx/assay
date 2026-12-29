@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "google-gemini",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:29.455Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gemini.app (cask:google-gemini)",
+    "bundleId": "com.google.GeminiMacOS",
+    "version": "1.159.5.1849",
+    "shortVersion": "1.159.5.1849",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 819814605,
+    "physicalBytes": 822611968,
+    "fileCount": 1040,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Google LLC (EQHXZ8M8AV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

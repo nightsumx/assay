@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "carbide-create",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:52.978Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Carbide Create.app (cask:carbide-create)",
+    "bundleId": "com.carbide3d.Carbide Create",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 135178443,
+    "physicalBytes": 135303168,
+    "fileCount": 75,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Carbide 3D, LLC (4B3A564QSL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

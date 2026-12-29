@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "energiza",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:56.117Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Energiza Pro.app (cask:energiza)",
+    "bundleId": "de.appgineers.energiza",
+    "version": "49",
+    "shortVersion": "1.3.8.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 29815752,
+    "physicalBytes": 30842880,
+    "fileCount": 458,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jan Linxweiler (22P2NM6473)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DCOAboutWindow.framework",
+      "LetsMove.framework",
+      "MatomoTracker.framework",
+      "OGSwitchKit.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "EnergizaAutoLauncher.app"
+    ],
+    "privilegedHelpers": [
+      "de.appgineers.energiza.helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

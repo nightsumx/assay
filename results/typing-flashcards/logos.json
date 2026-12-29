@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "logos",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:31.950Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Logos.app (cask:logos)",
+    "bundleId": "com.logos.desktop.logos",
+    "version": "5600.0.242",
+    "shortVersion": "56.0.0.0242",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 964024979,
+    "physicalBytes": 967610368,
+    "fileCount": 1538,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Faithlife Corporation (G2ET27DGDP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ApplicationBundle.framework",
+      "Appscript.framework",
+      "Chromium Embedded Framework.framework",
+      "Compatibility.framework",
+      "CrashReporter.framework",
+      "FaithlifeDesktop.framework",
+      "LayoutKit.framework",
+      "LibronixUtilityMacintosh.framework",
+      "LibronixUtilityViewModels.framework",
+      "LogosOwnerDrawn.framework",
+      "LogosWebBrowser.framework",
+      "MarshalUtility.framework",
+      "MonoHost.framework",
+      "SinaiClient.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

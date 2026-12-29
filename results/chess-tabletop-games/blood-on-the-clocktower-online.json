@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "blood-on-the-clocktower-online",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:22.541Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blood on the Clocktower Online.app (cask:blood-on-the-clocktower-online)",
+    "bundleId": "com.thepandemoniuminstitute.botc-app",
+    "version": "3.58.4",
+    "shortVersion": "3.58.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 44770887,
+    "physicalBytes": 44781568,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The Pandemonium Institute Pty Ltd (F625TQ4TH4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

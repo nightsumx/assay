@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "usb-overdrive",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:30.445Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/USB Overdrive.app (cask:usb-overdrive)",
+    "bundleId": "com.usboverdrive.app",
+    "version": "5400",
+    "shortVersion": "5.4.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2124435,
+    "physicalBytes": 2252800,
+    "fileCount": 50,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alessandro Levi Montalcini (CD9MC43X4P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

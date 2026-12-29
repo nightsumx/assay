@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "descript",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:22.132Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Descript.app (cask:descript)",
+    "bundleId": "com.descript.beachcube",
+    "version": "20250509.32955",
+    "shortVersion": "114.0.4-release.20250509.32955",
+    "minMacOS": "10.11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 554682990,
+    "physicalBytes": 555241472,
+    "fileCount": 271,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Descript, Inc. (D4CJQGP2T7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

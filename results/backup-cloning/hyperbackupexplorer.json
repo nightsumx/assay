@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "hyperbackupexplorer",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:36.710Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HyperBackupExplorer.app (cask:hyperbackupexplorer)",
+    "bundleId": "com.synology.HyperBackupExplorer",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 416618103,
+    "physicalBytes": 442109952,
+    "fileCount": 10853,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Synology Inc. (X85BAK35Y4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

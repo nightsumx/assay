@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "slite",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:48.253Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Slite.app (cask:slite)",
+    "bundleId": "com.slite.desktop",
+    "version": "26122165mdmkitf",
+    "shortVersion": "1.6.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 333700952,
+    "physicalBytes": 348700672,
+    "fileCount": 283,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Slite Inc. (MHBTUP38M7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

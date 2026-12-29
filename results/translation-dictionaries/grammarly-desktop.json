@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "appId": "grammarly-desktop",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:42:53.575Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Grammarly Desktop.app (cask:grammarly-desktop)",
+    "bundleId": "com.grammarly.ProjectLlama",
+    "version": "1.219.1.1",
+    "shortVersion": "1.219.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 277098784,
+    "physicalBytes": 278286336,
+    "fileCount": 682,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Grammarly, Inc (W8F64X92K3)",
+    "staticTelemetrySdks": [
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DiffMatchPatch.framework",
+      "DifferenceKit.framework",
+      "GRAccessibilityKit.framework",
+      "GRAlertModels.framework",
+      "GRAnalytics.framework",
+      "GRAppDeployment.framework",
+      "GRCoreApi.framework",
+      "GRCoreModel.framework",
+      "GRDesignSystem.framework",
+      "GRDiffUtils.framework",
+      "GRDox.framework",
+      "GRFoundation.framework",
+      "GRInstrumentation.framework",
+      "GRLlamaCore.framework",
+      "GRLlamaUI.framework",
+      "GRLlamaUtils.framework",
+      "GRManakin.framework",
+      "GRNativeMessagingCore.framework",
+      "GRNetwork.framework",
+      "GRNomos.framework",
+      "GROAuth2.framework",
+      "GRPassport.framework",
+      "GRServices.framework",
+      "GRUI.framework",
+      "GRUser.framework",
+      "GRUtils.framework",
+      "HTMLKit.framework",
+      "LZString.framework",
+      "LifetimeTracker.framework",
+      "NeedleFoundation.framework",
+      "ProjectLlamaContent.framework",
+      "QuillDelta.framework",
+      "SQLite.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "Starwhisper.framework",
+      "WebUI.framework",
+      "ZIPFoundation.framework"
+    ],
+    "loginItems": [
+      "GRLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "fsnotes",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:02:55.266Z",
+  "measuredAt": "2026-12-29T05:32:41.586Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/fsnotes.app",
+    "appPath": "/Applications/FSNotes.app (cask:fsnotes)",
     "bundleId": "co.fluder.FSNotes",
     "version": "751",
     "shortVersion": "7.6.5",
@@ -28,7 +28,9 @@
     "signerAuthority": "Developer ID Application: Oleksandr Hlushchenko (866P6MTE92)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

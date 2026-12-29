@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "sysex-librarian",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:19.650Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SysEx Librarian.app (cask:sysex-librarian)",
+    "bundleId": "com.snoize.SysExLibrarian",
+    "version": "1.5.2",
+    "shortVersion": "1.5.2",
+    "minMacOS": "10.14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 10454187,
+    "physicalBytes": 10883072,
+    "fileCount": 177,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kurt Revis (YDJAW5GX9U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HexFiend.framework",
+      "SnoizeMIDI.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

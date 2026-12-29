@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "wezterm",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:05:34.483Z",
+  "measuredAt": "2026-12-29T04:04:22.642Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/wezterm.app",
+    "appPath": "/Applications/WezTerm.app (cask:wezterm)",
     "bundleId": "com.github.wez.wezterm",
     "version": "1",
     "shortVersion": "0.1.0",
@@ -28,7 +28,9 @@
     "signerAuthority": "Developer ID Application: Wesley FURLONG (P4A6FU9KZ3)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

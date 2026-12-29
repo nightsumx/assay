@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "epic",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:54.016Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Epic Privacy Browser.app (cask:epic)",
+    "bundleId": "com.hiddenreflex.Epic",
+    "version": "7871.24",
+    "shortVersion": "150.0.7871.24",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 427917088,
+    "physicalBytes": 428982272,
+    "fileCount": 344,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hidden Reflex (777RMGZA32)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Epic Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

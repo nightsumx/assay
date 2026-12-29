@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "5ire",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:07.718Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/5ire.app (cask:5ire)",
+    "bundleId": "app.5ire.desktop",
+    "version": "0.15.4",
+    "shortVersion": "0.15.4",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 429867963,
+    "physicalBytes": 433422336,
+    "fileCount": 1474,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: nanbing liu (TNX4M4MS6K)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

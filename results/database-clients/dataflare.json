@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dataflare",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:16.928Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dataflare.app (cask:dataflare)",
+    "bundleId": "app.dataflare.desktop",
+    "version": "3.2.9",
+    "shortVersion": "3.2.9",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 34002324,
+    "physicalBytes": 34013184,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: YongHao Wang (8Z4759S53G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

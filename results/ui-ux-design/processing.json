@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "processing",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:19:01.399Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Processing.app (cask:processing)",
+    "bundleId": "org.processing.app",
+    "version": "4.5.8",
+    "shortVersion": "4.5.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 771550231,
+    "physicalBytes": 776470528,
+    "fileCount": 2021,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Processing Foundation, Inc. (6297K33652)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

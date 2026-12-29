@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "slidepilot",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:51.058Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SlidePilot.app (cask:slidepilot)",
+    "bundleId": "de.pascalbraband.SlidePilot.FreeDownload",
+    "version": "1",
+    "shortVersion": "2.2",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 10992834,
+    "physicalBytes": 11034624,
+    "fileCount": 17,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Pascal Braband (FFSR8KUJW2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

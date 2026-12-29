@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "marsedit",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:17.937Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MarsEdit.app (cask:marsedit)",
+    "bundleId": "com.red-sweater.marsedit5",
+    "version": "13165",
+    "shortVersion": "5.4.8",
+    "minMacOS": "10.15.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 50772501,
+    "physicalBytes": 51982336,
+    "fileCount": 548,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Red Sweater Software (493CVA9A35)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FlickrKit.framework",
+      "MarsEditDataModel.framework",
+      "MarsEditUICore.framework",
+      "RSCrashReporter.framework",
+      "RSFoundation.framework",
+      "RSHTMLEditingFoundation.framework",
+      "RSHTMLEditor.framework",
+      "RSScripting.framework",
+      "RSSyntaxHighlighting.framework",
+      "RSTextFiltering.framework",
+      "RSUIKit.framework",
+      "RSWebClientCore.framework",
+      "RSWebPublishing.framework",
+      "Sparkle.framework",
+      "XPCKit.framework",
+      "iMedia.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

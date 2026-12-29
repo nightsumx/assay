@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "diskcatalogmaker",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:52.614Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DiskCatalogMaker.app (cask:diskcatalogmaker)",
+    "bundleId": "com.mac.fujisoft.DiskCatalogMaker",
+    "version": "9.3.2",
+    "shortVersion": "9.3.2",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 33999634,
+    "physicalBytes": 35192832,
+    "fileCount": 527,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: katsuya fujiwara (F3BR558RPR)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

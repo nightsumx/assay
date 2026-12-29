@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "spacedrive",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:20.851Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Spacedrive.app (cask:spacedrive)",
+    "bundleId": "com.spacedrive.desktop",
+    "version": "20250303.025402",
+    "shortVersion": "0.4.3",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 150923488,
+    "physicalBytes": 151494656,
+    "fileCount": 289,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Spacedrive Technology Inc. (XF923AZS22)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Spacedrive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

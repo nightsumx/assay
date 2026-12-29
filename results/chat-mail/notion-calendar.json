@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "notion-calendar",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T17:58:00.268Z",
+  "measuredAt": "2026-12-29T04:10:12.640Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/notion-calendar.app",
+    "appPath": "/Applications/Notion Calendar.app (cask:notion-calendar)",
     "bundleId": "com.cron.electron",
     "version": "1.144.0",
     "shortVersion": "1.144.0",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 357821042,
-    "physicalBytes": 358723584,
+    "physicalBytes": 359886848,
     "fileCount": 283,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -37,7 +37,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

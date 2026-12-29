@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "proxyman",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:53:21.232Z",
+  "measuredAt": "2026-12-29T03:45:46.490Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Proxyman.app",
     "bundleId": "com.proxyman.NSProxy",
@@ -38,18 +38,22 @@
       "ProxymanCore.framework",
       "Sentry.framework",
       "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.proxyman.NSProxy.HelperTool"
     ]
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 92,
+    "idleFootprintBytes": 56623104,
+    "idleRssBytes": 150650880,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "cold-start-ms": null

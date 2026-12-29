@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "camo-studio",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:48.136Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Camo Studio.app (cask:camo-studio)",
+    "bundleId": "com.reincubate.macos.cam",
+    "version": "30090",
+    "shortVersion": "2.9.2",
+    "minMacOS": "12.3",
+    "isAgentDaemon": true,
+    "logicalBytes": 295056697,
+    "physicalBytes": 296882176,
+    "fileCount": 813,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Reincubate Ltd (Q248YREB53)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AnyCodable_629B3B587F4B7FDC_PackageProduct.framework",
+      "CamCommon.framework",
+      "CamoLogger.framework",
+      "CamoStreamer.framework",
+      "CamoUtilities.framework",
+      "CaptureKit.framework",
+      "CocoaLUTSwift.framework",
+      "CoreAvalanche.framework",
+      "FilterKit.framework",
+      "RIKit.framework",
+      "Sparkle.framework",
+      "SwiftyMobileDevice.framework",
+      "USBKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

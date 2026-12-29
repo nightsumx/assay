@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "jump-desktop",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:52.919Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Jump Desktop.app (cask:jump-desktop)",
+    "bundleId": "com.p5sys.jump.mac.viewer.web",
+    "version": "1001604",
+    "shortVersion": "10.15.46.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 100914564,
+    "physicalBytes": 102207488,
+    "fileCount": 612,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PhaseFive Systems (2HCKV38EEC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "SentryWithoutUIKit.framework",
+      "Sparkle.framework",
+      "WebRTC.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

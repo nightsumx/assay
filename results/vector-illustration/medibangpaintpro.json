@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "medibangpaintpro",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:30.435Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MediBang Paint Pro.app (cask:medibangpaintpro)",
+    "bundleId": "com.medibang.cloudalpaca",
+    "version": "29.1",
+    "shortVersion": null,
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 89313349,
+    "physicalBytes": 89653248,
+    "fileCount": 204,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MediBang inc. (5EREH8793V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQuick.framework",
+      "QtSensors.framework",
+      "QtSql.framework",
+      "QtWebChannel.framework",
+      "QtWebKit.framework",
+      "QtWebKitWidgets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

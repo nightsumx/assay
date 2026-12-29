@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "brightness-sync",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:05.229Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Brightness Sync.app (cask:brightness-sync)",
+    "bundleId": "dev.vandijk.Brightness-Sync",
+    "version": "2.3.2",
+    "shortVersion": "2.3.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 1369440,
+    "physicalBytes": 1396736,
+    "fileCount": 10,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Onne van Dijk (7M6D294GQ9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "BrightnessSyncLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

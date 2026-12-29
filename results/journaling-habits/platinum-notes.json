@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "platinum-notes",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:52.894Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Platinum Notes.app (cask:platinum-notes)",
+    "bundleId": "com.mixedinkey.PlatinumNotes",
+    "version": "10.5.0.1256",
+    "shortVersion": "10.5",
+    "minMacOS": "10.13.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 90749189,
+    "physicalBytes": 92876800,
+    "fileCount": 799,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mixed In Key, LLC (T4A2E2DEM7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MIKAnalysis.framework",
+      "MIKAudio.framework",
+      "MIKTag.framework",
+      "MIKToolkit.framework",
+      "MIKUpdate.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "TagLib.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

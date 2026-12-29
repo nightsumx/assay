@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "gama-jdk",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:20.632Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GAMA Platform with embedded JDK.app (cask:gama-jdk)",
+    "bundleId": "Gama",
+    "version": "2025.9.0-SNAPSHOT",
+    "shortVersion": "2025.9.0-SNAPSHOT",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 567700647,
+    "physicalBytes": 588509184,
+    "fileCount": 7076,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alexis Drogoul (7P3RDZML8M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

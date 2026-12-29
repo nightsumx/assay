@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "irbis-zen",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:22.514Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Zen.app (cask:irbis-zen)",
+    "bundleId": "net.zenprivacy.zen",
+    "version": "0.32.0",
+    "shortVersion": "0.32.0",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 24058925,
+    "physicalBytes": 24076288,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ansar Smagulov (PX6J676SVM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

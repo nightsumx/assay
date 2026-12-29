@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "dosbox-staging-app",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:34.017Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DOSBox Staging.app (cask:dosbox-staging-app)",
+    "bundleId": "io.github.dosbox-staging",
+    "version": "0.83.1-8888e",
+    "shortVersion": "0.83.1-8888e",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 80748296,
+    "physicalBytes": 82014208,
+    "fileCount": 665,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: John Novak (944SS92GAH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "anytype",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:04.414Z",
+  "measuredAt": "2026-12-29T05:32:57.440Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/anytype.app",
+    "appPath": "/Applications/Anytype.app (cask:anytype)",
     "bundleId": "com.anytype.anytype",
     "version": "0.58.0",
     "shortVersion": "0.58.0",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

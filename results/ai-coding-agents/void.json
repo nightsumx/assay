@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "void",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:59:14.412Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Void.app (cask:void)",
+    "bundleId": "com.void",
+    "version": "1.99.30044",
+    "shortVersion": "1.99.30044",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 420558372,
+    "physicalBytes": 452640768,
+    "fileCount": 11020,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Glass Devtools, Inc. (ZUZ6WG9BCN)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

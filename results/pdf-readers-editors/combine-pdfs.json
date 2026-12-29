@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "combine-pdfs",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:32.757Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Combine PDFs.app (cask:combine-pdfs)",
+    "bundleId": "de.monkeybreadsoftware.combinepdf",
+    "version": "5.6.1.0.225",
+    "shortVersion": "5.6.1",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 102793443,
+    "physicalBytes": 103559168,
+    "fileCount": 331,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christian Schmitz Software GmbH (RZ52899P4B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "XojoFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

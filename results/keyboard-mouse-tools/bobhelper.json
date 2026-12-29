@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "appId": "bobhelper",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:25.136Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BobHelper.app (cask:bobhelper)",
+    "bundleId": "com.hezongyidev.BobHelper",
+    "version": "43",
+    "shortVersion": "0.1.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 28906712,
+    "physicalBytes": 29454336,
+    "fileCount": 275,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zongyi He (7V7KE8TM86)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "CallbackURLKit.framework",
+      "CocoaLumberjack.framework",
+      "FBLPromises.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreDiagnostics.framework",
+      "FirebaseCrashlytics.framework",
+      "FirebaseInstallations.framework",
+      "GoogleDataTransport.framework",
+      "GoogleUtilities.framework",
+      "KSCrash.framework",
+      "KeyHolder.framework",
+      "MMKit.framework",
+      "Magnet.framework",
+      "ReactiveObjC.framework",
+      "SSZipArchive.framework",
+      "Sauce.framework",
+      "SnapKit.framework",
+      "Sparkle.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

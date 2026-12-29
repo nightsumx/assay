@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "beid-viewer",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:10:29.279Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Belgian eID Viewer.app (cask:beid-viewer)",
+    "bundleId": "be.fedict.eid.eID-Viewer",
+    "version": null,
+    "shortVersion": "5.1.31",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 8702482,
+    "physicalBytes": 8765440,
+    "fileCount": 45,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zetes Sa (EU27N85PBZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "BeidView.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

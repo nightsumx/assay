@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "updf",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:49.745Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/UPDF.app (cask:updf)",
+    "bundleId": "com.superace.updf.mac",
+    "version": "1531",
+    "shortVersion": "3.1.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 566618700,
+    "physicalBytes": 574312448,
+    "fileCount": 3585,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Superace Software Technology Co., Ltd. (A8LR28GNC5)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AliyunOSSOSX.framework",
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "Sparkle.framework",
+      "UPDFKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

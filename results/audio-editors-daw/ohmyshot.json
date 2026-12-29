@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "ohmyshot",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:45.325Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OhMyShot.app (cask:ohmyshot)",
+    "bundleId": "io.github.fzlzjerry.ohmyshot",
+    "version": "25",
+    "shortVersion": "0.13.4",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 31265831,
+    "physicalBytes": 31780864,
+    "fileCount": 219,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ling Yang (DT6YQU64FF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "OMSPixels.framework",
+      "OMSProcessSupport.framework",
+      "OMSRecognition.framework",
+      "OMSRuntime.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

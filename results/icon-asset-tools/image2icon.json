@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "image2icon",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:41.043Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Image2Icon.app (cask:image2icon)",
+    "bundleId": "net.shinyfrog.image2icon",
+    "version": "943",
+    "shortVersion": "2.17",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 60912747,
+    "physicalBytes": 62939136,
+    "fileCount": 857,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Shiny Frog Ltd. (9K33E3U3T4)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "SFToolkit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

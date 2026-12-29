@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "blisk",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:20.543Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blisk Browser.app (cask:blisk)",
+    "bundleId": "org.blisk.Blisk",
+    "version": "115.28",
+    "shortVersion": "25.0.115.28",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 324906537,
+    "physicalBytes": 325103616,
+    "fileCount": 174,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SyncUI OU (3WAK8X4286)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Blisk Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

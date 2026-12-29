@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "typeface",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:20.592Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Typeface.app (cask:typeface)",
+    "bundleId": "com.criminalbird.typeface.standalone",
+    "version": "5413",
+    "shortVersion": "4.6.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 59880085,
+    "physicalBytes": 60190720,
+    "fileCount": 161,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Floor Steeg (X55SP58WS6)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Cartography.framework",
+      "CleanroomLogger.framework",
+      "Promise.framework",
+      "Realm.framework",
+      "RealmSwift.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "ZIPFoundation.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

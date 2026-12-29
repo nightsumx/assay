@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "reaper",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:51.153Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/REAPER.app (cask:reaper)",
+    "bundleId": "com.cockos.reaper",
+    "version": "7.86.0_f6d0464u",
+    "shortVersion": "7.86.0_f6d0464u",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 170429745,
+    "physicalBytes": 174755840,
+    "fileCount": 2675,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cockos Incorporated (Y3T58622SG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

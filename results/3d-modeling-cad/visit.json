@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "visit",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:09:38.330Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VisIt.app (cask:visit)",
+    "bundleId": "gov.llnl.visit",
+    "version": "3.4.2",
+    "shortVersion": "VisIt 3.4.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 1609250520,
+    "physicalBytes": 1709125632,
+    "fileCount": 43229,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Lawrence Livermore National Laboratory (A827VH86QR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtUiTools.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "qwt.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

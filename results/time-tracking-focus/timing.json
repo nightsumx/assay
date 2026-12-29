@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "timing",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:57.544Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Timing.app (cask:timing)",
+    "bundleId": "info.eurocomp.Timing2",
+    "version": "612",
+    "shortVersion": "2026.8.1",
+    "minMacOS": "14.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 143108213,
+    "physicalBytes": 143896576,
+    "fileCount": 404,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Timing Software GmbH (NDB5JK3DZG)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Appscript.framework",
+      "RxCocoa.framework",
+      "RxRelay.framework",
+      "RxSwift.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "TimingDatabase.framework",
+      "TimingIntegrations.framework",
+      "TimingLegacy.framework",
+      "TimingPackages.framework",
+      "TimingUI.framework"
+    ],
+    "loginItems": [
+      "TimingHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

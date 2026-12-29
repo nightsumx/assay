@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "datagraph",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:21.344Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DataGraph.app (cask:datagraph)",
+    "bundleId": "com.visualdatatools.datagraph",
+    "version": "69",
+    "shortVersion": "5.5.1",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 163633987,
+    "physicalBytes": 165187584,
+    "fileCount": 679,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Visual Data Tools, Inc. (5KX5UJ5QMJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "LibXL.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

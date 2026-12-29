@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "mellel",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:35.079Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mellel.app (cask:mellel)",
+    "bundleId": "com.redlex.mellel.mac",
+    "version": "6.8.1b68101",
+    "shortVersion": "6.8.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 252492498,
+    "physicalBytes": 270258176,
+    "fileCount": 5856,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Eyal Redler (MKZZ6CG2N9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "EquationGenerator.framework",
+      "Sentry.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

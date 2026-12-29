@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "duet",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:47.248Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Duet.app (cask:duet)",
+    "bundleId": "com.kairos.duetMac",
+    "version": "3.20.3.0",
+    "shortVersion": "3.20.3.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 102929248,
+    "physicalBytes": 103800832,
+    "fileCount": 444,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Duet, Inc. (J6L96W8A86)",
+    "staticTelemetrySdks": [
+      "Mixpanel",
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "CocoaLumberjackSwift_-1418AB138818C6FA_PackageProduct.framework",
+      "DuetAnalytics.framework",
+      "DuetCommon.framework",
+      "DuetConnections.framework",
+      "DuetRemoteDisplay.framework",
+      "DuetScreenCapture.framework",
+      "DuetServiceSessions.framework",
+      "DuetVideo.framework",
+      "OpenSSL.framework",
+      "SocketRocket.framework",
+      "Sparkle.framework",
+      "TCMPortMapper.framework",
+      "UICKeyChainStore.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.kairos.awdltool.xpc"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

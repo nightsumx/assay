@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "luanti",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:51.221Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Luanti.app (cask:luanti)",
+    "bundleId": "org.luanti.luanti",
+    "version": "5.18.1",
+    "shortVersion": null,
+    "minMacOS": "12.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 31516719,
+    "physicalBytes": 32706560,
+    "fileCount": 419,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Martin Strympl (NS7RAWJQWW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

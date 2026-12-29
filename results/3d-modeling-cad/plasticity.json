@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "plasticity",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:09:08.145Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Plasticity.app (cask:plasticity)",
+    "bundleId": "com.electron.plasticity",
+    "version": "26.2.14",
+    "shortVersion": "26.2.14",
+    "minMacOS": "12.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 689676894,
+    "physicalBytes": 719577088,
+    "fileCount": 396,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nick Kallen (G3GUW83N5R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

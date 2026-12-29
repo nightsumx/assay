@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "thor",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:38.105Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Thor.app (cask:thor)",
+    "bundleId": "me.alvinzhu.Thor",
+    "version": "37",
+    "shortVersion": "1.5.18",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 4707366,
+    "physicalBytes": 4911104,
+    "fileCount": 102,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Canfeng Zhu (4Y65NZLKET)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MASShortcut.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

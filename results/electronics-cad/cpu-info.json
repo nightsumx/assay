@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cpu-info",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:15.642Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CPU Info.app (cask:cpu-info)",
+    "bundleId": "com.kgurgul.cpuinfo",
+    "version": "1.12.0",
+    "shortVersion": "1.12.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 122517747,
+    "physicalBytes": 122998784,
+    "fileCount": 216,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kamil Gurgul (B6LJ2PS259)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

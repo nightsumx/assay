@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "marvel",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:41.610Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Marvel.app (cask:marvel)",
+    "bundleId": "com.marvelprototyping.marvelmacos",
+    "version": "5109",
+    "shortVersion": "11.5",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 31064156,
+    "physicalBytes": 31903744,
+    "fileCount": 419,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marvel Prototyping LTD (7C95EP5VB7)",
+    "staticTelemetrySdks": [
+      "Heap"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "Apollo.framework",
+      "ApolloAPI.framework",
+      "ApolloUtils.framework",
+      "CryptoSwift.framework",
+      "EaselModels.framework",
+      "Gzip.framework",
+      "Heap.framework",
+      "LetsMove.framework",
+      "MarvelAuth.framework",
+      "MarvelGraphQL.framework",
+      "MarvelShapeShifter.framework",
+      "MarvelSketch.framework",
+      "Reachability.framework",
+      "SketchModels.framework",
+      "SketchTool.framework",
+      "Sparkle.framework",
+      "SwiftyJSON.framework",
+      "SwiftyTimer.framework",
+      "UserDefaultsStore.framework",
+      "Yams.framework",
+      "Zip.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

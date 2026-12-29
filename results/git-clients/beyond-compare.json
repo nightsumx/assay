@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "beyond-compare",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:32.178Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Beyond Compare.app (cask:beyond-compare)",
+    "bundleId": "com.ScooterSoftware.BeyondCompare",
+    "version": "5020.83.05",
+    "shortVersion": "5.2.8.33052",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 167967680,
+    "physicalBytes": 173232128,
+    "fileCount": 1988,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Scooter Software Inc. (BS29TEJF86)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "LetsMove.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

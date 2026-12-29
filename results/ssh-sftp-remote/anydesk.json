@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "anydesk",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:45.818Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AnyDesk.app (cask:anydesk)",
+    "bundleId": "com.philandro.anydesk",
+    "version": "9.8.2",
+    "shortVersion": "9.8.2",
+    "minMacOS": "11.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 66134682,
+    "physicalBytes": 66428928,
+    "fileCount": 146,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AnyDesk Software GmbH (KHRWM533LU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.philandro.anydesk.Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

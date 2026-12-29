@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "gqrx",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:20.294Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gqrx.app (cask:gqrx)",
+    "bundleId": "dk.gqrx.gqrx",
+    "version": null,
+    "shortVersion": "2.17.7",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 150445197,
+    "physicalBytes": 150708224,
+    "fileCount": 116,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Clayton Smith (Y3GC27WZ4S)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

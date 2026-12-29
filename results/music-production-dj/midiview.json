@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "midiview",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:16.727Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Midi View.app (cask:midiview)",
+    "bundleId": "com.hautetechnique.midiview",
+    "version": "1.2.3",
+    "shortVersion": "1.2.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 11447261,
+    "physicalBytes": 11767808,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Haute Technique b.v. (79LDSU9D8Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

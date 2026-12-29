@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "obelisk",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:57.767Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Obelisk.app (cask:obelisk)",
+    "bundleId": "com.zagrios.obelisk",
+    "version": "0.7.0",
+    "shortVersion": "0.7.0",
+    "minMacOS": "26.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 113684069,
+    "physicalBytes": 113860608,
+    "fileCount": 87,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mathieu GRIES-PEROZ (FGW3Z8B82D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

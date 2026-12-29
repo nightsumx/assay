@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "orcaslicer",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:44:16.053Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Orca Slicer.app (cask:orcaslicer)",
+    "bundleId": "com.orcaslicer.OrcaSlicer",
+    "version": "",
+    "shortVersion": "2.5.5",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 770210594,
+    "physicalBytes": 786591744,
+    "fileCount": 7102,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Li Jiang (XQK7C38HH5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

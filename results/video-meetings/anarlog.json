@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "anarlog",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:11.824Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Anarlog.app (cask:anarlog)",
+    "bundleId": "com.hyprnote.stable",
+    "version": "2.0.22",
+    "shortVersion": "2.0.22",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 472240939,
+    "physicalBytes": 472330240,
+    "fileCount": 45,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Fastrepl, Inc. (6SLY7V277V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

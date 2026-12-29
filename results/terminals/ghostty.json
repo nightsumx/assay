@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "ghostty",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:04:54.549Z",
+  "measuredAt": "2026-12-29T04:04:11.136Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/ghostty.app",
+    "appPath": "/Applications/Ghostty.app (cask:ghostty)",
     "bundleId": "com.mitchellh.ghostty",
     "version": "18457",
     "shortVersion": "1.4.0",
@@ -35,7 +35,9 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "thetimemachinemechanic",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:31.913Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/The Time Machine Mechanic.app (cask:thetimemachinemechanic)",
+    "bundleId": "co.eclecticlight.TheTimeMachineMechanic2",
+    "version": "55",
+    "shortVersion": "2.04",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 7911333,
+    "physicalBytes": 7946240,
+    "fileCount": 16,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Howard Oakley (QWY4LRW926)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

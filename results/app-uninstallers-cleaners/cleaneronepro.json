@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "appId": "cleaneronepro",
+  "category": "app-uninstallers-cleaners",
+  "measuredAt": "2026-12-29T04:33:10.025Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CleanerOnePro.app (cask:cleaneronepro)",
+    "bundleId": "com.trendmicro.TrendCleanerPro",
+    "version": "5499",
+    "shortVersion": "6.7.7",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 152243905,
+    "physicalBytes": 155971584,
+    "fileCount": 1569,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Trend Micro, Incorporated (6QRF79J2W6)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "FBLPromises.framework",
+      "FMDB.framework",
+      "FirebaseABTesting.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreExtension.framework",
+      "FirebaseCoreInternal.framework",
+      "FirebaseCrashlytics.framework",
+      "FirebaseInstallations.framework",
+      "FirebaseRemoteConfig.framework",
+      "FirebaseRemoteConfigInterop.framework",
+      "FirebaseSessions.framework",
+      "FirebaseSharedSwift.framework",
+      "GoogleDataTransport.framework",
+      "GoogleUtilities.framework",
+      "Lottie.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "Promises.framework",
+      "SSZipArchive.framework",
+      "Sparkle.framework",
+      "TCPopupManagerFramework.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [
+      "TCLoginItemHelperPro.app"
+    ],
+    "privilegedHelpers": [
+      "com.trendmicro.TrendCleanerPro.HelperTool"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_speed_s": null
+  }
+}

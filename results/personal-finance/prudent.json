@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "prudent",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:09.947Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Prudent.app (cask:prudent)",
+    "bundleId": "com.runningroot.prudent",
+    "version": "4240.75",
+    "shortVersion": "86.0.4240.75",
+    "minMacOS": "10.10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 338865081,
+    "physicalBytes": 348098560,
+    "fileCount": 143,
+    "arch": "x86_64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "nwjs Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Running Root Private Limited (2H5U42UQ47)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "nwjs Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

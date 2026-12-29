@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "disk-diet",
+  "category": "app-uninstallers-cleaners",
+  "measuredAt": "2026-12-29T04:33:15.212Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Disk Diet.app (cask:disk-diet)",
+    "bundleId": "com.tunabellysoftware.diskdiet",
+    "version": "1917",
+    "shortVersion": "5.6.3",
+    "minMacOS": "11.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 11414137,
+    "physicalBytes": 12120064,
+    "fileCount": 332,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tunabelly Software Inc. (9525X5D6XV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.tunabellysoftware.DiskDietHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_speed_s": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "clop",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:39.973Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clop.app (cask:clop)",
+    "bundleId": "com.lowtechguys.Clop",
+    "version": "3.8.12",
+    "shortVersion": "3.8.12",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 163476455,
+    "physicalBytes": 163905536,
+    "fileCount": 197,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE LOW-TECH GUYS SRL (RDDXV84A73)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "WebRTC.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

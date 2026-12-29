@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "rustdesk",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:54.154Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/RustDesk.app (cask:rustdesk)",
+    "bundleId": "com.carriez.rustdesk",
+    "version": "73",
+    "shortVersion": "1.5.5",
+    "minMacOS": "12.3",
+    "isAgentDaemon": true,
+    "logicalBytes": 75054034,
+    "physicalBytes": 75452416,
+    "fileCount": 209,
+    "arch": "arm64",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: zhou huabing (HZF9JMC8YN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FMDB.framework",
+      "FlutterMacOS.framework",
+      "desktop_drop.framework",
+      "desktop_multi_window.framework",
+      "device_info_plus.framework",
+      "file_selector_macos.framework",
+      "flutter_custom_cursor.framework",
+      "package_info_plus.framework",
+      "path_provider_foundation.framework",
+      "screen_retriever.framework",
+      "sqflite.framework",
+      "texture_rgba_renderer.framework",
+      "uni_links_desktop.framework",
+      "url_launcher_macos.framework",
+      "video_player_avfoundation.framework",
+      "wakelock_plus.framework",
+      "window_manager.framework",
+      "window_size.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

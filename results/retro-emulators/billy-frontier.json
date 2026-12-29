@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "billy-frontier",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:00.672Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Billy Frontier.app (cask:billy-frontier)",
+    "bundleId": "io.jor.billyfrontier",
+    "version": null,
+    "shortVersion": "1.1.1",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 104974504,
+    "physicalBytes": 105558016,
+    "fileCount": 285,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Iliyas Jorio (RVNL7XC27G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SDL2.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

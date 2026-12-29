@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "highlight-ai",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:53.716Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Highlight.app (cask:highlight-ai)",
+    "bundleId": "tv.medal.highlight",
+    "version": "1.3.284",
+    "shortVersion": "1.3.284",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1102113932,
+    "physicalBytes": 1104203776,
+    "fileCount": 882,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Medal B.V. (J5RSYY66DN)",
+    "staticTelemetrySdks": [
+      "Amplitude",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "AriesLib.framework",
+      "Electron Framework.framework",
+      "GStreamer.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

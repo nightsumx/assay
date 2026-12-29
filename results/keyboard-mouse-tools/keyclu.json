@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "keyclu",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:25.907Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KeyClu.app (cask:keyclu)",
+    "bundleId": "com.0804Team.KeyClu",
+    "version": "30231",
+    "shortVersion": "0.33",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 11774926,
+    "physicalBytes": 11935744,
+    "fileCount": 85,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sergii Tatarenkov (5G3C37344R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

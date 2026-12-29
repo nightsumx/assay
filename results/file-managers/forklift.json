@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "forklift",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:15.334Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ForkLift.app (cask:forklift)",
+    "bundleId": "com.binarynights.ForkLift",
+    "version": "489",
+    "shortVersion": "4.7.9",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 47148891,
+    "physicalBytes": 47452160,
+    "fileCount": 155,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: BinaryNights LLC (J3CP9BBBN6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.binarynights.ForkLiftHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

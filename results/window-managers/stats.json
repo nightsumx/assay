@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "stats",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:59.545Z",
+  "measuredAt": "2026-12-29T04:24:46.420Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/stats.app",
     "bundleId": "eu.exelban.Stats",
@@ -39,18 +39,24 @@
       "RAM.framework",
       "Remote.framework",
       "Sensors.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLogin.app"
+    ],
+    "privilegedHelpers": [
+      "eu.exelban.Stats.SMC.Helper"
     ]
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 246,
+    "idleFootprintBytes": 26214400,
+    "idleRssBytes": 70893568,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

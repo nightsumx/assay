@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "araxis-merge",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:31.825Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Araxis Merge.app (cask:araxis-merge)",
+    "bundleId": "com.araxis.merge",
+    "version": "2026.1",
+    "shortVersion": "2026.1",
+    "minMacOS": "15.7.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 214329165,
+    "physicalBytes": 215101440,
+    "fileCount": 399,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Araxis Ltd (F6P6WY39VW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AXWhimper.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

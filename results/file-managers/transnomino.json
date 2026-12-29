@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "transnomino",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:20.760Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Transnomino.app (cask:transnomino)",
+    "bundleId": "com.bastiaanverreijt.Transnomino",
+    "version": "0",
+    "shortVersion": "10.1.0",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 14563075,
+    "physicalBytes": 14782464,
+    "fileCount": 105,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bastiaan Verreijt (V385DBQU5M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

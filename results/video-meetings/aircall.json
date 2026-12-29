@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "aircall",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:13.696Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aircall.app (cask:aircall)",
+    "bundleId": "io.aircall.phone",
+    "version": "3.1.66",
+    "shortVersion": "3.1.66",
+    "minMacOS": "10.12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 440922582,
+    "physicalBytes": 441729024,
+    "fileCount": 299,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Aircall.io Inc. (3ML357Q795)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

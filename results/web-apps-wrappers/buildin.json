@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "buildin",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:45.603Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Buildin.app (cask:buildin)",
+    "bundleId": "com.coasis.buildin.ai",
+    "version": "2.1.5",
+    "shortVersion": "2.1.5",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 353381079,
+    "physicalBytes": 353611776,
+    "fileCount": 125,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Coasis (Beijing) Technology Co., Ltd (Q84F4Y4BND)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

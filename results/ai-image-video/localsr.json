@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "localsr",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:34.246Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LocalSR.app (cask:localsr)",
+    "bundleId": "com.localsr.desktop.next",
+    "version": "0.8.1",
+    "shortVersion": "0.8.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1087834831,
+    "physicalBytes": 1097252864,
+    "fileCount": 4174,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hermes Reisner (Z2TU844D84)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

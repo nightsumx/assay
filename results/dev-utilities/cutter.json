@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "cutter",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:46.800Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cutter.app (cask:cutter)",
+    "bundleId": "re.rizin.cutter",
+    "version": "2.5.0-HEAD-a6f6ad7",
+    "shortVersion": "2.5.0-HEAD-a6f6ad7",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 249263877,
+    "physicalBytes": 255811584,
+    "fileCount": 2892,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Florian Märkl (7C89959B9X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "finetune",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:55.193Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FineTune.app (cask:finetune)",
+    "bundleId": "com.finetuneapp.FineTune",
+    "version": "38",
+    "shortVersion": "1.9.0",
+    "minMacOS": "15.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 10580359,
+    "physicalBytes": 10768384,
+    "fileCount": 85,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ronit Singh (MA94NC8B2C)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

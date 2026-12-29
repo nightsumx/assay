@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "universal-media-server",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:07.903Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Universal Media Server.app (cask:universal-media-server)",
+    "bundleId": "net.pms.PMS",
+    "version": "15.11.0",
+    "shortVersion": "15.10.0",
+    "minMacOS": "10.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 412333364,
+    "physicalBytes": 413126656,
+    "fileCount": 347,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Klaus Townsend (9V2H7S647T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

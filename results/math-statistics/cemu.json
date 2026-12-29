@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "cemu",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:11.167Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CEmu.app (cask:cemu)",
+    "bundleId": "com.yourcompany.CEmu",
+    "version": "3.0",
+    "shortVersion": "3.0",
+    "minMacOS": "14.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 28357000,
+    "physicalBytes": 28368896,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Adrien Bertrand (Z3B7V95FNU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

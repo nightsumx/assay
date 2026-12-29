@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "rnote",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:19:00.745Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Rnote.app (cask:rnote)",
+    "bundleId": "net.flxzt.Rnote",
+    "version": "239",
+    "shortVersion": "0.14.2",
+    "minMacOS": "13.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 121584135,
+    "physicalBytes": 124899328,
+    "fileCount": 1274,
+    "arch": "arm64",
+    "runtimeStack": "native-rust",
+    "stackEvidence": [
+      "Rust Mach-O binary"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rene de Hesselle (SW3D6BB6A6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "geekbench-ai",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:14:12.217Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Geekbench AI.app (cask:geekbench-ai)",
+    "bundleId": "com.primatelabs.macos.geekbenchml",
+    "version": "101971",
+    "shortVersion": "1.7.0",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 525372507,
+    "physicalBytes": 528519168,
+    "fileCount": 238,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Primate Labs Inc. (SRW94G4YYQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

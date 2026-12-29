@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "bike",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:14.003Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bike.app (cask:bike)",
+    "bundleId": "com.hogbaysoftware.Bike",
+    "version": "196",
+    "shortVersion": "1.22.2",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 28152313,
+    "physicalBytes": 28966912,
+    "fileCount": 321,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Jesse Grosjean (64A5CLJP5W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BikeOutliner.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

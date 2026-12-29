@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "devonthink",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:20.673Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DEVONthink.app (cask:devonthink)",
+    "bundleId": "com.devon-technologies.think3",
+    "version": "3.9.16",
+    "shortVersion": "3.9.16",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 227931978,
+    "physicalBytes": 234946560,
+    "fileCount": 3007,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DEVONtechnologies, LLC (679S2QUWR8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DEVONappkit.framework",
+      "DEVONbase.framework",
+      "DEVONfoundation.framework",
+      "DEVONkernel.framework",
+      "DEVONpdfkit.framework",
+      "DEVONwebkit.framework",
+      "LetsMove.framework",
+      "ObjectiveDropboxOfficial.framework",
+      "Pantomime.framework",
+      "ShortcutRecorder.framework",
+      "SkimNotes.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

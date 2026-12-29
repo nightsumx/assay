@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "palmier-pro",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:40.701Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Palmier Pro.app (cask:palmier-pro)",
+    "bundleId": "io.palmier.pro",
+    "version": "109",
+    "shortVersion": "1.1.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 293833230,
+    "physicalBytes": 294547456,
+    "fileCount": 309,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Palmier, Inc. (MMFLRC7562)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

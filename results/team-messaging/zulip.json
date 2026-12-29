@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "zulip",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:49.125Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Zulip.app (cask:zulip)",
+    "bundleId": "org.zulip.zulip-electron",
+    "version": "5.14.3",
+    "shortVersion": "5.14.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 281517747,
+    "physicalBytes": 282492928,
+    "fileCount": 297,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kandra Labs, Inc. (66KHCWMEYB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

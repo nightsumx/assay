@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "markedit",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:04.912Z",
+  "measuredAt": "2026-12-29T05:32:48.088Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/markedit.app",
+    "appPath": "/Applications/MarkEdit.app (cask:markedit)",
     "bundleId": "app.cyan.markedit",
     "version": "99",
     "shortVersion": "1.38.0",
@@ -28,7 +28,9 @@
     "signerAuthority": "Developer ID Application: YING ZHONG (TCKG8FBVG6)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

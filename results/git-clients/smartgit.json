@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "smartgit",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:37.849Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SmartGit.app (cask:smartgit)",
+    "bundleId": "com.syntevo.smartgit",
+    "version": "262032",
+    "shortVersion": "26.2.032",
+    "minMacOS": "14.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 244433209,
+    "physicalBytes": 244994048,
+    "fileCount": 468,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: syntevo GmbH (PHMY45PTNW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

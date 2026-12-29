@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "jitsi",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:14.439Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Jitsi.app (cask:jitsi)",
+    "bundleId": "org.jitsi",
+    "version": "5550",
+    "shortVersion": "2.10.5550",
+    "minMacOS": "10.8.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 195303007,
+    "physicalBytes": 196321280,
+    "fileCount": 466,
+    "arch": "x86_64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ingo Bauersachs (9J46G85C89)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Growl.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

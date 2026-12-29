@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "appId": "librewolf",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:56:51.666Z",
+  "measuredAt": "2026-12-29T04:38:49.009Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/librewolf.app",
+    "appPath": "/Applications/LibreWolf.app (cask:librewolf)",
     "bundleId": "net.librewolf.librewolf",
     "version": "16226.12.15",
     "shortVersion": "162.0.1",
     "minMacOS": "10.15.0",
     "isAgentDaemon": false,
     "logicalBytes": 463252806,
-    "physicalBytes": 497975296,
+    "physicalBytes": 463536128,
     "fileCount": 97,
     "arch": "arm64",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "gecko",
     "stackEvidence": [
-      "Foundation"
+      "Mozilla Gecko / XUL"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -30,6 +30,11 @@
     "embeddedFrameworks": [
       "ChannelPrefs.framework",
       "UpdateSettings.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "org.mozilla.dmgInstallHelper",
+      "org.mozilla.updater"
     ]
   },
   "runtime": {

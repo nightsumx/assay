@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "shift",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:51.368Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Shift.app (cask:shift)",
+    "bundleId": "com.rdbrck.shift",
+    "version": "9.6.9.1283",
+    "shortVersion": "9.6.9.1283",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 384666706,
+    "physicalBytes": 386551808,
+    "fileCount": 680,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Native macOS bundle"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Redbrick Technologies Inc. (TYR24A9JU5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Shift Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "casement-home",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:45.642Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Casement Home.app (cask:casement-home)",
+    "bundleId": "win.casement.home",
+    "version": "2284",
+    "shortVersion": "1.0.14",
+    "minMacOS": "26.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 14437077,
+    "physicalBytes": 14475264,
+    "fileCount": 14,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Shinnosuke Iwaki (KT482M2YNX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

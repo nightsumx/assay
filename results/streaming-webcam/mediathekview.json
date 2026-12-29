@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "mediathekview",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:53.561Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MediathekView.app (cask:mediathekview)",
+    "bundleId": "org.mediathekview.MediathekView",
+    "version": "20261009214325",
+    "shortVersion": "15.0.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 306054279,
+    "physicalBytes": 306610176,
+    "fileCount": 476,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christian Franzke (YSFE2E835K)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

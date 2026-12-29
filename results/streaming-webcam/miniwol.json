@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "miniwol",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:48.582Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/miniWOL.app (cask:miniwol)",
+    "bundleId": "com.Tweaking4all.miniWOL",
+    "version": "2.1.4",
+    "shortVersion": "2.1.4",
+    "minMacOS": null,
+    "isAgentDaemon": true,
+    "logicalBytes": 3792903,
+    "physicalBytes": 3805184,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Johannes Luijten (S5F66M6JG7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

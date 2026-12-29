@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "simplex",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:48.199Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SimpleX Chat.app (cask:simplex)",
+    "bundleId": "chat.simplex.app",
+    "version": "7.1.10",
+    "shortVersion": "7.1.10",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 516858604,
+    "physicalBytes": 517779456,
+    "fileCount": 458,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SimpleX Chat Ltd (5NN7GUYB6T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

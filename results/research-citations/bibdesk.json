@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "bibdesk",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:12.695Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BibDesk.app (cask:bibdesk)",
+    "bundleId": "edu.ucsd.cs.mmccrack.bibdesk",
+    "version": "6124",
+    "shortVersion": "1.9.14",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 38672359,
+    "physicalBytes": 40333312,
+    "fileCount": 744,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christiaan Hofman (J33JTA7SY9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AGRegex.framework",
+      "BTParse.framework",
+      "FileView.framework",
+      "SkimNotesBase.framework",
+      "Sparkle.framework",
+      "yaz.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "appId": "webull",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:35.262Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Webull.app (cask:webull)",
+    "bundleId": "com.webull.desktop.v1",
+    "version": "90001900028",
+    "shortVersion": "9.20.0",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1362433905,
+    "physicalBytes": 1363177472,
+    "fileCount": 407,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtAV.framework",
+      "QtAVWidgets.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Webull Technologies Limited (R8KZ3VE59N)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtAV.framework",
+      "QtAVWidgets.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWebChannel.framework",
+      "QtWebEngineCore.framework",
+      "QtWebEngineWidgets.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

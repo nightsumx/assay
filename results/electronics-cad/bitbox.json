@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "appId": "bitbox",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:21.119Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BitBox.app (cask:bitbox)",
+    "bundleId": "ch.shiftcrypto.wallet",
+    "version": "4.53.2",
+    "shortVersion": "4.53.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 714598297,
+    "physicalBytes": 715001856,
+    "fileCount": 223,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Douglas Bakkum (XK248TQN88)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtSerialPort.framework",
+      "QtSvg.framework",
+      "QtWebChannel.framework",
+      "QtWebEngineCore.framework",
+      "QtWebEngineWidgets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

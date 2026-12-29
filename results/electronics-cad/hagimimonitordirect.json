@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "hagimimonitordirect",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:22.847Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hagimi Monitor.app (cask:hagimimonitordirect)",
+    "bundleId": "com.acerola.hagimi-monitor.direct",
+    "version": "113",
+    "shortVersion": "1.8.8",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 14093812,
+    "physicalBytes": 14311424,
+    "fileCount": 94,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: jiliang mo (VTQ6S5M4K3)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "tabby",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:05:20.329Z",
+  "measuredAt": "2026-12-29T04:04:23.375Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/tabby.app",
+    "appPath": "/Applications/Tabby.app (cask:tabby)",
     "bundleId": "org.tabby",
     "version": "1.0.238",
     "shortVersion": "1.0.238",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 434334305,
-    "physicalBytes": 439578624,
+    "physicalBytes": 446005248,
     "fileCount": 1757,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

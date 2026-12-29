@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "cocoarestclient",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:22.782Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CocoaRestClient.app (cask:cocoarestclient)",
+    "bundleId": "org.restlesscode.cocoarestclient",
+    "version": "30",
+    "shortVersion": "1.4.7",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 16897516,
+    "physicalBytes": 17674240,
+    "fileCount": 377,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michael Mattozzi (V3RDC2WXT3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

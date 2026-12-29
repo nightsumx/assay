@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "minecraft-education",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:35:09.407Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Minecraft Education Edition.app (cask:minecraft-education)",
+    "bundleId": "com.microsoft.minecraft-edu",
+    "version": "1.26.33.0",
+    "shortVersion": "1.26.33",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 1546083674,
+    "physicalBytes": 1655181312,
+    "fileCount": 35984,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "HttpClient.framework",
+      "MinecraftSwift.framework",
+      "OneAuth.framework",
+      "msalsdk.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

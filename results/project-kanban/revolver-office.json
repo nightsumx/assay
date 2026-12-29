@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "revolver-office",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:41.775Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Revolver Office.app (cask:revolver-office)",
+    "bundleId": "info.revolver.office",
+    "version": "8.13.0.3.38",
+    "shortVersion": "8.13.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 429963332,
+    "physicalBytes": 430493696,
+    "fileCount": 244,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Revolver Software GmbH (ZUB55S4X25)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "XojoFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

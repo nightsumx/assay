@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "papers",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:26.308Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ReadCube Papers.app (cask:papers)",
+    "bundleId": "com.ReadCube.Papers",
+    "version": "4.37.2395",
+    "shortVersion": "4.37.2395",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 546617676,
+    "physicalBytes": 547139584,
+    "fileCount": 233,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Labtiva Inc (FY6R4ETYH7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

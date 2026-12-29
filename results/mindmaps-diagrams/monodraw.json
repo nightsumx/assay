@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "monodraw",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T04:40:45.568Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Monodraw.app (cask:monodraw)",
+    "bundleId": "com.helftone.monodraw",
+    "version": "118",
+    "shortVersion": "1.7.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 15230521,
+    "physicalBytes": 16261120,
+    "fileCount": 469,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Helftone Ltd (PNL9HJGJ2W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MonodrawCore.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

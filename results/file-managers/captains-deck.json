@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "captains-deck",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:17.488Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Captain's Deck.app (cask:captains-deck)",
+    "bundleId": "com.captainsdeck.app",
+    "version": "125",
+    "shortVersion": "1.5.15.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 110528344,
+    "physicalBytes": 110776320,
+    "fileCount": 112,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: ATHANASIOS CHONIAS (CN8K2J7G4H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "ZenithCore.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.captainsdeck.helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

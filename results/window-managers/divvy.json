@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "divvy",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:38.639Z",
+  "measuredAt": "2026-12-29T04:23:46.856Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/divvy.app",
     "bundleId": "com.mizage.direct.Divvy",
@@ -36,18 +36,20 @@
       "ShortcutRecorder.framework",
       "Sparkle.framework",
       "WindowMover.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 151,
+    "idleFootprintBytes": 17825792,
+    "idleRssBytes": 20893696,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "airscroll",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:23.671Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirScroll.app (cask:airscroll)",
+    "bundleId": "com.Awesome.AirScroll",
+    "version": "10034",
+    "shortVersion": "1.4.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 9840603,
+    "physicalBytes": 9998336,
+    "fileCount": 79,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Oleksii Fedorchuk (74VD7TTFXD)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

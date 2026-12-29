@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "pastenow",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:20.120Z",
+  "measuredAt": "2026-12-29T04:09:34.985Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/pastenow.app",
     "bundleId": "app.pastenow.PasteNow",
@@ -38,18 +38,22 @@
       "PasteNowKit.framework",
       "Sentry.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "PasteNowHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 4851,
+    "idleFootprintBytes": 31457280,
+    "idleRssBytes": 74432512,
+    "idleCpuPercent": 25.2,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

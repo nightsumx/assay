@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "izip",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:49.711Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iZip.app (cask:izip)",
+    "bundleId": "com.codeius.izip",
+    "version": "2701.1",
+    "shortVersion": "27.01",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 13500107,
+    "physicalBytes": 14503936,
+    "fileCount": 369,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: iBoostUp Pty Ltd (8NQYXT4C4P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

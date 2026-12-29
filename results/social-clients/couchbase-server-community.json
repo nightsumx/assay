@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "couchbase-server-community",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:23.667Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Couchbase Server.app (cask:couchbase-server-community)",
+    "bundleId": "com.couchbase.couchbase-server",
+    "version": "8.0.2-5503",
+    "shortVersion": "8.0.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 1381587050,
+    "physicalBytes": 1393795072,
+    "fileCount": 5540,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Couchbase, Inc. (N2Q372V7W2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

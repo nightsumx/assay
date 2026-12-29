@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "quicksilver",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:21.846Z",
+  "measuredAt": "2026-12-29T04:09:48.475Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/quicksilver.app",
     "bundleId": "com.blacktree.Quicksilver",
@@ -34,18 +34,20 @@
       "QSEffects.framework",
       "QSFoundation.framework",
       "QSInterface.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 937,
+    "idleFootprintBytes": 11534336,
+    "idleRssBytes": 17891328,
+    "idleCpuPercent": 13.5,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

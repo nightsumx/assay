@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "genoffice",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:38.127Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GenOffice.app (cask:genoffice)",
+    "bundleId": "com.genoffice.app",
+    "version": "0.15.893",
+    "shortVersion": "0.15.893",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 655194692,
+    "physicalBytes": 664018944,
+    "fileCount": 3474,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: genspark inc (TC7CATC2Z2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

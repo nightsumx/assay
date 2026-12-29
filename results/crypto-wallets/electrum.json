@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "electrum",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:05.309Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Electrum.app (cask:electrum)",
+    "bundleId": "Electrum",
+    "version": null,
+    "shortVersion": "4.9.0",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 142410337,
+    "physicalBytes": 143929344,
+    "fileCount": 800,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electrum Technologies GmbH (L6P37P7P56)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtPdf.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "lunar",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:47.558Z",
+  "measuredAt": "2026-12-29T04:24:06.589Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/lunar.app",
     "bundleId": "fyi.lunar.Lunar",
@@ -37,18 +37,20 @@
       "Sentry.framework",
       "Sparkle.framework",
       "WAYWindow.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 86,
+    "idleFootprintBytes": 53477376,
+    "idleRssBytes": 120651776,
+    "idleCpuPercent": 0.3,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "chatgpt-classic",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:07.658Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ChatGPT Classic.app (cask:chatgpt-classic)",
+    "bundleId": "com.openai.chat",
+    "version": "1784145287",
+    "shortVersion": "1.2026.184",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 168799734,
+    "physicalBytes": 170348544,
+    "fileCount": 549,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: OpenAI OpCo, LLC (2DC432GLL2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Assets.framework",
+      "ChatGPT.framework",
+      "LiveKitWebRTC.framework",
+      "Lottie.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

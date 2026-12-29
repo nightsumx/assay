@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "dmg-canvas",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:47.050Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DMG Canvas.app (cask:dmg-canvas)",
+    "bundleId": "com.araelium.dmgcanvas",
+    "version": "402004",
+    "shortVersion": "4.2.3",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 28837385,
+    "physicalBytes": 29581312,
+    "fileCount": 302,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Seth Willits (28488A87JB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AraeliumAppKit.framework",
+      "AraeliumFeedback.framework",
+      "AraeliumFoundation.framework",
+      "AraeliumUpdate.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

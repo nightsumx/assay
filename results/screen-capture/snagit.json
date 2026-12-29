@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "snagit",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:59.067Z",
+  "measuredAt": "2026-12-29T04:20:05.939Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/snagit.app",
+    "appPath": "/Applications/Snagit.app (cask:snagit)",
     "bundleId": "com.TechSmith.Snagit",
     "version": "2027.114",
     "shortVersion": "2027.0.1",
@@ -63,7 +63,11 @@
       "XPCRecorderInterface.framework",
       "XPCRecorderShared.framework",
       "ZIPFoundation_-14A6248D789D2CE9_PackageProduct.framework"
-    ]
+    ],
+    "loginItems": [
+      "SnagitHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

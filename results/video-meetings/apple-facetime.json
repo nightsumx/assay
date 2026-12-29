@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-facetime",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T03:52:05.042Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/FaceTime.app",
+    "bundleId": "com.apple.FaceTime",
+    "version": "36",
+    "shortVersion": "36",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 12095300,
+    "physicalBytes": 5742592,
+    "fileCount": 82,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "FaceTimeAuthentication.framework",
+      "FaceTimeMac.framework",
+      "FaceTimeSettingsUI.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 45,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 82722816,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

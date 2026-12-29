@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "dropbox-dash",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:46.425Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dropbox Dash.app (cask:dropbox-dash)",
+    "bundleId": "io.hypertools.Dropbox-Dash",
+    "version": "3.193.4",
+    "shortVersion": "3.193.4",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 652515580,
+    "physicalBytes": 653746176,
+    "fileCount": 505,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dropbox, Inc. (G7HH3F8CAK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.getdropbox.dropbox.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

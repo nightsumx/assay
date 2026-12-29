@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "floe",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:15.126Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Floe.app (cask:floe)",
+    "bundleId": "org.thaw.floe",
+    "version": "17",
+    "shortVersion": "0.8.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 332233548,
+    "physicalBytes": 339775488,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: René Jiménez (A7CKWF99ML)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

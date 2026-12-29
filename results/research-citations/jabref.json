@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "jabref",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:20.721Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/JabRef.app (cask:jabref)",
+    "bundleId": "org.jabref",
+    "version": "6.0.60000",
+    "shortVersion": "6.0.60000",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 355292898,
+    "physicalBytes": 355659776,
+    "fileCount": 312,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: JabRef e.V. (6792V39SK3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

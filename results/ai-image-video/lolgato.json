@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "lolgato",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:22.655Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lolgato.app (cask:lolgato)",
+    "bundleId": "fi.zendit.Lolgato",
+    "version": "1",
+    "shortVersion": "1.7.3",
+    "minMacOS": "14.2",
+    "isAgentDaemon": true,
+    "logicalBytes": 2217298,
+    "physicalBytes": 2293760,
+    "fileCount": 24,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zendit Oy (YG824X87Y2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "appId": "seafile-client",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:01:04.064Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Seafile Client.app (cask:seafile-client)",
+    "bundleId": "com.seafile.seafile-client",
+    "version": "9.0.22",
+    "shortVersion": "9.0.22",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 743016890,
+    "physicalBytes": 743559168,
+    "fileCount": 294,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Seafile Inc. (55LCTZ5354)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtSerialPort.framework",
+      "QtSvg.framework",
+      "QtWebChannel.framework",
+      "QtWebEngineCore.framework",
+      "QtWebEngineWidgets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

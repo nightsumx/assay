@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "alcove",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:55.765Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Alcove.app (cask:alcove)",
+    "bundleId": "com.henrikruscon.Alcove",
+    "version": "208",
+    "shortVersion": "1.7.11",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 25175516,
+    "physicalBytes": 25255936,
+    "fileCount": 45,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Henrik Ruscon (287NUTSP69)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

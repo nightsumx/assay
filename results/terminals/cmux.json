@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "cmux",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:04:46.156Z",
+  "measuredAt": "2026-12-29T04:04:25.074Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/cmux.app",
+    "appPath": "/Applications/cmux.app (cask:cmux)",
     "bundleId": "com.cmuxterm.app",
-    "version": "90",
-    "shortVersion": "0.64.10",
+    "version": "113",
+    "shortVersion": "0.65.2",
     "minMacOS": "14.0",
     "isAgentDaemon": false,
-    "logicalBytes": 177444938,
-    "physicalBytes": 179462144,
-    "fileCount": 620,
+    "logicalBytes": 472135072,
+    "physicalBytes": 476274688,
+    "fileCount": 1506,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
@@ -35,9 +35,12 @@
       "Sparkle"
     ],
     "embeddedFrameworks": [
+      "Iroh.framework",
       "Sentry.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

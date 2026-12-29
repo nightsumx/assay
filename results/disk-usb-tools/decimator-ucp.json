@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "decimator-ucp",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:57.072Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Decimator USB Control Panel.app (cask:decimator-ucp)",
+    "bundleId": "ucp",
+    "version": "3.0.2",
+    "shortVersion": "3.0.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 105681361,
+    "physicalBytes": 105693184,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DECIMATOR DESIGN PTY LTD (XQ28RQTB52)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

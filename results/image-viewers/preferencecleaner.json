@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "preferencecleaner",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:29.721Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PreferenceCleaner.app (cask:preferencecleaner)",
+    "bundleId": "uk.co.echomist.PreferenceCleaner2",
+    "version": "20200725",
+    "shortVersion": "2.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 9274577,
+    "physicalBytes": 9322496,
+    "fileCount": 27,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: E Flint (SVV8ZUV5H8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "EMUpdate.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "uk.co.EchoMist.PreferenceCleaner2Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

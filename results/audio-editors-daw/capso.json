@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "capso",
+  "category": "audio-editors-daw",
+  "measuredAt": "2026-12-29T03:45:30.072Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Capso.app (cask:capso)",
+    "bundleId": "com.awesomemacapps.capso",
+    "version": "85",
+    "shortVersion": "1.6.1",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 32469466,
+    "physicalBytes": 32821248,
+    "fileCount": 145,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zhihao Li (T247WTJV77)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

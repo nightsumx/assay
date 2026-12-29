@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "moneymanager",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:27.702Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MoneyManager.app (cask:moneymanager)",
+    "bundleId": "com.realbyteapps.moneymanagerpc",
+    "version": "1.9.4",
+    "shortVersion": "1.9.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 751073042,
+    "physicalBytes": 754098176,
+    "fileCount": 1199,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Realbyte Inc. (3VFL46YVQT)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

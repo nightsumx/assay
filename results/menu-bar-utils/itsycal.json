@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "itsycal",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:57.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Itsycal.app (cask:itsycal)",
+    "bundleId": "com.mowglii.ItsycalApp",
+    "version": "2400",
+    "shortVersion": "0.15.15",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 3032621,
+    "physicalBytes": 3268608,
+    "fileCount": 98,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sanjay Madan (HFT3T55WND)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MASShortcut.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

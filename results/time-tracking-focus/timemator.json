@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "timemator",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:56.445Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Timemator.app (cask:timemator)",
+    "bundleId": "com.catforce.timemator.macos",
+    "version": "195",
+    "shortVersion": "3.5.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 59839700,
+    "physicalBytes": 61116416,
+    "fileCount": 548,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Gleb Kotov (UZ3GNZNN2A)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AXSwift.framework",
+      "Charts.framework",
+      "MASPreferences.framework",
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

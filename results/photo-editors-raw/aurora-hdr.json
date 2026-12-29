@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "aurora-hdr",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:10.232Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aurora HDR.app (cask:aurora-hdr)",
+    "bundleId": "com.macphun.aurorahdr2019",
+    "version": "6495",
+    "shortVersion": "1.0.2",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 523304134,
+    "physicalBytes": 530010112,
+    "fileCount": 2703,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: macphun.com, LLC (DPA6233TPQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "JNWCollectionView.framework",
+      "MIPLResources.framework",
+      "MP500px.framework",
+      "MPAuroraHDR2019Resources.framework",
+      "MPClasses.framework",
+      "MPCore.framework",
+      "MPPSPluginsServices.framework",
+      "MPServices.framework",
+      "SmugMug.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

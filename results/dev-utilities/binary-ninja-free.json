@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "binary-ninja-free",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:34:11.314Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Binary Ninja.app (cask:binary-ninja-free)",
+    "bundleId": "com.vector35.binaryninja",
+    "version": "6.0.10905_free",
+    "shortVersion": "6.0.10905_free",
+    "minMacOS": "12.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1243432069,
+    "physicalBytes": 1258196992,
+    "fileCount": 5717,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vector 35 Inc (6ZMTJ2Y7Q2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

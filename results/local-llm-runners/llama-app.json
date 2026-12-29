@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "llama-app",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:21.014Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Llama.app (cask:llama-app)",
+    "bundleId": "app.llama.Llama",
+    "version": "261222.1404",
+    "shortVersion": "0.52.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 4698590,
+    "physicalBytes": 4771840,
+    "fileCount": 36,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Caret.io OOD (V89L745MNN)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

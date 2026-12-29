@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "datovka",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:22.703Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Datovka.app (cask:datovka)",
+    "bundleId": "cz.nic.datovka",
+    "version": null,
+    "shortVersion": "4.30.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 92887690,
+    "physicalBytes": 93069312,
+    "fileCount": 111,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CZ.NIC, z.s.p.o. (NQZA4DGKTW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

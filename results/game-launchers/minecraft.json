@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "minecraft",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:54.289Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Minecraft.app (cask:minecraft)",
+    "bundleId": "com.mojang.minecraftlauncher",
+    "version": "1",
+    "shortVersion": "2.1.3",
+    "minMacOS": "10.11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 9470985,
+    "physicalBytes": 9506816,
+    "fileCount": 14,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

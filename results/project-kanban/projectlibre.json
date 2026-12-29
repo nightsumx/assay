@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "projectlibre",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:29.435Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProjectLibre.app (cask:projectlibre)",
+    "bundleId": "com.projectlibre1.main",
+    "version": "1.9.8",
+    "shortVersion": "1.9.8",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 176453549,
+    "physicalBytes": 176746496,
+    "fileCount": 324,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ProjectLibre Inc. (25BM8VGFPQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

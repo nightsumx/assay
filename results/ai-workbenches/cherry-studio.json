@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "cherry-studio",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:22.817Z",
+  "measuredAt": "2026-12-29T03:59:02.070Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/Cherry Studio.app",
+    "appPath": "/Applications/Cherry Studio.app (cask:cherry-studio)",
     "bundleId": "com.kangfenmao.CherryStudio",
-    "version": "1.9.7",
-    "shortVersion": "1.9.7",
-    "minMacOS": "12.0",
+    "version": "2.2.12",
+    "shortVersion": "2.2.12",
+    "minMacOS": "13.0",
     "isAgentDaemon": false,
-    "logicalBytes": 506857918,
-    "physicalBytes": 507310080,
-    "fileCount": 199,
+    "logicalBytes": 827826036,
+    "physicalBytes": 830644224,
+    "fileCount": 1110,
     "arch": "arm64",
     "runtimeStack": "electron",
     "stackEvidence": [
@@ -26,7 +26,9 @@
     "hardenedRuntime": true,
     "sandboxed": false,
     "signerAuthority": "Developer ID Application: Shanghai Qianhui Technology Co., Ltd. (87242QY66T)",
-    "staticTelemetrySdks": [],
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
     "autoUpdaters": [
       "Squirrel"
     ],
@@ -35,7 +37,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

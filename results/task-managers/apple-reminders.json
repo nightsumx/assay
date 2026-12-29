@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-reminders",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T03:51:01.022Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Reminders.app",
+    "bundleId": "com.apple.reminders",
+    "version": "3740",
+    "shortVersion": "7.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 21428699,
+    "physicalBytes": 15446016,
+    "fileCount": 1710,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 164,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 77709312,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "8bitdo-ultimate-software-v2",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:28.242Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/8BitDo Ultimate Software V2.app (cask:8bitdo-ultimate-software-v2)",
+    "bundleId": "com.8BitDo.UltimateV2",
+    "version": "30",
+    "shortVersion": "1.0.23",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 111684307,
+    "physicalBytes": 112308224,
+    "fileCount": 324,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: SHENZHEN 8BITDO TECH CO., LTD. (SG757CDLMJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "FBLPromises.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreInternal.framework",
+      "FirebaseInstallations.framework",
+      "GoogleUtilities.framework",
+      "Localize_Swift.framework",
+      "Macaw.framework",
+      "RTKCFU.framework",
+      "SVGView.framework",
+      "SWXMLHash.framework",
+      "SmartCodable.framework",
+      "SnapKit.framework",
+      "SnapKitExtend.framework",
+      "Sparkle.framework",
+      "SwiftExpand.framework",
+      "USBDeviceSwift.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "hoppscotch",
+  "category": "api-network-debug",
+  "measuredAt": "2026-12-29T04:38:10.891Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hoppscotch.app (cask:hoppscotch)",
+    "bundleId": "io.hoppscotch.desktop",
+    "version": "26.11.1",
+    "shortVersion": "26.11.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 69947327,
+    "physicalBytes": 69959680,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: HOPPSCOTCH LIMITED (XBK86CMQGZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "req_overhead_ms": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "bluesnooze",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:24.053Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bluesnooze.app (cask:bluesnooze)",
+    "bundleId": "com.oliverpeate.Bluesnooze",
+    "version": "1",
+    "shortVersion": "1.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12687906,
+    "physicalBytes": 12738560,
+    "fileCount": 34,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Oliver Peate (7X3FR535W8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "LaunchAtLogin.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

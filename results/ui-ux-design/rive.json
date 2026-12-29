@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "appId": "rive",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:19:01.176Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Rive.app (cask:rive)",
+    "bundleId": "app.rive.editor",
+    "version": "7314",
+    "shortVersion": "0.9.1325",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 336214191,
+    "physicalBytes": 337039360,
+    "fileCount": 437,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Rive, Inc (NJ3JMFUNS9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "Sparkle.framework",
+      "app_links.framework",
+      "app_menu.framework",
+      "auto_updater.framework",
+      "bitsdojo_window_macos.framework",
+      "connectivity_plus.framework",
+      "cursor.framework",
+      "desktop_drop.framework",
+      "device_info_plus.framework",
+      "file_selector_macos.framework",
+      "gamepads_darwin.framework",
+      "irondash_engine_context.framework",
+      "pasteboard.framework",
+      "path_provider_foundation.framework",
+      "restart.framework",
+      "rive_native.framework",
+      "shared_preferences_foundation.framework",
+      "shortcuts.framework",
+      "super_native_extensions.framework",
+      "system_proxy.framework",
+      "url_launcher_macos.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

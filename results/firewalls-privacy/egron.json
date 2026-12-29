@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "egron",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:51.696Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Egron.app (cask:egron)",
+    "bundleId": "io.egron.app",
+    "version": "24",
+    "shortVersion": "1.9.1",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 61788120,
+    "physicalBytes": 62046208,
+    "fileCount": 119,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Thanh Vo (2X8CQ6FBH2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

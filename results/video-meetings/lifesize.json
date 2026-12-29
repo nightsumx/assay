@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "lifesize",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:17.552Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/lifesize.app (cask:lifesize)",
+    "bundleId": "com.lifesize.cloud",
+    "version": "3.0.21.2863",
+    "shortVersion": "3.0.21",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 270529355,
+    "physicalBytes": 279498752,
+    "fileCount": 133,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LifeSize Communications, Inc (L57M4NT7Y7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

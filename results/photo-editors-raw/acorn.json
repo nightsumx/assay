@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "acorn",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:35:54.179Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Acorn.app (cask:acorn)",
+    "bundleId": "com.flyingmeat.Acorn8",
+    "version": "18029",
+    "shortVersion": "8.7.3",
+    "minMacOS": "14",
+    "isAgentDaemon": false,
+    "logicalBytes": 87234624,
+    "physicalBytes": 89227264,
+    "fileCount": 892,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flying Meat Inc. (WZCN9HJ4VP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AcornImage.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

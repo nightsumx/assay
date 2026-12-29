@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "argo-books",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:42.617Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Argo Books.app (cask:argo-books)",
+    "bundleId": "com.argobooks.ArgoBooks",
+    "version": "2.0.27",
+    "shortVersion": "2.0.27",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 315202159,
+    "physicalBytes": 315809792,
+    "fileCount": 314,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Evan Di Placido (UNY588XCCT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

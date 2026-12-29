@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-podcasts",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T03:49:35.589Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Podcasts.app",
+    "bundleId": "com.apple.podcasts",
+    "version": "4024.700.3",
+    "shortVersion": "1.1.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 90260916,
+    "physicalBytes": 35950592,
+    "fileCount": 94,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "IMDebug.framework",
+      "NowPlayingUI.framework",
+      "PodcastsTranscripts.framework",
+      "ShelfKit.framework",
+      "ShelfKitCollectionViews.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 49,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 366706688,
+    "idleCpuPercent": 394,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

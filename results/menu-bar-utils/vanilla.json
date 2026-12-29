@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "vanilla",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:58.275Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vanilla.app (cask:vanilla)",
+    "bundleId": "net.matthewpalmer.Vanilla",
+    "version": "82",
+    "shortVersion": "3.0",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 7016183,
+    "physicalBytes": 7393280,
+    "fileCount": 209,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Matthew Palmer (Z4JV2M65MH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MASShortcut.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "foobar2000",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:01:38.862Z",
+  "measuredAt": "2026-12-29T05:32:20.980Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/foobar2000.app",
+    "appPath": "/Applications/foobar2000.app (cask:foobar2000)",
     "bundleId": "com.foobar2000.mac",
     "version": "2",
     "shortVersion": "2.26.5",
@@ -27,7 +27,9 @@
     "signerAuthority": "Developer ID Application: Illustrate Limited (9UF72C5LAW)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

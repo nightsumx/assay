@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "hol-guard",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:56.940Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HOL Guard.app (cask:hol-guard)",
+    "bundleId": "org.hol.guard.desktop",
+    "version": "3.0.156",
+    "shortVersion": "3.0.156",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 89001702,
+    "physicalBytes": 89014272,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MoonScape Labs Inc (YAXG2D45G6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

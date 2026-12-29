@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-shortcuts",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T03:45:56.232Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Shortcuts.app",
+    "bundleId": "com.apple.shortcuts",
+    "version": "3612.0.2.3",
+    "shortVersion": "7.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 5950239,
+    "physicalBytes": 2998272,
+    "fileCount": 46,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 32,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 72220672,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "motrix",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:20.436Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Motrix.app (cask:motrix)",
+    "bundleId": "app.motrix.native",
+    "version": "592.1.0",
+    "shortVersion": "2.7.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 320939775,
+    "physicalBytes": 322293760,
+    "fileCount": 447,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Xian Gen Wu (7VMB56CA56)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "MotrixSafariBootstrap"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

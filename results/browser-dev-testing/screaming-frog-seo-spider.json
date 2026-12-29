@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "screaming-frog-seo-spider",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:23.620Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Screaming Frog SEO Spider.app (cask:screaming-frog-seo-spider)",
+    "bundleId": "uk.co.screamingfrog.seo.spider",
+    "version": "25.2.0",
+    "shortVersion": "25.2.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 987777265,
+    "physicalBytes": 989323264,
+    "fileCount": 729,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Screaming Frog Ltd (CAHEVC3HZC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

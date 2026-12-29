@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "classroom-mode-for-minecraft",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:12.978Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Classroom Mode for Minecraft.app (cask:classroom-mode-for-minecraft)",
+    "bundleId": "com.microsoft.mc-classroommode",
+    "version": "0",
+    "shortVersion": "1.83",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 66090675,
+    "physicalBytes": 66625536,
+    "fileCount": 218,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Microsoft Corporation (UBF8T346G9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ADAL.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

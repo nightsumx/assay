@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "imazing-converter",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:38.032Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iMazing Converter.app (cask:imazing-converter)",
+    "bundleId": "com.DigiDNA.iMazingHEICConverterMac",
+    "version": "591",
+    "shortVersion": "2.0.15",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 59932244,
+    "physicalBytes": 61849600,
+    "fileCount": 971,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DigiDNA SARL (J5PR93692Y)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ColorSetKit.framework",
+      "DevKit.framework",
+      "Lottie.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "ValueTransformers.framework",
+      "ViewKit.framework",
+      "ffmpeg.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

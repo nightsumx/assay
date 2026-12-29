@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "istatistica-core",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:52.804Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iStatistica Core.app (cask:istatistica-core)",
+    "bundleId": "com.imagetasks.iStatistica-Core",
+    "version": "202610300",
+    "shortVersion": "1.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 3362614,
+    "physicalBytes": 3780608,
+    "fileCount": 174,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ImageTasks Inc (NF7JU763MN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "iStatisticaEngine.framework",
+      "iStatisticaSensorsEngine.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.imagetasks.iStatistica-Core-Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

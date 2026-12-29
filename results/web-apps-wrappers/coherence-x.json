@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "coherence-x",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:47.903Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Coherence X.app (cask:coherence-x)",
+    "bundleId": "com.BZG.CoherenceX5",
+    "version": "5.1.4",
+    "shortVersion": "5.1.4",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 40088033,
+    "physicalBytes": 40583168,
+    "fileCount": 219,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: BZG Inc. (J463UA2LCA)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio",
+      "Aptabase"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MMWormhole.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

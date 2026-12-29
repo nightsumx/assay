@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "rex-app",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:06.776Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Rex.app (cask:rex-app)",
+    "bundleId": "com.superlogical.rex",
+    "version": "2522",
+    "shortVersion": "1.0.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 123649292,
+    "physicalBytes": 123965440,
+    "fileCount": 134,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Superlogical, Inc. (AG92C3PT77)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

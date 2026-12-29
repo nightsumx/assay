@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "fluxdown",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:13.312Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FluxDown.app (cask:fluxdown)",
+    "bundleId": "com.fluxdown.app",
+    "version": "0.6.14",
+    "shortVersion": "0.6.14",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 168800296,
+    "physicalBytes": 168820736,
+    "fileCount": 10,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yunhua Qu (KD4N89AAF5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

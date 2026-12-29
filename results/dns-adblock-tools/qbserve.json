@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "qbserve",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:26.446Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Qbserve.app (cask:qbserve)",
+    "bundleId": "com.QotoQot.Qbserve",
+    "version": "9100",
+    "shortVersion": "1.91",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 11667161,
+    "physicalBytes": 12283904,
+    "fileCount": 269,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ivan Miroshnichenko (T4JB467X7E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

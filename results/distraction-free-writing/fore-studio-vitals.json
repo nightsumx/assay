@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "fore-studio-vitals",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:26.312Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vitals.app (cask:fore-studio-vitals)",
+    "bundleId": "com.forestudio.Vitals",
+    "version": "888",
+    "shortVersion": "1.19.3",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 112753339,
+    "physicalBytes": 113098752,
+    "fileCount": 166,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Atta Ur Rehman Shah (36PG92ADZU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

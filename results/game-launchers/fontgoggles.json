@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "fontgoggles",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:40.606Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FontGoggles.app (cask:fontgoggles)",
+    "bundleId": "com.github.justvanrossum.FontGoggles",
+    "version": "1.9.5",
+    "shortVersion": "1.9.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 229691703,
+    "physicalBytes": 234520576,
+    "fileCount": 2162,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Just van Rossum (33325FGPTV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

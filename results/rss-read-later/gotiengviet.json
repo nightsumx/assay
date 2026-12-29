@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "gotiengviet",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:10:36.146Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GoTiengViet.app (cask:gotiengviet)",
+    "bundleId": "com.trankynam.GoTiengViet",
+    "version": "32",
+    "shortVersion": "2.4",
+    "minMacOS": "10.9",
+    "isAgentDaemon": true,
+    "logicalBytes": 6853743,
+    "physicalBytes": 7000064,
+    "fileCount": 61,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tran Ky Nam (KHEMQ2FD9E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

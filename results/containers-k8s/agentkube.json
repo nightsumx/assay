@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "agentkube",
+  "category": "containers-k8s",
+  "measuredAt": "2026-12-29T05:26:55.793Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Agentkube.app (cask:agentkube)",
+    "bundleId": "platform.agentkube.app",
+    "version": "0.0.12",
+    "shortVersion": "0.0.12",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 298351360,
+    "physicalBytes": 298360832,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Siddhant Prateek (NDS2VNZL8U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

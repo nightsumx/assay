@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "pycharm-ce",
   "category": "editors",
-  "measuredAt": "2026-12-28T18:00:50.965Z",
+  "measuredAt": "2026-12-29T04:08:26.615Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/pycharm-ce.app",
+    "appPath": "/Applications/PyCharm CE.app (cask:pycharm-ce)",
     "bundleId": "com.jetbrains.pycharm.ce",
     "version": "PC-252.28238.29",
     "shortVersion": "2025.2.5",
@@ -17,9 +17,9 @@
     "physicalBytes": 2631393280,
     "fileCount": 9912,
     "arch": "arm64",
-    "runtimeStack": "chromium-cef",
+    "runtimeStack": "jvm",
     "stackEvidence": [
-      "Chromium Embedded Framework.framework"
+      "Embedded JVM"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -29,7 +29,9 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Chromium Embedded Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

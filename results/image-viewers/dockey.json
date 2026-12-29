@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dockey",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:21.611Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/dockey.app (cask:dockey)",
+    "bundleId": "com.igorstumberger.dockey",
+    "version": "1",
+    "shortVersion": "1.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 14986435,
+    "physicalBytes": 15032320,
+    "fileCount": 24,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Igor Stumberger (WQ82M9MF2G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

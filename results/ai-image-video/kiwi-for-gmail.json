@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "kiwi-for-gmail",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:28.629Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kiwi for Gmail.app (cask:kiwi-for-gmail)",
+    "bundleId": "com.zive.kiwi",
+    "version": "0",
+    "shortVersion": "5.0.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 608504360,
+    "physicalBytes": 619929600,
+    "fileCount": 363,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zive, Inc. (ND86S98S6P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "picview",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:29.248Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PicView.app (cask:picview)",
+    "bundleId": "com.ruben2776.picview",
+    "version": "5.3.1",
+    "shortVersion": "5.3.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 166357117,
+    "physicalBytes": 166428672,
+    "fileCount": 39,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ruben Hyldgaard Negendahl (VR9BBW77YF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "betterzip",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:51.845Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BetterZip.app (cask:betterzip)",
+    "bundleId": "com.macitbetter.betterzip",
+    "version": "261217.2",
+    "shortVersion": "6.2.1",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 53546950,
+    "physicalBytes": 55726080,
+    "fileCount": 865,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Robert Rezabek (79RR9LPM2N)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "TNEF.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

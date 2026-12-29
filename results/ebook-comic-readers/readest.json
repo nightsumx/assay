@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "readest",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:06.493Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Readest.app (cask:readest)",
+    "bundleId": "com.bilingify.readest",
+    "version": "0.12.26",
+    "shortVersion": "0.12.26",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 129101998,
+    "physicalBytes": 129114112,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bilingify LLC (J5W48D69VR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

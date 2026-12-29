@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "mumuplayer",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:42.103Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mumu Player Pro.app (cask:mumuplayer)",
+    "bundleId": "com.netease.mumu.nemux",
+    "version": "2000002000",
+    "shortVersion": "2.0.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1617495550,
+    "physicalBytes": 1619648512,
+    "fileCount": 191,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Guangzhou NetEase Computer System Co.Ltd (9699UND7H5)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

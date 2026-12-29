@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mattermost",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:39.798Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mattermost.app (cask:mattermost)",
+    "bundleId": "Mattermost.Desktop",
+    "version": "497548580051",
+    "shortVersion": "6.4.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 280168931,
+    "physicalBytes": 294469632,
+    "fileCount": 470,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mattermost, Inc. (UQ8HT4Q2XM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

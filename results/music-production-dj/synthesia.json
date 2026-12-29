@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "synthesia",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:20.617Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Synthesia.app (cask:synthesia)",
+    "bundleId": "com.synthesiallc.synthesia",
+    "version": "10.9.5893",
+    "shortVersion": "10.9.5893",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 17436132,
+    "physicalBytes": 18145280,
+    "fileCount": 295,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Synthesia LLC (44699B4AKX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

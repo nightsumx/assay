@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-font-book",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T03:47:19.958Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Font Book.app",
+    "bundleId": "com.apple.FontBook",
+    "version": "506.6.0.1",
+    "shortVersion": "11.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 11353316,
+    "physicalBytes": 6180864,
+    "fileCount": 34,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 132,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 205701120,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

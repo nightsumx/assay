@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "rio",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:11:43.889Z",
+  "measuredAt": "2026-12-29T04:04:18.058Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/rio.app",
+    "appPath": "/Applications/Rio.app (cask:rio)",
     "bundleId": "com.raphaelamorim.rio",
     "version": "0.6.0.20261226113743",
     "shortVersion": "0.6.0",
@@ -28,7 +28,9 @@
     "signerAuthority": "Developer ID Application: Hugo Amorim (V3V92VA6SS)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

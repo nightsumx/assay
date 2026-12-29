@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "appflowy",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:44.468Z",
+  "measuredAt": "2026-12-29T05:32:58.074Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/appflowy.app",
+    "appPath": "/Applications/AppFlowy.app (cask:appflowy)",
     "bundleId": "com.appflowy.appflowy.flutter",
     "version": "0.16.0",
     "shortVersion": "0.16.0",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 616422193,
-    "physicalBytes": 621682688,
+    "physicalBytes": 629518336,
     "fileCount": 1931,
     "arch": "universal",
     "runtimeStack": "flutter",
@@ -92,7 +92,9 @@
       "wakelock_plus.framework",
       "webview_flutter_wkwebview.framework",
       "window_manager.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "apple-notes",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:02:44.796Z",
+  "measuredAt": "2026-12-29T03:49:56.160Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/System/Applications/Notes.app",
     "bundleId": "com.apple.Notes",
@@ -28,18 +28,20 @@
     "signerAuthority": "Software Signing",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 45,
     "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "idleRssBytes": 87654400,
+    "idleCpuPercent": 0.9,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "search-10k-notes-ms": null

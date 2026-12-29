@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "plex",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:02:20.164Z",
+  "measuredAt": "2026-12-29T05:32:33.578Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/plex.app",
+    "appPath": "/Applications/Plex.app (cask:plex)",
     "bundleId": "tv.plex.desktop",
     "version": "1.115.0",
     "shortVersion": "1.115.0",
     "minMacOS": "10.12",
     "isAgentDaemon": false,
     "logicalBytes": 644453100,
-    "physicalBytes": 647217152,
+    "physicalBytes": 662233088,
     "fileCount": 1383,
     "arch": "universal",
     "runtimeStack": "qt",
@@ -65,7 +65,9 @@
       "QtWebEngineQuickDelegatesQml.framework",
       "QtWidgets.framework",
       "QtXml.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

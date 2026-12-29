@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "ipaverse",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:17.343Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ipaverse.app (cask:ipaverse)",
+    "bundleId": "com.ipaverse",
+    "version": "9",
+    "shortVersion": "2.5.3",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 14770566,
+    "physicalBytes": 14819328,
+    "fileCount": 24,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bahattin Koc (64RW322232)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

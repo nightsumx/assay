@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "viable",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:35.964Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Viable.app (cask:viable)",
+    "bundleId": "co.eclecticlight.Viable",
+    "version": "100",
+    "shortVersion": "1.1",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 3914611,
+    "physicalBytes": 3952640,
+    "fileCount": 17,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Howard Oakley (QWY4LRW926)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

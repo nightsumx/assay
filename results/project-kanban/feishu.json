@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "feishu",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:11:26.604Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Feishu.app (cask:feishu)",
+    "bundleId": "com.electron.lark",
+    "version": "7727.149",
+    "shortVersion": "147.0.7727.149",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2202390667,
+    "physicalBytes": 2239922176,
+    "fileCount": 15581,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing Feishu Technology Co., Ltd. (XY6NLV7YTS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CLlamaEngine.framework",
+      "Lark Framework.framework",
+      "TTPDesktopHelper.framework",
+      "TTPDesktopHost.framework",
+      "TTPOrbuService.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

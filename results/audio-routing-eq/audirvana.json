@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "audirvana",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:25.484Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Audirvana.app (cask:audirvana)",
+    "bundleId": "com.audirvana.Audirvana",
+    "version": "3580",
+    "shortVersion": "3.5.50",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 42270828,
+    "physicalBytes": 42930176,
+    "fileCount": 304,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Audirvana (95ZF3X5ZHY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "iZotope_Resampler.framework",
+      "tag.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.audirvana.SysOptimizerTool"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

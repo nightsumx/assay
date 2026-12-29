@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "cisdem-data-recovery",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:58.001Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cisdem Data Recovery.app (cask:cisdem-data-recovery)",
+    "bundleId": "com.easeus.datarecoveryloaderapp",
+    "version": "20.9.0",
+    "shortVersion": "20.9.0",
+    "minMacOS": "10.14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 560255664,
+    "physicalBytes": 564322304,
+    "fileCount": 1916,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CHENGDU Yiwo Tech Development Co., Ltd (DLLVW95FSM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MachOKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

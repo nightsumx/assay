@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "eclipse-cpp",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:53.784Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Eclipse IDE for C/C++ Developers.app (cask:eclipse-cpp)",
+    "bundleId": "epp.package.cpp",
+    "version": "4.42.0.20261203-0410",
+    "shortVersion": "4.42.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 497889396,
+    "physicalBytes": 504389632,
+    "fileCount": 2546,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Eclipse Foundation, Inc. (JCDTMS22B4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

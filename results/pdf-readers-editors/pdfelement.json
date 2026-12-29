@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdfelement",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:51.538Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Wondershare PDFelement for Mac.app (cask:pdfelement)",
+    "bundleId": "com.wondershare.PDFelement",
+    "version": "10001",
+    "shortVersion": "13.0.11",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 416683880,
+    "physicalBytes": 417398784,
+    "fileCount": 394,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Wondershare Technology Group Co.,LTD (YZC2T44ZDX)",
+    "staticTelemetrySdks": [
+      "SensorsData"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "AliyunOSSOSX.framework",
+      "BugSplat.framework",
+      "CrashReporter.framework",
+      "FileCreator.framework",
+      "Kingfisher.framework",
+      "Lottie.framework",
+      "Moya.framework",
+      "NETSlice.framework",
+      "ObjectMapper.framework",
+      "PDFBusiness.framework",
+      "PDFCreate.framework",
+      "PEFormatJSLib.framework",
+      "SensorsAnalyticsSDK.framework",
+      "SnapKit.framework",
+      "Sparkle.framework",
+      "SwiftyUserDefaults.framework",
+      "WSPDFCoreLib.framework",
+      "WSUpdateReserve.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

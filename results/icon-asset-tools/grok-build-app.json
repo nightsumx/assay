@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "grok-build-app",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:46.137Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Grok Build.app (cask:grok-build-app)",
+    "bundleId": "com.todesktop.230313mzl4w4u92",
+    "version": "3.36.17",
+    "shortVersion": "3.36.17",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 706299350,
+    "physicalBytes": 719564800,
+    "fileCount": 5179,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hilary Stout (VDXQ22DGB9)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

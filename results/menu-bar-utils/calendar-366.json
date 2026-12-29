@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "calendar-366",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:57.520Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Calendar 366 II.app (cask:calendar-366)",
+    "bundleId": "com.nspektor.macos.Calendar-366-II",
+    "version": "3535",
+    "shortVersion": "2.16.0",
+    "minMacOS": "11.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 29576998,
+    "physicalBytes": 30875648,
+    "fileCount": 559,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vincent Miethe (346J24NQNV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Calendar 366 II Mini.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

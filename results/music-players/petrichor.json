@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "petrichor",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:35.862Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Petrichor.app (cask:petrichor)",
+    "bundleId": "org.Petrichor",
+    "version": "173",
+    "shortVersion": "1.7.3",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 47001555,
+    "physicalBytes": 47185920,
+    "fileCount": 96,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Kushal Sunil Pandya (B53W6J5RWK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CFFmpeg.framework",
+      "Crescendo.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

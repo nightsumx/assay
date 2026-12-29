@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "open-science",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:38.047Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Open Science.app (cask:open-science)",
+    "bundleId": "com.aipoch.open-science",
+    "version": "1.4.8",
+    "shortVersion": "1.4.8",
+    "minMacOS": "12.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 938003601,
+    "physicalBytes": 968691712,
+    "fileCount": 11389,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: WEN OUYANG (87G9WFU9H3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Sparkle.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

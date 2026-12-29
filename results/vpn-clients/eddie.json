@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "eddie",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:15.939Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Air VPN.app (cask:eddie)",
+    "bundleId": "org.airvpn.eddie.ui",
+    "version": "1",
+    "shortVersion": "2.27.3",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 99139498,
+    "physicalBytes": 99784704,
+    "fileCount": 504,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Paolo Brini (A7P5AKGWFC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "bome-network",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:17.743Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bome Network.app (cask:bome-network)",
+    "bundleId": "com.bome.network",
+    "version": "1.8.0",
+    "shortVersion": "1.8.0",
+    "minMacOS": "10.13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 19262894,
+    "physicalBytes": 19468288,
+    "fileCount": 94,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bome Software GmbH & Co.KG (SWQLJ53D4Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

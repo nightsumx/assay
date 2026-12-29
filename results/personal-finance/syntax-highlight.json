@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "syntax-highlight",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:13.861Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Syntax Highlight.app (cask:syntax-highlight)",
+    "bundleId": "org.sbarex.SourceCodeSyntaxHighlight",
+    "version": "81",
+    "shortVersion": "2.1.32",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 33868129,
+    "physicalBytes": 37117952,
+    "fileCount": 1233,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Simone Baldissini (D5VMCLD3ZK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "pcsx2",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:06.762Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PCSX2.app (cask:pcsx2)",
+    "bundleId": "net.pcsx2.pcsx2",
+    "version": "v2.8.2",
+    "shortVersion": "v2.8.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 114654085,
+    "physicalBytes": 115122176,
+    "fileCount": 202,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ty Lamontagne (PTMR35SWS3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

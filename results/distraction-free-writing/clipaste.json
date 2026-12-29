@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "clipaste",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:22.414Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clipaste.app (cask:clipaste)",
+    "bundleId": "com.ntwind.clipaste",
+    "version": "13",
+    "shortVersion": "1.0.5",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 57558411,
+    "physicalBytes": 57913344,
+    "fileCount": 233,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: NTWIND, MChJ (38G42XKPST)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "HotKey.framework",
+      "clipboard_watcher.framework",
+      "device_info_plus.framework",
+      "dynamic_system_colors.framework",
+      "file_selector_macos.framework",
+      "flutter_desktop_sleep.framework",
+      "flutter_image_compress_macos.framework",
+      "flutter_local_notifications.framework",
+      "flutter_secure_storage_darwin.framework",
+      "hotkey_manager_macos.framework",
+      "irondash_engine_context.framework",
+      "macos_window_utils.framework",
+      "objective_c.framework",
+      "package_info_plus.framework",
+      "screen_retriever_macos.framework",
+      "share_plus.framework",
+      "shared_preferences_foundation.framework",
+      "super_native_extensions.framework",
+      "system_theme.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

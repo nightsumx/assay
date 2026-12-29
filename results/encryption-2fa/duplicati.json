@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "duplicati",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:18.105Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Duplicati.app (cask:duplicati)",
+    "bundleId": "com.duplicati.app",
+    "version": "2.4.1.2_stable_2026-11-30",
+    "shortVersion": "2.4.1.2_stable_2026-11-30",
+    "minMacOS": null,
+    "isAgentDaemon": true,
+    "logicalBytes": 253680348,
+    "physicalBytes": 257228800,
+    "fileCount": 1513,
+    "arch": "arm64",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Duplicati Inc (K5M7VR369R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

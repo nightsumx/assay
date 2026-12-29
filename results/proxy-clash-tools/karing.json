@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "karing",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:20.302Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Karing.app (cask:karing)",
+    "bundleId": "com.nebula.karing",
+    "version": "3212",
+    "shortVersion": "1.2.29",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 331272966,
+    "physicalBytes": 342224896,
+    "fileCount": 3141,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: SUPERNOVA NEBULA LLC (TNPM9PFX3W)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "LibVpnCore.framework",
+      "Sentry.framework",
+      "app_installer.framework",
+      "cnativeapi.framework",
+      "icloud_storage.framework",
+      "open_dir_macos.framework",
+      "screen_capturer_macos.framework",
+      "sqlite3.framework",
+      "sqlite3_connection_pool.framework",
+      "vpn_service.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

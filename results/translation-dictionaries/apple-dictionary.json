@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-dictionary",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T03:51:55.137Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Dictionary.app",
+    "bundleId": "com.apple.Dictionary",
+    "version": "294",
+    "shortVersion": "2.3.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 14617751,
+    "physicalBytes": 14000128,
+    "fileCount": 81,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 41,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 77545472,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

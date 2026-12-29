@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "appId": "hedy",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:24.038Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hedy AI.app (cask:hedy)",
+    "bundleId": "bot.hedy.mobile",
+    "version": "451",
+    "shortVersion": "3.20.0",
+    "minMacOS": "14.2",
+    "isAgentDaemon": false,
+    "logicalBytes": 915741892,
+    "physicalBytes": 917348352,
+    "fileCount": 700,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Hedy AI LLC (24LTJPKAG3)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FirebaseAnalytics.framework",
+      "FirebaseFirestoreInternal.framework",
+      "FlutterMacOS.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "absl.framework",
+      "disk_usage.framework",
+      "ffmpegkit.framework",
+      "fluid_audio_plugin.framework",
+      "grpc.framework",
+      "grpcpp.framework",
+      "libavcodec.framework",
+      "libavdevice.framework",
+      "libavfilter.framework",
+      "libavformat.framework",
+      "libavutil.framework",
+      "libswresample.framework",
+      "libswscale.framework",
+      "llama.framework",
+      "macos_audio_capture.framework",
+      "openssl_grpc.framework",
+      "pdfium.framework",
+      "sqlite3.framework",
+      "whisper.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

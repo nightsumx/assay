@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "paper-design",
+  "category": "ui-ux-design",
+  "measuredAt": "2026-12-29T04:18:49.529Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Paper.app (cask:paper-design)",
+    "bundleId": "com.todesktop.2601167vjw8xe",
+    "version": "261221jw92c2zhw",
+    "shortVersion": "0.5.21",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 370922658,
+    "physicalBytes": 371859456,
+    "fileCount": 299,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stephen Haney (PA579U484X)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "PaperDockTile.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_ram_mb": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "douyin-chat",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:48.195Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Douyin Chat.app (cask:douyin-chat)",
+    "bundleId": "com.bytedance.awemeim.desktop",
+    "version": "183979140",
+    "shortVersion": "1.1.28",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 637474556,
+    "physicalBytes": 637853696,
+    "fileCount": 186,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing Microlive Vision Technology Co., Ltd (3JTPEA4UU7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "Parfait.framework",
+      "ReactiveObjC.framework",
+      "RenderkitMacOS.framework",
+      "Squirrel.framework",
+      "lynx.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "solvespace",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:09:07.173Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SolveSpace.app (cask:solvespace)",
+    "bundleId": "com.solvespace",
+    "version": "3.3~30e1c3ac",
+    "shortVersion": "3.3",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 27127542,
+    "physicalBytes": 27443200,
+    "fileCount": 98,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Koen Schmeets (8X77K9NDG3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

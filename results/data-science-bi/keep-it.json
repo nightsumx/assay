@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "keep-it",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:17.320Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Keep It.app (cask:keep-it)",
+    "bundleId": "com.reinvented.KeepIt",
+    "version": "10500",
+    "shortVersion": "1.11.16",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 62353537,
+    "physicalBytes": 64626688,
+    "fileCount": 950,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Steve Harris (D75L7R8266)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MailCore.framework",
+      "Reinvented.framework",
+      "Sparkle.framework",
+      "TesseractOCRmacOS.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

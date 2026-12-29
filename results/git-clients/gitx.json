@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "gitx",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:36.787Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GitX.app (cask:gitx)",
+    "bundleId": "net.phere.GitX",
+    "version": "1.9.3555 [arm]",
+    "shortVersion": "1.9",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 13052328,
+    "physicalBytes": 14098432,
+    "fileCount": 509,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Farhan Ahmed (4RZN52RN5P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MGScopeBar.framework",
+      "ObjectiveGit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "openshot-video-editor",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:35.202Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenShot Video Editor.app (cask:openshot-video-editor)",
+    "bundleId": null,
+    "version": "4.3.0",
+    "shortVersion": null,
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 748142724,
+    "physicalBytes": 766787584,
+    "fileCount": 8422,
+    "arch": "unknown",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: OpenShot Studios, LLC (C94ZNQ5JF3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

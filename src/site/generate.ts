@@ -105,6 +105,7 @@ function buildHtmlShell(meta: {
 <meta name="description" content="Find the lightest, cleanest macOS software in 5 seconds. Real .app X-Ray disk weight, native vs Electron stack anatomy, telemetry SDK scan, and VM RAM across 100 categories."/>
 <style>
   :root[data-theme="light"] {
+    color-scheme: light;
     --bg: #f6f8fa;
     --surface: #ffffff;
     --surface-2: #f1f5f9;
@@ -128,6 +129,7 @@ function buildHtmlShell(meta: {
     --bar-track: #e8edf3;
   }
   :root[data-theme="dark"] {
+    color-scheme: dark;
     --bg: #0c1016;
     --surface: #121821;
     --surface-2: #192230;
@@ -230,7 +232,7 @@ function buildHtmlShell(meta: {
     padding: 6px 10px; border-radius: 7px; font: inherit; font-size: 12px;
   }
   .rail-filter::placeholder { color: var(--muted); }
-  .rail-list { overflow-y: auto; padding: 6px 8px 12px; flex: 1; }
+  .rail-list { overflow-y: auto; padding: 6px 8px 12px; flex: 1; scrollbar-width: thin; scrollbar-color: var(--grid) transparent; }
   .dom-group { margin-bottom: 8px; }
   .dom-title {
     font-size: 10.5px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
@@ -355,6 +357,10 @@ function buildHtmlShell(meta: {
   .empty { padding: 48px 20px; text-align: center; color: var(--muted); font-size: 13.5px; }
 
   @media (max-width: 900px) {
+    .topbar-in { height: auto; padding: 10px 14px; flex-wrap: wrap; gap: 8px 10px; }
+    .search-wrap { order: 10; flex: 1 0 100%; max-width: none; margin-left: 0; }
+    .kbd { display: none; }
+    .top-actions { margin-left: auto; }
     .layout { grid-template-columns: 1fr; padding: 12px 14px 48px; }
     .brand-sub { display: none; }
     .menu-toggle { display: inline-flex; }
@@ -427,7 +433,7 @@ function buildHtmlShell(meta: {
           <thead>
             <tr>
               <th class="sortable" data-sort="name">App</th>
-              <th class="num sortable active" data-sort="size">Disk</th>
+              <th class="num sortable" data-sort="size">Disk</th>
               <th>Stack</th>
               <th class="sortable" data-sort="tel">Telemetry</th>
               <th class="num sortable" data-sort="ram">Idle RAM</th>
@@ -535,7 +541,7 @@ function matchesQuery(r, term) {
   if (!term) return true;
   const st = (STACK_INFO[r.stack] || [''])[0];
   const blob = (r.name + ' ' + r.dev + ' ' + r.catName + ' ' + st + ' ' + r.tel.join(' ') + ' ' + r.priceNote + ' ' + (r.brew || '')).toLowerCase();
-  return term.split(/\s+/).every(tok => blob.includes(tok));
+  return term.split(/\\s+/).every(tok => blob.includes(tok));
 }
 
 function sortRows(rows) {
@@ -658,7 +664,9 @@ function renderXrayHtml(detail, appId) {
   ).join('');
   const ramStr = rt.idleFootprintBytes || rt.idleRssBytes
     ? fmtMB((rt.idleFootprintBytes || rt.idleRssBytes) / 1048576) + ' (' + (rt.idleFootprintBytes ? 'phys_footprint' : 'rss') + ', ' + (rt.sampleDurationSec || 0) + 's idle)'
-    : 'Static X-Ray only (VM queue)';
+    : rt.measuredInVm
+      ? 'System / SIP launcher (no standalone footprint)'
+      : 'Static X-Ray only (VM queue)';
   const netStr = rt.outboundDomains == null
     ? 'Static X-Ray only'
     : rt.outboundDomains.length === 0
@@ -683,7 +691,7 @@ function renderXrayHtml(detail, appId) {
     + '</div>'
     + '<div class="xray-foot">'
     + '<span class="muted">Measured ' + esc(r.measuredAt.slice(0, 10)) + ' · ' + esc(r.mode) + ' · macOS ' + esc(r.hostMacOS) + ' (' + esc(r.hostArch) + ')</span>'
-    + '<a class="ext-link" href="' + esc(a.website) + '" target="_blank" rel="noreferrer">' + esc(a.website.replace(/^https?:\/\//, '')) + ' ↗</a>'
+    + '<a class="ext-link" href="' + esc(a.website) + '" target="_blank" rel="noreferrer">' + esc(a.website.replace(/^https?:\\/\\//, '')) + ' ↗</a>'
     + '</div></div>';
 }
 

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "loop-messenger",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:39.059Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Loop.app (cask:loop-messenger)",
+    "bundleId": "Loop.Desktop",
+    "version": "3",
+    "shortVersion": "6.0.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 274770457,
+    "physicalBytes": 275681280,
+    "fileCount": 290,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: VILIKS, OOO (XZ2Q6Y56VX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

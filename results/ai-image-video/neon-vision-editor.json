@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "neon-vision-editor",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:24.833Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Neon Vision Editor.app (cask:neon-vision-editor)",
+    "bundleId": "h3p.Neon-Vision-Editor",
+    "version": "1244",
+    "shortVersion": "2.6.2",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 22822042,
+    "physicalBytes": 23117824,
+    "fileCount": 125,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Hilthart Pedersen (CS727NF72U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

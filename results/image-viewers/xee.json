@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "xee",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:29.586Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Xee³.app (cask:xee)",
+    "bundleId": "cx.c3.Xee3",
+    "version": "69",
+    "shortVersion": "3.5.4",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 31084505,
+    "physicalBytes": 32030720,
+    "fileCount": 468,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: MacPaw Inc. (S8EX82NJP6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

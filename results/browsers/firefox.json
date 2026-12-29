@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "firefox",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:55:39.624Z",
+  "measuredAt": "2026-12-29T03:46:07.628Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Firefox.app",
     "bundleId": "org.mozilla.firefox",
@@ -17,9 +17,9 @@
     "physicalBytes": 474537984,
     "fileCount": 112,
     "arch": "universal",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "gecko",
     "stackEvidence": [
-      "Foundation"
+      "Mozilla Gecko / XUL"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -30,18 +30,29 @@
     "embeddedFrameworks": [
       "ChannelPrefs.framework",
       "UpdateSettings.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "org.mozilla.updater"
     ]
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 186,
+    "idleFootprintBytes": 783598592,
+    "idleRssBytes": 1288437760,
+    "idleCpuPercent": 27.7,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [
+      "151.101.1.91",
+      "151.101.129.91",
+      "151.101.193.91",
+      "151.101.89.91",
+      "151.101.91.19",
+      "93.243.107.34.bc.googleusercontent.com"
+    ],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "tabs-20-ram-mb": null

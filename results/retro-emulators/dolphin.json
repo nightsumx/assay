@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "dolphin",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:04:04.195Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dolphin.app (cask:dolphin)",
+    "bundleId": "org.dolphin-emu.dolphin",
+    "version": "2612.0",
+    "shortVersion": "2612",
+    "minMacOS": "11.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 145207959,
+    "physicalBytes": 154439680,
+    "fileCount": 2733,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtWidgets.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stichting Dolphin Emulator (97835T4369)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

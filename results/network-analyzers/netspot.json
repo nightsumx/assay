@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "netspot",
+  "category": "network-analyzers",
+  "measuredAt": "2026-12-29T04:07:39.534Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/NetSpot.app (cask:netspot)",
+    "bundleId": "com.etwok.netspotwifi",
+    "version": "6.1.6456",
+    "shortVersion": "6.1.6456",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 48194417,
+    "physicalBytes": 48652288,
+    "fileCount": 216,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Etwok Inc (5QLDY8TU83)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FeedbackReporter.framework",
+      "NetSpotCore.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scan_254_ms": null
+  }
+}

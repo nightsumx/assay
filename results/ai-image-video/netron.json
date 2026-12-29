@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "netron",
+  "category": "ai-image-video",
+  "measuredAt": "2026-12-29T04:33:32.362Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Netron.app (cask:netron)",
+    "bundleId": "com.lutzroeder.netron",
+    "version": "9.4.2",
+    "shortVersion": "9.4.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 538340070,
+    "physicalBytes": 544534528,
+    "fileCount": 285,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Lutz Roeder (W72HKFW6P5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "img_gen_s": null
+  }
+}

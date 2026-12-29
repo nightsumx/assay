@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "auracle-x",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:41.482Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Auracle for X-Series.app (cask:auracle-x)",
+    "bundleId": "com.iconnectivity.auracle",
+    "version": "2.6.0",
+    "shortVersion": "2.6.0 (20261005)",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 530346960,
+    "physicalBytes": 530657280,
+    "fileCount": 144,
+    "arch": "universal",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: iKingdomCorp (SP87UJ7NBJ)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

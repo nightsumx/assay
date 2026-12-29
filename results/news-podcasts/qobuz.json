@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "qobuz",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:19.560Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Qobuz.app (cask:qobuz)",
+    "bundleId": "com.qobuz.desktop",
+    "version": "8.4.1-b001",
+    "shortVersion": "8.4.1-b001",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 307135925,
+    "physicalBytes": 310579200,
+    "fileCount": 1302,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: qobuz (7UCG7QB3B7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

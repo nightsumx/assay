@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "meld",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:36.968Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Meld for macOS.app (cask:meld)",
+    "bundleId": "org.gnome.Meld",
+    "version": "105",
+    "shortVersion": "3.22.3",
+    "minMacOS": "11.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 134176395,
+    "physicalBytes": 148123648,
+    "fileCount": 5511,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rene de Hesselle (SW3D6BB6A6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

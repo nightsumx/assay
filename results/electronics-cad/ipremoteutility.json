@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "appId": "ipremoteutility",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:28.151Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flanders IP Remote Utility.app (cask:ipremoteutility)",
+    "bundleId": "Flanders.IPRemoteUtility",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 174098315,
+    "physicalBytes": 176791552,
+    "fileCount": 1377,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtDataVisualization.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flanders Scientific, Inc. (X5CXRZ97WJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtDataVisualization.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPdf.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickTemplates2.framework",
+      "QtRemoteObjects.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

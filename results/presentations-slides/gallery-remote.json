@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "gallery-remote",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:33.676Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gallery Remote.app (cask:gallery-remote)",
+    "bundleId": "com.ntwind.remote.gallery",
+    "version": "8",
+    "shortVersion": "1.0.3",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 63547055,
+    "physicalBytes": 63864832,
+    "fileCount": 206,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: NTWIND, MChJ (38G42XKPST)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "bonsoir_darwin.framework",
+      "connectivity_plus.framework",
+      "device_info_plus.framework",
+      "dynamic_system_colors.framework",
+      "file_picker_darwin.framework",
+      "file_selector_macos.framework",
+      "flutter_desktop_sleep.framework",
+      "network_info_plus.framework",
+      "objective_c.framework",
+      "package_info_plus.framework",
+      "screen_retriever_macos.framework",
+      "shared_preferences_foundation.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "video_player_avfoundation.framework",
+      "wakelock_plus.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

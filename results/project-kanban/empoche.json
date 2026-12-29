@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "empoche",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:21.446Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Empoche.app (cask:empoche)",
+    "bundleId": "com.empoche.app",
+    "version": "0.4.5",
+    "shortVersion": "0.4.5",
+    "minMacOS": "10.13.2",
+    "isAgentDaemon": false,
+    "logicalBytes": 199932569,
+    "physicalBytes": 200396800,
+    "fileCount": 201,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yves Hoppe (YMQJ2M62R8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

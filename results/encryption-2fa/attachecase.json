@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "attachecase",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:44.498Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AttacheCase.app (cask:attachecase)",
+    "bundleId": "jp.hibara.attachecase",
+    "version": "5.5.6",
+    "shortVersion": "5.5.6",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 84356689,
+    "physicalBytes": 84377600,
+    "fileCount": 10,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MITSUHIRO HIBARA (SPPG3MXDYF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

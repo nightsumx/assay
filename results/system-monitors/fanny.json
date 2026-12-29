@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "fanny",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:50.635Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Fanny.app (cask:fanny)",
+    "bundleId": "com.fannywidget",
+    "version": "26020000",
+    "shortVersion": "26.2.0",
+    "minMacOS": "27.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12837832,
+    "physicalBytes": 13225984,
+    "fileCount": 188,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Daniel Storm (E5BK5K7RRN)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

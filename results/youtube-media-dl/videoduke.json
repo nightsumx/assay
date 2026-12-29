@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "videoduke",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:38:04.250Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VideoDuke.app (cask:videoduke)",
+    "bundleId": "com.eltima.VideoDuke",
+    "version": "773",
+    "shortVersion": "2.15.2",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 139614119,
+    "physicalBytes": 140558336,
+    "fileCount": 401,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ELTIMA LLC (N7U4HGP254)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Appstatico.framework",
+      "FMDB.framework",
+      "FeedbackReporter.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

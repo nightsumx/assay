@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "flickr-uploadr",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:35:59.316Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flickr Uploadr.app (cask:flickr-uploadr)",
+    "bundleId": "com.flickr.flickrmac",
+    "version": "2142",
+    "shortVersion": "1.2",
+    "minMacOS": "10.9",
+    "isAgentDaemon": true,
+    "logicalBytes": 12285408,
+    "physicalBytes": 12410880,
+    "fileCount": 62,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flickr, Inc. (J5NGRVA7HQ)",
+    "staticTelemetrySdks": [
+      "Mixpanel"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

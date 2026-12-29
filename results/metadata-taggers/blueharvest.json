@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "blueharvest",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:05.159Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BlueHarvest.app (cask:blueharvest)",
+    "bundleId": "com.zeroonetwenty.BlueHarvest5",
+    "version": "8510",
+    "shortVersion": "8.5.1",
+    "minMacOS": "10.15.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 10729901,
+    "physicalBytes": 11374592,
+    "fileCount": 297,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ross Tulloch (ZR7LDMP3AD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CommonExtensions.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "BHLaunchAtLogin.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

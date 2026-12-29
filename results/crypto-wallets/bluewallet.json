@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "bluewallet",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:04.076Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BlueWallet.app (cask:bluewallet)",
+    "bundleId": "io.bluewallet.bluewallet",
+    "version": "1803289999",
+    "shortVersion": "8.0.2",
+    "minMacOS": "14",
+    "isAgentDaemon": false,
+    "logicalBytes": 89706853,
+    "physicalBytes": 90144768,
+    "fileCount": 166,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Bluewallet Services, S. R. L. (A7W54YZ4WU)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "React.framework",
+      "ReactNativeDependencies.framework",
+      "hermesvm.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

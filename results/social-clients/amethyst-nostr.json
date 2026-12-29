@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "amethyst-nostr",
+  "category": "social-clients",
+  "measuredAt": "2026-12-29T04:42:04.673Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Amethyst.app (cask:amethyst-nostr)",
+    "bundleId": "com.vitorpamplona.amethyst.desktop",
+    "version": "1.22.2",
+    "shortVersion": "1.22.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 445921761,
+    "physicalBytes": 446644224,
+    "fileCount": 372,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vitor Pamplona (D77MCV9NZ7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "scroll_fps": null
+  }
+}

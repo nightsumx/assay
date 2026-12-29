@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "smoothcsv",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:44.396Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SmoothCSV.app (cask:smoothcsv)",
+    "bundleId": "com.smoothcsv.desktop",
+    "version": "3.27.2",
+    "shortVersion": "3.27.2",
+    "minMacOS": "13.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 163540421,
+    "physicalBytes": 163553280,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: KOHEI ISHIKAWA (46PHP2W2TP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "doll",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:36.419Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Doll.app (cask:doll)",
+    "bundleId": "com.xiaogd.Doll",
+    "version": "4",
+    "shortVersion": "0.0.9.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 3260047,
+    "physicalBytes": 3334144,
+    "fileCount": 25,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Huikai Chen (LD9DHUY7M9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

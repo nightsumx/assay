@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "monal",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:42.046Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Monal.app (cask:monal)",
+    "bundleId": "org.monal-im.prod.catalyst.monal",
+    "version": "1102",
+    "shortVersion": "6.4.24",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 144284085,
+    "physicalBytes": 145031168,
+    "fileCount": 382,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Thilo Molitor (S8D843U34Y)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ASN1Decoder.framework",
+      "CropViewController.framework",
+      "DZNEmptyDataSet.framework",
+      "FLAnimatedImage.framework",
+      "KSCrash.framework",
+      "MBProgressHUD.framework",
+      "MarqueeLabel.framework",
+      "NotificationBannerSwift.framework",
+      "OrderedCollections_1222128174265B56_PackageProduct.framework",
+      "PromiseKit.framework",
+      "SAMKeychain.framework",
+      "SDWebImage.framework",
+      "SignalProtocolC.framework",
+      "SignalProtocolObjC.framework",
+      "SnapKit.framework",
+      "WebRTC.framework",
+      "monalxmpp.framework",
+      "sqlite3.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

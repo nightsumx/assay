@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "google-chrome",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:55:40.943Z",
+  "measuredAt": "2026-12-29T03:46:06.974Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Google Chrome.app",
     "bundleId": "com.google.Chrome",
@@ -29,18 +29,22 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Google Chrome Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.google.Chrome.UpdaterPrivilegedHelper"
     ]
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 158,
+    "idleFootprintBytes": 132404224,
+    "idleRssBytes": 509198336,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "tabs-20-ram-mb": null

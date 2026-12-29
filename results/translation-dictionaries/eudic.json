@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "eudic",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:42:53.617Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Eudic.app (cask:eudic)",
+    "bundleId": "com.eusoft.eudic",
+    "version": "1206",
+    "shortVersion": "26.5.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 216709938,
+    "physicalBytes": 219594752,
+    "fileCount": 1106,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: QianYan Network (7L3ARZ2SN3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LightPeek_en.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

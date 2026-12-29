@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "vbrokers",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:30.050Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VBrokers.app (cask:vbrokers)",
+    "bundleId": "com.hszb.hstongMac",
+    "version": "1110126",
+    "shortVersion": "2.9.295",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 74959882,
+    "physicalBytes": 77860864,
+    "fileCount": 1328,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: valuable capital ltd (46B6QMM3YG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

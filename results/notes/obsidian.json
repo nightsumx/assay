@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "obsidian",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:25.389Z",
+  "measuredAt": "2026-12-29T05:33:01.321Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/Obsidian.app",
+    "appPath": "/Applications/Obsidian.app (cask:obsidian)",
     "bundleId": "md.obsidian",
-    "version": "0.14.8",
-    "shortVersion": "1.6.7",
-    "minMacOS": "10.15",
+    "version": "1.16.2",
+    "shortVersion": "1.16.2",
+    "minMacOS": "13.0",
     "isAgentDaemon": false,
-    "logicalBytes": 447131347,
-    "physicalBytes": 445988864,
-    "fileCount": 121,
+    "logicalBytes": 528400304,
+    "physicalBytes": 529367040,
+    "fileCount": 298,
     "arch": "universal",
     "runtimeStack": "electron",
     "stackEvidence": [
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "notion-mail",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:05.628Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Notion Mail.app (cask:notion-mail)",
+    "bundleId": "notion.mail.id",
+    "version": "0.0.45",
+    "shortVersion": "0.0.45",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 270113955,
+    "physicalBytes": 283537408,
+    "fileCount": 285,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Notion Labs, Incorporated (LBQJ96FQ8D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

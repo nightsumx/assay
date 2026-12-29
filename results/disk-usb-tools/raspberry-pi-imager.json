@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "raspberry-pi-imager",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:59.251Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Raspberry Pi Imager.app (cask:raspberry-pi-imager)",
+    "bundleId": "com.raspberrypi.rpi-imager",
+    "version": "v2.1.0",
+    "shortVersion": "v2.1.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 93642860,
+    "physicalBytes": 94248960,
+    "fileCount": 248,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: RASPBERRY PI LTD (8RDZTRXE62)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

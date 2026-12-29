@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "gimp",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:14.053Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GIMP.app (cask:gimp)",
+    "bundleId": "org.gimp.gimp",
+    "version": "3.2.8",
+    "shortVersion": "3.2.8",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 598863637,
+    "physicalBytes": 629710848,
+    "fileCount": 12449,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: GNOME Foundation (T25BQ8HSJF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

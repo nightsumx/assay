@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "devin-desktop",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:59:14.387Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Devin Desktop.app (cask:devin-desktop)",
+    "bundleId": "com.exafunction.windsurf",
+    "version": "3.18.13",
+    "shortVersion": "3.18.13",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1167972146,
+    "physicalBytes": 1185517568,
+    "fileCount": 7129,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: EXAFUNCTION, INC. (83Z2LHX6XW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

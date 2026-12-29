@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "thebrain",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:36.272Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TheBrain.app (cask:thebrain)",
+    "bundleId": "com.thebrain.dekutron",
+    "version": "15.0.667",
+    "shortVersion": "15.0.667",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 607446916,
+    "physicalBytes": 610684928,
+    "fileCount": 1540,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: TheBrain Technologies (E7A8GSJS4D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

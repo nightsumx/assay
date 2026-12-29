@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "handy",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:14.436Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Handy.app (cask:handy)",
+    "bundleId": "com.pais.handy",
+    "version": "0.10.3",
+    "shortVersion": "0.10.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 34412656,
+    "physicalBytes": 34463744,
+    "fileCount": 23,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christopher Pais (UWFLB4GC25)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

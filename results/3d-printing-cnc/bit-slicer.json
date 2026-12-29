@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "bit-slicer",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:43:47.514Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bit Slicer.app (cask:bit-slicer)",
+    "bundleId": "com.zgcoder.BitSlicer",
+    "version": "1176.1",
+    "shortVersion": "1.9.2",
+    "minMacOS": "11.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 77463488,
+    "physicalBytes": 79257600,
+    "fileCount": 811,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mayur Pawashe (ZCK58M894E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Capstone.framework",
+      "DDMathParser.framework",
+      "HexFiend.framework",
+      "Python.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "pronotes",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:52.937Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProNotes.app (cask:pronotes)",
+    "bundleId": "com.dexterleng.ProNotes",
+    "version": "20",
+    "shortVersion": "0.7.8.2",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 33050804,
+    "physicalBytes": 33624064,
+    "fileCount": 217,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dexter Leng (LQ2VH8VB84)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

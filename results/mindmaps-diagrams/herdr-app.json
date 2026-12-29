@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "herdr-app",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T04:40:36.273Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Herdr.app (cask:herdr-app)",
+    "bundleId": "dev.herdr.app",
+    "version": "0.1.21",
+    "shortVersion": "0.1.21",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 65324439,
+    "physicalBytes": 65335296,
+    "fileCount": 6,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Herdr, Inc. (2W9652Q7QR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "duckduckgo",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:56:20.176Z",
+  "measuredAt": "2026-12-29T04:38:55.547Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/duckduckgo.app",
+    "appPath": "/Applications/DuckDuckGo.app (cask:duckduckgo)",
     "bundleId": "com.duckduckgo.macos.browser",
     "version": "907",
     "shortVersion": "1.220.0",
     "minMacOS": "12.3",
     "isAgentDaemon": false,
     "logicalBytes": 409506370,
-    "physicalBytes": 425615360,
+    "physicalBytes": 414023680,
     "fileCount": 1996,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
@@ -41,7 +41,12 @@
       "Sparkle.framework",
       "WireGuard.framework",
       "llama.framework"
-    ]
+    ],
+    "loginItems": [
+      "DuckDuckGo Personal Information Removal.app",
+      "DuckDuckGo VPN.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

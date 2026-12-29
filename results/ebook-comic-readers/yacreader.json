@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "yacreader",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:11.297Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/YACReader.app (cask:yacreader)",
+    "bundleId": "com.yacreader.YACReader",
+    "version": "261216547",
+    "shortVersion": "10.6.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 123122025,
+    "physicalBytes": 123404288,
+    "fileCount": 154,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LUIS ANGEL SAN MARTIN ROD (9B6KKVW3WM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtTextToSpeech.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

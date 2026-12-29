@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdf-reader-pro",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:40.544Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PDF Reader Pro.app (cask:pdf-reader-pro)",
+    "bundleId": "com.brother.pdfreaderprofree.mac",
+    "version": "2026121400",
+    "shortVersion": "6.6.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 467123910,
+    "physicalBytes": 470151168,
+    "fileCount": 1406,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PDF Technologies, Inc. (4GGQPGRTSV)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "CPDFConversion.framework",
+      "ComPDFKit.framework",
+      "KMComponentLibrary.framework",
+      "KMDrawViewSDK_Mac.framework",
+      "MSAL.framework",
+      "Masonry.framework",
+      "Sparkle.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [
+      "PDFReaderProDMGHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

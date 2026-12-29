@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "keymapp",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:27.380Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Keymapp.app (cask:keymapp)",
+    "bundleId": "io.zsa.keymapp",
+    "version": "2.2.3",
+    "shortVersion": "2.2.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 29791518,
+    "physicalBytes": 29802496,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ZSA Technology Labs Inc. (V32BWKSNYH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

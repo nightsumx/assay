@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdfcraft",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:45.711Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PdfCraft.app (cask:pdfcraft)",
+    "bundleId": "ai.storyteller.pdfcraft",
+    "version": "0.23.2",
+    "shortVersion": "0.23.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 486122109,
+    "physicalBytes": 486252544,
+    "fileCount": 50,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Learning Machines LLC (DJ6XS33FX8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "shapr3d",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:09:45.094Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Shapr3D.app (cask:shapr3d)",
+    "bundleId": "com.shapr3d.shapr",
+    "version": "12704",
+    "shortVersion": "26.231.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2769652227,
+    "physicalBytes": 2784104448,
+    "fileCount": 4686,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Shapr 3D Zartkoruen Mukodo Reszvenytarsasag (3S68S4FLA7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "3DconnexionClient.framework",
+      "3DconnexionNavlib.framework",
+      "Parasolid.framework",
+      "Sentry.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

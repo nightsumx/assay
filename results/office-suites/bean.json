@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "bean",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:31.140Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bean.app (cask:bean)",
+    "bundleId": "com.bean-osx.Bean",
+    "version": "3.7.8",
+    "shortVersion": "3.7.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 13512725,
+    "physicalBytes": 14123008,
+    "fileCount": 271,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: James Hoover (TVCF9F9WLZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "data-rescue",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:52.556Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Data Rescue 6.app (cask:data-rescue)",
+    "bundleId": "com.prosofteng.DataRescue",
+    "version": "6242.16.06",
+    "shortVersion": "6.0.9",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 38097404,
+    "physicalBytes": 38346752,
+    "fileCount": 127,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PROSOFT Engineering, Inc. (L2JPZL6629)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.prosofteng.DRInstaller"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

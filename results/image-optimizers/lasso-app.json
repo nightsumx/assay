@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "lasso-app",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:37.951Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lasso.app (cask:lasso-app)",
+    "bundleId": "com.heavylightapps.lasso",
+    "version": "251",
+    "shortVersion": "1.8.6",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 22506581,
+    "physicalBytes": 23441408,
+    "fileCount": 376,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ivan Sapozhnik (54HW5825ZV)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

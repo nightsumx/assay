@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "raindropio",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:10:38.984Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Raindrop.io.app (cask:raindropio)",
+    "bundleId": "io.raindrop.macapp",
+    "version": "5.8.7",
+    "shortVersion": "5.8.7",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 284966138,
+    "physicalBytes": 285868032,
+    "fileCount": 284,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rustem Mussabekov (7459JWM5TY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

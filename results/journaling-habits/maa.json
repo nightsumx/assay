@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "maa",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:51.082Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MAA.app (cask:maa)",
+    "bundleId": "com.hguandl.MeoAsstMac",
+    "version": "1057",
+    "shortVersion": "v6.23.5",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 416634182,
+    "physicalBytes": 436428800,
+    "fileCount": 9765,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Hao Guan (29V29Y67P2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "expo-orbit",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:20.271Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Expo Orbit.app (cask:expo-orbit)",
+    "bundleId": "dev.expo.orbit",
+    "version": "52",
+    "shortVersion": "2.10.3",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 100555707,
+    "physicalBytes": 101036032,
+    "fileCount": 198,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 650 Industries, Inc. (C8D8QTF339)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ExpoModulesJSI.framework",
+      "Sparkle.framework",
+      "hermesvm.framework"
+    ],
+    "loginItems": [
+      "AutoLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

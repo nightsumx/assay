@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "audacity",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:01:48.937Z",
+  "measuredAt": "2026-12-29T05:32:20.980Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/audacity.app",
+    "appPath": "/Applications/Audacity.app (cask:audacity)",
     "bundleId": "org.audacityteam.audacity4",
     "version": "263060743",
     "shortVersion": "4.0.2",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 132518446,
-    "physicalBytes": 134418432,
+    "physicalBytes": 134012928,
     "fileCount": 734,
     "arch": "arm64",
     "runtimeStack": "qt",
@@ -59,7 +59,9 @@
       "QtShaderTools.framework",
       "QtSvg.framework",
       "QtWidgets.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

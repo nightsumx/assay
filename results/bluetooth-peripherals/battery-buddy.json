@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "battery-buddy",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:25.128Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Battery Buddy.app (cask:battery-buddy)",
+    "bundleId": "com.NeilSardesai.Battery-Buddy",
+    "version": "12",
+    "shortVersion": "1.0.4",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 4053720,
+    "physicalBytes": 4534272,
+    "fileCount": 200,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Neil Sardesai (ZW9695993M)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Battery Buddy Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

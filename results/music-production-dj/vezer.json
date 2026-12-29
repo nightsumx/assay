@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "vezer",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:23.900Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Vezér.app (cask:vezer)",
+    "bundleId": "com.lov.Veze-r",
+    "version": "795",
+    "shortVersion": "1.9.9",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 13384927,
+    "physicalBytes": 14114816,
+    "fileCount": 343,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Imimot Korlatolt Felelossegu Tarsasag (783MCE78HT)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaLumberjack.framework",
+      "FeedbackReporter.framework",
+      "IMTLightningKit.framework",
+      "IMTNMCKit.framework",
+      "IMTOSCKit.framework",
+      "Sparkle.framework",
+      "VVBasics.framework",
+      "VVMIDI.framework",
+      "VVOSC.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

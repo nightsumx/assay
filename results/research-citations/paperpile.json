@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "paperpile",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:26.306Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Paperpile.app (cask:paperpile)",
+    "bundleId": "com.paperpile.paperpile",
+    "version": "0.10.2",
+    "shortVersion": "0.10.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 299818014,
+    "physicalBytes": 300408832,
+    "fileCount": 259,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Paperpile LLC (UU998VG8HZ)",
+    "staticTelemetrySdks": [
+      "Bugsnag"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

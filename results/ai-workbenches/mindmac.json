@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "mindmac",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:50.256Z",
+  "measuredAt": "2026-12-29T03:59:16.778Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/mindmac.app",
+    "appPath": "/Applications/MindMac.app (cask:mindmac)",
     "bundleId": "app.mindmac.macos",
     "version": "97",
     "shortVersion": "1.9.28",
@@ -35,7 +35,9 @@
     "embeddedFrameworks": [
       "Paddle.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

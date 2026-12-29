@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "appId": "ente-auth",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:16.611Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ente Auth.app (cask:ente-auth)",
+    "bundleId": "io.ente.auth.mac",
+    "version": "1158",
+    "shortVersion": "4.4.27",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 133512174,
+    "physicalBytes": 145195008,
+    "fileCount": 4138,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ente Technologies, Inc. (6Z68YJY9Q2)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Mixpanel",
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "Sentry.framework",
+      "app_links.framework",
+      "connectivity_plus.framework",
+      "cupertino_http.framework",
+      "device_info_plus.framework",
+      "ente_auth_frb.framework",
+      "ente_qr.framework",
+      "file_picker.framework",
+      "file_saver.framework",
+      "flutter_local_notifications.framework",
+      "flutter_secure_storage_macos.framework",
+      "libsodium.framework",
+      "local_auth_darwin.framework",
+      "objective_c.framework",
+      "package_info_plus.framework",
+      "scoped_dir_access.framework",
+      "screen_retriever_macos.framework",
+      "sentry_flutter.framework",
+      "share_plus.framework",
+      "shared_preferences_foundation.framework",
+      "sodium_libs.framework",
+      "sqflite_darwin.framework",
+      "sqlite3.framework",
+      "sqlite3_flutter_libs.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

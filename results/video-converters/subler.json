@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "subler",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:11.543Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Subler.app (cask:subler)",
+    "bundleId": "org.galad.Subler",
+    "version": "1.9.5",
+    "shortVersion": "1.9.5",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 49422923,
+    "physicalBytes": 50454528,
+    "fileCount": 400,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: I.D.&.A. di Galassi Damiano & C. S.a.s. (5X9DE89KYV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MP42Foundation.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

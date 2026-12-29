@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "nozbe",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:38.615Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Nozbe.app (cask:nozbe)",
+    "bundleId": "com.nozbe4mac",
+    "version": "748",
+    "shortVersion": "2026.22",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 530648655,
+    "physicalBytes": 563007488,
+    "fileCount": 11275,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: apivision.com (WT398A4BZ6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

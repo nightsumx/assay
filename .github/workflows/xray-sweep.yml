@@ -11,12 +11,6 @@ on:
   schedule:
     # Weekly living refresh every Sunday 03:00 UTC
     - cron: '0 3 * * 0'
-  push:
-    branches: [main]
-    paths:
-      - 'categories/**'
-      - 'apps/**'
-      - '.github/workflows/xray-sweep.yml'
 
 concurrency:
   group: xray-sweep-${{ github.ref }}
@@ -25,12 +19,12 @@ concurrency:
 jobs:
   xray:
     name: Shard ${{ matrix.shard }}/10
-    runs-on: macos-latest
+    runs-on: macos-26
     timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix:
-        shard: [4]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
     steps:
       - name: Checkout repository

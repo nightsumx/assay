@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "chatwise",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:22.029Z",
+  "measuredAt": "2026-12-29T03:44:34.791Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/ChatWise.app",
     "bundleId": "app.chatwise",
@@ -27,18 +27,20 @@
     "signerAuthority": "Developer ID Application: xinyu zeng (GJE9R5VE87)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 258,
+    "idleFootprintBytes": 26214400,
+    "idleRssBytes": 99139584,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

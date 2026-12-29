@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "iconjar",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:16.053Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IconJar.app (cask:iconjar)",
+    "bundleId": "com.iconjar.iconjar2",
+    "version": "50604",
+    "shortVersion": "2.11.4",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 17345107,
+    "physicalBytes": 18178048,
+    "fileCount": 383,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Curtis Hard (9KTR4W9XX6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "IJSVG.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

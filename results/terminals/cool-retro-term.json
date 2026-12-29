@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "cool-retro-term",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:04:55.326Z",
+  "measuredAt": "2026-12-29T04:04:09.345Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/cool-retro-term.app",
+    "appPath": "/Applications/Cool Retro Term.app (cask:cool-retro-term)",
     "bundleId": "com.yourcompany.cool-retro-term",
     "version": null,
     "shortVersion": null,
@@ -46,7 +46,9 @@
       "QtSql.framework",
       "QtSvg.framework",
       "QtWidgets.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

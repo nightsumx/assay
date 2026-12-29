@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-books",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T03:47:40.067Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Books.app",
+    "bundleId": "com.apple.iBooksX",
+    "version": "6387",
+    "shortVersion": "7.6",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 117539720,
+    "physicalBytes": 56946688,
+    "fileCount": 961,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [
+      "Segment"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AEBookPlugins.framework",
+      "BKAudiobooks.framework",
+      "BKLibrary.framework",
+      "BlissReader.framework",
+      "BookAnalytics.framework",
+      "BookCore.framework",
+      "BookEPUB.framework",
+      "BookStoreUI.framework",
+      "BooksAll.framework",
+      "BooksPersonalization.framework",
+      "BooksUI.framework",
+      "EngagementCollector.framework",
+      "JSApp.framework",
+      "TemplateUI.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 66,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 247234560,
+    "idleCpuPercent": 0.5,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

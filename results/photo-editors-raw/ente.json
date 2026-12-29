@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "ente",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:04.956Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ente.app (cask:ente)",
+    "bundleId": "io.ente.bhari-frame",
+    "version": "2.0.1",
+    "shortVersion": "2.0.1",
+    "minMacOS": "13.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 728883531,
+    "physicalBytes": 729882624,
+    "fileCount": 315,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ente Technologies, Inc. (6Z68YJY9Q2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

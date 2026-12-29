@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "imazing",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:29.161Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iMazing.app (cask:imazing)",
+    "bundleId": "com.DigiDNA.iMazing3Mac",
+    "version": "25750",
+    "shortVersion": "3.7.3",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 814903489,
+    "physicalBytes": 822550528,
+    "fileCount": 3707,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DigiDNA SA (J5PR93692Y)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ColorSetKit.framework",
+      "DevKit.framework",
+      "GPod.framework",
+      "Lottie.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "ValueTransformers.framework",
+      "ViewKit.framework",
+      "ffmpeg.framework",
+      "mtp.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

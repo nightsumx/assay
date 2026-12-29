@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ivpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:21.141Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IVPN.app (cask:ivpn)",
+    "bundleId": "net.ivpn.client.uninstaller",
+    "version": "3.0.0",
+    "shortVersion": "3.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 59344,
+    "physicalBytes": 65536,
+    "fileCount": 3,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Privatus Limited (WQXXM75BYN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "dictionaries",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:42:42.608Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dictionaries.app (cask:dictionaries)",
+    "bundleId": "io.dictionaries.Dictionaries",
+    "version": "582",
+    "shortVersion": "3.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 28927223,
+    "physicalBytes": 29270016,
+    "fileCount": 167,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Václav Slavík (9CD9R98CLE)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Dictionaries Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

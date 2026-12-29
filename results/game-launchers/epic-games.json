@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "epic-games",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:49.220Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Epic Games Launcher.app (cask:epic-games)",
+    "bundleId": "com.epicgames.EpicGamesLauncher",
+    "version": "0.0.3",
+    "shortVersion": "20.3.3",
+    "minMacOS": "13.00",
+    "isAgentDaemon": false,
+    "logicalBytes": 376265909,
+    "physicalBytes": 382789632,
+    "fileCount": 4271,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Epic Games International, S.a.r.l. (96DBZ92D3Y)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

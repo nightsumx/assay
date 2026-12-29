@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "gamehub",
+  "category": "game-launchers",
+  "measuredAt": "2026-12-29T04:34:48.522Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GameHub.app (cask:gamehub)",
+    "bundleId": "com.gamemac.www",
+    "version": "0.8.613",
+    "shortVersion": "0.8.613",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 159837413,
+    "physicalBytes": 159928320,
+    "fileCount": 39,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Guangzhou Chicken Run Network Technology Co.,Ltd. (2V8DDU6RFC)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

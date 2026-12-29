@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "pinegrow",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:08:15.109Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pinegrow.app (cask:pinegrow)",
+    "bundleId": "com.pinegrow.pg",
+    "version": "10.2",
+    "shortVersion": "10.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 641740678,
+    "physicalBytes": 663359488,
+    "fileCount": 8221,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "nwjs Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pinegrow Pte. Ltd. (TUDW5VX558)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "nwjs Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

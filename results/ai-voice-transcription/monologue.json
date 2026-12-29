@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "monologue",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:24.622Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Monologue.app (cask:monologue)",
+    "bundleId": "com.zeitalabs.jottleai",
+    "version": "145",
+    "shortVersion": "1.6.2",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 138008675,
+    "physicalBytes": 138514432,
+    "fileCount": 227,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Naveennaidu Mummana (LR48R4SFC7)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "RiveRuntime.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

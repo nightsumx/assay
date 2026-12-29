@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "glaze-app",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:55.585Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Glaze.app (cask:glaze-app)",
+    "bundleId": "Glaze",
+    "version": null,
+    "shortVersion": "0.0.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 178852658,
+    "physicalBytes": 178860032,
+    "fileCount": 4,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stanley Wu (365ZM2PSZ8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

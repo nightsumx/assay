@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "macpass",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:08.500Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacPass.app (cask:macpass)",
+    "bundleId": "com.hicknhacksoftware.MacPass",
+    "version": "26031",
+    "shortVersion": "0.8.2",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 14509736,
+    "physicalBytes": 16465920,
+    "fileCount": 722,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michael Starke (55SM4L4Z97)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HNHUi.framework",
+      "KeePassKit.framework",
+      "KissXML.framework",
+      "Sparkle.framework",
+      "TransformerKit.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "tm-error-logger",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:34.492Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TM Error Logger.app (cask:tm-error-logger)",
+    "bundleId": "com.csw.TMErrorLogger",
+    "version": "8.0.3",
+    "shortVersion": "8.0.3",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 1690308,
+    "physicalBytes": 1769472,
+    "fileCount": 32,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Carnation Software (99YX3SM9XQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

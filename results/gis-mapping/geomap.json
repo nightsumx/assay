@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "geomap",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:51.631Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GeoMapApp.app (cask:geomap)",
+    "bundleId": "haxby.map",
+    "version": "3.7.8",
+    "shortVersion": "3.7.8",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 241571571,
+    "physicalBytes": 241831936,
+    "fileCount": 314,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alexander Strong (U425KZAUUN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

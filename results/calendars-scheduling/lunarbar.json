@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "lunarbar",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:29.084Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LunarBar.app (cask:lunarbar)",
+    "bundleId": "app.cyan.lunarbar",
+    "version": "25",
+    "shortVersion": "1.10.2",
+    "minMacOS": "26.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 906411,
+    "physicalBytes": 937984,
+    "fileCount": 18,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: YING ZHONG (TCKG8FBVG6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "dash",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:33:56.790Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dash.app (cask:dash)",
+    "bundleId": "com.kapeli.dashdoc",
+    "version": "1158",
+    "shortVersion": "8.2.0",
+    "minMacOS": "10.13.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 42016295,
+    "physicalBytes": 44720128,
+    "fileCount": 1225,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bogdan Popescu (JP58VMK957)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AFNetworking.framework",
+      "AutoCoding.framework",
+      "BWToolkitFramework.framework",
+      "CocoaLumberjack.framework",
+      "DTBonjour.framework",
+      "GCDWebServer.framework",
+      "GZIP.framework",
+      "OpenSSL.framework",
+      "Reachability.framework",
+      "RepliesSDK.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

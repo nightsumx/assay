@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "synalyze-it-pro",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:56.687Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Synalyze It! Pro.app (cask:synalyze-it-pro)",
+    "bundleId": "com.synalyze-it.SynalyzeItPro",
+    "version": "1.32",
+    "shortVersion": "1.32",
+    "minMacOS": "10.14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 315238368,
+    "physicalBytes": 324755456,
+    "fileCount": 4222,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Andreas Pehnack (MT255CKDV9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

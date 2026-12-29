@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "graphicconverter",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:15:03.856Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GraphicConverter.app (cask:graphicconverter)",
+    "bundleId": "com.lemkesoft.graphicconverter12",
+    "version": "7351",
+    "shortVersion": "12.5.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 537681445,
+    "physicalBytes": 578555904,
+    "fileCount": 14786,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Lemke Software GmbH (FAVZJT8J4U)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BlackmagicRawAPI.framework",
+      "FormatAVIF.framework",
+      "JPEG9.framework",
+      "LibXL.framework",
+      "ObjectiveFlickr.framework",
+      "Reference_Manual_Module_For_GC.framework",
+      "Sparkle.framework",
+      "UnrarKit.framework",
+      "XMPCore.framework",
+      "XMPFiles.framework",
+      "ZXingObjC.framework",
+      "tag.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

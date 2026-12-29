@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dnsmonitor",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:21.123Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DNSMonitor.app (cask:dnsmonitor)",
+    "bundleId": "com.objective-see.dnsmonitor.app",
+    "version": "1.3.0",
+    "shortVersion": "1.3.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 553346,
+    "physicalBytes": 585728,
+    "fileCount": 13,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

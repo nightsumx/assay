@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "appId": "powerphotos",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:49.336Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PowerPhotos.app (cask:powerphotos)",
+    "bundleId": "com.fatcatsoftware.PowerPhotos",
+    "version": "2139",
+    "shortVersion": "2.7.8",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 59704331,
+    "physicalBytes": 60768256,
+    "fileCount": 511,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Fat Cat Software (8NQ43ND65V)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AWSCore.framework",
+      "AWSS3.framework",
+      "BWAppKit.framework",
+      "BWAppleEvents.framework",
+      "BWFileWatching.framework",
+      "BWFoundation.framework",
+      "BWRegistration.framework",
+      "BWSupport.framework",
+      "BWViewControllers.framework",
+      "Doppleganger.framework",
+      "PlausibleDatabase.framework",
+      "PowerPhotosDirectStore.framework",
+      "PowerPhotosDuplicates.framework",
+      "PowerPhotosFoundation.framework",
+      "PowerPhotosLibraryStore.framework",
+      "PowerPhotosMigration.framework",
+      "PowerPhotosPhotoKit.framework",
+      "PowerPhotosPreview.framework",
+      "PowerPhotosRegistration.framework",
+      "PowerPhotosRestrictedStore.framework",
+      "PowerPhotosScripting.framework",
+      "PowerPhotosSharedLibraryList.framework",
+      "PowerPhotosSimpleStore.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "PowerPhotosMenu.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

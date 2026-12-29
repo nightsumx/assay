@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "alma",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:18.471Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Alma.app (cask:alma)",
+    "bundleId": "com.yetone.alma",
+    "version": "0.4.3159",
+    "shortVersion": "0.4.3159",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 629266341,
+    "physicalBytes": 646529024,
+    "fileCount": 5969,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Xipeng Guan (LY7MVTUDZG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

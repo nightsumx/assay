@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "makeracam",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:44:00.670Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MakeraCAM.app (cask:makeracam)",
+    "bundleId": "com.makera.makeracam",
+    "version": "",
+    "shortVersion": "",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 178656353,
+    "physicalBytes": 179834880,
+    "fileCount": 436,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing Zaowu Shidai Technology Co., Ltd (LZK8689AS8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

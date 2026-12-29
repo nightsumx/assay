@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "scroll-reverser",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:26.432Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Scroll Reverser.app (cask:scroll-reverser)",
+    "bundleId": "com.pilotmoon.scroll-reverser",
+    "version": "20647",
+    "shortVersion": "2.1.1",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 3861552,
+    "physicalBytes": 4046848,
+    "fileCount": 78,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nicholas Moore (6W6K75YWQ9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

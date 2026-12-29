@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "coconutbattery",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:54.652Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/coconutBattery.app (cask:coconutbattery)",
+    "bundleId": "com.coconut-flavour.coconutBattery",
+    "version": "522",
+    "shortVersion": "4.5.0",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 15365827,
+    "physicalBytes": 15810560,
+    "fileCount": 190,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christoph Sinai (R5SC3K86L5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "coconutBattery-Menu.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

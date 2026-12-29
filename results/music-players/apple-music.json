@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-music",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T03:49:25.428Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Music.app",
+    "bundleId": "com.apple.Music",
+    "version": "1.5.6",
+    "shortVersion": "1.5.6",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 106961708,
+    "physicalBytes": 61616128,
+    "fileCount": 2435,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 39,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 231047168,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

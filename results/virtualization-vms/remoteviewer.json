@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "appId": "remoteviewer",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:33.466Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Remote Viewer.app (cask:remoteviewer)",
+    "bundleId": "org.virt-manager.remote-viewer",
+    "version": "0.5.7",
+    "shortVersion": "0.5.7",
+    "minMacOS": "10.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 28706059,
+    "physicalBytes": 29061120,
+    "fileCount": 170,
+    "arch": "unknown",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": false,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

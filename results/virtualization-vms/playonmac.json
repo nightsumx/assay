@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "playonmac",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:48.919Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PlayOnMac.app (cask:playonmac)",
+    "bundleId": "org.playonmac.playonmac",
+    "version": "4.4.2",
+    "shortVersion": "4.4.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 1789971253,
+    "physicalBytes": 1799614464,
+    "fileCount": 4750,
+    "arch": "unknown",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Quentin Paris (MK2RQZD575)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "pareto-security",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:49.430Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pareto Security.app (cask:pareto-security)",
+    "bundleId": "niteo.co.Pareto",
+    "version": "16423",
+    "shortVersion": "1.55.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 9584855,
+    "physicalBytes": 9637888,
+    "fileCount": 18,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Niteo GmbH (PM784W7B8X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

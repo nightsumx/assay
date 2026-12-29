@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "mixing-station",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:30.188Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mixing Station.app (cask:mixing-station)",
+    "bundleId": "org.devcore.mixingstation.pc",
+    "version": "3.3.1",
+    "shortVersion": "3.3.1",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 107194057,
+    "physicalBytes": 107413504,
+    "fileCount": 136,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: David Schumann (5QV7ZAJ3W5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

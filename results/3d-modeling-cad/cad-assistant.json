@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "cad-assistant",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:08:53.807Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CAD Assistant.app (cask:cad-assistant)",
+    "bundleId": "org.opencascade.cadassistant",
+    "version": "1.6.0.0",
+    "shortVersion": "1.6.0",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 122281059,
+    "physicalBytes": 123125760,
+    "fileCount": 430,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: OPEN CASCADE (KG8AY6626B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickTemplates2.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

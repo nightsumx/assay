@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "cornerstone",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:29.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cornerstone.app (cask:cornerstone)",
+    "bundleId": "com.zennaware.cornerstone3",
+    "version": "19",
+    "shortVersion": "4.2",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 32523014,
+    "physicalBytes": 34185216,
+    "fileCount": 700,
+    "arch": "x86_64",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Assembla, Inc. (7MNDD7QHBE)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Atom.framework",
+      "CompareKit.framework",
+      "DiffKit.framework",
+      "IniKit.framework",
+      "LicensingKit.framework",
+      "Nutshell.framework",
+      "Oniguruma.framework",
+      "OpenSSL.framework",
+      "ParserKit.framework",
+      "RegexKit.framework",
+      "SQLKit.framework",
+      "SVNConfigKit.framework",
+      "SVNKit.framework",
+      "StateKit.framework",
+      "SyntaxKit.framework",
+      "TemplateKit.framework",
+      "UIKit.framework",
+      "XMLRPC.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

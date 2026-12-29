@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "iterm2",
   "category": "terminals",
-  "measuredAt": "2026-12-28T18:04:46.402Z",
+  "measuredAt": "2026-12-29T03:51:35.608Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/iTerm.app",
     "bundleId": "com.googlecode.iterm2",
@@ -41,18 +41,20 @@
       "Sparkle.framework",
       "SwiftyMarkdown.framework",
       "iTermSwiftPackages.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 332,
+    "idleFootprintBytes": 19922944,
+    "idleRssBytes": 62980096,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "scroll-100k-lines-ms": null

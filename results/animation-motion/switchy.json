@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "switchy",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:38.120Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Switchy.app (cask:switchy)",
+    "bundleId": "com.mangobuns.Switchy",
+    "version": "95",
+    "shortVersion": "2.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 23176034,
+    "physicalBytes": 23306240,
+    "fileCount": 69,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Benhur Senabathi (6YGB7SMZRD)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "lark",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:13:49.049Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lark.app (cask:lark)",
+    "bundleId": "com.larksuite.larkApp",
+    "version": "7727.149",
+    "shortVersion": "147.0.7727.149",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2108629456,
+    "physicalBytes": 2145849344,
+    "fileCount": 15351,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LARK TECHNOLOGIES PTE. LTD. (JBRN9C6V7T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Lark Framework.framework",
+      "TTPDesktopHelper.framework",
+      "TTPDesktopHost.framework",
+      "TTPOrbuService.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

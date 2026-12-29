@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "ape",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:21.159Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ApE (A Plasmid Editor).app (cask:ape)",
+    "bundleId": "com.tcltk.ape",
+    "version": "3.1.11",
+    "shortVersion": "3.1.11",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 34239577,
+    "physicalBytes": 57393152,
+    "fileCount": 7988,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mikel Davis (F5459JB4SG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Tcl.framework",
+      "Tk.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

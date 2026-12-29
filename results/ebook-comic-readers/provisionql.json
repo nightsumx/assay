@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "provisionql",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:04.166Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProvisionQL.app (cask:provisionql)",
+    "bundleId": "com.ealeksandrov.ProvisionQL",
+    "version": "223",
+    "shortVersion": "2.0.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 7101900,
+    "physicalBytes": 7143424,
+    "fileCount": 19,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Evgeny Aleksandrov (5567X9EQ9Q)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

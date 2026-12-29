@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "lexicon-dj",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:58.425Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Lexicon.app (cask:lexicon-dj)",
+    "bundleId": "com.rekord.cloud.lexicon",
+    "version": "1.12.12.0",
+    "shortVersion": "1.12.12",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 445899192,
+    "physicalBytes": 446631936,
+    "fileCount": 329,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Rekordcloud B.V. (2B7KR8BSYR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Sparkle.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

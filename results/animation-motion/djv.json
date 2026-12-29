@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "djv",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:31.030Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DJV.app (cask:djv)",
+    "bundleId": "com.grizzlypeak3d.djv",
+    "version": "3.8.1",
+    "shortVersion": "3.8.1",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 90595219,
+    "physicalBytes": 91062272,
+    "fileCount": 226,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Grizzly Peak 3D LLC (CC35Q5FC22)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "auto-tune-central",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:22.435Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Auto-Tune Central.app (cask:auto-tune-central)",
+    "bundleId": "com.Antares.AutoTuneCentral",
+    "version": "2.2.1.8152",
+    "shortVersion": "2.2.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 829370247,
+    "physicalBytes": 830238720,
+    "fileCount": 381,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Antares Audio Technologies, LLC (EWQDQRUXQ8)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

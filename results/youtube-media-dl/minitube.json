@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "minitube",
+  "category": "youtube-media-dl",
+  "measuredAt": "2026-12-29T04:38:03.439Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Minitube.app (cask:minitube)",
+    "bundleId": "org.tordini.flavio.minitube",
+    "version": "2024.1010.094252",
+    "shortVersion": "4.0.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 113238457,
+    "physicalBytes": 114196480,
+    "fileCount": 415,
+    "arch": "x86_64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flavio Tordini (HU9ASP8ACB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtQml.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "remux_speed_x": null
+  }
+}

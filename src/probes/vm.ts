@@ -198,7 +198,7 @@ export class EphemeralMacVmSession {
    * `/Applications` VirtioFS share, or `/tmp/assay-cache/apps` VirtioFS share).
    */
   resolveVmPath(hostAppPath: string): string | null {
-    if (hostAppPath.startsWith('/System/')) return hostAppPath;
+    if (hostAppPath.startsWith('/System/') || hostAppPath === '/Applications/Safari.app') return hostAppPath;
     if (hostAppPath.startsWith('/Applications/')) {
       return `/Volumes/My Shared Files/hostapps/${basename(hostAppPath)}`;
     }

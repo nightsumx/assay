@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "rescuetime",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:55.390Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/RescueTime.app (cask:rescuetime)",
+    "bundleId": "com.rescuetime.RescueTime",
+    "version": "3.4.2.5",
+    "shortVersion": "3.4.2.5",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 37326210,
+    "physicalBytes": 37728256,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: RescueTime, Inc (FSY4RB8H39)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "RescueTime Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

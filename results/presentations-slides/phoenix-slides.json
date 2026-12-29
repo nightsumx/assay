@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "phoenix-slides",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:40.467Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Phoenix Slides.app (cask:phoenix-slides)",
+    "bundleId": "net.blyt.phoenixslides",
+    "version": "35",
+    "shortVersion": "1.6.2",
+    "minMacOS": "11.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 2348784,
+    "physicalBytes": 2531328,
+    "fileCount": 80,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dominic Yu (9436CS8LQX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

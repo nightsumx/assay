@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "movist-pro",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:01:49.712Z",
+  "measuredAt": "2026-12-29T05:32:23.806Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/movist-pro.app",
+    "appPath": "/Applications/Movist Pro.app (cask:movist-pro)",
     "bundleId": "com.movist.MovistPro",
     "version": "278",
     "shortVersion": "2.21.2",
@@ -39,7 +39,9 @@
       "Sparkle.framework",
       "Util.framework",
       "XADMaster.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

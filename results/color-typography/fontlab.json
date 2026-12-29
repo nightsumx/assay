@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "fontlab",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:19.596Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Fontlab.app (cask:fontlab)",
+    "bundleId": "com.fontlab.fontlab8",
+    "version": "8950.0",
+    "shortVersion": "8.4.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 448825936,
+    "physicalBytes": 452079616,
+    "fileCount": 1482,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Fontlab, Ltd. Inc. (TL8MM67DL9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "QtXmlPatterns.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

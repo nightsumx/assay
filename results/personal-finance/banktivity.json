@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "banktivity",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:08.967Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Banktivity.app (cask:banktivity)",
+    "bundleId": "com.iggsoftware.banktivity",
+    "version": "448",
+    "shortVersion": "10.3.1",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 76234068,
+    "physicalBytes": 77475840,
+    "fileCount": 598,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: IGG Software, Inc (YWU393RTL3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "BanktivityUI.framework",
+      "IGGAccounting.framework",
+      "IGGBankServices.framework",
+      "IGGEntitlementServices.framework",
+      "IGGFinance.framework",
+      "IGGFoundation.framework",
+      "IGGLayout.framework",
+      "IGGMacOSSupport.framework",
+      "IGGSyncServices.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

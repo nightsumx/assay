@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "linearmouse",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:28.685Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LinearMouse.app (cask:linearmouse)",
+    "bundleId": "com.lujjjh.LinearMouse",
+    "version": "0.14.0",
+    "shortVersion": "0.14.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 17108178,
+    "physicalBytes": 17596416,
+    "fileCount": 221,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jiahao Lu (C5686NKYJ7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

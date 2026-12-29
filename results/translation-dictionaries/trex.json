@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "trex",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:43:03.071Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TRex.app (cask:trex)",
+    "bundleId": "com.ameba.TRex",
+    "version": "203",
+    "shortVersion": "2.1.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 27423106,
+    "physicalBytes": 27631616,
+    "fileCount": 100,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ameba Labs, LLC (X93LWC49WV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Leptonica.framework",
+      "Sparkle.framework",
+      "TesseractCore.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

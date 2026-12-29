@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "touchosc-bridge",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:19.640Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TouchOSC Bridge.app (cask:touchosc-bridge)",
+    "bundleId": "net.hexler.TouchOSCBridge",
+    "version": "155",
+    "shortVersion": "1.8.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 958402,
+    "physicalBytes": 987136,
+    "fileCount": 11,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hexler LLC (Y64UWYBYQF)",
+    "staticTelemetrySdks": [
+      "Aptabase"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

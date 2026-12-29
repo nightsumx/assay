@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "appId": "focus",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:49.034Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Focus.app (cask:focus)",
+    "bundleId": "BradJasper.focus",
+    "version": "2.4.1",
+    "shortVersion": "2.4.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 24016815,
+    "physicalBytes": 25038848,
+    "fileCount": 572,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jasper Software, Inc (J6KYVU254V)",
+    "staticTelemetrySdks": [
+      "Amplitude",
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AppleEventBridge.framework",
+      "CocoaAsyncSocket.framework",
+      "CocoaHTTPServer.framework",
+      "CocoaLumberjack.framework",
+      "DSFavIconManager.framework",
+      "DateTools.framework",
+      "FBLPromises.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreExtension.framework",
+      "FirebaseCoreInternal.framework",
+      "FirebaseCrashlytics.framework",
+      "FirebaseInstallations.framework",
+      "FirebaseSessions.framework",
+      "GRMustache.framework",
+      "GoogleDataTransport.framework",
+      "GoogleUtilities.framework",
+      "JRSwizzle.framework",
+      "JSONModel.framework",
+      "MD5Digest.framework",
+      "NSDate_Calendar.framework",
+      "NSString_UrlEncode.framework",
+      "OrderedDictionary.framework",
+      "Promises.framework",
+      "RegExCategories.framework",
+      "RequestUtils.framework",
+      "SDJSONPrettyPrint.framework",
+      "SFBPopovers.framework",
+      "STHTTPRequest.framework",
+      "Sparkle.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

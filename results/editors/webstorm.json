@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "webstorm",
   "category": "editors",
-  "measuredAt": "2026-12-28T17:59:04.573Z",
+  "measuredAt": "2026-12-29T03:47:50.747Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/WebStorm.app",
     "bundleId": "com.jetbrains.WebStorm",
@@ -17,9 +17,9 @@
     "physicalBytes": 2957819904,
     "fileCount": 2306,
     "arch": "arm64",
-    "runtimeStack": "chromium-cef",
+    "runtimeStack": "jvm",
     "stackEvidence": [
-      "Chromium Embedded Framework.framework"
+      "Embedded JVM"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -29,18 +29,20 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Chromium Embedded Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 280,
+    "idleFootprintBytes": 443106304,
+    "idleRssBytes": 661110784,
+    "idleCpuPercent": 491,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "open-100mb-file-ms": null

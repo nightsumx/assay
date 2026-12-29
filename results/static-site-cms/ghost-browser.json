@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ghost-browser",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:15.108Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ghost Browser.app (cask:ghost-browser)",
+    "bundleId": "com.ghostbrowser.gb1",
+    "version": "1.2",
+    "shortVersion": "2.4.1.2",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 334323315,
+    "physicalBytes": 334733312,
+    "fileCount": 175,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Larry Kokoszka (T9EY7U5YKS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Ghost Browser Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

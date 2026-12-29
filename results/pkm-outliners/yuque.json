@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "yuque",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:17:06.531Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Yuque.app (cask:yuque)",
+    "bundleId": "com.yuque.app",
+    "version": "4.2.7",
+    "shortVersion": "4.2.7",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 482907969,
+    "physicalBytes": 483229696,
+    "fileCount": 158,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alipay (Hangzhou) Technology Co., Ltd. (BPM6A296T5)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

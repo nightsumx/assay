@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ghost-downloader",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:12.618Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Ghost Downloader.app (cask:ghost-downloader)",
+    "bundleId": "com.xychr.ghostdownloader",
+    "version": "4.7.3",
+    "shortVersion": "4.7.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 144990863,
+    "physicalBytes": 145502208,
+    "fileCount": 307,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Zhenfu Shi (GQ255NCW97)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

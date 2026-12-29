@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "cuadriver",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:33:56.085Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Cua Driver.app (cask:cuadriver)",
+    "bundleId": "com.trycua.driver",
+    "version": "0.87.0",
+    "shortVersion": "0.87.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 52431155,
+    "physicalBytes": 52445184,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cua AI, Inc. (YCK386LBJ7)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

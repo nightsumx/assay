@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "touchosc-editor",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:22.362Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TouchOSC Editor.app (cask:touchosc-editor)",
+    "bundleId": "net.hexler.TouchOSCEditor",
+    "version": "189",
+    "shortVersion": "1.8.9",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 41925601,
+    "physicalBytes": 42115072,
+    "fileCount": 105,
+    "arch": "unknown",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hexler Limited (784FHWRMF9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

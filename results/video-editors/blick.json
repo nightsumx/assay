@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "blick",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:08.219Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Blick.app (cask:blick)",
+    "bundleId": "com.dihedron.blick",
+    "version": "0.5.2",
+    "shortVersion": "0.5.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 50138022,
+    "physicalBytes": 50167808,
+    "fileCount": 13,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dihedron Software GmbH (7VVH2DHXGZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

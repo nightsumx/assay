@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appId": "goxel",
   "category": "3d-modeling-cad",
-  "measuredAt": "2026-12-29T03:29:14.956Z",
+  "measuredAt": "2026-12-29T04:08:45.124Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/Goxel.app (cask:goxel)",

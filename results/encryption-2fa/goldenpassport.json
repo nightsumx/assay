@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "goldenpassport",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:17.523Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GoldenPassport.app (cask:goldenpassport)",
+    "bundleId": "com.thatscode.GoldenPassport",
+    "version": "170",
+    "shortVersion": "0.3.0",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 6816124,
+    "physicalBytes": 6844416,
+    "fileCount": 13,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yue Zhuo (928NN87B92)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

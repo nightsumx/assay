@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "clockify",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:20.874Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clockify.app (cask:clockify)",
+    "bundleId": "coing.ClockifyDesktop",
+    "version": "720",
+    "shortVersion": "2.12.12",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 29300009,
+    "physicalBytes": 29896704,
+    "fileCount": 244,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CAKE.com Inc. (LA96L67B8C)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FirebaseAnalytics.framework",
+      "GoogleAppMeasurement.framework",
+      "GoogleAppMeasurementIdentitySupport.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "ClockifyDesktopHelperSA.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

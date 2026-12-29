@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "opera",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:57:32.032Z",
+  "measuredAt": "2026-12-29T04:38:57.499Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/opera.app",
+    "appPath": "/Applications/Opera.app (cask:opera)",
     "bundleId": "com.operasoftware.Opera",
     "version": "142.0.6098.63",
     "shortVersion": "142.0",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 618407612,
-    "physicalBytes": 629346304,
+    "physicalBytes": 619024384,
     "fileCount": 262,
     "arch": "universal",
     "runtimeStack": "chromium-cef",
@@ -29,7 +29,9 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Opera Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "sensiblesidebuttons",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:27.340Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Sensible Side Buttons.app (cask:sensiblesidebuttons)",
+    "bundleId": "net.archagon.sensible-side-buttons",
+    "version": "5",
+    "shortVersion": "1.0.7",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 2241581,
+    "physicalBytes": 2265088,
+    "fileCount": 9,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Alexei Baboulevitch (R4MX2B96J2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

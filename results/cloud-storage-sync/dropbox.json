@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "dropbox",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:47.923Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dropbox.app (cask:dropbox)",
+    "bundleId": "com.getdropbox.dropbox",
+    "version": "283.4.6250",
+    "shortVersion": "283.4.6250",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 746651425,
+    "physicalBytes": 747091968,
+    "fileCount": 394,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dropbox, Inc. (G7HH3F8CAK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CrashReporter.framework",
+      "DropboxCore.framework",
+      "DropboxCrashpad.framework",
+      "Electron Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.getdropbox.dropbox.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

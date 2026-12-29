@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "losslesscut",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:02:00.788Z",
+  "measuredAt": "2026-12-29T05:32:20.205Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/losslesscut.app",
+    "appPath": "/Applications/LosslessCut.app (cask:losslesscut)",
     "bundleId": "no.mifi.losslesscut-mac",
     "version": "3.70.2",
     "shortVersion": "3.70.2",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

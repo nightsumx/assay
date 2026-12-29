@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "8bitdo-ultimate-software",
+  "category": "bluetooth-peripherals",
+  "measuredAt": "2026-12-29T03:59:24.963Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/8BitDo Ultimate Software.app (cask:8bitdo-ultimate-software)",
+    "bundleId": "com.8BitDo.Advance",
+    "version": "2.0.6",
+    "shortVersion": null,
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 26031537,
+    "physicalBytes": 26374144,
+    "fileCount": 165,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: SHENZHEN 8BITDO TECH CO., LTD. (SG757CDLMJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

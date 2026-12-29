@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "brightvpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:15.945Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bright VPN.app (cask:brightvpn)",
+    "bundleId": "brightvpn.com",
+    "version": "1.605.415",
+    "shortVersion": "2.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 26752673,
+    "physicalBytes": 27602944,
+    "fileCount": 379,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bright Data Ltd (FGY27AUPX8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ArgumentParser_39B7DAEE4DD359BE_PackageProduct.framework",
+      "BrdNetwork_-3B55DBDE30C877F4_PackageProduct.framework",
+      "BrdUtils.framework",
+      "brdsdk.framework"
+    ],
+    "loginItems": [
+      "brightvpn-launcher.app",
+      "net_updater.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "nteract",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:30.260Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/nteract.app (cask:nteract)",
+    "bundleId": "org.nteract.desktop",
+    "version": "2.11.0-stable.202611261702",
+    "shortVersion": "2.11.0-stable.202611261702",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 121118715,
+    "physicalBytes": 121139200,
+    "fileCount": 9,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NumFOCUS, Inc. (2YJ64GUAVW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

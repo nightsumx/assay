@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "grandtotal",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:46.308Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GrandTotal.app (cask:grandtotal)",
+    "bundleId": "com.mediaatelier.GrandTotal3",
+    "version": "10.1.1.12",
+    "shortVersion": "10.1.1",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 108402629,
+    "physicalBytes": 112041984,
+    "fileCount": 1741,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stefan Fuerst (2295B9BX7F)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AccessKit.framework",
+      "AnimatedSVGKit.framework",
+      "CodeMirrorEditor.framework",
+      "CoreDataBrowser.framework",
+      "IJSVG.framework",
+      "InvoiceExtractor.framework",
+      "MailCore.framework",
+      "PDFToolKit.framework",
+      "RepliesSDK.framework",
+      "SFPrintKit.framework",
+      "SchematronKit.framework",
+      "SendMailKit.framework",
+      "Sparkle.framework",
+      "StorageKit.framework",
+      "SyncKit3.framework",
+      "XLBridge.framework",
+      "XLNT.framework",
+      "XLSReader.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

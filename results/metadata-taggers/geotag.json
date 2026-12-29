@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "geotag",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:03.248Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GeoTag.app (cask:geotag)",
+    "bundleId": "org.snafu.GeoTag",
+    "version": "1932",
+    "shortVersion": "6.1",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 33569242,
+    "physicalBytes": 34140160,
+    "fileCount": 259,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Marco S Hyman (A3UXBEBE8Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

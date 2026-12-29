@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "swinsian",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:02:07.820Z",
+  "measuredAt": "2026-12-29T05:32:28.814Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/swinsian.app",
+    "appPath": "/Applications/Swinsian.app (cask:swinsian)",
     "bundleId": "com.swinsian.Swinsian",
     "version": "655",
     "shortVersion": "3.1.0",
@@ -35,7 +35,9 @@
       "RegexKitLite.framework",
       "ShortcutRecorder.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

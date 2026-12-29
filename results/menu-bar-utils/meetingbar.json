@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "meetingbar",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:57.669Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MeetingBar.app (cask:meetingbar)",
+    "bundleId": "leits.MeetingBar",
+    "version": "172",
+    "shortVersion": "5.0.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12392816,
+    "physicalBytes": 12562432,
+    "fileCount": 61,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Andrii Leitsius (KGH289N6T8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

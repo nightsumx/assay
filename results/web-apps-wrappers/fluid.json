@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "fluid",
+  "category": "web-apps-wrappers",
+  "measuredAt": "2026-12-29T04:21:47.076Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Fluid.app (cask:fluid)",
+    "bundleId": "com.fluidapp.Fluid2",
+    "version": "2120",
+    "shortVersion": "2.1.2",
+    "minMacOS": "10.6.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 11210870,
+    "physicalBytes": 11460608,
+    "fileCount": 110,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Todd Ditchendorf (9867TNT66D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "OkudaKit.framework",
+      "PEGKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "ram_per_app_mb": null
+  }
+}

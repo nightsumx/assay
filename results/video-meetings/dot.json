@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "dot",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:02.756Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dot.app (cask:dot)",
+    "bundleId": "com.dot.app",
+    "version": "244",
+    "shortVersion": "2.4.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 19069501,
+    "physicalBytes": 19447808,
+    "fileCount": 154,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Prateek Keshari (C8PNKQ5GVQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

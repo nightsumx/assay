@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "appId": "boom-3d",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:40.089Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Boom 3D.app (cask:boom-3d)",
+    "bundleId": "com.globaldelight.Boom3D",
+    "version": "103.0.2008",
+    "shortVersion": "3.0.2",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 100144678,
+    "physicalBytes": 103161856,
+    "fileCount": 1394,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Global Delight Technologies Pvt. Ltd (U4MRT5KL8R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AWSCore.framework",
+      "AWSSNS.framework",
+      "BonjourKit.framework",
+      "CountlySDK.framework",
+      "FLAC.framework",
+      "GDAppUpdater.framework",
+      "GDAudioHelper.framework",
+      "GDBundle.framework",
+      "GDCommunicator.framework",
+      "GDCustomAudioUnit.framework",
+      "GDDeviceKit.framework",
+      "GDDeviceUtilityKit_macOS.framework",
+      "GDNetworkReachability.framework",
+      "GDOfferKit.framework",
+      "GDPushNotificationKitMac.framework",
+      "GoogleSignIn.framework",
+      "MAC.framework",
+      "SFBAudioEngine.framework",
+      "dumb.framework",
+      "mpc.framework",
+      "mpg123.framework",
+      "ogg.framework",
+      "opus.framework",
+      "sndfile.framework",
+      "speex.framework",
+      "taglib.framework",
+      "tta++.framework",
+      "vorbis.framework",
+      "wavpack.framework"
+    ],
+    "loginItems": [
+      "BoomHelper.app",
+      "BoomPlayer.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

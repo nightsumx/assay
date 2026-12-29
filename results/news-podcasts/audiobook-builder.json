@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "audiobook-builder",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:12.925Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Audiobook Builder.app (cask:audiobook-builder)",
+    "bundleId": "com.splasm.audiobookbuilder2",
+    "version": "508",
+    "shortVersion": "2.2.9",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 29572883,
+    "physicalBytes": 30654464,
+    "fileCount": 487,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Splasm Software, Inc. (KQZ94N9248)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

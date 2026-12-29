@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "file-juicer",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:32.213Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/File Juicer.app (cask:file-juicer)",
+    "bundleId": "com.echoone.FileJuicer",
+    "version": "1626",
+    "shortVersion": "4.115",
+    "minMacOS": "10.15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 7393210,
+    "physicalBytes": 7557120,
+    "fileCount": 80,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Henrik Dalgaard (HCFWG8346D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

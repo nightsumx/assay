@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "holavpn",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:15.939Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hola VPN.app (cask:holavpn)",
+    "bundleId": "org.hola.hola2e",
+    "version": "1.262.246",
+    "shortVersion": "4.4",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 85937923,
+    "physicalBytes": 86806528,
+    "fileCount": 377,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hola VPN Ltd (2TF4LC694H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SparkleCore.framework",
+      "SwiftyRSA.framework",
+      "brdsdk.framework"
+    ],
+    "loginItems": [
+      "net_updater.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

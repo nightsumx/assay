@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "leech",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:15.264Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Leech.app (cask:leech)",
+    "bundleId": "com.manytricks.Leech",
+    "version": "3171",
+    "shortVersion": "3.2.1",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 7685111,
+    "physicalBytes": 7995392,
+    "fileCount": 137,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Many Tricks (METK467GW2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

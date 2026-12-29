@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "mp3tag",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:01:58.261Z",
+  "measuredAt": "2026-12-29T05:32:23.628Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/mp3tag.app",
+    "appPath": "/Applications/Mp3tag.app (cask:mp3tag)",
     "bundleId": "app.mp3tag.Mp3tag",
     "version": "150",
     "shortVersion": "1.15.3",
@@ -31,7 +31,9 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

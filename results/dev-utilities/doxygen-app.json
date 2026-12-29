@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "doxygen-app",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:46.550Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Doxygen.app (cask:doxygen-app)",
+    "bundleId": "nl.doxygen.Doxygen",
+    "version": null,
+    "shortVersion": "1.18.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 181371712,
+    "physicalBytes": 181387264,
+    "fileCount": 9,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hendrikus van Heesch (XS79489G9X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

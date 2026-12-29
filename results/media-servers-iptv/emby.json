@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "emby",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:00:52.224Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Emby.app (cask:emby)",
+    "bundleId": "com.emby.mobile",
+    "version": "35",
+    "shortVersion": "2.2.39",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 114814180,
+    "physicalBytes": 116989952,
+    "fileCount": 907,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Embi LLC (WGKJRMCSGJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "GCDWebServers.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

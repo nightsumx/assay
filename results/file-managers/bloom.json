@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "bloom",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:16.588Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bloom.app (cask:bloom)",
+    "bundleId": "com.asiafu.Bloom",
+    "version": "322",
+    "shortVersion": "1.6.3",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 49150461,
+    "physicalBytes": 49954816,
+    "fileCount": 293,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yazhou Fu (FKZE2E3CS5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FFT.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.asiafu.BloomPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

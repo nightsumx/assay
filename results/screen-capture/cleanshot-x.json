@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "cleanshot-x",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:37.894Z",
+  "measuredAt": "2026-12-29T04:19:58.807Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/cleanshot-x.app",
+    "appPath": "/Applications/CleanShot X.app (cask:cleanshot)",
     "bundleId": "pl.maketheweb.cleanshotx",
     "version": "5.0.5",
     "shortVersion": "5.0.5",
@@ -34,7 +34,11 @@
     "embeddedFrameworks": [
       "LetsMove.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

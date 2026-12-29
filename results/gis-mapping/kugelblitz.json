@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "kugelblitz",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:56.787Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kugelblitz.app (cask:kugelblitz)",
+    "bundleId": "me.metaebene.Kugelblitz",
+    "version": "51",
+    "shortVersion": "1.6.3",
+    "minMacOS": "27.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 203775835,
+    "physicalBytes": 204509184,
+    "fileCount": 363,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tim Francis Pritlove (MZ2D45J5VM)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

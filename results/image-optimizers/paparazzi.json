@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "paparazzi",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:41.579Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Paparazzi!.app (cask:paparazzi)",
+    "bundleId": "org.derailer.Paparazzi",
+    "version": "868",
+    "shortVersion": "1.0b11",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 7655630,
+    "physicalBytes": 8429568,
+    "fileCount": 328,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nate Weaver (M72QZ9W58G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "org.derailer.Paparazzi.pzi.installer"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

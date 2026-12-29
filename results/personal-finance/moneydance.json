@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "moneydance",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:13.501Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Moneydance.app (cask:moneydance)",
+    "bundleId": "com.infinitekind.MoneydanceOSX",
+    "version": "5253",
+    "shortVersion": "2024.4.5253",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 201764627,
+    "physicalBytes": 202100736,
+    "fileCount": 164,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: The Infinite Kind Limited (978HG93KDK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "JavaNativeFoundation.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

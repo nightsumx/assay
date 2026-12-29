@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "mounty",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:59.262Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mounty for NTFS.app (cask:mounty)",
+    "bundleId": "com.cu4uc.mounty",
+    "version": "33",
+    "shortVersion": "2.4",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 1494310,
+    "physicalBytes": 1806336,
+    "fileCount": 96,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Uwe Hollatz (SG6DU88C24)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "MountyHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

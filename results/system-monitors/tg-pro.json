@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "tg-pro",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:58.037Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TG Pro.app (cask:tg-pro)",
+    "bundleId": "com.tunabellysoftware.tgpro",
+    "version": "19486",
+    "shortVersion": "2.105",
+    "minMacOS": "10.14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 26434680,
+    "physicalBytes": 27099136,
+    "fileCount": 327,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tunabelly Software Inc. (9525X5D6XV)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "TGProLaunchHelper.app"
+    ],
+    "privilegedHelpers": [
+      "com.tunabellysoftware.TGFanHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "fork",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T18:08:40.903Z",
+  "measuredAt": "2026-12-29T04:05:44.732Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/fork.app",
+    "appPath": "/Applications/Fork.app (cask:fork)",
     "bundleId": "com.DanPristupov.Fork",
     "version": "2.70.2",
     "shortVersion": "2.70.2",
@@ -32,7 +32,9 @@
     "embeddedFrameworks": [
       "Paddle.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

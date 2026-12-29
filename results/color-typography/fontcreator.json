@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "fontcreator",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:19.708Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FontCreator.app (cask:fontcreator)",
+    "bundleId": "FontCreator",
+    "version": "16.0.3091",
+    "shortVersion": "16.0.3091",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 287263746,
+    "physicalBytes": 287383552,
+    "fileCount": 59,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: High-Logic B.V. (X946MWZSJW)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

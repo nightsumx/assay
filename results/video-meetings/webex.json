@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "appId": "webex",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:23.235Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Webex.app (cask:webex)",
+    "bundleId": "Cisco-Systems.Spark",
+    "version": "36362",
+    "shortVersion": "46.12.0.36362",
+    "minMacOS": "13",
+    "isAgentDaemon": false,
+    "logicalBytes": 656072342,
+    "physicalBytes": 665501696,
+    "fileCount": 4195,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cisco (DE8Y96K9QP)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "AudioDriverHost.framework",
+      "CoreUtilities.framework",
+      "LadonSDK.framework",
+      "Lottie.framework",
+      "MediaSession.framework",
+      "PluginInstall.framework",
+      "SCFUtilities.framework",
+      "Sentry.framework",
+      "UIToolkit.framework",
+      "appshare.framework",
+      "cjose.framework",
+      "cwsinterface.framework",
+      "jansson.framework",
+      "mediaconverter.framework",
+      "mediastores.framework",
+      "sqlite3.framework",
+      "tp.framework",
+      "util.framework",
+      "wbxaecodec.framework",
+      "wbxaudioengine.framework",
+      "wmeclient.framework",
+      "wmeutil.framework",
+      "wmos.framework",
+      "wqos.framework",
+      "wrtp.framework",
+      "wseclient.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

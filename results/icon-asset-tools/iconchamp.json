@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "iconchamp",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:37.671Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/IconChamp.app (cask:iconchamp)",
+    "bundleId": "com.macenhance.IconChamp",
+    "version": "9",
+    "shortVersion": "1.3.6",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 14742391,
+    "physicalBytes": 15224832,
+    "fileCount": 222,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: wolfgang baird (EX596BNL45)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CocoaMarkdown.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.macenhance.ICHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

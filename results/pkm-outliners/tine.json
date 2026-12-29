@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "tine",
+  "category": "pkm-outliners",
+  "measuredAt": "2026-12-29T04:16:34.608Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tine.app (cask:tine)",
+    "bundleId": "page.tine.Tine",
+    "version": "0.9.3",
+    "shortVersion": "0.9.3",
+    "minMacOS": "12.3",
+    "isAgentDaemon": false,
+    "logicalBytes": 110335431,
+    "physicalBytes": 110346240,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Martin Koutecky (RQ5V4LK7N2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_10k_notes_ms": null
+  }
+}

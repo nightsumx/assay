@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "appcleaner",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:42.448Z",
+  "measuredAt": "2026-12-29T04:23:36.882Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/appcleaner.app",
     "bundleId": "net.freemacsoft.AppCleaner",
@@ -31,18 +31,22 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "AppCleaner SmartDelete.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 416,
+    "idleFootprintBytes": 22020096,
+    "idleRssBytes": 63520768,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

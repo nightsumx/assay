@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "ideashell-cn",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:57.352Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ideaShell CN.app (cask:ideashell-cn)",
+    "bundleId": "com.rrd.ideashell",
+    "version": "2026.1225.19",
+    "shortVersion": "2026.1225.19",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 387577899,
+    "physicalBytes": 401555456,
+    "fileCount": 135,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: RoundRedDot Tech Co., Ltd. (4FLS5C3V6T)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "ice",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:40.779Z",
+  "measuredAt": "2026-12-29T04:23:56.892Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/ice.app",
     "bundleId": "com.jordanbaird.Ice",
@@ -32,18 +32,20 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 169,
+    "idleFootprintBytes": 37748736,
+    "idleRssBytes": 89980928,
+    "idleCpuPercent": 0.2,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "idle-ram-mb": null

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "tinymediamanager",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:11.460Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/tinyMediaManager.app (cask:tinymediamanager)",
+    "bundleId": "org.tinyMediaManager.tinymediamanager",
+    "version": "6bb5cda",
+    "shortVersion": "5.3.6",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 254615761,
+    "physicalBytes": 256425984,
+    "fileCount": 912,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Manuel Laggner (779PL77P49)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

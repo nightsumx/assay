@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "bitwarden",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:20.808Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bitwarden.app (cask:bitwarden)",
+    "bundleId": "com.bitwarden.desktop",
+    "version": "77750",
+    "shortVersion": "2026.11.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 835598388,
+    "physicalBytes": 837074944,
+    "fileCount": 520,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitwarden Inc (LTZ2PFU5D6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

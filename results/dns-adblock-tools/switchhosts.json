@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "switchhosts",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:33.930Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SwitchHosts.app (cask:switchhosts)",
+    "bundleId": "net.oldj.switchhosts",
+    "version": "5.0.3",
+    "shortVersion": "5.0.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 8812902,
+    "physicalBytes": 8826880,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hangzhou Tongming Technology Company Limited (J5J6USUX2F)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

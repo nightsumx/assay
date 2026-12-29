@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "inform",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:26.733Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Inform.app (cask:inform)",
+    "bundleId": "com.inform7.inform-compiler",
+    "version": "1.82.3",
+    "shortVersion": "1.82",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 132145842,
+    "physicalBytes": 135839744,
+    "fileCount": 1679,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Toby Nelson (97V36B3QYK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "GlkClient.framework",
+      "GlkSound.framework",
+      "GlkView.framework",
+      "Ogg.framework",
+      "SFBAudioEngine.framework",
+      "ZoomView.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

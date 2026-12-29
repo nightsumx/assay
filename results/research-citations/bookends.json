@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "appId": "bookends",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:31.327Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Bookends.app (cask:bookends)",
+    "bundleId": "com.sonnysoftware.bookends2",
+    "version": "16.0.3.3.8",
+    "shortVersion": "16.0.3",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 408503886,
+    "physicalBytes": 411316224,
+    "fileCount": 1146,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sonny Software, LLC (P9457MD394)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "BECiteProcJS.framework",
+      "XojoFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "atext",
+  "category": "typing-flashcards",
+  "measuredAt": "2026-12-29T04:37:03.814Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/aText.app (cask:atext)",
+    "bundleId": "com.trankynam.aText",
+    "version": "1",
+    "shortVersion": "3.21",
+    "minMacOS": "10.12",
+    "isAgentDaemon": false,
+    "logicalBytes": 39674799,
+    "physicalBytes": 40267776,
+    "fileCount": 223,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tran Ky Nam (KHEMQ2FD9E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "deck_load_ms": null
+  }
+}

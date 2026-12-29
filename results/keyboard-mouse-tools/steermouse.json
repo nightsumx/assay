@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "steermouse",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:28.634Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SteerMouse.app (cask:steermouse)",
+    "bundleId": "jp.plentycom.app.SteerMouse",
+    "version": "5.8.3",
+    "shortVersion": "5.8.3(0A13)",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 6132150,
+    "physicalBytes": 6463488,
+    "fileCount": 156,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Plentycom Systems (UHEB36849R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "SteerMouse Manager.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

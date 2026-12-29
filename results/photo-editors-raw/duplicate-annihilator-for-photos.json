@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "duplicate-annihilator-for-photos",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:35:52.886Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Duplicate Annihilator for Photos.app (cask:duplicate-annihilator-for-photos)",
+    "bundleId": "com.brattoo.Duplicate-Annihilator-for-Photos",
+    "version": "1",
+    "shortVersion": "9.1.0",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 1595216,
+    "physicalBytes": 1634304,
+    "fileCount": 18,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Brattoo AB (V783A2L763)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

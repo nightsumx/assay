@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "geoda",
+  "category": "math-statistics",
+  "measuredAt": "2026-12-29T04:35:12.768Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GeoDa.app (cask:geoda)",
+    "bundleId": "edu.uchicago.spatial",
+    "version": "1.22.1",
+    "shortVersion": "1.22.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 280454385,
+    "physicalBytes": 281362432,
+    "fileCount": 408,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Geodapress LLC (26M5NG43GP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

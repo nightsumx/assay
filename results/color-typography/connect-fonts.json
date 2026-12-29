@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "connect-fonts",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:11.102Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Connect Fonts.app (cask:connect-fonts)",
+    "bundleId": "com.extensis.SuitcaseFusion",
+    "version": "13536",
+    "shortVersion": "29.0.1",
+    "minMacOS": "12.7.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 193285089,
+    "physicalBytes": 194760704,
+    "fileCount": 597,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Extensis (J6MMHGD9D6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ConnectFontManagement.framework",
+      "ConnectPluginInterface.framework",
+      "ConnectPlugins.framework",
+      "FontSense.framework",
+      "LetsMove.framework",
+      "PluginCore.framework",
+      "Sparkle.framework",
+      "UICore.framework",
+      "cpp-core.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.extensis.cache-cleaner",
+      "com.extensis.plugin-install-helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "saleae-logic",
+  "category": "electronics-cad",
+  "measuredAt": "2026-12-29T04:13:39.315Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Saleae Logic2.app (cask:saleae-logic)",
+    "bundleId": "com.saleae.saleae",
+    "version": "2.4.51",
+    "shortVersion": "2.4.51",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 515637809,
+    "physicalBytes": 522465280,
+    "fileCount": 2803,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Saleae LLC (NE8TD673BF)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "drc_ms": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "oversight",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:55.059Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OverSight.app (cask:oversight)",
+    "bundleId": "com.objective-see.oversight.installer",
+    "version": "2.4.0",
+    "shortVersion": "2.4.0",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 5155856,
+    "physicalBytes": 5308416,
+    "fileCount": 56,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.objective-see.oversight.uninstallHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "stationtv-link",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:30.508Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/StationTV® Link.app (cask:stationtv-link)",
+    "bundleId": "jp.co.pixela.StationTV-Link",
+    "version": "1.1.1",
+    "shortVersion": "1.1.1",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 24872896,
+    "physicalBytes": 25219072,
+    "fileCount": 237,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: PIXELA Corporation (EE2SV32269)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "TvSystemFudo.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "bookmacster",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:50.171Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BookMacster.app (cask:bookmacster)",
+    "bundleId": "com.sheepsystems.BookMacster",
+    "version": "3.3.12",
+    "shortVersion": "3.3.12",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 37339506,
+    "physicalBytes": 38428672,
+    "fileCount": 489,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jerry Krinock (4MAMECY9VS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Bkmxwork.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "BkmxAgent.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

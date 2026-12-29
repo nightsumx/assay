@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "halloy",
+  "category": "team-messaging",
+  "measuredAt": "2026-12-29T05:33:34.192Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Halloy.app (cask:halloy)",
+    "bundleId": "org.squidowl.halloy",
+    "version": "cc24d08",
+    "shortVersion": "2026.10.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 97148989,
+    "physicalBytes": 97157120,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Peter Gammelgaard (HNFK32UW56)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

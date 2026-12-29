@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "insomnia",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:53:19.138Z",
+  "measuredAt": "2026-12-29T03:45:26.985Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Insomnia.app",
     "bundleId": "com.insomnia.app",
@@ -35,18 +35,20 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 140,
+    "idleFootprintBytes": 492520448,
+    "idleRssBytes": 787529728,
+    "idleCpuPercent": 15.6,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "cold-start-ms": null

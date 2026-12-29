@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "serial",
+  "category": "mobile-cross-dev",
+  "measuredAt": "2026-12-29T04:35:17.909Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Serial.app (cask:serial)",
+    "bundleId": "com.decisivetactics.serial.direct",
+    "version": "02001.87.50",
+    "shortVersion": "2.0.18",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 46677633,
+    "physicalBytes": 47071232,
+    "fileCount": 167,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Decisive Tactics, Inc. (8SG997W4XY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_launch_ms": null
+  }
+}

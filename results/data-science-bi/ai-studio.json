@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "ai-studio",
+  "category": "data-science-bi",
+  "measuredAt": "2026-12-29T04:12:54.695Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Altair AI Studio.app (cask:ai-studio)",
+    "bundleId": "com.rapidminer.studio",
+    "version": "2609.0000.0002",
+    "shortVersion": "2609",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 790518030,
+    "physicalBytes": 791867392,
+    "fileCount": 632,
+    "arch": "unknown",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Siemens Industry Software Inc. (Y88W3W2RK3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_1m_rows_ms": null
+  }
+}

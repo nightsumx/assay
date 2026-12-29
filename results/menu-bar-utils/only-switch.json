@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "only-switch",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:58.824Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OnlySwitch.app (cask:only-switch)",
+    "bundleId": "jacklandrin.OnlySwitch",
+    "version": "332",
+    "shortVersion": "3.10.3",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 95446969,
+    "physicalBytes": 95981568,
+    "fileCount": 228,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Bo Liu (B22726TNGH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

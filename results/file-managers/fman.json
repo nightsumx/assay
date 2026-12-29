@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "fman",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:15.624Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/fman.app (cask:fman)",
+    "bundleId": "io.fman.fman",
+    "version": "1.7.3",
+    "shortVersion": "1.7.3",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 61193179,
+    "physicalBytes": 62038016,
+    "fileCount": 390,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michael Herrmann (BWPMY54VTZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

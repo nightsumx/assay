@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "deepl",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:42:53.719Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DeepL.app (cask:deepl)",
+    "bundleId": "com.linguee.DeepLCopyTranslator",
+    "version": "26.6.14916780",
+    "shortVersion": "26.6.14916780",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 355478807,
+    "physicalBytes": 356872192,
+    "fileCount": 494,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: DeepL GmbH (4N8BGCG336)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DeepLLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

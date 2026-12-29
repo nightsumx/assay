@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "crossover",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:48.083Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CrossOver.app (cask:crossover)",
+    "bundleId": "com.codeweavers.CrossOver",
+    "version": "26.3.0.39832",
+    "shortVersion": "26.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 1030006645,
+    "physicalBytes": 1046650880,
+    "fileCount": 7516,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CodeWeavers Inc. (9C6B7X7Z8E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "D3DMetal.framework",
+      "Python.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

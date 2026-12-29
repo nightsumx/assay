@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "facescreen",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:48.965Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FaceScreen.app (cask:facescreen)",
+    "bundleId": "io.softal.FaceScreen",
+    "version": "35",
+    "shortVersion": "3.1.2",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 8909009,
+    "physicalBytes": 9351168,
+    "fileCount": 164,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Softal Limited (2X2HSNJC5T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

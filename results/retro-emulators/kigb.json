@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "kigb",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:03:59.308Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/KiGB.app (cask:kigb)",
+    "bundleId": "com.bannister.KiGB",
+    "version": null,
+    "shortVersion": "2.0.9",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 2575374,
+    "physicalBytes": 2592768,
+    "fileCount": 10,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Richard Bannister (B25B5BVE3A)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

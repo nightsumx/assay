@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "permute",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:11:17.295Z",
+  "measuredAt": "2026-12-29T05:32:27.015Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/permute.app",
+    "appPath": "/Applications/Permute.app (cask:permute)",
     "bundleId": null,
     "version": null,
     "shortVersion": null,
@@ -16,9 +16,11 @@
     "logicalBytes": 189662675,
     "physicalBytes": 195694592,
     "fileCount": 2546,
-    "arch": "unknown",
-    "runtimeStack": "unknown",
-    "stackEvidence": [],
+    "arch": "arm64",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
     "codeSigned": true,
     "hardenedRuntime": true,
     "sandboxed": true,
@@ -36,7 +38,9 @@
       "PermuteKit.framework",
       "PermuteUIKit.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

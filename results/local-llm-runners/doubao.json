@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "doubao",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:07:23.528Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/doubao.app (cask:doubao)",
+    "bundleId": "com.bot.pc.doubao",
+    "version": "2.42.14",
+    "shortVersion": "2.42.14",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2166540030,
+    "physicalBytes": 2177896448,
+    "fileCount": 4533,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Beijing Chuntian Zhiyun Technology Co., Ltd. (96L78H6LMH)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "CLlamaEngine.framework",
+      "Doubao Browser Framework.framework",
+      "Parfait.framework",
+      "SLlamaEngine.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

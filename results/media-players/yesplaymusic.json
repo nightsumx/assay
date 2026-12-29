@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "yesplaymusic",
   "category": "media-players",
-  "measuredAt": "2026-12-28T18:02:00.696Z",
+  "measuredAt": "2026-12-29T03:48:55.038Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/YesPlayMusic.app",
     "bundleId": "com.electron.yesplaymusic",
@@ -35,18 +35,20 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 116,
+    "idleFootprintBytes": 450887680,
+    "idleRssBytes": 721059840,
+    "idleCpuPercent": 5.2,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "playback-ram-mb": null

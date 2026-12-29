@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "tresorit",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:02:17.934Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tresorit.app (cask:tresorit)",
+    "bundleId": "com.tresorit.mac",
+    "version": "3642",
+    "shortVersion": "3.5.3642.4920",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 226130924,
+    "physicalBytes": 227160064,
+    "fileCount": 486,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tresorit Kft (986R6FFN66)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CrashReporter.framework",
+      "Localization.framework",
+      "Lottie.framework",
+      "Sparkle.framework",
+      "TresoritCoreMac.framework",
+      "TresoritGUIBaseMac.framework",
+      "TresoritMacShared.framework",
+      "TypedNotificationCenter.framework",
+      "UtilsMac.framework"
+    ],
+    "loginItems": [
+      "com.tresorit.mac.ExtensionHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "yoink",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:29.208Z",
+  "measuredAt": "2026-12-29T04:10:28.908Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/yoink.app",
     "bundleId": "at.EternalStorms.Yoink-demo",
@@ -29,18 +29,22 @@
     "signerAuthority": "Developer ID Application: Matthias Gansrigler (G78RJ6NLJU)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "yoinkLoginStarterHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 17681,
+    "idleFootprintBytes": 9553920,
+    "idleRssBytes": 17694720,
+    "idleCpuPercent": 25.2,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

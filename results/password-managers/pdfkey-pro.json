@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdfkey-pro",
+  "category": "password-managers",
+  "measuredAt": "2026-12-29T04:10:16.289Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PDFKey Pro.app (cask:pdfkey-pro)",
+    "bundleId": "com.pdfkey.pdfkeypro",
+    "version": "40500",
+    "shortVersion": "4.5.1",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 195967573,
+    "physicalBytes": 196272128,
+    "fileCount": 336,
+    "arch": "x86_64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitgamma s.a.s. di Michele Balistreri (687GT5F755)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "unlock_ms": null
+  }
+}

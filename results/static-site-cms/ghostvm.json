@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "ghostvm",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:15.101Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GhostVM.app (cask:ghostvm)",
+    "bundleId": "org.ghostvm.ghostvm",
+    "version": "2.11.0",
+    "shortVersion": "2.11.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 42057800,
+    "physicalBytes": 42323968,
+    "fileCount": 135,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jacob Groundwater (3FGZQE8AW3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "GhostVMKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "appId": "supercollider",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:23.938Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SuperCollider.app (cask:supercollider)",
+    "bundleId": "net.sourceforge.supercollider",
+    "version": "3.14.1",
+    "shortVersion": "3.14.1",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 578230002,
+    "physicalBytes": 582524928,
+    "fileCount": 1872,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Joshua Parmenter (HE5VJFE9E4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPositioning.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtQuickWidgets.framework",
+      "QtSvg.framework",
+      "QtWebChannel.framework",
+      "QtWebEngineCore.framework",
+      "QtWebEngineWidgets.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

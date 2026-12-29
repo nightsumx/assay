@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "there",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:30.909Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/There.app (cask:there)",
+    "bundleId": "pm.there.There",
+    "version": "5",
+    "shortVersion": "2.1.2",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 12909336,
+    "physicalBytes": 13058048,
+    "fileCount": 71,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Behnam Rajabifard (2487AN8AL4)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

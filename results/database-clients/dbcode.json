@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "dbcode",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:22.796Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DBCode.app (cask:dbcode)",
+    "bundleId": "io.dbcode.desktop",
+    "version": "1.41.2",
+    "shortVersion": "1.41.2",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 353329013,
+    "physicalBytes": 361390080,
+    "fileCount": 2795,
+    "arch": "arm64",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Michael Burgh (FM3Z2YD3J5)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

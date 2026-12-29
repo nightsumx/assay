@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "dropshelf",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:12.570Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dropshelf.app (cask:dropshelf)",
+    "bundleId": "com.pilotmoon.Dropshelf",
+    "version": "1729",
+    "shortVersion": "Build 1729",
+    "minMacOS": "10.15.7",
+    "isAgentDaemon": true,
+    "logicalBytes": 8395841,
+    "physicalBytes": 8515584,
+    "fileCount": 50,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Nicholas Moore (6W6K75YWQ9)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DropshelfLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

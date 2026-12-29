@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "jan",
   "category": "ai-workbenches",
-  "measuredAt": "2026-12-28T17:50:52.760Z",
+  "measuredAt": "2026-12-29T03:59:09.341Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/jan.app",
+    "appPath": "/Applications/Jan.app (cask:jan)",
     "bundleId": "jan.ai.app",
     "version": "0.8.8",
     "shortVersion": "0.8.8",
@@ -27,7 +27,9 @@
     "signerAuthority": "Developer ID Application: JAN AI PTE. LTD. (F8AH6NHVY5)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
-    "embeddedFrameworks": []
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

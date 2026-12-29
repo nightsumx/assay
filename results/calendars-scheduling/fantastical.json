@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "fantastical",
+  "category": "calendars-scheduling",
+  "measuredAt": "2026-12-29T04:33:26.978Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Fantastical.app (cask:fantastical)",
+    "bundleId": "com.flexibits.fantastical2.mac",
+    "version": "2347",
+    "shortVersion": "4.2.5",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 129655450,
+    "physicalBytes": 134230016,
+    "fileCount": 1772,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Flexibits Inc. (85C27NK92C)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AppAuth.framework",
+      "CocoaLumberjack.framework",
+      "CocoaLumberjackSwift.framework",
+      "FBCalDAV.framework",
+      "FantasticalCore.framework",
+      "FantasticalParse.framework",
+      "FantasticalSync.framework",
+      "FantasticalUI.framework",
+      "FantasticalUtilities.framework",
+      "FantasticalViewModel.framework",
+      "FlexibitsKit.framework",
+      "IGListDiffKit.framework",
+      "Mantle.framework",
+      "Sentry.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "libical.framework"
+    ],
+    "loginItems": [
+      "85C27NK92C.com.flexibits.fantastical2.mac.helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

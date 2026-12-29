@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "dockflow",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:36.237Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DockFlow.app (cask:dockflow)",
+    "bundleId": "com.appit.DockFlow",
+    "version": "2.0.5",
+    "shortVersion": "2.0.1",
+    "minMacOS": "13.5",
+    "isAgentDaemon": true,
+    "logicalBytes": 51617015,
+    "physicalBytes": 52051968,
+    "fileCount": 206,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: AMP STUDIO LTD EOOD (RNPUB985DV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DockFlowCore.framework",
+      "Keyco_C799A992B00_PackageProduct.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DockFlowHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

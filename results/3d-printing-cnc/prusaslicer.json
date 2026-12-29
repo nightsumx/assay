@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "prusaslicer",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:44:09.809Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PrusaSlicer.app (cask:prusaslicer)",
+    "bundleId": "com.prusa3d.slic3r/",
+    "version": "PrusaSlicer-2.9.8",
+    "shortVersion": "PrusaSlicer PrusaSlicer-2.9.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 360595558,
+    "physicalBytes": 363319296,
+    "fileCount": 1110,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Prusa Research a.s. (DKPB65N43Z)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

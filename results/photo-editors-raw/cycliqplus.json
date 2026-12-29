@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "cycliqplus",
+  "category": "photo-editors-raw",
+  "measuredAt": "2026-12-29T04:36:10.986Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CycliqPlus.app (cask:cycliqplus)",
+    "bundleId": "com.cycliq.CycliqPlus-macos",
+    "version": "4.4.4",
+    "shortVersion": "4.4.4",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 534294210,
+    "physicalBytes": 535769088,
+    "fileCount": 821,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Cycliq Products Pty. Ltd. (D2L7RZT2AW)",
+    "staticTelemetrySdks": [
+      "Mixpanel"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "raw_export_ms": null
+  }
+}

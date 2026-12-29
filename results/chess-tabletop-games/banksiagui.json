@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "banksiagui",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:35.899Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/banksiagui.app (cask:banksiagui)",
+    "bundleId": "softgaroo.banksia",
+    "version": null,
+    "shortVersion": null,
+    "minMacOS": "10.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 330127589,
+    "physicalBytes": 337371136,
+    "fileCount": 121,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtBluetooth.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Nguyen Pham (3FHDXJ5CB2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtBluetooth.framework",
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtMultimediaWidgets.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtTextToSpeech.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

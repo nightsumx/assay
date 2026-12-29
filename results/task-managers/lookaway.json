@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "lookaway",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:52.263Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LookAway.app (cask:lookaway)",
+    "bundleId": "com.mysticalbits.lookaway",
+    "version": "561",
+    "shortVersion": "2.5.3",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 83135919,
+    "physicalBytes": 83939328,
+    "fileCount": 305,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mystical Bits, LLC (D35B5Y6JX8)",
+    "staticTelemetrySdks": [
+      "Mixpanel"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

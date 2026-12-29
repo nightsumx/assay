@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "readdle-spark",
+  "category": "email-clients",
+  "measuredAt": "2026-12-29T04:40:14.509Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Spark.app (cask:readdle-spark)",
+    "bundleId": "com.readdle.SparkDesktop",
+    "version": "3.34.0.142143",
+    "shortVersion": "3.34.0",
+    "minMacOS": "13.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 936661666,
+    "physicalBytes": 945500160,
+    "fileCount": 442,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Readdle Technologies Limited (3L68KQB4HG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "CONNXRuntime_1F5924851F7F0976_PackageProduct.framework",
+      "Electron Framework.framework",
+      "MailCore.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Sparkle.framework",
+      "Squirrel.framework",
+      "unicode.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_50k_ms": null
+  }
+}

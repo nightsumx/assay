@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "hyperwhisper",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:17.196Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HyperWhisper.app (cask:hyperwhisper)",
+    "bundleId": "com.hyperwhisper.hyperwhisper",
+    "version": "123",
+    "shortVersion": "2.53.0",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 98791802,
+    "physicalBytes": 99336192,
+    "fileCount": 262,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Ray Amjad LTD (C7KD6A98A8)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MediaRemoteAdapter.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "whisper.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

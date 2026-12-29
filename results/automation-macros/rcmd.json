@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "rcmd",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:34:03.480Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/rcmd.app (cask:rcmd)",
+    "bundleId": "com.lowtechguys.rcmd",
+    "version": "3.9.2",
+    "shortVersion": "3.9.2",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 61456730,
+    "physicalBytes": 61796352,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: THE LOW-TECH GUYS SRL (RDDXV84A73)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

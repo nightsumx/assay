@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "nkoda",
+  "category": "music-production-dj",
+  "measuredAt": "2026-12-29T03:53:30.937Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/nkoda.app (cask:nkoda)",
+    "bundleId": "com.nkoda.macapp",
+    "version": "340",
+    "shortVersion": "2.1.22",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 359190653,
+    "physicalBytes": 362364928,
+    "fileCount": 1320,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: nkoda limited (BU6NUVLGKZ)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "midi_jitter_ms": null
+  }
+}

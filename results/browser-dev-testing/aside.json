@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "aside",
+  "category": "browser-dev-testing",
+  "measuredAt": "2026-12-29T04:07:59.486Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aside.app (cask:aside)",
+    "bundleId": "at.studio.AsideBrowser",
+    "version": "2653.51",
+    "shortVersion": "2.0.2653.51",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 661463875,
+    "physicalBytes": 665993216,
+    "fileCount": 1948,
+    "arch": "arm64",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: At Inc. (8CPD4K4TBB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Aside Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "at.studio.AsideBrowser.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

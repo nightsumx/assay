@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "scrivener",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:35.854Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Scrivener.app (cask:scrivener)",
+    "bundleId": "com.literatureandlatte.scrivener3",
+    "version": "17487",
+    "shortVersion": "3.5.2",
+    "minMacOS": "11",
+    "isAgentDaemon": false,
+    "logicalBytes": 230115015,
+    "physicalBytes": 234057728,
+    "fileCount": 1677,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Literature & Latte Ltd (W4QTL7X778)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AppReg.framework",
+      "Paddle.framework",
+      "ScrAppKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "cyberghost-vpn",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:10.258Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CyberGhost.app (cask:cyberghost-vpn)",
+    "bundleId": "com.cyberghostsrl.cyberghostmac",
+    "version": "291",
+    "shortVersion": "8.4.8",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 68898857,
+    "physicalBytes": 69840896,
+    "fileCount": 374,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Cyberghost SRL (JHBA9UTELB)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.cyberghostsrl.cyberghostmac.CGHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

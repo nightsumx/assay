@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "netnewswire",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:10:37.275Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/NetNewsWire.app (cask:netnewswire)",
+    "bundleId": "com.ranchero.NetNewsWire-Evergreen",
+    "version": "6202",
+    "shortVersion": "6.2.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 23763230,
+    "physicalBytes": 24293376,
+    "fileCount": 276,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Brent Simmons (M8L2WTLA8W)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Account.framework",
+      "Articles.framework",
+      "ArticlesDatabase.framework",
+      "RSCore.framework",
+      "RSDatabase.framework",
+      "RSParser.framework",
+      "RSTree.framework",
+      "RSWeb.framework",
+      "Secrets.framework",
+      "Sparkle.framework",
+      "SyncDatabase.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "freecad",
+  "category": "3d-modeling-cad",
+  "measuredAt": "2026-12-29T04:09:11.325Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FreeCAD.app (cask:freecad)",
+    "bundleId": "org.freecad.FreeCAD",
+    "version": "26.3.0",
+    "shortVersion": "26.3.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 2452932199,
+    "physicalBytes": 2534547456,
+    "fileCount": 34556,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: The FreeCAD project association (289DJRF23X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "viewport_fps": null
+  }
+}

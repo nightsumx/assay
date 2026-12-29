@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "intellij-ce",
   "category": "editors",
-  "measuredAt": "2026-12-28T18:01:06.555Z",
+  "measuredAt": "2026-12-29T04:08:26.785Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/intellij-ce.app",
+    "appPath": "/Applications/IntelliJ IDEA CE.app (cask:intellij-idea-ce)",
     "bundleId": "com.jetbrains.intellij.ce",
     "version": "IC-252.28238.7",
     "shortVersion": "2025.2.5",
@@ -17,9 +17,9 @@
     "physicalBytes": 3704901632,
     "fileCount": 2333,
     "arch": "arm64",
-    "runtimeStack": "chromium-cef",
+    "runtimeStack": "jvm",
     "stackEvidence": [
-      "Chromium Embedded Framework.framework"
+      "Embedded JVM"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -29,7 +29,9 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Chromium Embedded Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

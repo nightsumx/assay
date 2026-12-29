@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-preview",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T03:50:20.676Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Preview.app",
+    "bundleId": "com.apple.Preview",
+    "version": "1069.7.1",
+    "shortVersion": "11.0",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 11074622,
+    "physicalBytes": 6168576,
+    "fileCount": 173,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 155,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 43450368,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

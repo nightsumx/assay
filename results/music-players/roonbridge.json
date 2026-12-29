@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "roonbridge",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:41.672Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Roon Bridge.app (cask:roonbridge)",
+    "bundleId": "com.roon.RoonBridge",
+    "version": "1.0",
+    "shortVersion": "0.0.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 420167609,
+    "physicalBytes": 420925440,
+    "fileCount": 403,
+    "arch": "universal",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Roon Labs LLC (WU8DGC424P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

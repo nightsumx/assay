@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "cloudnet",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:42.016Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CloudNet for Mac client.app (cask:cloudnet)",
+    "bundleId": "world.cloudnet.client",
+    "version": "1.36.223",
+    "shortVersion": "1.36.223",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 199336882,
+    "physicalBytes": 200810496,
+    "fileCount": 621,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: QUICKPULSE NETWORKING SDN.BHD (66B92BJL8F)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "Reachability.framework",
+      "Sparkle.framework",
+      "auto_updater.framework",
+      "connectivity_plus.framework",
+      "contextual_menu.framework",
+      "desktop_window.framework",
+      "flutter_platform_alert.framework",
+      "flutter_secure_storage_macos.framework",
+      "local_notifier.framework",
+      "macos_ui.framework",
+      "macos_window_utils.framework",
+      "nb_utils.framework",
+      "network_info_plus.framework",
+      "package_info_plus.framework",
+      "path_provider_foundation.framework",
+      "protocol_handler.framework",
+      "rive_common.framework",
+      "screen_retriever_macos.framework",
+      "shared_preferences_foundation.framework",
+      "tray_manager.framework",
+      "url_launcher_macos.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

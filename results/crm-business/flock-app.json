@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "flock-app",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:48.822Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Flock.app (cask:flock-app)",
+    "bundleId": "to.go.osx",
+    "version": "2.2.527",
+    "shortVersion": "2.2.527",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 513600036,
+    "physicalBytes": 527437824,
+    "fileCount": 4574,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flock FZ-LLC (B4X8EQS24E)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

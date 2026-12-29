@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "pika",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:19.581Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pika.app (cask:pika)",
+    "bundleId": "com.superhighfives.Pika",
+    "version": "119",
+    "shortVersion": "2.1.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 14026290,
+    "physicalBytes": 14286848,
+    "fileCount": 111,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: David  Charles Gleason (TGHU37N6EX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

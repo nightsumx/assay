@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "chromium",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:56:25.604Z",
+  "measuredAt": "2026-12-29T04:38:49.017Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/chromium.app",
+    "appPath": "/Applications/Chromium.app (cask:chromium)",
     "bundleId": "org.chromium.Chromium",
-    "version": "8246.0",
-    "shortVersion": "162.0.8246.0",
+    "version": "8247.0",
+    "shortVersion": "162.0.8247.0",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
-    "logicalBytes": 402869075,
-    "physicalBytes": 403943424,
+    "logicalBytes": 402999730,
+    "physicalBytes": 412762112,
     "fileCount": 336,
     "arch": "arm64",
     "runtimeStack": "chromium-cef",
@@ -29,7 +29,9 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [
       "Chromium Framework.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

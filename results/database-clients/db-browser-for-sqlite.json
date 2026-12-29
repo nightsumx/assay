@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "db-browser-for-sqlite",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:22.633Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DB Browser for SQLite.app (cask:db-browser-for-sqlite)",
+    "bundleId": "net.sourceforge.sqlitebrowser",
+    "version": "3.13.1",
+    "shortVersion": "3.13.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 109151339,
+    "physicalBytes": 109555712,
+    "fileCount": 210,
+    "arch": "unknown",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Justin Clift (C34AV33YLK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMacExtras.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtTest.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework",
+      "QtXml.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

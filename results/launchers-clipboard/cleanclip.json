@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "cleanclip",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:16.265Z",
+  "measuredAt": "2026-12-29T03:53:05.636Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/cleanclip.app",
+    "appPath": "/Applications/CleanClip.app (cask:cleanclip)",
     "bundleId": "com.antiless.cleanclip.mac",
     "version": "2040701",
     "shortVersion": "2.4.7",
@@ -35,7 +35,11 @@
       "FirebaseAnalytics.framework",
       "GoogleAppMeasurement.framework",
       "Lottie.framework"
-    ]
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

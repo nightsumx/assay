@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "chronoid",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:51.832Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Chronoid.app (cask:chronoid)",
+    "bundleId": "com.vu.Chronoid",
+    "version": "120",
+    "shortVersion": "1.0.112",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 91247844,
+    "physicalBytes": 91574272,
+    "fileCount": 141,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Vu Nguyen (265D4PG79J)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "dremel-slicer",
+  "category": "3d-printing-cnc",
+  "measuredAt": "2026-12-29T03:43:54.456Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Dremel DigiLab 3D Slicer.app (cask:dremel-slicer)",
+    "bundleId": "com.eht3.slicer",
+    "version": "1.2.3",
+    "shortVersion": "1.2",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 245097164,
+    "physicalBytes": 255225856,
+    "fileCount": 4099,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Robert Bosch GmbH (JRH3BDU5ZX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slice_benchy_ms": null
+  }
+}

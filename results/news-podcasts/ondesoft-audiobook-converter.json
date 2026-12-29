@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "ondesoft-audiobook-converter",
+  "category": "news-podcasts",
+  "measuredAt": "2026-12-29T04:37:17.201Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OndeSoft Audible Audiobook Converter.app (cask:ondesoft-audiobook-converter)",
+    "bundleId": "com.ondesoft-audiobook-converter",
+    "version": "7.0.6",
+    "shortVersion": "7.0.6",
+    "minMacOS": "10.10",
+    "isAgentDaemon": false,
+    "logicalBytes": 123214513,
+    "physicalBytes": 124633088,
+    "fileCount": 591,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Liangyan Cai (8NUP6D975Y)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "TSActivateUtil.framework",
+      "TSRecorder.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_cpu_pct": null
+  }
+}

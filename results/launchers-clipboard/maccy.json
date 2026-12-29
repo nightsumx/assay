@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "maccy",
   "category": "launchers-clipboard",
-  "measuredAt": "2026-12-28T18:01:18.747Z",
+  "measuredAt": "2026-12-29T04:09:19.954Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/tmp/assay-cache/apps/maccy.app",
     "bundleId": "org.p0deje.Maccy",
@@ -32,18 +32,20 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 15363,
+    "idleFootprintBytes": 4932608,
+    "idleRssBytes": 9699328,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "hotkey-popup-ms": null

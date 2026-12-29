@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "appId": "onlyoffice",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:45.998Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ONLYOFFICE.app (cask:onlyoffice)",
+    "bundleId": "asc.onlyoffice.ONLYOFFICE",
+    "version": "564",
+    "shortVersion": "10.0.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 975813302,
+    "physicalBytes": 986484736,
+    "fileCount": 4640,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Ascensio System SIA (2WH24U26GJ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework",
+      "DjVuFile.framework",
+      "DocxRenderer.framework",
+      "EpubFile.framework",
+      "Fb2File.framework",
+      "HWPFile.framework",
+      "HtmlFile2.framework",
+      "IWorkFile.framework",
+      "OFDFile.framework",
+      "PdfFile.framework",
+      "Sparkle.framework",
+      "StarMathConverter.framework",
+      "UnicodeConverter.framework",
+      "XpsFile.framework",
+      "ascdocumentscore.framework",
+      "doctrenderer.framework",
+      "graphics.framework",
+      "hunspell.framework",
+      "kernel.framework",
+      "kernel_network.framework",
+      "ooxmlsignature.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

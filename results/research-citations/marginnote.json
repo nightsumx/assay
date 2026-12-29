@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "appId": "marginnote",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:29.303Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MarginNote.app (cask:marginnote)",
+    "bundleId": "QReader.MarginStudy.easy",
+    "version": "50505",
+    "shortVersion": "5.0.5",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 429836990,
+    "physicalBytes": 435576832,
+    "fileCount": 2275,
+    "arch": "universal",
+    "runtimeStack": "catalyst",
+    "stackEvidence": [
+      "UIKit / Mac Catalyst"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Beijing Yunsi Software Technology Co., Ltd (GEK3Z2S4G8)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics",
+      "Mixpanel"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "Async.framework",
+      "ConcaveHull.framework",
+      "Down.framework",
+      "EVReflection.framework",
+      "FBLPromises.framework",
+      "FirebaseCore.framework",
+      "FirebaseCoreExtension.framework",
+      "FirebaseCoreInternal.framework",
+      "FirebaseCrashlytics.framework",
+      "FirebaseInstallations.framework",
+      "FirebaseRemoteConfigInterop.framework",
+      "FirebaseSessions.framework",
+      "GoogleDataTransport.framework",
+      "GoogleUtilities.framework",
+      "Mixpanel.framework",
+      "Paddle.framework",
+      "Promises.framework",
+      "Sparkle.framework",
+      "Swinject.framework",
+      "UserVoice.framework",
+      "WCDB.framework",
+      "ZipArchive.framework",
+      "nanopb.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "qobuz-downloader",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:23.028Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Qobuz Downloader.app (cask:qobuz-downloader)",
+    "bundleId": "com.qobuz.downloader",
+    "version": "1",
+    "shortVersion": "2.0.0",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 291414579,
+    "physicalBytes": 292806656,
+    "fileCount": 539,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: qobuz (7UCG7QB3B7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "Sentry.framework",
+      "desktop_window.framework",
+      "ffmpegkit.framework",
+      "file_selector_macos.framework",
+      "libavcodec.framework",
+      "libavdevice.framework",
+      "libavfilter.framework",
+      "libavformat.framework",
+      "libavutil.framework",
+      "libswresample.framework",
+      "libswscale.framework",
+      "package_info_plus.framework",
+      "path_provider_foundation.framework",
+      "protocol_handler.framework",
+      "screen_retriever.framework",
+      "sentry_flutter.framework",
+      "shared_preferences_foundation.framework",
+      "system_theme.framework",
+      "url_launcher_macos.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

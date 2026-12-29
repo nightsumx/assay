@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "tight-studio",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:41.195Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tight Studio.app (cask:tight-studio)",
+    "bundleId": "tight.studio",
+    "version": "3.2.6",
+    "shortVersion": "3.2.6",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 430800231,
+    "physicalBytes": 431767552,
+    "fileCount": 325,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yixing Jiang (2LUFU4J54S)",
+    "staticTelemetrySdks": [
+      "PostHog",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

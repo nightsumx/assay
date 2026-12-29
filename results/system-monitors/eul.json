@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "eul",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:50.319Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/eul.app (cask:eul)",
+    "bundleId": "com.gaosun.eul",
+    "version": "52",
+    "shortVersion": "1.6.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 10726521,
+    "physicalBytes": 11042816,
+    "fileCount": 168,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Gao Sun (M8G2RFZVFV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "SharedLibrary.framework"
+    ],
+    "loginItems": [
+      "LaunchAtLoginHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

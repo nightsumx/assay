@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "darkmodebuddy",
+  "category": "animation-motion",
+  "measuredAt": "2026-12-29T04:06:30.568Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DarkModeBuddy.app (cask:darkmodebuddy)",
+    "bundleId": "codes.rambo.DarkModeBuddy",
+    "version": "13",
+    "shortVersion": "1.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 5980220,
+    "physicalBytes": 6320128,
+    "fileCount": 186,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: GUILHERME RAMBO (8C7439RJLG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DarkModeBuddyCore.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "preview_fps": null
+  }
+}

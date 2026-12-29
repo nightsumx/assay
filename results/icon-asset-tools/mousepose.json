@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "mousepose",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:40.948Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mouseposé.app (cask:mousepose)",
+    "bundleId": "com.boinx.Mousepose4",
+    "version": "10317",
+    "shortVersion": "4.6.1",
+    "minMacOS": "10.15.2",
+    "isAgentDaemon": false,
+    "logicalBytes": 11183864,
+    "physicalBytes": 11902976,
+    "fileCount": 303,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Boinx Software International GmbH (6372P8EH2J)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BXAppKit.framework",
+      "BXDiagnostics.framework",
+      "BXEssentialKeyStorage.framework",
+      "BXFoundation.framework",
+      "BXNetworking.framework",
+      "BXPermission.framework",
+      "PTHotKey.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

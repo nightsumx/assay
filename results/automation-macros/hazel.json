@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "hazel",
+  "category": "automation-macros",
+  "measuredAt": "2026-12-29T04:34:01.744Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hazel.app (cask:hazel)",
+    "bundleId": "com.noodlesoft.Hazel",
+    "version": "2541",
+    "shortVersion": "6.1.2",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 46564532,
+    "physicalBytes": 47849472,
+    "fileCount": 602,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Noodlesoft, LLC (86Z3GCJ4MF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "CURLHandle.framework",
+      "ConnectionKit.framework",
+      "ConnectionKitUI.framework",
+      "DAVKit.framework",
+      "HazelCore.framework",
+      "NoodleKit.framework",
+      "PotionStorefront.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "86Z3GCJ4MF.com.noodlesoft.HazelHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "trigger_latency_ms": null
+  }
+}

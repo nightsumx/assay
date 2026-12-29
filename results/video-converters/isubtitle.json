@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "isubtitle",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:10.397Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iSubtitle.app (cask:isubtitle)",
+    "bundleId": "se.bitfield.iSubtitle-3.sw",
+    "version": "49",
+    "shortVersion": "3.4.6",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 62838309,
+    "physicalBytes": 64053248,
+    "fileCount": 540,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitfield AB (29UX6T265T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FeedbackReporter.framework",
+      "LibAVFoundation.framework",
+      "MP4v2.framework",
+      "MetadataHub.framework",
+      "Paddle.framework",
+      "Sparkle.framework",
+      "UniversalDetector.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

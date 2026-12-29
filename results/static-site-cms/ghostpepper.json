@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "ghostpepper",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:10.448Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GhostPepper.app (cask:ghostpepper)",
+    "bundleId": "com.github.matthartman.ghostpepper",
+    "version": "22",
+    "shortVersion": "2.4.4",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 92776463,
+    "physicalBytes": 92979200,
+    "fileCount": 95,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Matthew Hartman (BBVMGXR9AY)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "llama.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

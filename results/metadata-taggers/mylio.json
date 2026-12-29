@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "mylio",
+  "category": "metadata-taggers",
+  "measuredAt": "2026-12-29T04:19:12.081Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mylio.app (cask:mylio)",
+    "bundleId": "mylollc.Mylio",
+    "version": "24.8.7912",
+    "shortVersion": "24.8.7912",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 469432074,
+    "physicalBytes": 474071040,
+    "fileCount": 1617,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MyLo Development, LLC (AEW565VKHV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [
+      "MylioLoginItem.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tag_1k_ms": null
+  }
+}

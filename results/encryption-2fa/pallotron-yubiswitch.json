@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "pallotron-yubiswitch",
+  "category": "encryption-2fa",
+  "measuredAt": "2026-12-29T04:34:23.970Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Yubiswitch.app (cask:pallotron-yubiswitch)",
+    "bundleId": "com.pallotron.yubiswitch",
+    "version": "0.20",
+    "shortVersion": "0.20",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 1373201,
+    "physicalBytes": 1462272,
+    "fileCount": 45,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Supratude Limited (YX97W249KL)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.pallotron.yubiswitch.helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "encrypt_mbps": null
+  }
+}

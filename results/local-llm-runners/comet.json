@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "comet",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:13.434Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Comet.app (cask:comet)",
+    "bundleId": "ai.perplexity.comet",
+    "version": "8154.572",
+    "shortVersion": "159.0.8154.572",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 720571606,
+    "physicalBytes": 720734208,
+    "fileCount": 160,
+    "arch": "universal",
+    "runtimeStack": "unknown",
+    "stackEvidence": [],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Perplexity AI Inc. (7S8W4W365S)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Comet Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "ai.perplexity.comet.UpdaterPrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

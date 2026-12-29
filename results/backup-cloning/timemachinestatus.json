@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "timemachinestatus",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:34.511Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/TimeMachineStatus.app (cask:timemachinestatus)",
+    "bundleId": "com.lukaspistrol.TimeMachineStatus",
+    "version": "30",
+    "shortVersion": "0.3.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 10098370,
+    "physicalBytes": 10465280,
+    "fileCount": 143,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Lukas Pistrol (F992DREF6G)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "TimeMachineStatusHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

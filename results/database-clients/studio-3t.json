@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "studio-3t",
+  "category": "database-clients",
+  "measuredAt": "2026-12-29T04:39:47.470Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Studio 3T.app (cask:studio-3t)",
+    "bundleId": "com.install4j.0526-4458-1435-8154.837",
+    "version": "2026.17.0",
+    "shortVersion": "2026.17.0",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 471158003,
+    "physicalBytes": 471928832,
+    "fileCount": 513,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: 3T Software Labs GmbH (SNN4BCRZGB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "query_render_ms": null
+  }
+}

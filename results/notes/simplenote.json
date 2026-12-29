@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "simplenote",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:04:26.861Z",
+  "measuredAt": "2026-12-29T05:33:01.334Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/simplenote.app",
+    "appPath": "/Applications/Simplenote.app (cask:simplenote)",
     "bundleId": "com.automattic.simplenote",
     "version": "2.27.3",
     "shortVersion": "2.27.3",
@@ -37,7 +37,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

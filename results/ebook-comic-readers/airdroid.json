@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "airdroid",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:25.653Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AirDroid.app (cask:airdroid)",
+    "bundleId": "com.sandstudio.airdroid",
+    "version": "20250304",
+    "shortVersion": "3.7.3.1",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 230464300,
+    "physicalBytes": 232181760,
+    "fileCount": 880,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sand Studio (S7VFHSY63S)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "switchresx",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:14.462Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SwitchResX.app (cask:switchresx)",
+    "bundleId": "fr.madrau.switchresx.app",
+    "version": "4.15.1",
+    "shortVersion": "4.15.1",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 13235749,
+    "physicalBytes": 13578240,
+    "fileCount": 183,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Stephane Madrau (6Q2DLB93P9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "DiffMatchPatch.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "SwitchResX Daemon.app"
+    ],
+    "privilegedHelpers": [
+      "fr.madrau.switchresx.helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

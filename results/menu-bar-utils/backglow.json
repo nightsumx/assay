@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "backglow",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:53.182Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Backglow.app (cask:backglow)",
+    "bundleId": "co.supershort.backglow",
+    "version": "51",
+    "shortVersion": "1.3.1",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 12263880,
+    "physicalBytes": 12627968,
+    "fileCount": 157,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Juan Buis (CT68UCKVVN)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

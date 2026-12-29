@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "base",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:45.450Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Menial Base.app (cask:base)",
+    "bundleId": "uk.co.menial.Base3",
+    "version": "32750",
+    "shortVersion": "3.4.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 37386435,
+    "physicalBytes": 37752832,
+    "fileCount": 148,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Menial Ltd (8NG8D7YBC6)",
+    "staticTelemetrySdks": [
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "GRDB.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

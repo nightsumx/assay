@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "folder-colorizer",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:37.406Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Folder Colorizer.app (cask:folder-colorizer)",
+    "bundleId": "com.softorino.foldercolorizer",
+    "version": "4.11.8",
+    "shortVersion": "4.11.8",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 38936411,
+    "physicalBytes": 39596032,
+    "fileCount": 302,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Softorino Inc. (7D85YS7677)",
+    "staticTelemetrySdks": [
+      "Segment"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework",
+      "UCore.framework",
+      "UFoundation.framework",
+      "ULCore.framework",
+      "uanalytics.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

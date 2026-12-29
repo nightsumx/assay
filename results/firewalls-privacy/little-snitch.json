@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "little-snitch",
+  "category": "firewalls-privacy",
+  "measuredAt": "2026-12-29T04:05:57.849Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Little Snitch.app (cask:little-snitch)",
+    "bundleId": "at.obdev.littlesnitch",
+    "version": "8100",
+    "shortVersion": "7.0",
+    "minMacOS": "15.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 198602231,
+    "physicalBytes": 199749632,
+    "fileCount": 428,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Objective Development Software GmbH (MLZF7K7B5R)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rule_eval_us": null
+  }
+}

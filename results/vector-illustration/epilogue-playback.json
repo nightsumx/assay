@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "appId": "epilogue-playback",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:23.000Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Epilogue Playback.app (cask:epilogue-playback)",
+    "bundleId": "com.epilogue.playback",
+    "version": "1.10.0",
+    "shortVersion": "1.10",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 280297775,
+    "physicalBytes": 280530944,
+    "fileCount": 140,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Parametric Semiconductors S.R.L. (K82M56NKP2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtMultimedia.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtSerialPort.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtTest.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

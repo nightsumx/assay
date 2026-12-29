@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "command-pad",
+  "category": "display-monitor-tools",
+  "measuredAt": "2026-12-29T03:49:12.540Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Command Pad.app (cask:command-pad)",
+    "bundleId": "com.webows.commandpad",
+    "version": "0.1.2",
+    "shortVersion": "0.1.2",
+    "minMacOS": "10.9.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 131813950,
+    "physicalBytes": 132333568,
+    "fileCount": 217,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Pei Wang (ZUQ2GPKPP2)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveCocoa.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "gpu_overhead_pct": null
+  }
+}

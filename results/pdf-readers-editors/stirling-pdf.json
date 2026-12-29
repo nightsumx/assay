@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "stirling-pdf",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:47.364Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Stirling PDF.app (cask:stirling-pdf)",
+    "bundleId": "stirling.pdf.dev",
+    "version": "3.6.3",
+    "shortVersion": "3.6.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 457222269,
+    "physicalBytes": 457846784,
+    "fileCount": 283,
+    "arch": "universal",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: STIRLING PDF INC. (8RGUXHA368)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

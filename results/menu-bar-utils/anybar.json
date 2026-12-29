@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "anybar",
+  "category": "menu-bar-utils",
+  "measuredAt": "2026-12-29T04:09:52.931Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AnyBar.app (cask:anybar)",
+    "bundleId": "tonsky.AnyBar",
+    "version": "8",
+    "shortVersion": "0.2.3",
+    "minMacOS": "10.9",
+    "isAgentDaemon": true,
+    "logicalBytes": 1311810,
+    "physicalBytes": 1380352,
+    "fileCount": 21,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_wakeups": null
+  }
+}

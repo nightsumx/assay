@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "5kplayer",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:16:11.713Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/5KPlayer.app (cask:5kplayer)",
+    "bundleId": "com.digiarty.5KPlayer",
+    "version": "6500",
+    "shortVersion": "6.11.0",
+    "minMacOS": "10.8",
+    "isAgentDaemon": false,
+    "logicalBytes": 402787164,
+    "physicalBytes": 403533824,
+    "fileCount": 417,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Digiarty Software, Inc. (Q5K8LAV554)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

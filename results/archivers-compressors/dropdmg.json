@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "dropdmg",
+  "category": "archivers-compressors",
+  "measuredAt": "2026-12-29T04:09:48.470Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/DropDMG.app (cask:dropdmg)",
+    "bundleId": "com.c-command.DropDMG",
+    "version": "3606018.8.1",
+    "shortVersion": "3.7.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 41722928,
+    "physicalBytes": 42979328,
+    "fileCount": 597,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: C-Command Software, LLC (2XNHYXYT45)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "DropDMGFramework.framework",
+      "MJTApplication.framework",
+      "MJTFoundation.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "extract_speed_mbps": null
+  }
+}

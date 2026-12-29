@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "clash-verge-rev",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:19.809Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Clash Verge Rev.app (cask:clash-verge-rev)",
+    "bundleId": "io.github.clash-verge-rev.clash-verge-rev",
+    "version": "2.6.0",
+    "shortVersion": "2.6.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 212687402,
+    "physicalBytes": 212717568,
+    "fileCount": 17,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: won fen (JPH3Z7PPBB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

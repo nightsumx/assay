@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "appId": "ia-presenter",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:40.452Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iA Presenter.app (cask:ia-presenter)",
+    "bundleId": "net.ia.presenter",
+    "version": "21033",
+    "shortVersion": "2.1.7",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 110969471,
+    "physicalBytes": 113553408,
+    "fileCount": 1125,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Information Architects AG (27N4MQEA55)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AccountCore.framework",
+      "AccountKit.framework",
+      "AppKitAdditions.framework",
+      "Commands.framework",
+      "DiffMatchPatch.framework",
+      "FoundationAdditions.framework",
+      "InterfaceFoundation.framework",
+      "Markdown.framework",
+      "MarkdownUI.framework",
+      "PanelKit.framework",
+      "SharedUI_-29208044DF341203_PackageProduct.framework",
+      "SharingCore.framework",
+      "SharingKit.framework",
+      "Sparkle.framework",
+      "TypographyKit.framework",
+      "WindowKit.framework",
+      "ZipZap.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

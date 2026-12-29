@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "appId": "billings-pro",
+  "category": "crm-business",
+  "measuredAt": "2026-12-29T03:59:41.480Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Billings Pro.app (cask:billings-pro)",
+    "bundleId": "com.marketcircle.BillingsPro",
+    "version": "39121",
+    "shortVersion": "1.8.2",
+    "minMacOS": "12.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 119562014,
+    "physicalBytes": 133840896,
+    "fileCount": 5749,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Marketcircle Inc (GR26KTJYTV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "ASIHTTP.framework",
+      "BPAdmin.framework",
+      "BPReports.framework",
+      "BPSubstrate.framework",
+      "BPViews.framework",
+      "FScript.framework",
+      "MCApplication.framework",
+      "MCAssistant.framework",
+      "MCClientServer.framework",
+      "MCCloud.framework",
+      "MCFoundation.framework",
+      "MCHosting.framework",
+      "MCHostingViews.framework",
+      "MCMailer.framework",
+      "MCMerge.framework",
+      "MCNetComm.framework",
+      "MCPostgresPersistence.framework",
+      "MCReporting.framework",
+      "MCSQLite.framework",
+      "MCSQLitePersistence.framework",
+      "MCServerSupport.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Billings Pro Sync Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "pdf_gen_ms": null
+  }
+}

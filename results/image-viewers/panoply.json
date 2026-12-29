@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "panoply",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:27.208Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Panoply netCDF, HDF and GRIB Data Viewer.app (cask:panoply)",
+    "bundleId": "gov.nasa.giss.panoply",
+    "version": "5.10.5",
+    "shortVersion": "5.10.5",
+    "minMacOS": "10.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 64090601,
+    "physicalBytes": 64172032,
+    "fileCount": 29,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Robert Schmunk (NRZYKYM433)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

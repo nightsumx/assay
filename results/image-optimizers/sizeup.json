@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "sizeup",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:45.126Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SizeUp.app (cask:sizeup)",
+    "bundleId": "com.irradiatedsoftware.SizeUp",
+    "version": "1360",
+    "shortVersion": "1.7.4",
+    "minMacOS": "10.6.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 4946127,
+    "physicalBytes": 5865472,
+    "fileCount": 351,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Irradiated Software, LLC (GVZ7RF955D)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "BWToolkitFramework.framework",
+      "CMCrashReporter.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "WindowMover.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "robbietilton-compositor",
+  "category": "video-editors",
+  "measuredAt": "2026-12-29T04:39:40.701Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Compositor.app (cask:robbietilton-compositor)",
+    "bundleId": "com.wonderassembly.compositor",
+    "version": "96",
+    "shortVersion": "2.2.1",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 16049530,
+    "physicalBytes": 16187392,
+    "fileCount": 71,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Wonder Assembly LLC (3E4X3B9Z9T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "export_1080p_s": null
+  }
+}

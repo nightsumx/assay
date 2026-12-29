@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "mac-mouse-fix",
+  "category": "keyboard-mouse-tools",
+  "measuredAt": "2026-12-29T04:15:26.145Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mac Mouse Fix.app (cask:mac-mouse-fix)",
+    "bundleId": "com.nuebling.mac-mouse-fix",
+    "version": "24898",
+    "shortVersion": "3.1.0",
+    "minMacOS": "10.15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 15603168,
+    "physicalBytes": 16539648,
+    "fileCount": 383,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Noah Nuebling (LM5Z78756B)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "Mac Mouse Fix Helper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "input_latency_ms": null
+  }
+}

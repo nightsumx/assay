@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "weiyun",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:26:45.289Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Weiyun.app (cask:weiyun)",
+    "bundleId": "com.tencent.mac.weiyun",
+    "version": "5.2.1611",
+    "shortVersion": "5.2.1611",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 434703330,
+    "physicalBytes": 437309440,
+    "fileCount": 1002,
+    "arch": "x86_64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tencent Technology (Shanghai) Company Limited (FN2V63AD2J)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

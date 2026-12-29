@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "loom",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:52.610Z",
+  "measuredAt": "2026-12-29T04:19:59.940Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/loom.app",
+    "appPath": "/Applications/Loom.app (cask:loom)",
     "bundleId": "com.loom.desktop",
     "version": "0.392.0",
     "shortVersion": "0.392.0",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 865378781,
-    "physicalBytes": 879751168,
+    "physicalBytes": 867778560,
     "fileCount": 891,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

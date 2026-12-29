@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "hark",
+  "category": "local-llm-runners",
+  "measuredAt": "2026-12-29T04:06:18.716Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hark.app (cask:hark)",
+    "bundleId": "com.harklabs.hark.mac",
+    "version": "0.1.31",
+    "shortVersion": "0.1.31",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 56920914,
+    "physicalBytes": 56942592,
+    "fileCount": 8,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hark Labs Inc (QRQ2SYQCTN)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tok_per_sec": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "mucommander",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:19.707Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/muCommander.app (cask:mucommander)",
+    "bundleId": "com.mucommander.muCommander",
+    "version": "1.6.2",
+    "shortVersion": "1.6.2",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 214951526,
+    "physicalBytes": 215683072,
+    "fileCount": 341,
+    "arch": "arm64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Arik Hadas (CZHQQ65L42)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

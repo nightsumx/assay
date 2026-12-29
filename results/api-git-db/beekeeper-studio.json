@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "beekeeper-studio",
   "category": "api-git-db",
-  "measuredAt": "2026-12-28T17:54:27.443Z",
+  "measuredAt": "2026-12-29T04:06:01.441Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/beekeeper-studio.app",
+    "appPath": "/Applications/Beekeeper Studio.app (cask:beekeeper-studio)",
     "bundleId": "io.beekeeperstudio.desktop",
     "version": "6.3.7",
     "shortVersion": "6.3.7",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 1238623243,
-    "physicalBytes": 1251545088,
+    "physicalBytes": 1241837568,
     "fileCount": 1242,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -35,7 +35,9 @@
       "Mantle.framework",
       "ReactiveObjC.framework",
       "Squirrel.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

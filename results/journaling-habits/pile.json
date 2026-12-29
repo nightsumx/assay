@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "pile",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:52.894Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Pile.app (cask:pile)",
+    "bundleId": "pile.un.ms",
+    "version": "0.9.9",
+    "shortVersion": "0.9.9",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 241128063,
+    "physicalBytes": 241451008,
+    "fileCount": 169,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Udara Jayawardena (D8GWD8TUPF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

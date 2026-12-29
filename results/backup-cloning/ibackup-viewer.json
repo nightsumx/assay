@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "ibackup-viewer",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:28.400Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/iBackup Viewer.app (cask:ibackup-viewer)",
+    "bundleId": "com.imactools.iBackup-Viewer",
+    "version": "4.3220",
+    "shortVersion": "4.3220",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 25800895,
+    "physicalBytes": 26308608,
+    "fileCount": 212,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Xue Miao (6Q3QS62VLV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

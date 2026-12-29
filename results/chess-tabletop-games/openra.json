@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "openra",
+  "category": "chess-tabletop-games",
+  "measuredAt": "2026-12-29T03:46:33.805Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OpenRA.app (cask:openra)",
+    "bundleId": "net.openra.mod.d2k",
+    "version": "release-20250330",
+    "shortVersion": "release-20250330",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 206018250,
+    "physicalBytes": 208310272,
+    "fileCount": 1061,
+    "arch": "universal",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Matthias Mailander (XT33TSN4G6)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_fps": null
+  }
+}

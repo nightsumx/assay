@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "gotomeeting",
+  "category": "video-meetings",
+  "measuredAt": "2026-12-29T05:34:13.731Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GoToMeeting.app (cask:gotomeeting)",
+    "bundleId": "com.logmein.GoToMeeting",
+    "version": "19950",
+    "shortVersion": "10.19.0.19950",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 84813688,
+    "physicalBytes": 89051136,
+    "fileCount": 1604,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LogMeIn, Inc. (GFNFVT632V)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "G2MFramework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.logmein.G2MHelperTool"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "call_cpu_pct": null
+  }
+}

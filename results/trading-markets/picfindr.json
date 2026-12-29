@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "picfindr",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:10.373Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PicFindr.app (cask:picfindr)",
+    "bundleId": "com.softorino.beamer",
+    "version": "2",
+    "shortVersion": "4.1.20",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 32025968,
+    "physicalBytes": 32604160,
+    "fileCount": 253,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Softorino Inc. (7D85YS7677)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

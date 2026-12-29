@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cd-to",
+  "category": "file-managers",
+  "measuredAt": "2026-12-29T04:14:12.961Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/cd to.app (cask:cd-to)",
+    "bundleId": "name.tuley.jay.cd-to",
+    "version": "3",
+    "shortVersion": "3.1.3",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 585878,
+    "physicalBytes": 602112,
+    "fileCount": 7,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: James Tuley (VURRGRYW45)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dir_list_ms": null
+  }
+}

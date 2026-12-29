@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "canario",
+  "category": "proxy-clash-tools",
+  "measuredAt": "2026-12-29T04:38:15.835Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Canario.app (cask:canario)",
+    "bundleId": "com.raphaelamorim.canario",
+    "version": "2026.12.13.45",
+    "shortVersion": "2026.12.13.45",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 22832994,
+    "physicalBytes": 22888448,
+    "fileCount": 24,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Swift/AppKit + Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Hugo Amorim (V3V92VA6SS)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "proxy_ram_mb": null
+  }
+}

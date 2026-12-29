@@ -2,24 +2,24 @@
   "schemaVersion": 1,
   "appId": "waterfox",
   "category": "browsers",
-  "measuredAt": "2026-12-28T18:09:26.946Z",
+  "measuredAt": "2026-12-29T04:38:59.695Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/waterfox.app",
+    "appPath": "/Applications/Waterfox.app (cask:waterfox)",
     "bundleId": "net.waterfox.waterfox",
     "version": "15326.12.28",
     "shortVersion": "153.9.0",
     "minMacOS": "10.15.0",
     "isAgentDaemon": false,
     "logicalBytes": 679246929,
-    "physicalBytes": 688562176,
+    "physicalBytes": 679526400,
     "fileCount": 99,
     "arch": "universal",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "gecko",
     "stackEvidence": [
-      "Foundation"
+      "Mozilla Gecko / XUL"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
@@ -30,6 +30,11 @@
     "embeddedFrameworks": [
       "ChannelPrefs.framework",
       "UpdateSettings.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "net.waterfox.updater",
+      "org.mozilla.dmgInstallHelper"
     ]
   },
   "runtime": {

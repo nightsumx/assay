@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "pdfelement-express",
+  "category": "pdf-readers-editors",
+  "measuredAt": "2026-12-29T04:19:42.205Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PDFelement Express.app (cask:pdfelement-express)",
+    "bundleId": "com.wondershare.PDFelement.Express",
+    "version": "1441",
+    "shortVersion": "1.2.1",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 57743501,
+    "physicalBytes": 58167296,
+    "fileCount": 249,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wondershare Software Co., Ltd (YZC2T44ZDX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Alamofire.framework",
+      "BugsplatMac.framework",
+      "GoogleAnalyzer.framework",
+      "HockeySDK.framework",
+      "PDFBusiness.framework",
+      "PEFileCreatorLib.framework",
+      "PEFormatJSLib.framework",
+      "SnapKit.framework",
+      "Sparkle.framework",
+      "SwiftyBeaver.framework",
+      "SwiftyUserDefaults.framework",
+      "WSCBSProductClient.framework",
+      "WSPDFCoreLib.framework",
+      "WSUpdateReserve.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_500p_ms": null
+  }
+}

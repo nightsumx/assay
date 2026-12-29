@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "go2tv",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:22.981Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Go2TV.app (cask:go2tv)",
+    "bundleId": "app.go2tv.go2tv",
+    "version": "3000099",
+    "shortVersion": "3.0.0",
+    "minMacOS": "10.11",
+    "isAgentDaemon": false,
+    "logicalBytes": 51575391,
+    "physicalBytes": 51589120,
+    "fileCount": 5,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Revolter AB (KU2YLNU3N3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

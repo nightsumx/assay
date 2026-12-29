@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "post-haste",
+  "category": "project-kanban",
+  "measuredAt": "2026-12-29T04:10:27.195Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Post Haste.app (cask:post-haste)",
+    "bundleId": "com.digitalrebellion.PostHaste",
+    "version": "2832",
+    "shortVersion": "2.8.3",
+    "minMacOS": "10.9",
+    "isAgentDaemon": false,
+    "logicalBytes": 8792167,
+    "physicalBytes": 8994816,
+    "fileCount": 102,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Digital Rebellion, LLC (7F8QJ989JE)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "board_switch_ms": null
+  }
+}

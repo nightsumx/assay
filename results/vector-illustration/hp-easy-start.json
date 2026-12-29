@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "hp-easy-start",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:23.010Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HP Easy Start.app (cask:hp-easy-start)",
+    "bundleId": "com.hp.hp-easy-start",
+    "version": "261022",
+    "shortVersion": "2.16.8",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 15667242,
+    "physicalBytes": 16117760,
+    "fileCount": 217,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: HP Inc. (6HB5Y2QTA3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "superduper",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:35.818Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SuperDuper!.app (cask:superduper)",
+    "bundleId": "com.shirtpocket.SuperDuper4",
+    "version": "1120",
+    "shortVersion": "4.0.12",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 79730499,
+    "physicalBytes": 80117760,
+    "fileCount": 165,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: David Nanian (SNMG322TK3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "AccessKit.framework",
+      "SDLicensing.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "SuperDuperMenu.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

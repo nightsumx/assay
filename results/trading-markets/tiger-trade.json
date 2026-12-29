@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "tiger-trade",
+  "category": "trading-markets",
+  "measuredAt": "2026-12-29T04:21:26.861Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Tiger Trade.app (cask:tiger-trade)",
+    "bundleId": "com.itiger.TigerTrade-Mac",
+    "version": "93103",
+    "shortVersion": "9.31.3",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 139042093,
+    "physicalBytes": 140075008,
+    "fileCount": 428,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Tiger Trade Technology Pte Ltd (2TPK97B8TD)",
+    "staticTelemetrySdks": [
+      "SensorsData"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Protobuf.framework",
+      "SensorsAnalyticsSDK.framework",
+      "Sparkle.framework",
+      "boost.framework",
+      "ql.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "chart_fps": null
+  }
+}

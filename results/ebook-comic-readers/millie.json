@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "appId": "millie",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T04:00:07.311Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Millie.app (cask:millie)",
+    "bundleId": "kr.co.millie.MillieShelf",
+    "version": "205",
+    "shortVersion": "2.18.1",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 267115451,
+    "physicalBytes": 268152832,
+    "fileCount": 471,
+    "arch": "universal",
+    "runtimeStack": "flutter",
+    "stackEvidence": [
+      "FlutterMacOS.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Bookclub millie (C23YWSKDH7)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "FlutterMacOS.framework",
+      "HotKey.framework",
+      "Pods_Runner.framework",
+      "SQLCipher.framework",
+      "Sentry.framework",
+      "Sparkle.framework",
+      "app_links.framework",
+      "auto_updater_macos.framework",
+      "connectivity_plus.framework",
+      "desktop_webview_window.framework",
+      "device_info_plus.framework",
+      "file_picker.framework",
+      "flutter_secure_storage_darwin.framework",
+      "hotkey_manager_macos.framework",
+      "package_info_plus.framework",
+      "path_provider_foundation.framework",
+      "screen_retriever_macos.framework",
+      "selvy_tts_mini_plugin.framework",
+      "sentry_flutter.framework",
+      "shared_preferences_foundation.framework",
+      "sqlcipher_flutter_libs.framework",
+      "uni_links_desktop.framework",
+      "url_launcher_macos.framework",
+      "webview_flutter_wkwebview.framework",
+      "window_manager.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

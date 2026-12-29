@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "propresenter",
+  "category": "presentations-slides",
+  "measuredAt": "2026-12-29T03:53:57.433Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ProPresenter.app (cask:propresenter)",
+    "bundleId": "com.renewedvision.propresenter",
+    "version": "352583705",
+    "shortVersion": "21.4",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 968753989,
+    "physicalBytes": 997109760,
+    "fileCount": 1392,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Renewed Vision LLC (97GAAZ6CPX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "LetsMove.framework",
+      "ProCore.framework",
+      "Sparkle.framework",
+      "Syphon.framework",
+      "ssAPI.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "slide_transition_fps": null
+  }
+}

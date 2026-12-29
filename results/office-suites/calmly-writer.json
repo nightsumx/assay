@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "calmly-writer",
+  "category": "office-suites",
+  "measuredAt": "2026-12-29T04:01:34.160Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Calmly Writer.app (cask:calmly-writer)",
+    "bundleId": "calmlywriter",
+    "version": "2.0.66",
+    "shortVersion": "2.0.66",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 423028004,
+    "physicalBytes": 423469056,
+    "fileCount": 206,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Yusef Hassan Montero (WSB58VK782)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_50mb_xlsx_ms": null
+  }
+}

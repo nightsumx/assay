@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "appId": "minstaller",
+  "category": "download-managers",
+  "measuredAt": "2026-12-29T05:27:19.059Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/mInstaller.app (cask:minstaller)",
+    "bundleId": "com.motionvfx.mInstaller",
+    "version": "3.2.5",
+    "shortVersion": "3.2.5",
+    "minMacOS": "11.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 206362787,
+    "physicalBytes": 207826944,
+    "fileCount": 698,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: MotionVFX Sp. z o.o (MVBHMUPK33)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtQml.framework",
+      "QtQmlLocalStorage.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQmlXmlListModel.framework",
+      "QtQuick.framework",
+      "QtQuickControls2.framework",
+      "QtQuickControls2Impl.framework",
+      "QtQuickDialogs2.framework",
+      "QtQuickDialogs2QuickImpl.framework",
+      "QtQuickDialogs2Utils.framework",
+      "QtQuickEffects.framework",
+      "QtQuickLayouts.framework",
+      "QtQuickParticles.framework",
+      "QtQuickShapes.framework",
+      "QtQuickTemplates2.framework",
+      "QtShaderTools.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.motionvfx.Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "throughput_mbps": null
+  }
+}

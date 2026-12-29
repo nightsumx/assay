@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "geospoof-gps",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:45.568Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GeoSpoof GPS.app (cask:geospoof-gps)",
+    "bundleId": "com.moonloaf.geospoof.gps",
+    "version": "0.2.4",
+    "shortVersion": "0.2.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 46837875,
+    "physicalBytes": 47206400,
+    "fileCount": 158,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ANTHONY MICHAEL SGRO (9445Q654K8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

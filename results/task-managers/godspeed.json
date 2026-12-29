@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "godspeed",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:38:55.482Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Godspeed.app (cask:godspeed)",
+    "bundleId": "com.godspeedapp.Godspeed",
+    "version": "1.9.24",
+    "shortVersion": "1.9.24",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 761217612,
+    "physicalBytes": 762155008,
+    "fileCount": 291,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Otto Labs, LLC (672GQ2QM97)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "tunarr",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:07.609Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/tunarr.app (cask:tunarr)",
+    "bundleId": "com.cbenincasa.Tunarr",
+    "version": "1",
+    "shortVersion": "1.0",
+    "minMacOS": "13.5",
+    "isAgentDaemon": false,
+    "logicalBytes": 450781733,
+    "physicalBytes": 450805760,
+    "fileCount": 9,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Christian Benincasa (XX35C4MZN8)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}

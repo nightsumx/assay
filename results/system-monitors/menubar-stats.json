@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "menubar-stats",
+  "category": "system-monitors",
+  "measuredAt": "2026-12-29T04:13:56.273Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MenuBar Stats.app (cask:menubar-stats)",
+    "bundleId": "com.fabriceleyne.menubarstats",
+    "version": "20260916",
+    "shortVersion": "3.9.916",
+    "minMacOS": "14.6",
+    "isAgentDaemon": true,
+    "logicalBytes": 30407647,
+    "physicalBytes": 31318016,
+    "fileCount": 440,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Fabrice Leyne (3EYN7PPTPF)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "MBSCommon.framework",
+      "MBSPlugIns.framework",
+      "MBSWidgetCommon.framework",
+      "Sparkle.framework",
+      "ZipArchive.framework"
+    ],
+    "loginItems": [
+      "menubarstatsHelper.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "poll_cpu_pct": null
+  }
+}

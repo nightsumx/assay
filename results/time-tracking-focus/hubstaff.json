@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "hubstaff",
+  "category": "time-tracking-focus",
+  "measuredAt": "2026-12-29T04:11:53.031Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hubstaff.app (cask:hubstaff)",
+    "bundleId": "com.netsoft.Hubstaff",
+    "version": "1.9.10",
+    "shortVersion": "1.9.10-984740bc",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 59157863,
+    "physicalBytes": 59629568,
+    "fileCount": 209,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: NETSOFT HOLDINGS LLC (24BCJT3JW2)",
+    "staticTelemetrySdks": [
+      "Segment",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_cpu_pct": null
+  }
+}

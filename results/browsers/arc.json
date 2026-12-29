@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "arc",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:55:40.794Z",
+  "measuredAt": "2026-12-29T03:46:18.939Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Arc.app",
     "bundleId": "company.thebrowser.Browser",
@@ -35,18 +35,20 @@
       "ArcCore.framework",
       "Lottie.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 1228,
+    "idleFootprintBytes": 249561088,
+    "idleRssBytes": 898416640,
+    "idleCpuPercent": 8.8,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "tabs-20-ram-mb": null

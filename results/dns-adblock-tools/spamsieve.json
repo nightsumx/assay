@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "spamsieve",
+  "category": "dns-adblock-tools",
+  "measuredAt": "2026-12-29T04:34:34.025Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/SpamSieve.app (cask:spamsieve)",
+    "bundleId": "com.c-command.SpamSieve",
+    "version": "2951051.16.3",
+    "shortVersion": "3.3.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 100972544,
+    "physicalBytes": 102424576,
+    "fileCount": 714,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: C-Command Software, LLC (2XNHYXYT45)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MJTApplication.framework",
+      "MJTApplicationSwift.framework",
+      "MJTDatabase.framework",
+      "MJTFoundation.framework",
+      "MJTFoundationSwift.framework",
+      "SpamSieveFramework.framework",
+      "SpamSieveSwift.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "dns_lookup_ms": null
+  }
+}

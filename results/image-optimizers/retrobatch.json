@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "appId": "retrobatch",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:47.582Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Retrobatch.app (cask:retrobatch)",
+    "bundleId": "com.flyingmeat.Retrobatch",
+    "version": "1742",
+    "shortVersion": "2.4.1",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 103616287,
+    "physicalBytes": 104882176,
+    "fileCount": 620,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Swift/AppKit + Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Flying Meat Inc. (WZCN9HJ4VP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

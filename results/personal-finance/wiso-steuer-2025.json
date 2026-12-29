@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "appId": "wiso-steuer-2025",
+  "category": "personal-finance",
+  "measuredAt": "2026-12-29T04:41:52.716Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/WISO Steuer 2025.app (cask:wiso-steuer-2025)",
+    "bundleId": "com.BuhlData.WISOsteuerMac2025",
+    "version": "3380",
+    "shortVersion": "32.12.3380",
+    "minMacOS": "11.0.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1650675372,
+    "physicalBytes": 1651908608,
+    "fileCount": 770,
+    "arch": "universal",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Buhl Data Service GmbH (4268WD5D42)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "QtConcurrent.framework",
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPrintSupport.framework",
+      "QtQml.framework",
+      "QtQmlModels.framework",
+      "QtQuick.framework",
+      "QtSql.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtTest.framework",
+      "QtVirtualKeyboard.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "load_10y_ms": null
+  }
+}

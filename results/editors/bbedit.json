@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "bbedit",
   "category": "editors",
-  "measuredAt": "2026-12-28T17:58:47.439Z",
+  "measuredAt": "2026-12-29T04:07:42.892Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/bbedit.app",
+    "appPath": "/Applications/BBEdit.app (cask:bbedit)",
     "bundleId": "com.barebones.bbedit",
     "version": "451000034",
     "shortVersion": "16.1.1",
@@ -34,7 +34,9 @@
       "UpdateKit.framework",
       "VNUCore.framework",
       "VNUSwiftCore.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "koharu",
+  "category": "ebook-comic-readers",
+  "measuredAt": "2026-12-29T03:59:59.315Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Koharu.app (cask:koharu)",
+    "bundleId": "Koharu",
+    "version": "0.128.0",
+    "shortVersion": "0.128.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 477893254,
+    "physicalBytes": 478773248,
+    "fileCount": 255,
+    "arch": "arm64",
+    "runtimeStack": "chromium-cef",
+    "stackEvidence": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Mayo Takanashi (N5PLXFL6MK)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Chromium Embedded Framework.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "page_turn_ms": null
+  }
+}

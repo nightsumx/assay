@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "gopher64",
+  "category": "retro-emulators",
+  "measuredAt": "2026-12-29T04:03:58.784Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Gopher64.app (cask:gopher64)",
+    "bundleId": "io.github.gopher64.gopher64",
+    "version": "20261224.175338",
+    "shortVersion": "1.2.8",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 84797923,
+    "physicalBytes": 84811776,
+    "fileCount": 7,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Logan McNaughton (AB349XV2U7)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "frame_pacing_fps": null
+  }
+}

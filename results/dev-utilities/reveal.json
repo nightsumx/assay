@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "reveal",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:51.733Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Reveal.app (cask:reveal)",
+    "bundleId": "com.ittybittyapps.Reveal2",
+    "version": "21890",
+    "shortVersion": "59",
+    "minMacOS": "15.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 160440626,
+    "physicalBytes": 161783808,
+    "fileCount": 521,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Itty Bitty Labs Pty Ltd (2V82U7HN27)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

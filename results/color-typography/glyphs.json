@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "appId": "glyphs",
+  "category": "color-typography",
+  "measuredAt": "2026-12-29T04:34:20.070Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Glyphs.app (cask:glyphs)",
+    "bundleId": "com.GeorgSeifert.Glyphs4",
+    "version": "4209",
+    "shortVersion": "4.2",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 115915705,
+    "physicalBytes": 126947328,
+    "fileCount": 3683,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Georg Seifert (X2L8375ZQ7)",
+    "staticTelemetrySdks": [
+      "Bugsnag",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Bugsnag.framework",
+      "FEAKit.framework",
+      "GSFontTools.framework",
+      "GlyphsApp.framework",
+      "GlyphsCore.framework",
+      "GlyphsKit.framework",
+      "ObjectiveGit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

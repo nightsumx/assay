@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "amp-app",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:58:47.122Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Amp.app (cask:amp-app)",
+    "bundleId": "com.ampcode.amp.macos",
+    "version": "1890",
+    "shortVersion": "1.0",
+    "minMacOS": "26.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 34236627,
+    "physicalBytes": 34443264,
+    "fileCount": 99,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Amp Frontier Corporation (PZT9BJUAA5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "retro-virtual-machine",
+  "category": "virtualization-vms",
+  "measuredAt": "2026-12-29T04:04:42.888Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Retro Virtual Machine.app (cask:retro-virtual-machine)",
+    "bundleId": "com.madeinalacant.RetroVirtualMachine2",
+    "version": "20154",
+    "shortVersion": "2.1.20",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 212109787,
+    "physicalBytes": 212127744,
+    "fileCount": 10,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Juan Carlos Gonzalez Amestoy (TNP49M7S5T)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "vm_boot_s": null
+  }
+}

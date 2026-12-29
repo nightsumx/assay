@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "hookmark",
+  "category": "bookmark-tab-managers",
+  "measuredAt": "2026-12-29T04:06:52.648Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hook.app (cask:hookmark)",
+    "bundleId": "com.cogsciapps.hook",
+    "version": "6744",
+    "shortVersion": "7.4",
+    "minMacOS": "10.15",
+    "isAgentDaemon": true,
+    "logicalBytes": 26309020,
+    "physicalBytes": 27123712,
+    "fileCount": 363,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: CogSci Apps Corp. (HDHXG8GP74)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "route_ms": null
+  }
+}

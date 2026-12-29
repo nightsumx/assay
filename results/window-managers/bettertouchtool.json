@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "bettertouchtool",
   "category": "window-managers",
-  "measuredAt": "2026-12-28T18:05:52.003Z",
+  "measuredAt": "2026-12-29T04:43:28.870Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/bettertouchtool.app",
+    "appPath": "/Applications/BetterTouchTool.app (cask:bettertouchtool)",
     "bundleId": "com.hegenberg.BetterTouchTool",
-    "version": "2026122204",
-    "shortVersion": "6.1253",
+    "version": "2026122801",
+    "shortVersion": "6.1260",
     "minMacOS": "12",
     "isAgentDaemon": true,
-    "logicalBytes": 272189491,
-    "physicalBytes": 281411584,
-    "fileCount": 3362,
+    "logicalBytes": 282549704,
+    "physicalBytes": 291790848,
+    "fileCount": 3366,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
@@ -39,7 +39,9 @@
       "MIKMIDI.framework",
       "SoulverCore.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

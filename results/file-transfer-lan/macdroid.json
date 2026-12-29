@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "macdroid",
+  "category": "file-transfer-lan",
+  "measuredAt": "2026-12-29T03:49:22.748Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MacDroid.app (cask:macdroid)",
+    "bundleId": "us.electronic.macdroid",
+    "version": "1309",
+    "shortVersion": "2.11",
+    "minMacOS": "12.4",
+    "isAgentDaemon": true,
+    "logicalBytes": 68846944,
+    "physicalBytes": 69451776,
+    "fileCount": 294,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Electronic Team, Inc. (XS85JU6YZ3)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Appstatico.framework",
+      "FeedbackReporter.framework",
+      "KFS.framework",
+      "Paddle.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "DroiderLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "lan_mbps": null
+  }
+}

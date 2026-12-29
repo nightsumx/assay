@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "altair-graphql-client",
+  "category": "api-network-debug",
+  "measuredAt": "2026-12-29T04:38:12.894Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Altair GraphQL Client.app (cask:altair-graphql-client)",
+    "bundleId": "com.xkoji.altair",
+    "version": "8.5.15",
+    "shortVersion": "8.5.15",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 516100627,
+    "physicalBytes": 517455872,
+    "fileCount": 441,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Samuel Imolorhe (VAK3Y4DX24)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "req_overhead_ms": null
+  }
+}

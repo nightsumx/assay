@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "electrumsv",
+  "category": "crypto-wallets",
+  "measuredAt": "2026-12-29T04:07:08.805Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/ElectrumSV.app (cask:electrumsv)",
+    "bundleId": "io.electrumsv.ElectrumSV",
+    "version": null,
+    "shortVersion": "1.3.16",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 82855203,
+    "physicalBytes": 83779584,
+    "fileCount": 402,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Bitcoin Association for BSV (SV8SWTHA2H)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_ready_ms": null
+  }
+}

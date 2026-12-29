@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "claude-status-bar",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:40.976Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Claude Status Bar.app (cask:claude-status-bar)",
+    "bundleId": "com.local.claudestatusbar",
+    "version": "0.4.5",
+    "shortVersion": "0.4.5",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 1194973,
+    "physicalBytes": 1212416,
+    "fileCount": 10,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Elo LLC (W9JZ4932LA)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

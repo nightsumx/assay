@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "omegat",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:43:04.494Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/OmegaT.app (cask:omegat)",
+    "bundleId": "org.omegat.OmegaT",
+    "version": "6.0.1",
+    "shortVersion": "6.0.1",
+    "minMacOS": "10.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 336935390,
+    "physicalBytes": 341381120,
+    "fileCount": 1890,
+    "arch": "x86_64",
+    "runtimeStack": "jvm",
+    "stackEvidence": [
+      "Embedded JVM"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jean-Christophe Helary (65KYD6CAQQ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

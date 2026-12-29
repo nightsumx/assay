@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "skim",
+  "category": "research-citations",
+  "measuredAt": "2026-12-29T05:33:23.157Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Skim.app (cask:skim)",
+    "bundleId": "net.sourceforge.skim-app.skim",
+    "version": "172",
+    "shortVersion": "1.7.20",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 20470290,
+    "physicalBytes": 22384640,
+    "fileCount": 802,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Christiaan Hofman (J33JTA7SY9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "SkimNotes.framework",
+      "SkimNotesBase.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

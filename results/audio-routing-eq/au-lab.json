@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "au-lab",
+  "category": "audio-routing-eq",
+  "measuredAt": "2026-12-29T03:59:17.091Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/AU Lab.app (cask:au-lab)",
+    "bundleId": "com.apple.audio.aulab",
+    "version": "2.5",
+    "shortVersion": "2.5",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 9026819,
+    "physicalBytes": 9822208,
+    "fileCount": 354,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "audio_latency_ms": null
+  }
+}

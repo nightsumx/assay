@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "hex-fiend",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:46.897Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hex Fiend.app (cask:hex-fiend)",
+    "bundleId": "com.ridiculousfish.HexFiend",
+    "version": "1728795549",
+    "shortVersion": "2.18.1",
+    "minMacOS": "10.14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 11182507,
+    "physicalBytes": 11948032,
+    "fileCount": 316,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kevin Wojniak (QK92QP33YN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HexFiend.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": [
+      "com.ridiculousfish.HexFiend.PrivilegedHelper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

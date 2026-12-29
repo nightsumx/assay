@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "appId": "artisan",
+  "category": "vector-illustration",
+  "measuredAt": "2026-12-29T03:55:20.220Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Artisan.app (cask:artisan)",
+    "bundleId": "org.artisan-scope.artisan",
+    "version": "artisan 5.0.0",
+    "shortVersion": "5.0.0",
+    "minMacOS": "14.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 302291748,
+    "physicalBytes": 307154944,
+    "fileCount": 2147,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Marko Luther und Paul Holleis GbR (6M3Z6W45L4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtPrintSupport.framework",
+      "QtSvg.framework",
+      "QtSvgWidgets.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "brush_latency_ms": null
+  }
+}

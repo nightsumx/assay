@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "privacynotes",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:55.048Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/PrivacyNotes.app (cask:privacynotes)",
+    "bundleId": "app.privacynotes",
+    "version": "1.0.17",
+    "shortVersion": "1.0.17",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 72971312,
+    "physicalBytes": 72982528,
+    "fileCount": 6,
+    "arch": "universal",
+    "runtimeStack": "tauri",
+    "stackEvidence": [
+      "Tauri / WRY symbols"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Lifetime Labs LLC (PV88JJL329)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

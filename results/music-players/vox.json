@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "appId": "vox",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:44.644Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/VOX.app (cask:vox)",
+    "bundleId": "com.coppertino.Vox",
+    "version": "3820.3",
+    "shortVersion": "3.8.2",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 169636353,
+    "physicalBytes": 176652288,
+    "fileCount": 2925,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Coppertino Inc. (TKTL7FHMW5)",
+    "staticTelemetrySdks": [
+      "Firebase / Google Analytics"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "Sparkle.framework",
+      "UniversalDetector.framework",
+      "VXBass.framework",
+      "XSPFKit.framework"
+    ],
+    "loginItems": [
+      "Loop.app",
+      "VOXAgent.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

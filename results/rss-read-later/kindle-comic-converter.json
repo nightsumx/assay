@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "appId": "kindle-comic-converter",
+  "category": "rss-read-later",
+  "measuredAt": "2026-12-29T04:10:36.077Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kindle Comic Converter.app (cask:kindle-comic-converter)",
+    "bundleId": "Kindle Comic Converter",
+    "version": "13.0.4",
+    "shortVersion": "13.0.4",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 180594857,
+    "physicalBytes": 181321728,
+    "fileCount": 463,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ALEXANDER XU (2RX96D262F)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework",
+      "QtCore.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtPdf.framework",
+      "QtQml.framework",
+      "QtQmlMeta.framework",
+      "QtQmlModels.framework",
+      "QtQmlWorkerScript.framework",
+      "QtQuick.framework",
+      "QtSvg.framework",
+      "QtVirtualKeyboard.framework",
+      "QtVirtualKeyboardQml.framework",
+      "QtWidgets.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "sync_1k_ms": null
+  }
+}

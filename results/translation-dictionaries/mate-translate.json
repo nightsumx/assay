@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "mate-translate",
+  "category": "translation-dictionaries",
+  "measuredAt": "2026-12-29T04:43:00.399Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Mate Translate.app (cask:mate-translate)",
+    "bundleId": "com.twopeoplesoftware.InstantTranslate-nomas",
+    "version": "3090",
+    "shortVersion": "11.2.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 67623050,
+    "physicalBytes": 69427200,
+    "fileCount": 738,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Gikken UG (haftungsbeschraenkt) (86XZXYRY9F)",
+    "staticTelemetrySdks": [
+      "PostHog"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "RealmSwift.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "popup_ms": null
+  }
+}

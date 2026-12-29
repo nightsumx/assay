@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "typora",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:39.063Z",
+  "measuredAt": "2026-12-29T03:49:46.089Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Typora.app",
     "bundleId": "abnerworks.Typora",
@@ -31,18 +31,20 @@
     ],
     "embeddedFrameworks": [
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 161,
+    "idleFootprintBytes": 28311552,
+    "idleRssBytes": 90947584,
+    "idleCpuPercent": 0,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 8
   },
   "categoryMetrics": {
     "search-10k-notes-ms": null

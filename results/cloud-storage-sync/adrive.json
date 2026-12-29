@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "appId": "adrive",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:55.677Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Aliyundrive.app (cask:adrive)",
+    "bundleId": "com.alicloud.smartdrive",
+    "version": "6.9.3.1",
+    "shortVersion": "6.9.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 430742892,
+    "physicalBytes": 431230976,
+    "fileCount": 258,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ALIBABA (CHINA) CO., LTD (94F2JS8SWX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "App.framework",
+      "Electron Framework.framework",
+      "FMDB.framework",
+      "FlutterMacOS.framework",
+      "Mantle.framework",
+      "Reachability.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework",
+      "UTDID.framework",
+      "UTMac.framework",
+      "WPKCoreMac.framework",
+      "connectivity_plus_macos.framework",
+      "path_provider_foundation.framework",
+      "screen_retriever.framework",
+      "shared_preferences_foundation.framework",
+      "sqflite.framework",
+      "ump_video_plugin.framework",
+      "window_manager.framework",
+      "wpk_uploader.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "cc-switch",
+  "category": "ai-coding-agents",
+  "measuredAt": "2026-12-29T03:59:01.150Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/CC Switch.app (cask:cc-switch)",
+    "bundleId": "com.ccswitch.desktop",
+    "version": "4.0.65",
+    "shortVersion": "4.0.65",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 126237549,
+    "physicalBytes": 126251008,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Jason Young (R8UR22V2F9)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

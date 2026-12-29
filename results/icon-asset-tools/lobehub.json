@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "lobehub",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:44.885Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/LobeHub.app (cask:lobehub)",
+    "bundleId": "com.lobehub.lobehub-desktop",
+    "version": "2.3.12",
+    "shortVersion": "2.3.12",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 555665379,
+    "physicalBytes": 562085888,
+    "fileCount": 201,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Wenbin Xu (4684H589ZU)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle",
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Sparkle.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

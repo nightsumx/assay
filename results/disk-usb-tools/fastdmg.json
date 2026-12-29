@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "fastdmg",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:54.597Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/FastDMG.app (cask:fastdmg)",
+    "bundleId": "org.sveinbjorn.FastDMG",
+    "version": "54",
+    "shortVersion": "1.0.3",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 1312232,
+    "physicalBytes": 1327104,
+    "fileCount": 8,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sveinbjorn Thordarson (5WX26Y89JP)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

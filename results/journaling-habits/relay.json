@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "relay",
+  "category": "journaling-habits",
+  "measuredAt": "2026-12-29T04:34:55.006Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Relay.app (cask:relay)",
+    "bundleId": "com.msllrs.relay",
+    "version": "274",
+    "shortVersion": "0.10.0",
+    "minMacOS": "15.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 25469737,
+    "physicalBytes": 25755648,
+    "fileCount": 133,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: LFSGD LTD (TKGBUP8TGN)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "cold_start_ms": null
+  }
+}

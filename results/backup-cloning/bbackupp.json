@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "bbackupp",
+  "category": "backup-cloning",
+  "measuredAt": "2026-12-29T05:25:28.401Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BBackupp.app (cask:bbackupp)",
+    "bundleId": "wiki.qaq.BBackupp",
+    "version": "74",
+    "shortVersion": "2.14",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 93468946,
+    "physicalBytes": 93515776,
+    "fileCount": 16,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: ZIKAN WANG (964G86XT2P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "inc_backup_s": null
+  }
+}

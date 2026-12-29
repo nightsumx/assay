@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "hstracker",
+  "category": "gis-mapping",
+  "measuredAt": "2026-12-29T05:27:51.349Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Hearthstone Deck Tracker.app (cask:hstracker)",
+    "bundleId": "net.hearthsim.hstracker",
+    "version": "4127",
+    "shortVersion": "3.7.11",
+    "minMacOS": "12",
+    "isAgentDaemon": false,
+    "logicalBytes": 216337437,
+    "physicalBytes": 217796608,
+    "fileCount": 601,
+    "arch": "universal",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: HearthSim, LLC (RL7C49LAMC)",
+    "staticTelemetrySdks": [
+      "Mixpanel",
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HearthMirror.framework",
+      "Sentry.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tile_render_fps": null
+  }
+}

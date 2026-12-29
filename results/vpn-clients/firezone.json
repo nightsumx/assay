@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "firezone",
+  "category": "vpn-clients",
+  "measuredAt": "2026-12-29T04:12:14.481Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Firezone.app (cask:firezone)",
+    "bundleId": "dev.firezone.firezone",
+    "version": "1796331267",
+    "shortVersion": "1.5.25",
+    "minMacOS": "13.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 84845480,
+    "physicalBytes": 85037056,
+    "fileCount": 72,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Swift/AppKit + Rust core"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Firezone, Inc. (47R2M6779T)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Sentry.framework"
+    ],
+    "loginItems": [
+      "KeepFirezoneRunning.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "tunnel_mbps": null
+  }
+}

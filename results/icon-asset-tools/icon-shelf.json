@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "icon-shelf",
+  "category": "icon-asset-tools",
+  "measuredAt": "2026-12-29T04:08:39.906Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Icon Shelf.app (cask:icon-shelf)",
+    "bundleId": "com.IconShelf.app",
+    "version": "0.1.28",
+    "shortVersion": "0.1.28",
+    "minMacOS": "10.15",
+    "isAgentDaemon": false,
+    "logicalBytes": 276553407,
+    "physicalBytes": 276779008,
+    "fileCount": 118,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Robin Philip Thomas (P92Y8X2256)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "search_10k_ms": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "infinidesk",
+  "category": "image-viewers",
+  "measuredAt": "2026-12-29T04:40:24.151Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/InfiniDesk.app (cask:infinidesk)",
+    "bundleId": "app.infinidesk.InfiniDesk",
+    "version": "3.22",
+    "shortVersion": "3.22",
+    "minMacOS": null,
+    "isAgentDaemon": true,
+    "logicalBytes": 59396094,
+    "physicalBytes": 60080128,
+    "fileCount": 331,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "Cocoa / CoreFoundation"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: BENJAMIN JOHN SHIRT-EDISS (CGRUM3VHVZ)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Python.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "next_img_ms": null
+  }
+}

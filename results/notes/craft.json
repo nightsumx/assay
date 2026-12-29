@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "craft",
   "category": "notes",
-  "measuredAt": "2026-12-28T18:03:42.535Z",
+  "measuredAt": "2026-12-29T05:33:08.915Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "26.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/craft.app",
+    "appPath": "/Applications/Craft.app (cask:craft)",
     "bundleId": "com.lukilabs.lukiapp",
     "version": "2859",
     "shortVersion": "3.7.4",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 522285519,
-    "physicalBytes": 530497536,
+    "physicalBytes": 525279232,
     "fileCount": 1231,
     "arch": "universal",
     "runtimeStack": "catalyst",
@@ -34,7 +34,9 @@
     "embeddedFrameworks": [
       "Sentry.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

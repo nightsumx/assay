@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "taskade",
+  "category": "task-managers",
+  "measuredAt": "2026-12-29T04:39:03.507Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Taskade.app (cask:taskade)",
+    "bundleId": "com.taskade",
+    "version": "4.7.4",
+    "shortVersion": "4.7.4",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 564176417,
+    "physicalBytes": 565092352,
+    "fileCount": 287,
+    "arch": "universal",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Taskcade Inc. (MJ5G3T7YTV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "quick_add_ms": null
+  }
+}

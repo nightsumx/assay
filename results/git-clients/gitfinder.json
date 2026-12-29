@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "appId": "gitfinder",
+  "category": "git-clients",
+  "measuredAt": "2026-12-29T04:00:33.490Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/GitFinder.app (cask:gitfinder)",
+    "bundleId": "ag.zigz.GitFinder",
+    "version": "134",
+    "shortVersion": "1.7.12",
+    "minMacOS": "10.11",
+    "isAgentDaemon": true,
+    "logicalBytes": 22487262,
+    "physicalBytes": 22786048,
+    "fileCount": 163,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Dragan Milic (MQ76M469AB)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [
+      "GitFinderLauncher.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "status_ms": null
+  }
+}

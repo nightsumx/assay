@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "handbrake-app",
+  "category": "video-converters",
+  "measuredAt": "2026-12-29T04:14:10.298Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HandBrake.app (cask:handbrake-app)",
+    "bundleId": "fr.handbrake.HandBrake",
+    "version": "2026122000",
+    "shortVersion": "1.12.0",
+    "minMacOS": "10.13.4",
+    "isAgentDaemon": false,
+    "logicalBytes": 136908240,
+    "physicalBytes": 138592256,
+    "fileCount": 654,
+    "arch": "universal",
+    "runtimeStack": "native-rust",
+    "stackEvidence": [
+      "Rust Mach-O binary"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: I.D.&.A. di Galassi Damiano & C. S.a.s. (5X9DE89KYV)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "HandBrakeKit.framework",
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "transcode_fps": null
+  }
+}

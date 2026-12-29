@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "snipaste",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:46.001Z",
+  "measuredAt": "2026-12-29T04:21:06.208Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/snipaste.app",
+    "appPath": "/Applications/Snipaste.app (cask:snipaste)",
     "bundleId": "com.Snipaste",
     "version": "2.11.3",
     "shortVersion": "2.11.3",
@@ -42,7 +42,9 @@
       "QtSvg.framework",
       "QtWidgets.framework",
       "QtXml.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

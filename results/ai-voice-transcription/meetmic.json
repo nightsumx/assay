@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "appId": "meetmic",
+  "category": "ai-voice-transcription",
+  "measuredAt": "2026-12-29T05:25:23.560Z",
+  "hostArch": "arm64",
+  "hostMacOS": "26.7.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/MeetMic.app (cask:meetmic)",
+    "bundleId": "ltd.iwt.QuickWhisper",
+    "version": "698",
+    "shortVersion": "1.40",
+    "minMacOS": "15.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 253614059,
+    "physicalBytes": 254431232,
+    "fileCount": 368,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: INNOVATIVE WORKFLOW TOOLS PTY LTD (8S77UZ334S)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sentry.framework",
+      "Sparkle.framework",
+      "VideoDownloadApi.framework",
+      "ffmpegkit.framework",
+      "libavcodec.framework",
+      "libavdevice.framework",
+      "libavfilter.framework",
+      "libavformat.framework",
+      "libavutil.framework",
+      "libswresample.framework",
+      "libswscale.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "rtf_speed": null
+  }
+}

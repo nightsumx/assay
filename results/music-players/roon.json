@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "roon",
+  "category": "music-players",
+  "measuredAt": "2026-12-29T04:15:44.441Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Roon.app (cask:roon)",
+    "bundleId": "com.roon.Roon",
+    "version": "2.76.1736",
+    "shortVersion": "2.76.1736",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 722251739,
+    "physicalBytes": 724021248,
+    "fileCount": 886,
+    "arch": "universal",
+    "runtimeStack": "dotnet",
+    "stackEvidence": [
+      ".NET / Mono"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Roon Labs LLC (WU8DGC424P)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "playback_ram_mb": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "egnyte",
+  "category": "cloud-storage-sync",
+  "measuredAt": "2026-12-29T04:00:45.972Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Egnyte.app (cask:egnyte)",
+    "bundleId": "com.egnyte.DesktopApp",
+    "version": "2425",
+    "shortVersion": "1.23.1",
+    "minMacOS": "14.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 255643665,
+    "physicalBytes": 256667648,
+    "fileCount": 465,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Egnyte Inc (FELUD555VC)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "Common.framework",
+      "MSAL.framework",
+      "Python.framework"
+    ],
+    "loginItems": [
+      "EgnyteLaunchHelper.app",
+      "EgnyteXPCBroker.app"
+    ],
+    "privilegedHelpers": [
+      "com.egnyte.Upgrader.Helper"
+    ]
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "idle_ram_mb": null
+  }
+}

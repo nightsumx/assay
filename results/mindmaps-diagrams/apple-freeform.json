@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "apple-freeform",
+  "category": "mindmaps-diagrams",
+  "measuredAt": "2026-12-29T03:49:15.186Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/System/Applications/Freeform.app",
+    "bundleId": "com.apple.freeform",
+    "version": "419.121.1",
+    "shortVersion": "3.5",
+    "minMacOS": "15.7",
+    "isAgentDaemon": false,
+    "logicalBytes": 68150524,
+    "physicalBytes": 30412800,
+    "fileCount": 80,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 33,
+    "idleFootprintBytes": null,
+    "idleRssBytes": 253657088,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": [],
+    "sampleDurationSec": 8
+  },
+  "categoryMetrics": {
+    "canvas_500_fps": null
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "appId": "dropshare",
   "category": "screen-capture",
-  "measuredAt": "2026-12-28T17:48:52.450Z",
+  "measuredAt": "2026-12-29T04:19:57.315Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/dropshare.app",
+    "appPath": "/Applications/Dropshare.app (cask:dropshare)",
     "bundleId": "net.mkswap.Dropshare5",
     "version": "6335",
     "shortVersion": "6.18",
@@ -34,7 +34,11 @@
       "Ensembles.framework",
       "Paddle.framework",
       "Sparkle.framework"
-    ]
+    ],
+    "loginItems": [
+      "Dropshare4Helper.app"
+    ],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

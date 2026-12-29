@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "appId": "etcher",
+  "category": "disk-usb-tools",
+  "measuredAt": "2026-12-29T04:13:57.978Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Etcher.app (cask:etcher)",
+    "bundleId": "io.balena.etcher",
+    "version": "2.1.12",
+    "shortVersion": "2.1.12",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 544886719,
+    "physicalBytes": 545800192,
+    "fileCount": 284,
+    "arch": "arm64",
+    "runtimeStack": "electron",
+    "stackEvidence": [
+      "Electron Framework.framework",
+      "app.asar"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Balena Ltd (66H43P8FRG)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "flash_verify_mbps": null
+  }
+}

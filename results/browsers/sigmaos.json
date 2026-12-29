@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "sigmaos",
   "category": "browsers",
-  "measuredAt": "2026-12-28T17:56:17.065Z",
+  "measuredAt": "2026-12-29T04:38:58.918Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/sigmaos.app",
+    "appPath": "/Applications/SigmaOS.app (cask:sigmaos)",
     "bundleId": "com.sigmaos.sigmaos.macos",
     "version": "1.19.0.4",
     "shortVersion": "1.19.0",
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 47014764,
-    "physicalBytes": 47566848,
+    "physicalBytes": 47245312,
     "fileCount": 231,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
@@ -38,7 +38,9 @@
       "RDCld2_1B79F85D550D21_PackageProduct.framework",
       "Sparkle.framework",
       "Utilities.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

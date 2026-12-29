@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "appId": "hbuilderx",
+  "category": "static-site-cms",
+  "measuredAt": "2026-12-29T04:17:31.320Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HBuilderX.app (cask:hbuilderx)",
+    "bundleId": "io.dcloud.HBuilderX",
+    "version": "5.39.2026120809",
+    "shortVersion": "5.39.2026120809",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 805506358,
+    "physicalBytes": 948928512,
+    "fileCount": 47517,
+    "arch": "arm64",
+    "runtimeStack": "qt",
+    "stackEvidence": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Digital Heaven (Beijing) Internet & Technology Co., Ltd. (YQM5H857L5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "QtCore.framework",
+      "QtCore5Compat.framework",
+      "QtDBus.framework",
+      "QtGui.framework",
+      "QtNetwork.framework",
+      "QtOpenGL.framework",
+      "QtOpenGLWidgets.framework",
+      "QtSvg.framework",
+      "QtWebSockets.framework",
+      "QtWidgets.framework",
+      "QtXml.framework",
+      "UasmTestUasm.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "build_100_ms": null
+  }
+}

@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "beeper",
   "category": "chat-mail",
-  "measuredAt": "2026-12-28T17:58:09.964Z",
+  "measuredAt": "2026-12-29T04:10:12.948Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.7.3",
+  "hostMacOS": "15.8.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/tmp/assay-cache/apps/beeper.app",
+    "appPath": "/Applications/Beeper.app (cask:beeper)",
     "bundleId": "com.automattic.beeper.desktop",
     "version": "4.3.462",
     "shortVersion": "4.3.462",
     "minMacOS": "13.0",
     "isAgentDaemon": false,
     "logicalBytes": 425688524,
-    "physicalBytes": 426737664,
+    "physicalBytes": 432685056,
     "fileCount": 357,
     "arch": "arm64",
     "runtimeStack": "electron",
@@ -37,7 +37,9 @@
       "ReactiveObjC.framework",
       "Squirrel.framework",
       "TextsSwift.framework"
-    ]
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,

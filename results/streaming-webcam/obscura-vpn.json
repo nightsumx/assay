@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "appId": "obscura-vpn",
+  "category": "streaming-webcam",
+  "measuredAt": "2026-12-29T03:54:51.480Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Obscura VPN.app (cask:obscura-vpn)",
+    "bundleId": "net.obscura.vpn-client-app",
+    "version": "1.20261216.183830",
+    "shortVersion": "1.189",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 51089798,
+    "physicalBytes": 51523584,
+    "fileCount": 176,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Sovereign Engineering Inc. (5G943LR562)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Sparkle.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "stream_cpu_pct": null
+  }
+}

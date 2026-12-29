@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "transmit",
+  "category": "ssh-sftp-remote",
+  "measuredAt": "2026-12-29T04:36:55.606Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Transmit.app (cask:transmit)",
+    "bundleId": "com.panic.Transmit",
+    "version": "821687",
+    "shortVersion": "5.11.7",
+    "minMacOS": "13.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 71557033,
+    "physicalBytes": 72777728,
+    "fileCount": 568,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Panic, Inc. (VE8FC488U5)",
+    "staticTelemetrySdks": [
+      "Sentry",
+      "TelemetryDeck"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "FTPKit.framework",
+      "PanicAppKit.framework",
+      "PanicCore.framework",
+      "PanicFileAppKit.framework",
+      "PanicSSHKit.framework",
+      "PanicSyncAppKit.framework",
+      "Sparkle.framework",
+      "SyncKit.framework",
+      "UniversalDetector.framework",
+      "ZipZap.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "connect_ms": null
+  }
+}

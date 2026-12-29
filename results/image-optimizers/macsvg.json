@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "macsvg",
+  "category": "image-optimizers",
+  "measuredAt": "2026-12-29T04:14:42.535Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/macSVG.app (cask:macsvg)",
+    "bundleId": "com.arkphone.macsvg",
+    "version": "3478",
+    "shortVersion": "1.9",
+    "minMacOS": "14.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 19914913,
+    "physicalBytes": 21495808,
+    "fileCount": 747,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: ArkPhone, LLC (MMFBWVS455)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MacSVGPlugin.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "png_ratio_pct": null
+  }
+}

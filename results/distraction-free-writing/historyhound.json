@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "appId": "historyhound",
+  "category": "distraction-free-writing",
+  "measuredAt": "2026-12-29T04:02:26.871Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/HistoryHound.app (cask:historyhound)",
+    "bundleId": "com.stclairsoft.HistoryHound",
+    "version": "9364",
+    "shortVersion": "2.3.7",
+    "minMacOS": "10.13",
+    "isAgentDaemon": true,
+    "logicalBytes": 30948632,
+    "physicalBytes": 31948800,
+    "fileCount": 438,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: St. Clair Software (7HK42V8R9D)",
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "PTHotKey.framework",
+      "Sentry.framework",
+      "ShortcutRecorder.framework",
+      "Sparkle.framework",
+      "TCCAssistant.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "typing_latency_ms": null
+  }
+}

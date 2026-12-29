@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "appId": "buildsettingextractor",
+  "category": "dev-utilities",
+  "measuredAt": "2026-12-29T04:33:39.590Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/BuildSettingExtractor.app (cask:buildsettingextractor)",
+    "bundleId": "com.tapas-software.buildsettingextractor",
+    "version": "24",
+    "shortVersion": "1.4.8",
+    "minMacOS": "10.14",
+    "isAgentDaemon": false,
+    "logicalBytes": 947144,
+    "physicalBytes": 987136,
+    "fileCount": 16,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: James Dempsey Enterprises, LLC (ENKA686AY4)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "open_100mb_ms": null
+  }
+}

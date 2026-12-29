@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "kodi",
+  "category": "media-servers-iptv",
+  "measuredAt": "2026-12-29T04:01:02.624Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.8.3",
+  "mode": "local-static",
+  "bundle": {
+    "appPath": "/Applications/Kodi.app (cask:kodi)",
+    "bundleId": "org.xbmc.kodi",
+    "version": "20251031-a3a448d26b",
+    "shortVersion": "21.3.",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 186786240,
+    "physicalBytes": 195883008,
+    "fileCount": 3832,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit",
+      "Metal"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Kodi Foundation (QR7RHK8K4X)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": false,
+    "vmImage": null,
+    "coldStartMs": null,
+    "idleFootprintBytes": null,
+    "idleRssBytes": null,
+    "idleCpuPercent": null,
+    "idleWakeupsPerSec": null,
+    "outboundDomains": null,
+    "sampleDurationSec": null
+  },
+  "categoryMetrics": {
+    "decode_4k_cpu_pct": null
+  }
+}
