@@ -2,6 +2,7 @@ import {
   loadAppsForCategory,
   loadCategories,
   loadReportsForCategory,
+  loadSignals,
 } from '../registry/loader.ts';
 import { buildRecallRecords, recommendFromRecords, type RecallRecord } from '../recall/engine.ts';
 
@@ -69,7 +70,10 @@ const TOOLS = [
 ];
 
 async function loadAllRecords(repoRoot: string): Promise<RecallRecord[]> {
-  const categories = await loadCategories(repoRoot);
+  const [categories, signalsByApp] = await Promise.all([
+    loadCategories(repoRoot),
+    loadSignals(repoRoot),
+  ]);
   const appsByCat = new Map();
   const reportsByCat = new Map();
   await Promise.all(
@@ -82,11 +86,11 @@ async function loadAllRecords(repoRoot: string): Promise<RecallRecord[]> {
       reportsByCat.set(cat.id, reports);
     })
   );
-  return buildRecallRecords(categories, appsByCat, reportsByCat);
+  return buildRecallRecords(categories, appsByCat, reportsByCat, signalsByApp);
 }
 
 function summarizeRecord(rec: RecallRecord) {
-  const { app, report, pareto, lockIn, category } = rec;
+  const { app, report, pareto, lockIn, category, signals } = rec;
   return {
     id: app.id,
     name: app.name,
@@ -110,6 +114,7 @@ function summarizeRecord(rec: RecallRecord) {
     expertSummary: app.expert?.summary ?? null,
     expertRubric: app.expert?.rubric ?? null,
     lockInRisk: lockIn,
+    signals: signals ?? null,
   };
 }
 

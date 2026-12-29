@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "appId": "clickshare",
   "category": "ssh-sftp-remote",
-  "measuredAt": "2026-12-29T04:36:41.487Z",
+  "measuredAt": "2026-12-29T18:00:23.079Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
+  "hostMacOS": "15.7.3",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/ClickShare.app (cask:clickshare)",

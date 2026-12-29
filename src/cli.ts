@@ -1,7 +1,7 @@
 #!/usr/bin/env bun
 import { existsSync } from 'node:fs';
 import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
-import { dirname, join, resolve } from 'node:path';
+import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import pc from 'picocolors';
 import { runMcpStdioServer } from './mcp/server.ts';
@@ -9,12 +9,14 @@ import { inspectAppBundle } from './probes/bundle.ts';
 import { fetchAndExtractCaskApp, withCaskAppBundle } from './probes/fetch.ts';
 import { appIconKey, ensureAppIcon, extractAppIconWebp, extractSiteIconWebp } from './probes/icon.ts';
 import { emptyRuntimeAudit } from './probes/runtime.ts';
+import { probeEcosystemSignals } from './probes/signals.ts';
 import { EphemeralMacVmSession } from './probes/vm.ts';
 import { buildRecallRecords, recommendFromRecords } from './recall/engine.ts';
 import {
   loadAppsForCategory,
   loadCategories,
   loadReportsForCategory,
+  loadSignals,
   validateRegistry,
 } from './registry/loader.ts';
 import type { AppSpec, AssayReport, CategorySpec, RuntimeStack, StaticBundleAudit } from './schema/types.ts';
@@ -169,6 +171,7 @@ async function runCategory(
     force: boolean;
     refreshStatic: boolean;
     localOnly: boolean;
+    appFilter?: Set<string>;
     concurrency: number;
     sharedVms?: EphemeralMacVmSession[];
     cleanCacheAfter: boolean;
@@ -192,6 +195,7 @@ async function runCategory(
 
   const prepared: PreparedApp[] = [];
   const toRun = apps.filter((app) => {
+    if (opts.appFilter && !opts.appFilter.has(app.id)) return false;
     if (opts.localOnly) {
       const hasLocal = (app.install.localPaths ?? []).some((p) => existsSync(p));
       if (!hasLocal) return false;
@@ -247,8 +251,9 @@ async function runCategory(
               force: opts.force,
               allowSiteFallback: true,
             }).catch(() => {});
-            // Store logical cache label rather than ephemeral temp mount path.
-            return { ...audit, appPath: `/Applications/${app.name}.app (cask:${app.install.brewCask})` };
+            // Store logical cache label with the real resolved `.app` bundle name rather than
+            // an ephemeral temp mount path so installer/uninstaller regressions stay visible.
+            return { ...audit, appPath: `/Applications/${basename(extractedPath)} (cask:${app.install.brewCask})` };
           },
           CACHE_ROOT
         );
@@ -413,6 +418,10 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
   const concArg = Array.from(flags).find((f) => f.startsWith('--concurrency='));
   const concurrency = Math.max(1, Math.min(16, Number(concArg?.slice('--concurrency='.length) ?? '4') || 4));
   const catFilterArg = Array.from(flags).find((f) => f.startsWith('--categories='));
+  const appsFilterArg = Array.from(flags).find((f) => f.startsWith('--apps='));
+  const appFilter = appsFilterArg
+    ? new Set(appsFilterArg.slice('--apps='.length).split(',').map((s) => s.trim()).filter(Boolean))
+    : undefined;
   let filtered = catFilterArg
     ? selected.filter((c) => new Set(catFilterArg.slice('--categories='.length).split(',')).has(c.id))
     : selected;
@@ -478,6 +487,7 @@ async function cmdRun(target: string, flags: Set<string>): Promise<void> {
         force,
         refreshStatic,
         localOnly,
+        appFilter,
         concurrency,
         sharedVms: activeVms,
         cleanCacheAfter: target === 'all' || filtered.length > 1,
@@ -577,7 +587,10 @@ async function cmdExtractIcons(flags: Set<string>): Promise<void> {
 }
 
 async function cmdAsk(query: string, flags: Set<string>): Promise<void> {
-  const categories = await loadCategories(REPO_ROOT);
+  const [categories, signalsByApp] = await Promise.all([
+    loadCategories(REPO_ROOT),
+    loadSignals(REPO_ROOT),
+  ]);
   const appsByCat = new Map<string, AppSpec[]>();
   const reportsByCat = new Map<string, Map<string, AssayReport>>();
   await Promise.all(
@@ -590,7 +603,7 @@ async function cmdAsk(query: string, flags: Set<string>): Promise<void> {
       reportsByCat.set(cat.id, reports);
     })
   );
-  const records = buildRecallRecords(categories, appsByCat, reportsByCat);
+  const records = buildRecallRecords(categories, appsByCat, reportsByCat, signalsByApp);
   const catArg = Array.from(flags).find((f) => f.startsWith('--cat='));
   const categoryId = catArg ? catArg.slice('--cat='.length) : null;
   const res = recommendFromRecords(query, records, { categoryId, limit: 5 });
@@ -626,6 +639,17 @@ async function cmdAsk(query: string, flags: Set<string>): Promise<void> {
   }
 }
 
+async function cmdProbeSignals(flags: Set<string>): Promise<void> {
+  const forceGitRefresh = flags.has('--force');
+  const skipGithub = flags.has('--no-github');
+  console.log(`${pc.bold(pc.magenta('assay'))} Probing universal ecosystem signals (Homebrew analytics + Cask release cadence + GitHub)...`);
+  const res = await probeEcosystemSignals(REPO_ROOT, { forceGitRefresh, skipGithub });
+  console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Wrote ${res.outPath}`);
+  console.log(
+    `  Apps: ${res.stats.totalApps} · Brew installs: ${res.stats.withInstalls} · Release cadence: ${res.stats.withReleases} · GitHub stars: ${res.stats.withGithub} · Deprecated/disabled: ${res.stats.deprecated}`
+  );
+}
+
 async function cmdBuildSite(): Promise<void> {
   const out = await buildStaticSite(REPO_ROOT);
   console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Built static leaderboard`);
@@ -641,6 +665,7 @@ function printHelp(): void {
   console.log(`  assay ask "<query>" [--cat=<id>] [--json] [--prompt]         Grounded AI constraint recall over verified truth`);
   console.log(`  assay mcp                                                    Start stdio MCP server for external AI agents`);
   console.log(`  assay extract-icons [--shard=I/N] [--site-only] [--local-only]  Harvest native .app + Tier-2 site icons`);
+  console.log(`  assay probe-signals [--force] [--no-github]                  Probe installs, GitHub stars & release cadence`);
   console.log(`  assay build-site                                             Generate static leaderboard into dist/`);
 }
 
@@ -669,6 +694,8 @@ if (!cmd || cmd === '-h' || cmd === '--help') {
   await runMcpStdioServer(REPO_ROOT);
 } else if (cmd === 'extract-icons') {
   await cmdExtractIcons(flags);
+} else if (cmd === 'probe-signals') {
+  await cmdProbeSignals(flags);
 } else if (cmd === 'build-site') {
   await cmdBuildSite();
 } else {

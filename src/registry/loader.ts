@@ -1,7 +1,18 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parse as parseYaml } from 'yaml';
-import type { AppSpec, AssayReport, CategorySpec } from '../schema/types.ts';
+import type { AppSignals, AppSpec, AssayReport, CategorySpec, SignalsDataset } from '../schema/types.ts';
+
+export async function loadSignals(repoRoot: string): Promise<Map<string, AppSignals>> {
+  const path = join(repoRoot, 'results', 'signals.json');
+  try {
+    const raw = await readFile(path, 'utf8');
+    const parsed = JSON.parse(raw) as SignalsDataset;
+    return new Map(Object.entries(parsed.byApp ?? {}));
+  } catch {
+    return new Map();
+  }
+}
 
 export async function loadCategories(repoRoot: string): Promise<CategorySpec[]> {
   const dir = join(repoRoot, 'categories');

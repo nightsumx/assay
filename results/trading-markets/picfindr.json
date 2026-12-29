@@ -2,35 +2,41 @@
   "schemaVersion": 1,
   "appId": "picfindr",
   "category": "trading-markets",
-  "measuredAt": "2026-12-29T04:21:10.373Z",
+  "measuredAt": "2026-12-29T18:00:37.045Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
+  "hostMacOS": "15.7.3",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/PicFindr.app (cask:picfindr)",
-    "bundleId": "com.softorino.beamer",
-    "version": "2",
-    "shortVersion": "4.1.20",
-    "minMacOS": "10.15",
+    "bundleId": "com.softorino.picfindr",
+    "version": "1.6.13",
+    "shortVersion": "1.6.13",
+    "minMacOS": "11.0",
     "isAgentDaemon": false,
-    "logicalBytes": 32025968,
-    "physicalBytes": 32604160,
-    "fileCount": 253,
-    "arch": "x86_64",
+    "logicalBytes": 29218573,
+    "physicalBytes": 29937664,
+    "fileCount": 315,
+    "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
       "AppKit"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
-    "sandboxed": false,
+    "sandboxed": true,
     "signerAuthority": "Developer ID Application: Softorino Inc. (7D85YS7677)",
-    "staticTelemetrySdks": [],
+    "staticTelemetrySdks": [
+      "Segment"
+    ],
     "autoUpdaters": [
       "Sparkle"
     ],
     "embeddedFrameworks": [
-      "Sparkle.framework"
+      "Sparkle.framework",
+      "UCore.framework",
+      "UFoundation.framework",
+      "ULCore.framework",
+      "uanalytics.framework"
     ],
     "loginItems": [],
     "privilegedHelpers": []

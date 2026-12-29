@@ -1,4 +1,4 @@
-import type { AppSpec, AssayReport, CategorySpec, ParetoEntry } from '../schema/types.ts';
+import type { AppSignals, AppSpec, AssayReport, CategorySpec, ParetoEntry } from '../schema/types.ts';
 import { assessLockInRisk, type LockInAssessment } from '../scoring/lockin.ts';
 import { computeParetoFrontier } from '../scoring/pareto.ts';
 
@@ -8,6 +8,7 @@ export interface RecallRecord {
   report: AssayReport;
   pareto: ParetoEntry;
   lockIn: LockInAssessment | null;
+  signals?: AppSignals | null;
 }
 
 export interface ParsedConstraint {
@@ -157,6 +158,8 @@ export function parseUserQuery(rawQuery: string, records: RecallRecord[], explic
   addFlag('noSubscription', 'No Subscription (Free / Buyout)', /(不要订阅|非订阅|买断|一次性|免费|no\s*sub|one-time|buyout|free)/i, 'hard');
   addFlag('lowLockIn', 'Low Lock-in / Future-Proof', /(未来.*收费|收费.*概率|不锁死|防锁死|不割韭菜|数据所有权|可迁移|永不跑路|low\s*lock[\s-]?in|no\s*lock[\s-]?in|future[\s-]?proof|own\s*my\s*data)/i, 'hard');
   addFlag('offline', '100% Offline / No Account', /(离线|免登录|不登录|不用账号|纯本地|offline|no\s*account|no\s*login|local[\s-]?only)/i, 'hard');
+  addFlag('popular', 'High Adoption / Popular', /(热门|主流|用户多|用户量|装机量|口碑|popular|mainstream|widely\s*used|high\s*adoption)/i, 'prefer');
+  addFlag('activeMaintenance', 'Actively Maintained', /(活跃|高频更新|发版频繁|持续维护|经常更新|不要停更|别停更|没停更|active|actively\s*maintained|frequently\s*updated|well[\s-]?maintained)/i, 'hard');
 
   // 5. Category-expert constraints
   if (categoryId === 'notes' || !categoryId) {
@@ -188,7 +191,7 @@ export function parseUserQuery(rawQuery: string, records: RecallRecord[], explic
 }
 
 function evaluateRecord(rec: RecallRecord, parsed: ParsedQuery): RecallMatch {
-  const { app, report, pareto, lockIn } = rec;
+  const { app, report, pareto, lockIn, signals } = rec;
   const size = mb(report.bundle.logicalBytes);
   const ram = ramMB(report);
   const telCount = report.bundle.staticTelemetrySdks.length;
@@ -282,6 +285,38 @@ function evaluateRecord(rec: RecallRecord, parsed: ParsedQuery): RecallMatch {
       ok ? 'pass' : noAcct ? 'partial' : 'fail',
       noAcct ? 'No account required' : 'Account / cloud required'
     );
+  }
+  if (parsed.flags.popular) {
+    const inst = signals?.brewInstalls365d ?? null;
+    const stars = signals?.githubStars ?? null;
+    if (inst == null && stars == null) {
+      push('popular', 'High Adoption / Popular', 'partial', 'No install / star signal');
+    } else {
+      const ok = (inst != null && inst >= 10_000) || (stars != null && stars >= 5_000);
+      const part = (inst != null && inst >= 1_500) || (stars != null && stars >= 1_000);
+      const parts = [
+        inst != null ? `${inst.toLocaleString()} brew/yr` : null,
+        stars != null ? `★ ${stars.toLocaleString()}` : null,
+      ].filter(Boolean);
+      push('popular', 'High Adoption / Popular', ok ? 'pass' : part ? 'partial' : 'fail', parts.join(' · '));
+    }
+  }
+  if (parsed.flags.activeMaintenance) {
+    if (!signals || (signals.releases1y == null && !signals.deprecated && !signals.disabled)) {
+      push('activeMaintenance', 'Actively Maintained', 'partial', 'Release cadence unmeasured');
+    } else if (signals.deprecated || signals.disabled) {
+      push('activeMaintenance', 'Actively Maintained', 'fail', signals.disabled ? 'Disabled in Homebrew' : 'Deprecated');
+    } else {
+      const r1y = signals.releases1y ?? 0;
+      const ok = signals.status === 'active' || r1y >= 4;
+      const part = signals.status === 'regular' || r1y >= 1;
+      push(
+        'activeMaintenance',
+        'Actively Maintained',
+        ok ? 'pass' : part ? 'partial' : 'fail',
+        `${r1y}/yr${signals.lastReleaseAt ? ` · last ${signals.lastReleaseAt}` : ''}`
+      );
+    }
   }
 
   // Notes expert checks
@@ -402,8 +437,9 @@ function evaluateRecord(rec: RecallRecord, parsed: ParsedQuery): RecallMatch {
   const ramBonus = ram != null ? Math.max(0, 8 - Math.log10(Math.max(10, ram)) * 2.5) : 0;
   const telPenalty = telCount * 8;
   const lockInBonus = lockIn ? (lockIn.level === 'low' ? 6 : lockIn.level === 'medium' ? 2 : -4) : 0;
+  const maintPenalty = signals?.disabled || signals?.deprecated ? 12 : signals?.status === 'dormant' ? 5 : 0;
 
-  const score = Number((normalizedConstraint + paretoBonus + capBonus + sizeBonus + ramBonus + lockInBonus - telPenalty).toFixed(2));
+  const score = Number((normalizedConstraint + paretoBonus + capBonus + sizeBonus + ramBonus + lockInBonus - telPenalty - maintPenalty).toFixed(2));
   return { record: rec, score, passed, total: checks.length, checks };
 }
 
@@ -420,7 +456,7 @@ export function buildGroundedPrompt(parsed: ParsedQuery, topMatches: RecallMatch
   ];
 
   for (const m of topMatches.slice(0, 8)) {
-    const { app, report, pareto, lockIn } = m.record;
+    const { app, report, pareto, lockIn, signals } = m.record;
     const size = mb(report.bundle.logicalBytes);
     const ram = ramMB(report);
     const tel = report.bundle.staticTelemetrySdks.length === 0
@@ -430,8 +466,14 @@ export function buildGroundedPrompt(parsed: ParsedQuery, topMatches: RecallMatch
       ? Object.entries(app.expert.rubric).map(([k, v]) => `${k}=${v}`).join(', ')
       : '';
     const lockStr = lockIn ? `lockIn=${lockIn.level} (${lockIn.factors.join('; ')})` : '';
+    const sigParts = [
+      signals?.brewInstalls365d != null ? `brew365d=${signals.brewInstalls365d.toLocaleString()}` : null,
+      signals?.githubStars != null ? `ghStars=${signals.githubStars.toLocaleString()}` : null,
+      signals?.releases1y != null ? `releases1y=${signals.releases1y}${signals.lastReleaseAt ? ` (last ${signals.lastReleaseAt})` : ''}` : null,
+      signals?.status ? `status=${signals.status}` : null,
+    ].filter(Boolean);
     lines.push(
-      `- ${app.name} [${app.category}] | ${report.bundle.runtimeStack} | ${size} MB disk | ${ram != null ? `${ram} MB VM RAM` : 'VM RAM unmeasured'} | ${tel} | ${app.pricing} (${app.priceNote}) | caps=${pareto.capabilityCount}/${pareto.capabilityTotal}${pareto.isParetoOptimal ? ' (Pareto optimal)' : ''}`
+      `- ${app.name} [${app.category}] | ${report.bundle.runtimeStack} | ${size} MB disk | ${ram != null ? `${ram} MB VM RAM` : 'VM RAM unmeasured'} | ${tel} | ${app.pricing} (${app.priceNote}) | caps=${pareto.capabilityCount}/${pareto.capabilityTotal}${pareto.isParetoOptimal ? ' (Pareto optimal)' : ''}${sigParts.length ? ` | ${sigParts.join(', ')}` : ''}`
     );
     if (app.expert?.summary) lines.push(`  Summary: ${app.expert.summary}`);
     if (rubricStr) lines.push(`  Rubric: ${rubricStr}`);
@@ -484,7 +526,8 @@ export function recommendFromRecords(
 export function buildRecallRecords(
   categories: CategorySpec[],
   appsByCat: Map<string, AppSpec[]>,
-  reportsByCat: Map<string, Map<string, AssayReport>>
+  reportsByCat: Map<string, Map<string, AssayReport>>,
+  signalsByApp?: Map<string, AppSignals>
 ): RecallRecord[] {
   const out: RecallRecord[] = [];
   for (const cat of categories) {
@@ -502,6 +545,7 @@ export function buildRecallRecords(
         report,
         pareto: p,
         lockIn: assessLockInRisk(app),
+        signals: signalsByApp?.get(`${cat.id}/${app.id}`) ?? null,
       });
     }
   }

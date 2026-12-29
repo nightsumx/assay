@@ -162,6 +162,48 @@ export interface AssayReport {
   categoryMetrics: Record<string, number | null>;
 }
 
+export type MaintenanceStatus =
+  | 'active'
+  | 'regular'
+  | 'slow'
+  | 'dormant'
+  | 'deprecated'
+  | 'disabled';
+
+export interface AppSignals {
+  brewInstalls30d: number | null;
+  brewInstalls90d: number | null;
+  brewInstalls365d: number | null;
+  brewRank365d: number | null;
+  githubRepo: string | null;
+  githubStars: number | null;
+  githubForks: number | null;
+  githubArchived: boolean | null;
+  releases1y: number | null;
+  releases2y: number | null;
+  cadenceDays: number | null;
+  lastReleaseAt: string | null;
+  releaseSource: 'brew-cask' | 'github-releases' | null;
+  deprecated: boolean;
+  disabled: boolean;
+  autoUpdates: boolean | null;
+  status: MaintenanceStatus | null;
+}
+
+export interface SignalsDataset {
+  schemaVersion: 1;
+  measuredAt: string;
+  sources: {
+    brewAnalytics30d: string;
+    brewAnalytics90d: string;
+    brewAnalytics365d: string;
+    brewCaskGitSince: string;
+    githubGraphql: boolean;
+  };
+  /** Keyed by `<category>/<appId>` */
+  byApp: Record<string, AppSignals>;
+}
+
 export interface ParetoEntry {
   appId: string;
   name: string;

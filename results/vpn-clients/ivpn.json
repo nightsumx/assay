@@ -2,32 +2,42 @@
   "schemaVersion": 1,
   "appId": "ivpn",
   "category": "vpn-clients",
-  "measuredAt": "2026-12-29T04:12:21.141Z",
+  "measuredAt": "2026-12-29T18:00:48.982Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
+  "hostMacOS": "15.7.3",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/IVPN.app (cask:ivpn)",
-    "bundleId": "net.ivpn.client.uninstaller",
-    "version": "3.0.0",
-    "shortVersion": "3.0.0",
-    "minMacOS": null,
-    "isAgentDaemon": false,
-    "logicalBytes": 59344,
-    "physicalBytes": 65536,
-    "fileCount": 3,
+    "bundleId": "com.electron.ivpn-ui",
+    "version": "3.17.1",
+    "shortVersion": "3.17.1",
+    "minMacOS": "12.0",
+    "isAgentDaemon": true,
+    "logicalBytes": 382473549,
+    "physicalBytes": 382701568,
+    "fileCount": 102,
     "arch": "arm64",
-    "runtimeStack": "native-swift-objc",
+    "runtimeStack": "electron",
     "stackEvidence": [
-      "Cocoa / CoreFoundation"
+      "Electron Framework.framework",
+      "app.asar"
     ],
     "codeSigned": true,
     "hardenedRuntime": true,
     "sandboxed": false,
     "signerAuthority": "Developer ID Application: Privatus Limited (WQXXM75BYN)",
-    "staticTelemetrySdks": [],
-    "autoUpdaters": [],
-    "embeddedFrameworks": [],
+    "staticTelemetrySdks": [
+      "Sentry"
+    ],
+    "autoUpdaters": [
+      "Squirrel"
+    ],
+    "embeddedFrameworks": [
+      "Electron Framework.framework",
+      "Mantle.framework",
+      "ReactiveObjC.framework",
+      "Squirrel.framework"
+    ],
     "loginItems": [],
     "privilegedHelpers": []
   },

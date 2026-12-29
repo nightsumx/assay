@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "oversight",
   "category": "firewalls-privacy",
-  "measuredAt": "2026-12-29T04:05:55.059Z",
+  "measuredAt": "2026-12-29T17:59:23.263Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
+  "hostMacOS": "15.7.3",
   "mode": "local-static",
   "bundle": {
     "appPath": "/Applications/OverSight.app (cask:oversight)",
-    "bundleId": "com.objective-see.oversight.installer",
+    "bundleId": "com.objective-see.oversight",
     "version": "2.4.0",
     "shortVersion": "2.4.0",
     "minMacOS": "12.0",
-    "isAgentDaemon": false,
-    "logicalBytes": 5155856,
-    "physicalBytes": 5308416,
-    "fileCount": 56,
+    "isAgentDaemon": true,
+    "logicalBytes": 3231614,
+    "physicalBytes": 3338240,
+    "fileCount": 38,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
@@ -29,9 +29,7 @@
     "autoUpdaters": [],
     "embeddedFrameworks": [],
     "loginItems": [],
-    "privilegedHelpers": [
-      "com.objective-see.oversight.uninstallHelper"
-    ]
+    "privilegedHelpers": []
   },
   "runtime": {
     "measuredInVm": false,
