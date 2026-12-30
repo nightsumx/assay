@@ -160,6 +160,9 @@ export function parseUserQuery(rawQuery: string, records: RecallRecord[], explic
   addFlag('offline', '100% Offline / No Account', /(离线|免登录|不登录|不用账号|纯本地|offline|no\s*account|no\s*login|local[\s-]?only)/i, 'hard');
   addFlag('popular', 'High Adoption / Popular', /(热门|主流|用户多|用户量|装机量|口碑|popular|mainstream|widely\s*used|high\s*adoption)/i, 'prefer');
   addFlag('activeMaintenance', 'Actively Maintained', /(活跃|高频更新|发版频繁|持续维护|经常更新|不要停更|别停更|没停更|active|actively\s*maintained|frequently\s*updated|well[\s-]?maintained)/i, 'hard');
+  addFlag('indieMaker', 'Indie / Solo Developer', /(个人开发|个人作品|独立开发|独立作者|indie|solo\s*dev)/i, 'prefer');
+  addFlag('teamMaker', 'Team / Company Backed', /(团队开发|公司维护|大厂|企业级|team[\s-]?backed|company[\s-]?backed)/i, 'prefer');
+  addFlag('matureApp', 'Mature / Battle-Tested', /(老牌|成熟稳定|多年历史|veteran|mature|battle[\s-]?tested)/i, 'prefer');
 
   // 5. Category-expert constraints
   if (categoryId === 'notes' || !categoryId) {
@@ -318,6 +321,33 @@ function evaluateRecord(rec: RecallRecord, parsed: ParsedQuery): RecallMatch {
       );
     }
   }
+  if (parsed.flags.indieMaker) {
+    const mk = signals?.makerType;
+    push(
+      'indieMaker',
+      'Indie / Solo Developer',
+      mk === 'indie' ? 'pass' : mk == null ? 'partial' : 'fail',
+      mk ? `${mk}${signals?.makerEntity ? ` (${signals.makerEntity})` : ''}` : 'Unverified'
+    );
+  }
+  if (parsed.flags.teamMaker) {
+    const mk = signals?.makerType;
+    push(
+      'teamMaker',
+      'Team / Company Backed',
+      mk === 'team' ? 'pass' : mk == null ? 'partial' : 'fail',
+      mk ? `${mk}${signals?.makerEntity ? ` (${signals.makerEntity})` : ''}` : 'Unverified'
+    );
+  }
+  if (parsed.flags.matureApp) {
+    const y = signals?.bornYear ?? null;
+    push(
+      'matureApp',
+      'Mature / Battle-Tested',
+      y == null ? 'partial' : y <= 2020 ? 'pass' : y <= 2022 ? 'partial' : 'fail',
+      y != null ? `Born ${signals?.bornSource === 'brew-cask' ? '≤' : ''}${y}` : 'Unverified'
+    );
+  }
 
   // Notes expert checks
   if (parsed.flags.notes_plain_files) {
@@ -470,6 +500,9 @@ export function buildGroundedPrompt(parsed: ParsedQuery, topMatches: RecallMatch
       signals?.brewInstalls365d != null ? `brew365d=${signals.brewInstalls365d.toLocaleString()}` : null,
       signals?.githubStars != null ? `ghStars=${signals.githubStars.toLocaleString()}` : null,
       signals?.releases1y != null ? `releases1y=${signals.releases1y}${signals.lastReleaseAt ? ` (last ${signals.lastReleaseAt})` : ''}` : null,
+      signals?.bornYear != null ? `born=${signals.bornSource === 'brew-cask' ? '<=' : ''}${signals.bornYear}` : null,
+      signals?.makerType ? `maker=${signals.makerType}${signals.makerEntity ? `(${signals.makerEntity})` : ''}` : null,
+      app.openSource ? `source=open-source${signals?.licenseSpdx ? `(${signals.licenseSpdx})` : ''}` : 'source=closed',
       signals?.status ? `status=${signals.status}` : null,
     ].filter(Boolean);
     lines.push(
@@ -497,8 +530,15 @@ export function recommendFromRecords(
 
   if (parsed.compareAppIds.length >= 2) {
     const idSet = new Set(parsed.compareAppIds);
-    const matched = records.filter((r) => idSet.has(r.app.id));
-    if (matched.length > 0) pool = matched;
+    const byId = new Map<string, RecallRecord>();
+    for (const r of records) {
+      if (!idSet.has(r.app.id)) continue;
+      const prev = byId.get(r.app.id);
+      if (!prev || (parsed.categoryId && r.category.id === parsed.categoryId && prev.category.id !== parsed.categoryId)) {
+        byId.set(r.app.id, r);
+      }
+    }
+    if (byId.size > 0) pool = [...byId.values()];
   } else if (parsed.categoryId) {
     const inCat = records.filter((r) => r.category.id === parsed.categoryId);
     if (inCat.length > 0) pool = inCat;

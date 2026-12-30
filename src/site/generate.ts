@@ -12,9 +12,11 @@ import type {
   AppSignals,
   AppSpec,
   AssayReport,
+  BornSource,
   CategorySpec,
   LockInRiskLevel,
   MaintenanceStatus,
+  MakerType,
   ParetoEntry,
   RuntimeStack,
 } from '../schema/types.ts';
@@ -76,9 +78,15 @@ export interface SiteIndexRow {
   lastRel?: string | null;
   st?: MaintenanceStatus | null;
   dep?: boolean;
+  born?: number | null;
+  bornSrc?: BornSource | null;
+  maker?: MakerType | null;
+  makerEnt?: string | null;
+  lic?: string | null;
   lockIn?: LockInRiskLevel;
   lockFactors?: string[];
   summary?: string;
+  summaryZh?: string;
   rubric?: Record<string, string>;
   capMap?: Record<string, boolean>;
 }
@@ -216,44 +224,44 @@ function buildHtmlShell(meta: {
 <style>
   :root[data-theme="light"] {
     color-scheme: light;
-    /* Filo Light (apple.com two-step grey, borderless) */
     --bg-main: #ffffff;
-    --bg-side: #f5f5f7;
-    --fill: #f5f5f7;
-    --fill-hover: #eaeaf0;
-    --hover: rgba(29, 29, 31, 0.045);
-    --inset: #ffffff;
+    --bg-side: #f6f7f9;
+    --surface: #ffffff;
+    --surface-2: #f8f9fb;
+    --fill: #f3f4f7;
+    --fill-hover: #e9ecf2;
+    --hover: #f5f7fb;
+    --inset: #f8f9fc;
     --seg-active: #ffffff;
-    --seg-shadow: 0 1px 3px rgba(0, 0, 0, 0.10), 0 0 0 0.5px rgba(0, 0, 0, 0.04);
-    --sep: #e8e8ed;
-    --line: #e8e8ed;
-    --field-border: #d2d2d7;
+    --seg-shadow: 0 1px 3px rgba(0, 0, 0, 0.09), 0 0 0 0.5px rgba(0, 0, 0, 0.05);
+    --sep: #e6e8ee;
+    --line: #e4e7ee;
+    --field-border: #d0d4de;
     --float-shadow: 0 6px 20px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
-    --fg: #1d1d1f;
-    --fg-2: #39393d;
-    --muted: #6e6e73;
-    --comment: #86868b;
+    --fg: #14161a;
+    --fg-2: #343842;
+    --muted: #646b7a;
+    --comment: #858d9e;
     --accent: #0071e3;
-    --accent-hover: #0076df;
-    --accent-text: #0071e3;
+    --accent-hover: #0066cc;
+    --accent-text: #0066cc;
     --accent-bg: rgba(0, 113, 227, 0.10);
-    /* Damped semantic hues (Filo LIGHT_CHROMA philosophy) */
-    --good: #2d8a4e;
-    --good-bg: rgba(45, 138, 78, 0.10);
-    --sky: #1e78c8;
-    --sky-bg: rgba(30, 120, 200, 0.10);
-    --warn: #b86a19;
-    --warn-bg: rgba(184, 106, 25, 0.10);
-    --danger: #c6433d;
-    --danger-bg: rgba(198, 67, 61, 0.10);
+    --good: #1f8a4c;
+    --good-bg: rgba(31, 138, 76, 0.10);
+    --sky: #1677c8;
+    --sky-bg: rgba(22, 119, 200, 0.10);
+    --warn: #b46514;
+    --warn-bg: rgba(180, 101, 20, 0.10);
+    --danger: #c83e37;
+    --danger-bg: rgba(200, 62, 55, 0.10);
     --violet: #6d55c7;
-    --bar-good: #2bb673;
-    --bar-sky: #2f9ce6;
+    --bar-good: #22b56e;
+    --bar-sky: #2896e4;
     --bar-warn: #e59a24;
     --bar-danger: #df5c6b;
     --bar-violet: #8b74e8;
-    --bar-muted: #9a9ea8;
-    --grid: #e2e2e8;
+    --bar-muted: #9aa0ad;
+    --grid: #e2e5ec;
     --scrollbar: rgba(0, 0, 0, 0.16);
     --scrollbar-hover: rgba(0, 0, 0, 0.28);
     --mark-bg: #131a28;
@@ -261,35 +269,36 @@ function buildHtmlShell(meta: {
   }
   :root[data-theme="dark"] {
     color-scheme: dark;
-    /* Filo Dark (Obsidian Activity Board: #111216 canvas, #0b0c0f side, rgba(255,255,255,0.065) cards) */
-    --bg-main: #111216;
-    --bg-side: #0b0c0f;
-    --fill: rgba(255, 255, 255, 0.065);
-    --fill-hover: rgba(255, 255, 255, 0.11);
-    --hover: rgba(255, 255, 255, 0.055);
-    --inset: rgba(0, 0, 0, 0.34);
-    --seg-active: #171920;
-    --seg-shadow: 0 0 0 1px #2c303e, 0 1px 2px rgba(0, 0, 0, 0.35);
-    --sep: #252834;
-    --line: rgba(255, 255, 255, 0.07);
-    --field-border: #323645;
-    --float-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.35);
-    --fg: #eceef2;
-    --fg-2: #d6dae2;
-    --muted: #8b91a0;
-    --comment: #7d8494;
-    --accent: #3574f0;
-    --accent-hover: #4682fa;
-    --accent-text: #6ea0ff;
-    --accent-bg: rgba(53, 116, 240, 0.16);
+    --bg-main: #0b0c10;
+    --bg-side: #07080b;
+    --surface: #111319;
+    --surface-2: #161922;
+    --fill: #141720;
+    --fill-hover: #1d2230;
+    --hover: #171b25;
+    --inset: #090b0f;
+    --seg-active: #1f2433;
+    --seg-shadow: 0 0 0 1px #2d3347, 0 1px 2px rgba(0, 0, 0, 0.45);
+    --sep: #1f2330;
+    --line: #1c202d;
+    --field-border: #2e3448;
+    --float-shadow: 0 14px 40px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.4);
+    --fg: #f2f4f8;
+    --fg-2: #cfd5e2;
+    --muted: #8c95aa;
+    --comment: #6e778c;
+    --accent: #3b82f6;
+    --accent-hover: #4f90fa;
+    --accent-text: #6ea8ff;
+    --accent-bg: rgba(59, 130, 246, 0.16);
     --good: #34d399;
-    --good-bg: rgba(52, 211, 153, 0.13);
+    --good-bg: rgba(16, 185, 129, 0.14);
     --sky: #38bdf8;
-    --sky-bg: rgba(56, 189, 248, 0.13);
+    --sky-bg: rgba(14, 165, 233, 0.14);
     --warn: #fbbf24;
-    --warn-bg: rgba(251, 191, 36, 0.13);
+    --warn-bg: rgba(245, 158, 11, 0.14);
     --danger: #fb7185;
-    --danger-bg: rgba(251, 113, 133, 0.13);
+    --danger-bg: rgba(244, 63, 94, 0.14);
     --violet: #a78bfa;
     --bar-good: #34d399;
     --bar-sky: #38bdf8;
@@ -297,11 +306,11 @@ function buildHtmlShell(meta: {
     --bar-danger: #fb7185;
     --bar-violet: #a78bfa;
     --bar-muted: #64748b;
-    --grid: #252834;
+    --grid: #1f2330;
     --scrollbar: rgba(255, 255, 255, 0.14);
-    --scrollbar-hover: rgba(255, 255, 255, 0.24);
-    --mark-bg: #1c2230;
-    --mark-fg: #eceef2;
+    --scrollbar-hover: rgba(255, 255, 255, 0.26);
+    --mark-bg: #171c28;
+    --mark-fg: #f2f4f8;
   }
   * { box-sizing: border-box; }
   html, body {
@@ -473,63 +482,57 @@ function buildHtmlShell(meta: {
     font: inherit; font-size: 12.5px; height: 30px; padding: 0 10px; border-radius: 8px; cursor: pointer;
   }
 
-  /* Activity Board KPI Stat Grid (exact Filo Stat primitive) */
-  .kpi-grid {
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px; margin-bottom: 12px;
-  }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 10px; }
   .stat-card {
-    display: flex; flex-direction: column; gap: 3px; min-width: 0;
-    border-radius: 12px; background: var(--fill); padding: 13px 16px;
+    display: flex; flex-direction: column; gap: 2px; min-width: 0;
+    border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: 11px 14px;
   }
-  .stat-lbl { font-size: 12.5px; color: var(--comment); line-height: 1.3; }
+  .stat-lbl { font-size: 12px; color: var(--muted); line-height: 1.3; }
   .stat-val {
-    font-size: 22px; font-weight: 520; line-height: 28px;
+    font-size: 21px; font-weight: 560; line-height: 26px;
     letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--fg);
   }
   .stat-val.good { color: var(--good); }
   .stat-val.sky { color: var(--sky); }
-  .stat-note { font-size: 12px; line-height: 16px; color: var(--comment); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .stat-note { font-size: 11.5px; line-height: 16px; color: var(--comment); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  /* Activity Board Stacked Distribution Strip (exact Filo Activity stacked bar + legend dots) */
   .stack-strip {
-    border-radius: 12px; background: var(--fill); padding: 11px 16px;
-    margin-bottom: 14px; display: flex; flex-direction: column; gap: 8px;
+    border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: 9px 14px;
+    margin-bottom: 10px; display: flex; flex-direction: column; gap: 7px;
   }
   .stack-strip-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .stack-legend { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .stack-leg-item {
     display: inline-flex; align-items: center; gap: 6px;
-    font-size: 11.5px; color: var(--comment); font-variant-numeric: tabular-nums;
+    font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums;
   }
-  .stack-leg-item b { color: var(--fg-2); font-weight: 500; }
-  .leg-dot { width: 8px; height: 8px; border-radius: 99px; flex: 0 0 8px; display: inline-block; }
+  .stack-leg-item b { color: var(--fg); font-weight: 540; }
+  .leg-dot { width: 7px; height: 7px; border-radius: 99px; flex: 0 0 7px; display: inline-block; }
   .stack-meter {
-    display: flex; height: 6px; width: 100%; gap: 2px;
+    display: flex; height: 5px; width: 100%; gap: 2px;
     border-radius: 99px; overflow: hidden; background: var(--sep);
   }
   .stack-seg { height: 100%; transition: width 220ms ease; min-width: 3px; }
 
-  /* Ask Assay Grounded AI Recall Panel (Filo borderless Panel) */
   .ask-box {
-    background: var(--fill); border-radius: 12px;
-    padding: 12px 14px; margin-bottom: 20px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 10px 12px; margin-bottom: 16px;
   }
   .ask-row { display: flex; align-items: center; gap: 8px; }
   .ask-ico { width: 15px; height: 15px; color: var(--accent-text); flex: 0 0 auto; }
   .ask-in {
     flex: 1; min-width: 0; height: 34px; appearance: none; outline: none;
-    border: 1px solid var(--line);
+    border: 1px solid var(--sep);
     background: var(--inset); color: var(--fg);
-    padding: 0 12px; border-radius: 9px; font: inherit; font-size: 13px;
+    padding: 0 12px; border-radius: 8px; font: inherit; font-size: 13px;
     transition: border-color 110ms ease;
   }
   .ask-in::placeholder { color: var(--comment); }
-  .ask-in:focus { border-color: color-mix(in srgb, var(--accent) 55%, transparent); }
+  .ask-in:focus { border-color: var(--field-border); }
   .ask-go {
     appearance: none; border: none; background: var(--accent); color: #fff;
     font: inherit; font-size: 12.5px; font-weight: 520; height: 34px; padding: 0 14px;
-    border-radius: 9px; cursor: pointer; white-space: nowrap; transition: background 110ms ease;
+    border-radius: 8px; cursor: pointer; white-space: nowrap; transition: background 110ms ease;
   }
   .ask-go:hover { background: var(--accent-hover); }
   .ask-clr {
@@ -539,11 +542,11 @@ function buildHtmlShell(meta: {
   .ask-clr:hover { background: var(--hover); color: var(--fg); }
   .ask-presets { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
   .ask-preset {
-    appearance: none; border: none; background: var(--hover); color: var(--muted);
-    font: inherit; font-size: 11.5px; padding: 4px 9px; border-radius: 6px; cursor: pointer;
-    transition: background 100ms ease, color 100ms ease;
+    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
+    font: inherit; font-size: 11.5px; padding: 3px 9px; border-radius: 6px; cursor: pointer;
+    transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
   }
-  .ask-preset:hover { background: var(--fill-hover); color: var(--fg); }
+  .ask-preset:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
   .ask-panel { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--sep); }
   .ask-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
   .ask-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -589,15 +592,14 @@ function buildHtmlShell(meta: {
   .sec-title { margin: 0; font-size: 16px; font-weight: 520; color: var(--fg); letter-spacing: -0.015em; }
   .sec-sub { font-size: 12.5px; color: var(--comment); }
 
-  .toolbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
-  /* Filo Choice chip: flat borderless fill, subtle blue tint when active */
+  .toolbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
   .flt-btn {
-    appearance: none; border: none; background: var(--fill); color: var(--fg-2);
-    font: inherit; font-size: 12.5px; height: 28px; padding: 0 11px; border-radius: 7px;
-    cursor: pointer; transition: background 100ms ease, color 100ms ease;
+    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
+    font: inherit; font-size: 12.5px; height: 28px; padding: 0 10px; border-radius: 7px;
+    cursor: pointer; transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
   }
-  .flt-btn:hover { background: var(--fill-hover); color: var(--fg); }
-  .flt-btn.on { background: var(--accent-bg); color: var(--accent-text); font-weight: 520; }
+  .flt-btn:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
+  .flt-btn.on { background: var(--accent-bg); border-color: color-mix(in srgb, var(--accent) 42%, transparent); color: var(--accent-text); font-weight: 520; }
 
   .cap-bar {
     display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 10px;
@@ -605,42 +607,43 @@ function buildHtmlShell(meta: {
   }
   .cap-bar-lbl { font-size: 12px; color: var(--comment); margin-right: 2px; }
   .cap-flt {
-    appearance: none; border: none; background: var(--fill); color: var(--fg-2);
-    font: inherit; font-size: 12px; height: 26px; padding: 0 10px; border-radius: 6px; cursor: pointer;
-    transition: background 100ms ease, color 100ms ease;
+    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
+    font: inherit; font-size: 12px; height: 25px; padding: 0 9px; border-radius: 6px; cursor: pointer;
+    transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
   }
-  .cap-flt:hover { background: var(--fill-hover); color: var(--fg); }
-  .cap-flt.on { background: var(--accent-bg); color: var(--accent-text); font-weight: 520; }
+  .cap-flt:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
+  .cap-flt.on { background: var(--accent-bg); border-color: color-mix(in srgb, var(--accent) 42%, transparent); color: var(--accent-text); font-weight: 520; }
   .cap-clr {
     margin-left: auto; appearance: none; border: none; background: transparent; color: var(--comment);
     font: inherit; font-size: 12px; cursor: pointer; padding: 3px 8px; border-radius: 6px;
   }
   .cap-clr:hover { color: var(--fg); background: var(--hover); }
 
-  /* Borderless Filo SettingsCard / ProjectList Table Sheet */
   [hidden] { display: none !important; }
-  .sheet { background: var(--fill); border-radius: 12px; overflow: hidden; }
-  .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; }
+  .sheet { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; overflow: hidden; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--sep) transparent; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; }
   thead th {
-    text-align: left; font-weight: 500; font-size: 11.5px; color: var(--comment);
-    padding: 10px 6px; background: transparent; border-bottom: 1px solid var(--sep);
+    text-align: left; font-weight: 520; font-size: 11.5px; color: var(--muted);
+    padding: 10px 9px; background: var(--surface-2); border-bottom: 1px solid var(--sep);
     user-select: none; white-space: nowrap;
   }
   thead th:first-child, td:first-child { padding-left: 14px; }
   thead th:last-child, td:last-child { padding-right: 14px; }
+  thead th:first-child { position: sticky; left: 0; z-index: 3; background: var(--surface-2); box-shadow: 1px 0 0 var(--sep); }
+  tbody .data-row td { background: var(--surface); transition: background 90ms ease; }
+  tbody .data-row td:first-child { position: sticky; left: 0; z-index: 2; box-shadow: 1px 0 0 var(--sep); }
+  tbody .data-row:hover td, tbody .data-row:focus td { background: var(--hover); }
+  tbody .data-row.open td { background: var(--fill-hover); }
+  tbody .data-row.ask-hit td { background: color-mix(in srgb, var(--accent-bg) 55%, var(--surface)); }
   th.sortable { cursor: pointer; transition: color 100ms ease; }
   th.sortable:hover, th.sortable.active { color: var(--fg); }
-  td { padding: 10px 6px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--sep); color: var(--fg-2); }
-  .price-cell { max-width: 108px; overflow: hidden; text-overflow: ellipsis; }
+  td { padding: 10px 9px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--sep); color: var(--fg-2); }
   tbody tr:last-child td { border-bottom: none; }
   .num { text-align: right; }
 
-  .data-row { cursor: pointer; transition: background 90ms ease; }
-  .data-row:hover { background: var(--hover); }
-  .data-row:focus { outline: none; background: var(--hover); }
-  .data-row.open { background: var(--fill-hover); }
-  .data-row.ask-hit { background: color-mix(in srgb, var(--accent-bg) 55%, transparent); }
+  .data-row { cursor: pointer; }
+  .data-row:focus { outline: none; }
 
   .col-app { display: flex; align-items: center; gap: 10px; }
   .app-ico-wrap { position: relative; width: 24px; height: 24px; flex: 0 0 24px; }
@@ -692,7 +695,7 @@ function buildHtmlShell(meta: {
   .dim-dot.s0 { background: var(--bar-warn); }
   .dim-t3 { color: var(--fg); font-weight: 480; }
   .dim-t2 { color: var(--fg-2); }
-  .dim-t1 { color: var(--comment); }
+  .dim-t1 { color: var(--muted); }
   .dim-t0 { color: var(--warn); }
   .stack-sub { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; margin-left: 6px; }
   .stack-sub.good { color: var(--good); }
@@ -710,7 +713,7 @@ function buildHtmlShell(meta: {
   .pill-warn { background: var(--warn-bg); color: var(--warn); }
   .pill-danger { background: var(--danger-bg); color: var(--danger); max-width: 158px; overflow: hidden; text-overflow: ellipsis; }
   .pill-txt { overflow: hidden; text-overflow: ellipsis; }
-  .pill-muted { background: var(--hover); color: var(--comment); }
+  .pill-muted { background: transparent; color: var(--muted); padding: 2px 0; font-weight: 450; }
 
   /* Quiet ghost action buttons (Filo table action discipline) */
   .act-cell { display: inline-flex; justify-content: flex-end; align-items: center; gap: 4px; }
@@ -724,7 +727,7 @@ function buildHtmlShell(meta: {
 
   /* Inline X-Ray expansion (inset Filo detail drawer) */
   .detail-row td { padding: 0; white-space: normal; background: var(--inset); border-bottom: 1px solid var(--sep); }
-  .xray { padding: 18px 22px 18px 28px; }
+  .xray { padding: 18px 22px 18px 28px; position: sticky; left: 0; max-width: min(100vw - 32px, 1080px); }
   .xray-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--sep); }
   .xray-head .app-ico, .xray-head .app-mono { width: 36px; height: 36px; border-radius: 9px; font-size: 14px; }
   .xray-head-title { font-weight: 560; font-size: 15px; color: var(--fg); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -879,10 +882,6 @@ function buildHtmlShell(meta: {
           <h2 class="sec-title" id="secTitle">Leaderboard</h2>
           <span class="sec-sub" id="secSub"><span data-i18n="fltHintClick">Click any row for X-Ray</span> · <span style="color:var(--bar-good)">●</span> <span data-i18n="fltHintPareto">Pareto</span></span>
         </div>
-        <div class="seg" id="colSeg" hidden>
-          <button class="seg-btn on" type="button" data-cols="expert">Expert Metrics</button>
-          <button class="seg-btn" type="button" data-cols="physical">Physical X-Ray</button>
-        </div>
       </div>
 
       <div class="toolbar">
@@ -892,6 +891,7 @@ function buildHtmlShell(meta: {
         <button class="flt-btn" data-flt="clean" data-i18n="fltClean">0 telemetry</button>
         <button class="flt-btn" data-flt="free" data-i18n="fltFree">Free / OSS</button>
         <button class="flt-btn" data-flt="active" data-i18n="fltActive">Active</button>
+        <button class="flt-btn" data-flt="indie" data-i18n="fltIndie">Indie</button>
         <button class="flt-btn" data-flt="lowlock" data-i18n="fltLowlock">Low lock-in</button>
         ${meta.vmMeasuredApps > 0 ? '<button class="flt-btn" data-flt="vm" data-i18n="fltVm">VM RAM</button>' : ''}
       </div>
@@ -1091,6 +1091,33 @@ function relCellHtml(r) {
   const txtCls = r.st === 'active' ? 'dim-t3' : r.st === 'regular' ? 'dim-t2' : r.st === 'dormant' ? 'dim-t0' : 'dim-t1';
   return '<td class="mono" title="' + esc(tip) + '"><span class="dim-cell"><i class="dim-dot ' + dotCls + '"></i><span class="' + txtCls + '">' + esc(txt) + '</span></span></td>';
 }
+function bornSrcLabel(src) {
+  if (src === 'wikidata') return t('bornWiki', 'Wikidata');
+  if (src === 'github') return t('bornGh', 'GitHub repo');
+  if (src === 'brew-cask') return t('bornBrew', 'Homebrew Cask first seen');
+  return '';
+}
+function bornCellHtml(r) {
+  if (!r.born) return '<td class="num mono muted">—</td>';
+  const approx = r.bornSrc === 'brew-cask';
+  const txt = (approx ? '≤' : '') + r.born;
+  const tip = (approx ? '≤' : '') + r.born + ' · ' + bornSrcLabel(r.bornSrc);
+  return '<td class="num mono' + (approx ? ' muted' : '') + '" title="' + esc(tip) + '">' + esc(txt) + '</td>';
+}
+function makerCellHtml(r) {
+  if (!r.maker) return '<td class="muted">—</td>';
+  const isIndie = r.maker === 'indie';
+  const lbl = isIndie ? t('mkIndie', 'Indie') : t('mkTeam', 'Team');
+  const tip = lbl + (r.makerEnt ? ' · ' + r.makerEnt : '');
+  return '<td title="' + esc(tip) + '"><span class="pill ' + (isIndie ? 'pill-sky' : 'pill-muted') + '">' + esc(lbl) + '</span></td>';
+}
+function sourceCellHtml(r) {
+  if (r.oss) {
+    const lbl = t('srcOss', 'OSS') + (r.lic ? ' · ' + r.lic : '');
+    return '<td title="' + esc(lbl) + '"><span class="pill pill-good">' + esc(lbl) + '</span></td>';
+  }
+  return '<td><span class="pill pill-muted">' + esc(t('srcClosed', 'Closed')) + '</span></td>';
+}
 
 function diskBar(mb) {
   const pct = Math.min(100, Math.max(4, ((Math.log10(Math.max(0.4, mb)) + 0.4) / 4.0) * 100));
@@ -1121,6 +1148,7 @@ const EN_STATIC = {
   fltClean: '0 telemetry',
   fltFree: 'Free / OSS',
   fltActive: 'Active',
+  fltIndie: 'Indie',
   fltLowlock: 'Low lock-in',
   fltVm: 'VM RAM',
   fltHintClick: 'Click any row for X-Ray',
@@ -1154,9 +1182,9 @@ function t(key, enFallback, vars) {
 function tDom(dom) { return (isZh() && ZH.domains[dom]) || dom; }
 function tCatName(c) { return (isZh() && ZH.cats[c.id] && ZH.cats[c.id][0]) || c.name; }
 function tCatDesc(c) { return (isZh() && ZH.cats[c.id] && ZH.cats[c.id][1]) || c.tagline; }
-function tDimShort(d) { return (isZh() && ZH.dims[d.id] && ZH.dims[d.id][0]) || (INDEX && INDEX.shortDims && INDEX.shortDims[d.id]) || d.label; }
-function tDimLabel(d) { return (isZh() && ZH.dims[d.id] && ZH.dims[d.id][1]) || d.label; }
-function tDimDesc(d) { return (isZh() && ZH.dims[d.id] && ZH.dims[d.id][2]) || d.description || d.label; }
+function tDimShort(d) { return (isZh() && (d.labelZh || (ZH.dims[d.id] && ZH.dims[d.id][0]))) || d.shortLabel || (INDEX && INDEX.shortDims && INDEX.shortDims[d.id]) || d.label; }
+function tDimLabel(d) { return (isZh() && (d.labelZh || (ZH.dims[d.id] && ZH.dims[d.id][1]))) || d.label; }
+function tDimDesc(d) { return (isZh() && (d.descriptionZh || (ZH.dims[d.id] && ZH.dims[d.id][2]))) || d.description || d.label; }
 function tCapLabel(c) { return (isZh() && ZH.caps[c.id] && ZH.caps[c.id][0]) || c.label; }
 function tCapDesc(c) { return (isZh() && ZH.caps[c.id] && ZH.caps[c.id][1]) || c.description || c.label; }
 function tLockLevel(lv) {
@@ -1169,7 +1197,7 @@ function tStackLabel(stack) {
   if (isZh() && ZH.stacks[stack]) return ZH.stacks[stack];
   return (STACK_INFO[stack] || ['—'])[0];
 }
-function tSummary(cat, id, enSum) { return (isZh() && ZH.summaries[cat + ':' + id]) || enSum || ''; }
+function tSummary(cat, id, enSum, zhSum) { return (isZh() && (zhSum || ZH.summaries[cat + ':' + id])) || enSum || ''; }
 function tPrice(note) {
   if (!isZh() || !note) return note || '';
   return String(note)
@@ -1243,6 +1271,7 @@ function matchesFilter(r) {
   if (state.flt === 'clean' && r.tel.length > 0) return false;
   if (state.flt === 'free' && !r.oss && r.pricing !== 'free-oss' && r.pricing !== 'free-closed' && r.pricing !== 'built-in') return false;
   if (state.flt === 'active' && r.st !== 'active' && r.st !== 'regular') return false;
+  if (state.flt === 'indie' && r.maker !== 'indie') return false;
   if (state.flt === 'lowlock' && r.lockIn !== 'low') return false;
   if (state.flt === 'vm' && !r.vm) return false;
   return true;
@@ -1256,8 +1285,8 @@ function indexRubricLabels() {
     }
   }
 }
-function fmtRubric(v) { return (isZh() && ZH.rubric[v] && ZH.rubric[v][1]) || RUBRIC_FULL_EN[v] || v || '—'; }
-function fmtRubricShort(v, opt) { return (isZh() && ZH.rubric[v] && ZH.rubric[v][0]) || (INDEX && INDEX.shortRubric && INDEX.shortRubric[v]) || (opt && opt.label) || RUBRIC_FULL_EN[v] || v || '—'; }
+function fmtRubric(v, opt) { return (isZh() && ((opt && (opt.labelZh || opt.shortLabelZh)) || (ZH.rubric[v] && ZH.rubric[v][1]))) || (opt && opt.label) || RUBRIC_FULL_EN[v] || v || '—'; }
+function fmtRubricShort(v, opt) { return (isZh() && ((opt && (opt.shortLabelZh || opt.labelZh)) || (ZH.rubric[v] && ZH.rubric[v][0]))) || (opt && opt.shortLabel) || (INDEX && INDEX.shortRubric && INDEX.shortRubric[v]) || (opt && opt.label) || RUBRIC_FULL_EN[v] || v || '—'; }
 function lockRank(lv) { return lv === 'low' ? 0 : lv === 'medium' ? 1 : lv === 'high' ? 2 : 3; }
 
 const ASK_CAT_HINTS = [
@@ -1460,7 +1489,7 @@ function renderAskPanel() {
     const cks = m.checks.slice(0, 5).map(c =>
       '<div class="ask-ck ' + c.status + '"><b>' + (c.status === 'pass' ? '✓' : c.status === 'partial' ? '~' : '✗') + '</b><span>' + esc(c.label) + ': <span class="muted">' + esc(c.evidence) + '</span></span></div>'
     ).join('');
-    const sumTxt = tSummary(r.cat, r.id, r.summary);
+    const sumTxt = tSummary(r.cat, r.id, r.summary, r.summaryZh);
     return '<div class="ask-card">'
       + '<div class="ask-card-top"><span class="ask-rank mono">#' + (idx + 1) + '</span>'
       + appIconHtml(r.icon, r.name, r.id, r.pareto, r.dominatedBy)
@@ -1585,6 +1614,9 @@ function sortRows(rows, catObj) {
     else if (state.sort === 'ram') d = (a.ram ?? 999999) - (b.ram ?? 999999);
     else if (state.sort === 'pop') d = popScore(a) - popScore(b) || b.bytes - a.bytes;
     else if (state.sort === 'rel') d = (a.r1y ?? -1) - (b.r1y ?? -1) || popScore(a) - popScore(b);
+    else if (state.sort === 'born') d = (a.born ?? 9999) - (b.born ?? 9999) || popScore(b) - popScore(a);
+    else if (state.sort === 'maker') d = String(a.maker || 'z').localeCompare(String(b.maker || 'z')) || popScore(b) - popScore(a);
+    else if (state.sort === 'oss') d = (a.oss ? 0 : 1) - (b.oss ? 0 : 1) || popScore(b) - popScore(a);
     else if (state.sort === 'caps') d = a.caps - b.caps || b.bytes - a.bytes;
     else if (state.sort === 'lockin') d = lockRank(a.lockIn) - lockRank(b.lockIn) || a.bytes - b.bytes;
     else if (state.sort.startsWith('dim:')) {
@@ -1622,7 +1654,7 @@ function renderRail() {
     for (const c of cats) {
       const cnt = (term || state.flt !== 'all') ? (matchCounts.get(c.id) || 0) : c.measured;
       html += '<button class="cat-btn ' + (c.id === state.cat && !term ? 'on' : '') + '" data-cat="' + esc(c.id) + '">'
-        + '<span class="cn">' + esc(tCatName(c)) + (c.deep ? '<span class="deep-dot">' + esc(t('deepBadge', 'DEEP')) + '</span>' : '') + '</span>'
+        + '<span class="cn">' + esc(tCatName(c)) + (c.deep && INDEX.categories.some(x => !x.deep) ? '<span class="deep-dot">' + esc(t('deepBadge', 'DEEP')) + '</span>' : '') + '</span>'
         + '<span class="cc">' + cnt + '</span></button>';
     }
     html += '</div>';
@@ -1769,9 +1801,21 @@ function renderXrayHtml(detail, appId, iconKey) {
     const mHtml = sig.status
       ? '<span class="pill pill-' + mTone + '">' + esc(mLbl) + '</span>' + (sig.autoUpdates ? ' <span class="muted">· ' + esc(t('xAutoUpdates', 'Auto-updates')) + '</span>' : '')
       : (sig.autoUpdates ? esc(t('xAutoUpdates', 'Auto-updates')) : '—');
+    const bornStr = sig.bornYear != null
+      ? (sig.bornSource === 'brew-cask' ? '≤' : '') + sig.bornYear + (sig.bornSource ? ' (' + bornSrcLabel(sig.bornSource) + ')' : '')
+      : '—';
+    const makerStr = sig.makerType
+      ? (sig.makerType === 'indie' ? t('mkIndie', 'Indie') : t('mkTeam', 'Team')) + (sig.makerEntity ? ' · ' + sig.makerEntity : '')
+      : (sig.makerEntity || '—');
+    const srcStr = a.openSource
+      ? t('srcOss', 'Open Source') + (sig.licenseSpdx ? ' · ' + sig.licenseSpdx : '')
+      : t('srcClosed', 'Closed Source');
     sigCells = '<div><span class="xk">' + esc(t('xUsers', 'Users (Homebrew / GitHub)')) + '</span><span class="xv mono">' + (userParts.length ? userParts.join(' · ') : '—') + '</span></div>'
       + '<div><span class="xk">' + esc(t('xReleases', 'Release Cadence')) + '</span><span class="xv mono">' + esc(relStr) + '</span></div>'
-      + '<div><span class="xk">' + esc(t('xMaint', 'Maintenance Status')) + '</span><span class="xv">' + mHtml + '</span></div>';
+      + '<div><span class="xk">' + esc(t('xMaint', 'Maintenance Status')) + '</span><span class="xv">' + mHtml + '</span></div>'
+      + '<div><span class="xk">' + esc(t('xBorn', 'Born Year')) + '</span><span class="xv mono">' + esc(bornStr) + '</span></div>'
+      + '<div><span class="xk">' + esc(t('xMaker', 'Maker (Team / Indie)')) + '</span><span class="xv">' + esc(makerStr) + '</span></div>'
+      + '<div><span class="xk">' + esc(t('xSource', 'Source & License')) + '</span><span class="xv">' + esc(srcStr) + '</span></div>';
   }
   let expertHtml = '';
   if (exp) {
@@ -1781,11 +1825,11 @@ function renderXrayHtml(detail, appId, iconKey) {
       const def = dimLookup.get(k);
       const opt = def && def.options ? def.options.find(o => o.value === v) : null;
       const lbl = def ? tDimLabel(def) : k;
-      const valTxt = isZh() ? fmtRubric(v) : (opt ? opt.label : v);
+      const valTxt = fmtRubric(v, opt);
       return '<div><span class="xk">' + esc(lbl) + '</span><span class="xv">' + esc(valTxt) + '</span></div>';
     }).join('');
     expertHtml = '<div class="expert-box">'
-      + '<p class="expert-summary">' + esc(tSummary(detail.category.id, a.id, exp.summary)) + '</p>'
+      + '<p class="expert-summary">' + esc(tSummary(detail.category.id, a.id, exp.summary, exp.summaryZh)) + '</p>'
       + (lk ? '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span class="pill pill-' + lkTone + '">' + esc(t('lockInTitle', 'Lock-in / Paywall Risk: ')) + esc(tLockLevel(lk.level)) + '</span><span class="muted" style="font-size:12px">' + esc(lk.factors.map(tLockFactor).join(' · ')) + '</span></div>' : '')
       + (rubCells ? '<div class="expert-rubric">' + rubCells + '</div>' : '')
       + '</div>';
@@ -1822,15 +1866,7 @@ function renderXrayHtml(detail, appId, iconKey) {
     + '</div></div>';
 }
 
-function renderCapBar(catObj, isGlobalSearch, hasExpertDims) {
-  const colSeg = document.getElementById('colSeg');
-  if (colSeg) {
-    colSeg.hidden = !hasExpertDims;
-    colSeg.querySelectorAll('[data-cols]').forEach(b => {
-      b.classList.toggle('on', b.dataset.cols === state.cols);
-      b.textContent = b.dataset.cols === 'expert' ? t('colExpert', 'Expert Metrics') : t('colPhysical', 'Physical X-Ray');
-    });
-  }
+function renderCapBar(catObj, isGlobalSearch) {
   const bar = document.getElementById('capBar');
   const caps = (!isGlobalSearch && catObj && catObj.caps && catObj.caps.length) ? catObj.caps : null;
   if (!caps) { bar.hidden = true; bar.innerHTML = ''; return; }
@@ -1921,9 +1957,7 @@ function renderTable() {
   const isGlobalSearch = term.length > 0;
   const catObj = INDEX.categories.find(c => c.id === state.cat) || INDEX.categories[0];
   const hasExpertDims = !isGlobalSearch && Boolean(catObj && catObj.dims && catObj.dims.length > 0);
-  const useExpertCols = hasExpertDims && state.cols === 'expert';
-
-  renderCapBar(catObj, isGlobalSearch, hasExpertDims);
+  renderCapBar(catObj, isGlobalSearch);
 
   document.getElementById('catTitle').textContent = isGlobalSearch
     ? t('searchTitle', 'Search: "{q}"', { q: state.q.trim() })
@@ -1935,33 +1969,30 @@ function renderTable() {
   const baseScopeRows = INDEX.rows.filter(r => isGlobalSearch ? matchesQuery(r, term) : r.cat === catObj.id);
   renderKpiAndStack(baseScopeRows, catObj, isGlobalSearch);
 
-  const dims = useExpertCols ? catObj.dims : [];
-  const colCount = useExpertCols ? dims.length + 5 : 9;
+  const dims = hasExpertDims ? catObj.dims : [];
+  const colCount = 12 + (hasExpertDims ? dims.length + 1 : 0);
   const thead = document.getElementById('thead');
   const thCls = (k, extra) => 'class="' + (extra ? extra + ' ' : '') + 'sortable' + (state.sort === k ? ' active' : '') + '" data-sort="' + esc(k) + '"';
   const sortArrow = (k) => state.sort === k ? (state.asc ? ' ↑' : ' ↓') : '';
-  if (useExpertCols) {
-    thead.innerHTML = '<tr>'
-      + '<th ' + thCls('name') + '>' + esc(t('thApp', 'App')) + sortArrow('name') + '</th>'
-      + '<th ' + thCls('size', 'num') + '>' + esc(t('thDiskStack', 'Disk / Stack')) + sortArrow('size') + '</th>'
-      + dims.map(d => '<th ' + thCls('dim:' + d.id) + ' title="' + esc(tDimDesc(d)) + '">' + esc(tDimShort(d)) + sortArrow('dim:' + d.id) + '</th>').join('')
-      + '<th ' + thCls('pop', 'num') + ' title="Homebrew 365d installs / GitHub stars & releases/yr">' + esc(t('thUsersRel', 'Users / Rel')) + sortArrow('pop') + '</th>'
+  const expertHead = hasExpertDims
+    ? dims.map(d => '<th ' + thCls('dim:' + d.id) + ' title="' + esc(tDimDesc(d)) + '">' + esc(tDimShort(d)) + sortArrow('dim:' + d.id) + '</th>').join('')
       + '<th ' + thCls('lockin') + ' title="' + esc(t('lockInTitle', 'Deterministic lock-in & paywall risk')) + '">' + esc(t('thLockIn', 'Lock-in')) + sortArrow('lockin') + '</th>'
-      + '<th class="num">' + esc(t('thInstall', 'Install')) + '</th>'
-      + '</tr>';
-  } else {
-    thead.innerHTML = '<tr>'
-      + '<th ' + thCls('name') + '>' + esc(t('thApp', 'App')) + sortArrow('name') + '</th>'
-      + '<th ' + thCls('size', 'num') + '>' + esc(t('thDisk', 'Disk')) + sortArrow('size') + '</th>'
-      + '<th>' + esc(t('thStack', 'Stack')) + '</th>'
-      + '<th ' + thCls('tel') + '>' + esc(t('thTel', 'Telemetry')) + sortArrow('tel') + '</th>'
-      + '<th ' + thCls('pop', 'num') + ' title="Homebrew 365d installs & GitHub stars">' + esc(t('thUsers', 'Users')) + sortArrow('pop') + '</th>'
-      + '<th ' + thCls('rel') + ' title="Releases in past 365 days & last update">' + esc(t('thReleases', 'Releases')) + sortArrow('rel') + '</th>'
-      + '<th ' + thCls('ram', 'num') + '>' + esc(t('thRam', 'RAM')) + sortArrow('ram') + '</th>'
-      + '<th>' + esc(t('thPricing', 'Pricing')) + '</th>'
-      + '<th class="num">' + esc(t('thInstall', 'Install')) + '</th>'
-      + '</tr>';
-  }
+    : '';
+  thead.innerHTML = '<tr>'
+    + '<th ' + thCls('name') + '>' + esc(t('thApp', 'App')) + sortArrow('name') + '</th>'
+    + expertHead
+    + '<th ' + thCls('size', 'num') + '>' + esc(t('thDisk', 'Disk')) + sortArrow('size') + '</th>'
+    + '<th>' + esc(t('thStack', 'Stack')) + '</th>'
+    + '<th ' + thCls('tel') + '>' + esc(t('thTel', 'Telemetry')) + sortArrow('tel') + '</th>'
+    + '<th ' + thCls('pop', 'num') + ' title="Homebrew 365d installs & GitHub stars">' + esc(t('thUsers', 'Users')) + sortArrow('pop') + '</th>'
+    + '<th ' + thCls('rel') + ' title="Releases in past 365 days & last update">' + esc(t('thReleases', 'Releases')) + sortArrow('rel') + '</th>'
+    + '<th ' + thCls('born', 'num') + ' title="First released / created year (Wikidata / GitHub / Homebrew Cask)">' + esc(t('thBorn', 'Born')) + sortArrow('born') + '</th>'
+    + '<th ' + thCls('maker') + ' title="Team / Company vs Indie developer (Apple Developer ID & GitHub)">' + esc(t('thMaker', 'Maker')) + sortArrow('maker') + '</th>'
+    + '<th ' + thCls('oss') + ' title="Open Source (SPDX license) vs Closed Source">' + esc(t('thSource', 'Source')) + sortArrow('oss') + '</th>'
+    + '<th ' + thCls('ram', 'num') + '>' + esc(t('thRam', 'RAM')) + sortArrow('ram') + '</th>'
+    + '<th>' + esc(t('thPricing', 'Pricing')) + '</th>'
+    + '<th class="num">' + esc(t('thInstall', 'Install')) + '</th>'
+    + '</tr>';
   thead.querySelectorAll('th.sortable').forEach(th => {
     th.addEventListener('click', () => {
       const key = th.dataset.sort;
@@ -1989,6 +2020,7 @@ function renderTable() {
       ? '显示 ' + shown.length + ' / ' + baseScopeRows.length + ' 款 · '
       : shown.length + ' of ' + baseScopeRows.length + ' shown · ')
       + esc(t('fltHintClick', 'Click any row for X-Ray'))
+      + ' · ' + esc(t('scrollHint', 'Scroll horizontally for all metrics'))
       + ' · <span style="color:var(--bar-good)">●</span> ' + esc(t('fltHintPareto', 'Pareto'));
   }
 
@@ -2020,46 +2052,37 @@ function renderTable() {
       + '<a class="act-link" href="' + esc(r.web) + '" target="_blank" rel="noreferrer" title="' + esc(t('webTitle', 'Official website')) + '">↗</a>'
       + '</div></td>';
 
-    let midCells = '';
-    if (useExpertCols) {
+    let expertCells = '';
+    if (hasExpertDims) {
       const dimCells = dims.map(d => {
         const val = r.rubric && r.rubric[d.id];
         const opt = d.options ? d.options.find(o => o.value === val) : null;
         const sc = opt ? Math.max(0, Math.min(3, opt.score)) : 1;
         const txt = fmtRubricShort(val, opt);
-        const tip = tDimLabel(d) + ': ' + (isZh() ? fmtRubric(val) : (opt ? opt.label : fmtRubric(val)));
+        const tip = tDimLabel(d) + ': ' + fmtRubric(val, opt);
         return '<td title="' + esc(tip) + '"><span class="dim-cell"><i class="dim-dot s' + sc + '"></i><span class="dim-t' + sc + '">' + esc(txt) + '</span></span></td>';
       }).join('');
       const lk = r.lockIn;
       const lkTone = lk === 'low' ? 'good' : lk === 'medium' ? 'sky' : lk === 'high' ? 'warn' : 'muted';
       const lkLbl = tLockLevel(lk);
       const lkTip = r.lockFactors && r.lockFactors.length ? r.lockFactors.map(tLockFactor).join(' · ') : '';
-      const telDot = r.tel.length > 0 ? ' <span class="stack-sub warn" title="' + esc(r.tel.join(', ')) + '">· ' + r.tel.length + ' ' + esc(t('sdkSuffix', 'SDK')) + '</span>' : '';
-      const popMain = r.i365 != null ? fmtCompact(r.i365) : r.stars != null ? '★' + fmtCompact(r.stars) : '—';
-      const relPart = r.r1y != null ? r.r1y + (isZh() ? '次' : '/y') : '';
-      const sigTip = [
-        r.i365 != null ? 'Homebrew 365d: ' + r.i365.toLocaleString() + (r.rank ? ' (#' + r.rank + ')' : '') : '',
-        r.stars != null ? 'GitHub ★ ' + r.stars.toLocaleString() : '',
-        r.r1y != null ? r.r1y + '/yr' + (r.lastRel ? ' · ' + r.lastRel : '') : '',
-      ].filter(Boolean).join(' | ');
-      const popRelCell = '<td class="num mono" title="' + esc(sigTip) + '"><span>' + popMain + '</span>' + (relPart ? '<span class="sig-sub">· ' + relPart + '</span>' : '') + '</td>';
-      midCells = '<td class="num mono"><span>' + fmtMB(r.mb) + '</span><span class="stack-sub ' + stTone + '">' + esc(stLabel) + '</span>' + telDot + '</td>'
-        + dimCells
-        + popRelCell
-        + '<td><span class="pill pill-' + lkTone + '" title="' + esc(lkTip) + '">' + esc(lkLbl) + '</span></td>';
-    } else {
-      const shortSdk = r.tel.length ? r.tel[0].replace('Firebase / Google Analytics', 'Firebase/GA').replace('AppCenter / Visual Studio', 'AppCenter') : '';
-      const telHtml = r.tel.length === 0
-        ? '<span class="pill pill-good">' + TEL_CLEAN_SVG + esc(t('zeroSdk', '0 SDKs')) + '</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' ' + esc(t('netUnit', 'net')) + '</span>' : '')
-        : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + '<span class="pill-txt">' + r.tel.length + ' (' + esc(shortSdk) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span></span>';
-      midCells = '<td class="num mono"><div class="disk-cell">' + diskBar(r.mb) + '<span>' + fmtMB(r.mb) + '</span></div></td>'
-        + '<td><span class="pill pill-' + stTone + '">' + stIcon + esc(stLabel) + '</span></td>'
-        + '<td>' + telHtml + '</td>'
-        + popCellHtml(r, false)
-        + relCellHtml(r)
-        + '<td class="num mono">' + (r.ram != null ? fmtMB(r.ram) : '<span class="muted">—</span>') + '</td>'
-        + '<td class="muted price-cell" title="' + esc(tPrice(r.priceNote)) + '">' + esc(tPrice(r.priceNote)) + '</td>';
+      expertCells = dimCells + '<td><span class="pill pill-' + lkTone + '" title="' + esc(lkTip) + '">' + esc(lkLbl) + '</span></td>';
     }
+    const shortSdk = r.tel.length ? r.tel[0].replace('Firebase / Google Analytics', 'Firebase/GA').replace('AppCenter / Visual Studio', 'AppCenter') : '';
+    const telHtml = r.tel.length === 0
+      ? '<span class="pill pill-good">' + TEL_CLEAN_SVG + esc(t('zeroSdk', '0 SDKs')) + '</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' ' + esc(t('netUnit', 'net')) + '</span>' : '')
+      : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + '<span class="pill-txt">' + r.tel.length + ' (' + esc(shortSdk) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span></span>';
+    const midCells = expertCells
+      + '<td class="num mono"><div class="disk-cell">' + diskBar(r.mb) + '<span>' + fmtMB(r.mb) + '</span></div></td>'
+      + '<td><span class="pill pill-' + stTone + '">' + stIcon + esc(stLabel) + '</span></td>'
+      + '<td>' + telHtml + '</td>'
+      + popCellHtml(r, false)
+      + relCellHtml(r)
+      + bornCellHtml(r)
+      + makerCellHtml(r)
+      + sourceCellHtml(r)
+      + '<td class="num mono">' + (r.ram != null ? fmtMB(r.ram) : '<span class="muted">—</span>') + '</td>'
+      + '<td class="muted" title="' + esc(tPrice(r.priceNote)) + '">' + esc(tPrice(r.priceNote)) + '</td>';
 
     return '<tr class="data-row ' + (isOpen ? 'open' : '') + (isHit ? ' ask-hit' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '" data-icon="' + esc(r.icon || '') + '">'
       + appCell + midCells + actCell + '</tr>'
@@ -2158,15 +2181,6 @@ document.querySelectorAll('[data-flt]').forEach(btn => {
     state.openKey = null;
     syncHash();
     renderAll();
-  });
-});
-
-document.querySelectorAll('[data-cols]').forEach(btn => {
-  btn.addEventListener('click', () => {
-    state.cols = btn.dataset.cols;
-    if (state.cols === 'physical' && (state.sort.startsWith('dim:') || state.sort === 'lockin')) state.sort = 'default';
-    state.openKey = null;
-    renderTable();
   });
 });
 
@@ -2344,11 +2358,17 @@ export async function buildStaticSite(repoRoot: string): Promise<{
         if (sig.lastReleaseAt != null) row.lastRel = sig.lastReleaseAt;
         if (sig.status != null) row.st = sig.status;
         if (sig.deprecated || sig.disabled) row.dep = true;
+        if (sig.bornYear != null) row.born = sig.bornYear;
+        if (sig.bornSource != null) row.bornSrc = sig.bornSource;
+        if (sig.makerType != null) row.maker = sig.makerType;
+        if (sig.makerEntity != null) row.makerEnt = sig.makerEntity;
+        if (sig.licenseSpdx != null) row.lic = sig.licenseSpdx;
       }
       if (app.expert && lk) {
         row.lockIn = lk.level;
         row.lockFactors = lk.factors;
         row.summary = app.expert.summary;
+        if (app.expert.summaryZh) row.summaryZh = app.expert.summaryZh;
         row.rubric = app.expert.rubric;
         row.capMap = app.capabilities;
       }
@@ -2368,7 +2388,10 @@ export async function buildStaticSite(repoRoot: string): Promise<{
             dims: (cat.expertDimensions ?? []).map((d) => ({
               id: d.id,
               label: d.label,
+              ...(d.shortLabel ? { shortLabel: d.shortLabel } : {}),
+              ...(d.labelZh ? { labelZh: d.labelZh } : {}),
               description: d.description,
+              ...(d.descriptionZh ? { descriptionZh: d.descriptionZh } : {}),
               options: d.options,
             })),
             caps: cat.capabilities.map((c) => ({
@@ -2466,10 +2489,10 @@ export async function buildStaticSite(repoRoot: string): Promise<{
     '',
     `## Coverage`,
     `- ${measuredApps} / ${totalApps} macOS apps measured across ${categories.length} categories (${vmMeasuredApps} with real macOS VM RAM probes).`,
-    `- Deep expert-audited flagship categories: ${deepCats.map((c) => `${c.name} (${c.id})`).join(', ')}.`,
+    `- Deep expert-audited categories: ${deepCats.length} / ${categories.length} categories with unified 5-axis domain rubrics and structural lock-in risk.`,
     '',
     '## Machine-Readable Endpoints',
-    '- `/kb-expert.json` — Compact ground-truth knowledge base for all deep expert-audited flagship categories (notes, screen-capture, ai-coding-agents).',
+    '- `/kb-expert.json` — Compact ground-truth knowledge base for all deep expert-audited categories.',
     '- `/index.json` — Full 100-category summary table across all measured macOS apps.',
     '- `/cat/<category-id>.json` — Complete per-category static X-Ray, VM runtime audit, lock-in risk, and expert rubric details.',
     '',

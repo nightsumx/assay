@@ -52,18 +52,25 @@ export interface LockInProfile {
 export interface ExpertDimensionOption {
   value: string;
   label: string;
+  shortLabel?: string;
+  labelZh?: string;
+  shortLabelZh?: string;
   score: number; // 0..3 monotonic ordinal for constraint ranking
 }
 
 export interface ExpertDimensionDef {
   id: string;
   label: string;
+  shortLabel?: string;
+  labelZh?: string;
   description: string;
+  descriptionZh?: string;
   options: ExpertDimensionOption[];
 }
 
 export interface ExpertProfile {
   summary: string;
+  summaryZh?: string;
   lockIn: LockInProfile;
   rubric: Record<string, string>;
 }
@@ -170,6 +177,10 @@ export type MaintenanceStatus =
   | 'deprecated'
   | 'disabled';
 
+export type MakerType = 'team' | 'indie';
+export type BornSource = 'wikidata' | 'github' | 'brew-cask';
+export type MakerSource = 'apple-signing' | 'expert-profile' | 'codesign-org' | 'codesign-indie' | 'github-owner' | 'developer-name';
+
 export interface AppSignals {
   brewInstalls30d: number | null;
   brewInstalls90d: number | null;
@@ -179,6 +190,12 @@ export interface AppSignals {
   githubStars: number | null;
   githubForks: number | null;
   githubArchived: boolean | null;
+  licenseSpdx: string | null;
+  bornYear: number | null;
+  bornSource: BornSource | null;
+  makerType: MakerType | null;
+  makerEntity: string | null;
+  makerSource: MakerSource | null;
   releases1y: number | null;
   releases2y: number | null;
   cadenceDays: number | null;
@@ -199,6 +216,7 @@ export interface SignalsDataset {
     brewAnalytics365d: string;
     brewCaskGitSince: string;
     githubGraphql: boolean;
+    wikidata?: boolean;
   };
   /** Keyed by `<category>/<appId>` */
   byApp: Record<string, AppSignals>;

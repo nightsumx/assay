@@ -26,9 +26,9 @@ async function loadFlagshipRecords() {
 }
 
 describe('expert lock-in risk & grounded AI recall', () => {
-  test('all 3 flagship categories have 20 apps with complete factual expert rubrics & deterministic lock-in risk', async () => {
+  test('all 100 categories have 20 apps with complete factual expert rubrics & deterministic lock-in risk', async () => {
     const categories = (await loadCategories(REPO_ROOT)).filter((c) => c.deepBenchmarked);
-    expect(categories.map((c) => c.id).sort()).toEqual(['ai-coding-agents', 'notes', 'screen-capture']);
+    expect(categories.length).toBe(100);
 
     for (const cat of categories) {
       expect(cat.expertDimensions?.length).toBeGreaterThanOrEqual(5);
@@ -130,6 +130,6 @@ describe('expert lock-in risk & grounded AI recall', () => {
     expect(existsSync(join(REPO_ROOT, 'dist', 'kb-expert.json'))).toBe(true);
     expect(existsSync(join(REPO_ROOT, 'dist', 'llms.txt'))).toBe(true);
     const kb = JSON.parse(await readFile(join(REPO_ROOT, 'dist', 'kb-expert.json'), 'utf8'));
-    expect(kb.deepCategories.length).toBe(3);
+    expect(kb.deepCategories.length).toBe(100);
   });
 });

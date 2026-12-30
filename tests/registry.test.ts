@@ -52,22 +52,25 @@ describe('registry & static leaderboard generation', () => {
     expect(html).toContain('class="detail-row"');
     expect(html).toContain('data-mode="pareto"');
     expect(html).toContain('id="capBar"');
-    expect(html).toContain('data-cols="expert"');
+    expect(html).not.toContain('id="colSeg"');
     expect(html).toContain('id="thead"');
     expect(html).toContain('id="langBtn"');
     expect(html).toContain('data-flt="active"');
+    expect(html).toContain('data-flt="indie"');
     const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>/);
     expect(scriptMatch).not.toBeNull();
     // Parse the emitted inline JS to catch any template-literal escape/syntax errors at test time.
     expect(() => new Function(scriptMatch![1]!)).not.toThrow();
     const idx = JSON.parse(await readFile(out.indexPath, 'utf8')) as {
       categories: Array<{ id: string; deep?: boolean; dims?: unknown[]; caps?: unknown[] }>;
-      rows: Array<{ i365?: number; r1y?: number }>;
+      rows: Array<{ i365?: number; r1y?: number; born?: number; maker?: string }>;
     };
     expect(idx.categories.length).toBeGreaterThanOrEqual(100);
     expect(idx.rows.length).toBeGreaterThan(200);
     expect(idx.rows.filter((r) => typeof r.i365 === 'number').length).toBeGreaterThan(1500);
     expect(idx.rows.filter((r) => typeof r.r1y === 'number').length).toBeGreaterThan(1500);
+    expect(idx.rows.filter((r) => typeof r.born === 'number').length).toBeGreaterThan(1500);
+    expect(idx.rows.filter((r) => r.maker === 'team' || r.maker === 'indie').length).toBeGreaterThan(1500);
     const notesCat = idx.categories.find((c) => c.id === 'notes');
     expect(notesCat?.deep).toBe(true);
     expect(notesCat?.dims?.length).toBe(5);

@@ -646,7 +646,7 @@ async function cmdProbeSignals(flags: Set<string>): Promise<void> {
   const res = await probeEcosystemSignals(REPO_ROOT, { forceGitRefresh, skipGithub });
   console.log(`${pc.bold(pc.magenta('assay'))} ${pc.green('✓')} Wrote ${res.outPath}`);
   console.log(
-    `  Apps: ${res.stats.totalApps} · Brew installs: ${res.stats.withInstalls} · Release cadence: ${res.stats.withReleases} · GitHub stars: ${res.stats.withGithub} · Deprecated/disabled: ${res.stats.deprecated}`
+    `  Apps: ${res.stats.totalApps} · Brew installs: ${res.stats.withInstalls} · Release cadence: ${res.stats.withReleases} · Born year: ${res.stats.withBornYear} · Maker: ${res.stats.withMaker} · GitHub: ${res.stats.withGithub} · Deprecated/disabled: ${res.stats.deprecated}`
   );
 }
 

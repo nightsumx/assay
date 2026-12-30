@@ -96,6 +96,15 @@ export async function validateRegistry(repoRoot: string): Promise<{ categories: 
         }
       }
 
+      if (cat.deepBenchmarked) {
+        if (!cat.expertDimensions || cat.expertDimensions.length < 5) {
+          errors.push(`Deep category '${cat.id}' must define at least 5 expertDimensions`);
+        }
+        if (!app.expert) {
+          errors.push(`App '${app.id}' in deep category '${cat.id}' is missing expert profile`);
+        }
+      }
+
       if (cat.expertDimensions && cat.expertDimensions.length > 0 && app.expert) {
         const dimMap = new Map(cat.expertDimensions.map((d) => [d.id, new Set(d.options.map((o) => o.value))]));
         for (const [dimId, validValues] of dimMap) {
@@ -109,7 +118,15 @@ export async function validateRegistry(repoRoot: string): Promise<{ categories: 
             errors.push(`App '${app.id}' has unknown expert rubric '${extraDim}'`);
           }
         }
-        if (!app.expert.lockIn?.storageFormat || !app.expert.lockIn?.exportPortability || !app.expert.lockIn?.fundingModel) {
+        if (!app.expert.summary || app.expert.summary.trim().length < 20) {
+          errors.push(`App '${app.id}' has missing or too-short expert.summary`);
+        }
+        if (
+          !app.expert.lockIn?.storageFormat ||
+          !app.expert.lockIn?.exportPortability ||
+          typeof app.expert.lockIn?.accountRequired !== 'boolean' ||
+          !app.expert.lockIn?.fundingModel
+        ) {
           errors.push(`App '${app.id}' has incomplete expert.lockIn profile`);
         }
       }
