@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 30 MB Tauri desktop app by Spreaker running local Whisper to emit standard SRT transcripts offline;
+    single-file GUI with no batch CLI.
+  summaryZh: 30 MB Tauri 本地 Whisper 播客转写工具，零上传导出标准 SRT 字幕，仅支持单文件界面操作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-first-zero-acct

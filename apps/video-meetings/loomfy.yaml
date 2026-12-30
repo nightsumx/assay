@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Bot-free local meeting recorder with GPU STT, Ollama/BYOK, and local MCP, offset by a 291 MB JVM
+    bundle and PostHog SDK.
+  summaryZh: 无Bot本地会议转录工具，支持GPU端侧转写、Ollama与本地MCP，但采用291 MB JVM并含PostHog。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: power-craft
+    protocol-interop: open-standards
+    privacy-autonomy: e2ee-or-local-plus

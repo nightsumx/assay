@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Battle-tested 669 MB Qt manga and digital painting studio with stylus pressure and PSD export;
+    raster-only with startup ad nags.
+  summaryZh: 669MB老牌Qt漫画与板绘软件，压感顺手且支持PSD导出，短板为纯位图无矢量且免费版带启动广告。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: cross-plat-canvas
+    precision-scale: solid-with-ceiling
+    pro-workflow: solid-artist-craft
+    format-interop: clean-io-limited-ext
+    local-autonomy: local-with-nags-tel

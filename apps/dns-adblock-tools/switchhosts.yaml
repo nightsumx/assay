@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 8.4 MB Tauri /etc/hosts manager with 1-click profiles and remote list sync; zero proxy lag, but no
+    DoH/DoT or cosmetic filtering.
+  summaryZh: 8.4MB Tauri轻量Hosts管理工具，一键切换与远程同步无代理延迟，但不支持DoH与网页元素过滤。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: hosts-or-content-blocker
+    filtering-scale: full-lean-filtering
+    power-workflow: profiles-and-live-rules
+    standards-interop: open-filter-standards
+    privacy-autonomy: oss-offline-zero-tel

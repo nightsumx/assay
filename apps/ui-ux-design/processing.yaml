@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: true
   offline_edit: true
+expert:
+  summary: Open-source 736 MB JVM creative-coding IDE for generative sketches in plain .pde files; off-domain
+    here with zero UI design-system model.
+  summaryZh: 736MB 开源 JVM 创意编程环境，纯本地无遥测，但属跨品类代码草图工具，无 UI 设计系统能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: off-domain-engine
+    design-system-scale: no-ui-model
+    workflow-automation: non-ui-workflow
+    format-interop: basic-export-silo
+    data-autonomy: local-clean-offline

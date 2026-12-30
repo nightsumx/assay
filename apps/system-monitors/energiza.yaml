@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 28.4 MB native zero-telemetry battery manager with SMC charge limits, discharge, and heat guard,
+    lacking CLI or data export.
+  summaryZh: 28.4 MB 原生零遥测电池管理器，支持 SMC 充放电限制与过热保护，但闭源且无 CLI 或数据导出。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: balanced-native
+    workflow-control: rich-live-hud
+    interoperability: display-only-silo
+    privacy-autonomy: local-zero-telemetry

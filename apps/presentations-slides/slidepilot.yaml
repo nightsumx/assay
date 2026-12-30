@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: true
   offline_local: true
+expert:
+  summary: 10.5 MB GPL-3.0 sandboxed PDF presenter for Beamer decks with notes, timer, and zero telemetry;
+    viewer only, no slide editing.
+  summaryZh: 10.5 MB GPL-3.0 沙盒原生 PDF 演讲器，完美适配 Beamer 备注与计时且零遥测，仅播不编。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: fast-focused-controls
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-zero-telemetry

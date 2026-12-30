@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 14.5 MB native macOS menu-bar weather monitor polling open forecast feeds; zero mapping, GIS, or
+    astronomical capability.
+  summaryZh: 14.5 MB 原生菜单栏多城市天气监控工具，直连公开气象源免账号，但不具备任何地图、GIS 或天文功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: no-geo-standards
+    offline-autonomy: local-online-tiles

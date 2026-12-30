@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Featherweight 13.8 MB native macOS KDBX client with Auto-Type and plugins, trading modern passkeys
+    and native browser autofill for simplicity.
+  summaryZh: 仅 13.8 MB 的纯原生 macOS KDBX 客户端，支持模拟键入与插件，缺点是无通行密钥与现代浏览器填充。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: legacy-autofill
+    dev-power-workflow: quick-access-cli
+    standards-interop: open-vault-standard
+    vault-sovereignty: local-first-zero-tel

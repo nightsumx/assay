@@ -15,3 +15,18 @@ capabilities:
   email: false
   e2ee: true
   native-notify: true
+expert:
+  summary: Open-source federated Matrix client with E2EE and self-hosting, weighed down by a 699 MB Electron
+    bundle, Sentry SDK, and slow sync.
+  summaryZh: 开源Matrix联邦端到端聊天工具，支持自建节点，但699MB Electron包重、含Sentry且大群慢。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: hybrid-core
+    scale-speed: heavy-sluggish
+    power-workflow: basic-workflow
+    protocol-interop: open-federated
+    privacy-ownership: partial-privacy

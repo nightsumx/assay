@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 612 MB Chromium-CEF visual HTML/CSS/Tailwind editor with multi-viewport live preview; edits plain
+    local files offline.
+  summaryZh: 612MB Chromium 可视化网页编辑器，多视口实时预览并直写纯 HTML/CSS 源码，零锁死。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: interactive-power-workflow
+    standards-interop: open-standards-and-extensible
+    local-autonomy: local-offline-no-account

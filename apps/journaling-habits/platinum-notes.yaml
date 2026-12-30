@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: Off-domain 86.5 MB DJ audio mastering and pitch/volume correction app bundling Sentry; misclassified
+    by name, not a journaling tool.
+  summaryZh: 错配分类的 86.5 MB DJ 音频母带与音量校正工具，含 Sentry 遥测，因名字含 Notes 误入。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: telemetry-or-hybrid-sync

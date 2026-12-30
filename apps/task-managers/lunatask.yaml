@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: Zero-knowledge E2EE all-in-one GTD, habit, and Kanban app, traded against a heavy 489.8 MB Electron
+    shell, Sentry SDK, and mandatory account.
+  summaryZh: 端到端加密 GTD 与习惯看板合集，隐私架构扎实，但 489.8 MB Electron 较重且含 Sentry 并需登录。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: solid-quick-capture
+    interoperability: siloed-integrations
+    ownership-privacy: local-with-tradeoff

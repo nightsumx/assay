@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Audited GPL-3.0 virtual drive encrypting cloud folders via AES-256-GCM and FUSE/WebDAV; needs JVM
+    (131 MB) and FUSE driver.
+  summaryZh: 经审计的开源透明加密网盘，基于 AES-256-GCM 与 FUSE/WebDAV，零遥测但依赖 JVM 与驱动。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: lean-high-scale
+    power-workflow: system-cli-pro
+    crypto-standards: documented-open-spec
+    privacy-autonomy: airgap-zero-tel

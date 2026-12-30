@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: true
   offline_local: true
+expert:
+  summary: AGPL Electron web archiver capturing pages into WACZ/WARC files; 508 MB with zero telemetry, but not
+    an image optimizer.
+  summaryZh: 开源 Electron 网页归档工具（WACZ/WARC），508MB 零遥测，但并非图片压缩或批处理软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-zero-telemetry

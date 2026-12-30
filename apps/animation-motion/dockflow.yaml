@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 49 MB native macOS Dock preset manager with zero telemetry; belongs in desktop
+    utilities, not animation.
+  summaryZh: 被误归类的 49 MB 原生程序坞布局切换工具，零遥测离线运行，但不含任何动画功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: closed-local-offline

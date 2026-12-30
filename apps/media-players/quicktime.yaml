@@ -14,3 +14,18 @@ capabilities:
   audio-play: true
   transcode-cut: true
   offline-local: true
+expert:
+  summary: 6.3 MB built-in AVFoundation player with instant ProRes/HEVC playback and quick trim, but rejects
+    MKV, WebM, FLAC, Opus, and ASS subs.
+  summaryZh: 6.3 MB系统自带AVFoundation播放器，ProRes硬解与快剪极轻，但拒播MKV/WebM/FLAC。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    media-engine: web-hybrid-or-system
+    fidelity-ceiling: basic-or-paywalled
+    power-workflow: casual-gui-only
+    format-interop: narrow-or-vendor-hub
+    offline-autonomy: pure-local-zero-tel

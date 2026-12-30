@@ -1,6 +1,7 @@
 id: social-clients
 name: Social & Community
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Native Mastodon, Bluesky, Reddit, Hacker News, and social clients.
 capabilities:
   - id: multi_account
@@ -21,3 +22,161 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Smoothness while scrolling media feeds
+expertDimensions:
+  - id: client-engine
+    label: Client & Stream Engine
+    shortLabel: Client Engine
+    labelZh: 客户端内核
+    description: Native API client and real-time feed rendering architecture versus heavy cross-platform wrappers
+      or scrapers.
+    descriptionZh: 原生协议渲染与实时流架构，对比重型跨端框架、网页套壳或抓取器。
+    options:
+      - value: native-api-engine
+        label: Native API & Realtime Engine
+        shortLabel: Native API
+        labelZh: 原生接口与实时流内核
+        shortLabelZh: 原生直连
+        score: 3
+      - value: cross-platform-api
+        label: Heavy Cross-Platform Client
+        shortLabel: Cross-Platform
+        labelZh: 重型跨平台接口客户端
+        shortLabelZh: 跨端引擎
+        score: 2
+      - value: web-wrapper-scraper
+        label: Web Wrapper or Scraper
+        shortLabel: Web Wrapper
+        labelZh: 网页套壳或浏览器抓取
+        shortLabelZh: 网页套壳
+        score: 1
+      - value: non-social-runtime
+        label: Off-Domain / Non-Social App
+        shortLabel: Off-Domain
+        labelZh: 非社交领域应用架构
+        shortLabelZh: 非社交类
+        score: 0
+  - id: feed-throughput
+    label: Stream & Feed Scale
+    shortLabel: Feed Scale
+    labelZh: 流式吞吐
+    description: Sustained throughput, scroll fluidity, and memory discipline under busy live chats or
+      multi-column timelines.
+    descriptionZh: 高并发实时流、多列时间线与富媒体下的流畅度及内存控制。
+    options:
+      - value: high-velocity-lean
+        label: High-Velocity Low-RAM Stream
+        shortLabel: High-Velocity
+        labelZh: 高并发实时流低内存
+        shortLabelZh: 高并发低耗
+        score: 3
+      - value: smooth-multi-feed
+        label: Solid Multi-Feed / Heavy RAM
+        shortLabel: Multi-Feed
+        labelZh: 多源稳定但内存偏高
+        shortLabelZh: 多源偏重
+        score: 2
+      - value: single-stream-basic
+        label: Single-Feed or Batch-Bound
+        shortLabel: Single / Batch
+        labelZh: 单流受限或批处理吞吐
+        shortLabelZh: 单流批处理
+        score: 1
+      - value: no-social-feed
+        label: No Social Feed Pipeline
+        shortLabel: No Feed
+        labelZh: 无社交流渲染管线
+        shortLabelZh: 无社交流
+        score: 0
+  - id: power-workflow
+    label: Power Triage & Keys
+    shortLabel: Power Triage
+    labelZh: 高效操控
+    description: Multi-column or split-pane triage, keyboard-first navigation, filtering, and stream automation hooks.
+    descriptionZh: 多列分屏、全键盘导航、正则过滤与自动化联动能力。
+    options:
+      - value: deck-keys-automation
+        label: Multi-Pane, Keys & Filters
+        shortLabel: Deck & Keys
+        labelZh: 多列分屏全键盘与过滤
+        shortLabelZh: 多列全键盘
+        score: 3
+      - value: shortcuts-multi-acct
+        label: Multi-Account & Shortcuts
+        shortLabel: Multi & Keys
+        labelZh: 多账号切换与快捷键
+        shortLabelZh: 多号快捷键
+        score: 2
+      - value: basic-manual-utility
+        label: Basic Feed or Single-Task UI
+        shortLabel: Basic UI
+        labelZh: 基础浏览或单一任务界面
+        shortLabelZh: 基础交互
+        score: 1
+      - value: no-social-workflow
+        label: Non-Social Utility Workflow
+        shortLabel: Non-Social
+        labelZh: 非社交社区工作流
+        shortLabelZh: 非社交向
+        score: 0
+  - id: protocol-openness
+    label: Protocol & Ecosystem
+    shortLabel: Protocols
+    labelZh: 协议开放度
+    description: Support for open federated protocols (ActivityPub, Nostr, ATProto, RSS) versus closed walled gardens.
+    descriptionZh: 对 ActivityPub、Nostr、ATProto、RSS 等开放协议与多生态的支持。
+    options:
+      - value: open-federated-multi
+        label: Open Federated / Multi-Proto
+        shortLabel: Open Federated
+        labelZh: 开放联邦或多开放协议
+        shortLabelZh: 开放联邦
+        score: 3
+      - value: multi-platform-bridge
+        label: Multi-Network or Open Single
+        shortLabel: Multi-Network
+        labelZh: 多平台聚合或单一开放协议
+        shortLabelZh: 多端聚合
+        score: 2
+      - value: proprietary-silo
+        label: Single Proprietary Walled API
+        shortLabel: Walled Garden
+        labelZh: 单一封闭平台私有接口
+        shortLabelZh: 封闭孤岛
+        score: 1
+      - value: unrelated-domain
+        label: Non-Social Protocol Scope
+        shortLabel: Non-Social
+        labelZh: 非社交协议范畴
+        shortLabelZh: 非社交类
+        score: 0
+  - id: data-sovereignty
+    label: Ownership & Privacy
+    shortLabel: Ownership
+    labelZh: 数据主权
+    description: Chronological non-algorithmic control, local key or archive ownership, telemetry hygiene, and clean exit.
+    descriptionZh: 无算法时间线、本地密钥/归档主权、零遥测与无损迁出能力。
+    options:
+      - value: sovereign-zero-tel
+        label: Local Keys/Archive & Zero Tel
+        shortLabel: Local & Clean
+        labelZh: 本地归档或密钥且零遥测
+        shortLabelZh: 自主零遥测
+        score: 3
+      - value: clean-client-hosted
+        label: Zero-Tel Client, Hosted Data
+        shortLabel: Clean Client
+        labelZh: 客户端零遥测但数据在云端
+        shortLabelZh: 零遥测托管
+        score: 2
+      - value: walled-or-telemetry
+        label: Walled Feed or Telemetry SDK
+        shortLabel: Walled / Tel
+        labelZh: 算法围墙或内置遥测套件
+        shortLabelZh: 围墙或遥测
+        score: 1
+      - value: locked-or-off-domain
+        label: Locked Silo or Non-Social
+        shortLabel: Locked / N/A
+        labelZh: 高度锁死或非社交范畴
+        shortLabelZh: 锁死/无关
+        score: 0

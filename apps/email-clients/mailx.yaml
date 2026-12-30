@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: true
   pgp_smime: true
+expert:
+  summary: 84 MB Apache-2.0 Rust-core client using system WebView for local-first IMAP sync, on-device smart
+    sorting, and zero telemetry.
+  summaryZh: 84 MB Apache-2.0 开源客户端，Rust 核心配系统 WebView，支持本地优先智能分类与零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: solid-desktop-flow
+    protocol-interop: universal-open-std
+    privacy-ownership: local-first-private

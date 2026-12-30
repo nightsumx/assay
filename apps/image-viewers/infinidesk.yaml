@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Off-domain 56.6 MB menu bar utility toggling Desktop icon views and per-Space wallpapers locally;
+    does not browse or manage image folders.
+  summaryZh: 56.6MB 原生桌面图标分组与多壁纸切换工具，本地零遥测但不具备图片浏览与图库能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

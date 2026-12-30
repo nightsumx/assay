@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Local-first SQLite static CMS compiling lean HTML/WebP with 1-click Git/CF/S3 deploy, offset by 449
+    MB Electron weight and paid themes.
+  summaryZh: 本地 SQLite 静态 CMS，产出精简 HTML/WebP 并一键发往 GitHub/CF/S3，唯 Electron 占 449 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: lean-semantic-fast
+    power-workflow: code-auto-deploy
+    standards-interop: open-host-neutral
+    data-ownership: local-sovereign-clean

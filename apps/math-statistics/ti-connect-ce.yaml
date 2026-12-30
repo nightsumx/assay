@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 189.4 MB JVM-based USB transfer, screen capture, and TI-Basic editor strictly tethered to Texas
+    Instruments TI-84 CE hardware.
+  summaryZh: 189.4 MB JVM 架构 TI-84 CE 硬件伴侣，仅提供 USB 传输与基础编辑，无独立计算内核且绑定硬件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    compute-engine: non-compute-utility
+    precision-scale: no-numeric-compute
+    power-workflow: limited-or-offdomain
+    standards-interop: vendor-locked-or-none
+    offline-autonomy: account-or-tether-gate

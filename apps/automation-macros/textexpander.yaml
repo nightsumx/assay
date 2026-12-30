@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 626 MB Electron rewrite of the classic snippet expander; enforces cloud account lock-in, subscription
+    billing, and Sentry.
+  summaryZh: 626MB Electron重写版经典缩写工具，强制云端账号订阅且含Sentry，体量臃肿。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: heavy-runtime-engine
+    trigger-depth: manual-or-heavy-lag
+    scripting-power: visual-or-macro-vars
+    interop-standards: walled-cloud-format
+    local-autonomy: cloud-account-wall

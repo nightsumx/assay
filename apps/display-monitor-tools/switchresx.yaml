@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: Veteran 12.6 MB native display utility for custom timings, HiDPI, EDID overrides, Display Sets, and
+    AppleScript; closed commercial.
+  summaryZh: 老牌12.6MB原生显示神器，支持自定义时序、HiDPI、EDID覆盖与AppleScript，闭源收费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: hardware-ddc-hidpi
+    display-footprint: lean-native-daemon
+    workflow-automation: cli-presets-rules
+    hardware-standards: open-display-standards
+    offline-privacy: closed-zero-telemetry

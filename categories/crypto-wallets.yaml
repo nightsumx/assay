@@ -1,6 +1,7 @@
 id: crypto-wallets
 name: Crypto & Web3 Wallets
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Self-custody Bitcoin, Ethereum, hardware wallet companions, and nodes.
 capabilities:
   - id: hw_sign
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to refresh balances
+expertDimensions:
+  - id: node-engine
+    label: Node & Sync Engine
+    shortLabel: Node Engine
+    labelZh: 节点架构
+    description: "How chain state is verified: local full node/filters, self-hosted SPV/RPC, or vendor cloud APIs."
+    descriptionZh: 链上状态验证架构：本地全节点/区块过滤、自建 SPV/RPC，还是依赖厂商云接口。
+    options:
+      - value: full-node-or-cbf
+        label: Full Node / Client Block Filters
+        shortLabel: Full Node/CBF
+        labelZh: 全节点直连或客户端区块过滤
+        shortLabelZh: 全节点直连
+        score: 3
+      - value: custom-spv-rpc
+        label: SPV / Custom Node RPC
+        shortLabel: SPV/Custom RPC
+        labelZh: 可接自建节点或 SPV
+        shortLabelZh: 自建轻节点
+        score: 2
+      - value: vendor-cloud-api
+        label: Vendor Cloud API Backend
+        shortLabel: Vendor Cloud
+        labelZh: 默认依赖厂商云端节点接口
+        shortLabelZh: 厂商云接口
+        score: 1
+      - value: non-wallet-utility
+        label: Signer Bridge / Non-Wallet App
+        shortLabel: Bridge / Other
+        labelZh: 桥接器或非钱包工具
+        shortLabelZh: 桥接/非钱包
+        score: 0
+  - id: tx-privacy-control
+    label: Coin Control & Privacy
+    shortLabel: Coin Control
+    labelZh: 币控与隐私
+    description: Depth of UTXO/output control, fee bumping (RBF/CPFP), and protocol-level on-chain privacy.
+    descriptionZh: UTXO/输出精细控制、手续费加速（RBF/CPFP）以及协议级链上隐私能力。
+    options:
+      - value: protocol-privacy-lab
+        label: Protocol Privacy + Deep Control
+        shortLabel: Privacy + UTXO
+        labelZh: 协议级混币隐私与精细币控
+        shortLabelZh: 协议隐私币控
+        score: 3
+      - value: manual-coin-control
+        label: Manual UTXO / Gas & Fee Control
+        shortLabel: Manual Control
+        labelZh: 支持手动选币与自定义费率
+        shortLabelZh: 手动币控费率
+        score: 2
+      - value: basic-auto-tx
+        label: Basic Send & Limited Control
+        shortLabel: Basic Tx Only
+        labelZh: 仅基础转账或有限选币控制
+        shortLabelZh: 基础转账控制
+        score: 1
+      - value: no-tx-control
+        label: No Standalone Tx Construction
+        shortLabel: No Tx Engine
+        labelZh: 无独立交易构造或币控能力
+        shortLabelZh: 无交易币控
+        score: 0
+  - id: power-workflow
+    label: Power-User Workflow
+    shortLabel: Workflow
+    labelZh: 专业工作流
+    description: Support for CLI/RPC automation, multisig coordination, PSBT/ABI inspection, and desktop craft.
+    descriptionZh: 对 CLI/RPC 自动化、多签协同、PSBT/ABI 调试及桌面端交互效率的支持程度。
+    options:
+      - value: cli-psbt-pro
+        label: CLI/RPC, PSBT or Dev Workbench
+        shortLabel: CLI / Pro Lab
+        labelZh: CLI/RPC 或专业调试台
+        shortLabelZh: 专业工作台
+        score: 3
+      - value: multisig-desktop
+        label: Multisig / Advanced Desktop GUI
+        shortLabel: Advanced GUI
+        labelZh: 支持多签或进阶桌面管理界面
+        shortLabelZh: 进阶桌面端
+        score: 2
+      - value: consumer-companion
+        label: Consumer Portfolio / Companion
+        shortLabel: Consumer App
+        labelZh: 消费级资产看板与硬件伴侣
+        shortLabelZh: 消费伴侣端
+        score: 1
+      - value: narrow-utility
+        label: Single-Purpose / Non-Wallet UI
+        shortLabel: Single-Purpose
+        labelZh: 单一桥接或非钱包交互流程
+        shortLabelZh: 单一/非钱包
+        score: 0
+  - id: hw-standards
+    label: Hardware & Standards
+    shortLabel: HW & Interop
+    labelZh: 硬件与标准
+    description: Breadth of multi-vendor hardware signers, air-gapped PSBT/QR/SD flows, and open wallet standards.
+    descriptionZh: 跨品牌硬件钱包兼容广度、离线气隙 PSBT/QR 签名以及开放标准互通性。
+    options:
+      - value: agnostic-airgap
+        label: Multi-Vendor HW + Air-Gapped
+        shortLabel: Multi-HW/Air
+        labelZh: 全品牌硬件兼容且支持气隙签名
+        shortLabelZh: 全硬件+气隙
+        score: 3
+      - value: open-std-usb-hw
+        label: USB Hardware / Open Standards
+        shortLabel: USB HW / Std
+        labelZh: 多品牌硬件或开放协议
+        shortLabelZh: 多硬件/标准
+        score: 2
+      - value: single-vendor-hw
+        label: Single-Vendor HW Lock-In
+        shortLabel: Single-Vendor
+        labelZh: 绑定单一品牌硬件生态
+        shortLabelZh: 单品牌绑定
+        score: 1
+      - value: no-hw-interop
+        label: No Hardware Signer / Niche Std
+        shortLabel: No HW Signer
+        labelZh: 无硬件签名或非通用钱包标准
+        shortLabelZh: 无硬件签名
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Autonomy
+    labelZh: 隐私与自主
+    description: Open-source auditability, zero telemetry SDKs, Tor/offline autonomy, and freedom from vendor walls.
+    descriptionZh: 开源可审计性、零遥测 SDK、Tor/离线自治能力及是否摆脱厂商云墙。
+    options:
+      - value: foss-tor-zero-tel
+        label: FOSS, Zero Telemetry & Tor
+        shortLabel: FOSS+Tor+0Tel
+        labelZh: 开源零遥测且支持 Tor
+        shortLabelZh: 开源+Tor
+        score: 3
+      - value: open-sdk-or-notor
+        label: Open Code w/ SDK or Trade-off
+        shortLabel: Open w/ Limits
+        labelZh: 开源含遥测或有限自治
+        shortLabelZh: 开源有妥协
+        score: 2
+      - value: closed-vendor-stack
+        label: Closed Stack / Vendor Cloud
+        shortLabel: Closed/Cloud
+        labelZh: 闭源固件或重度依赖厂商云
+        shortLabelZh: 闭源/厂商云
+        score: 1
+      - value: opaque-closed-wall
+        label: Opaque Closed / Account Wall
+        shortLabel: Opaque / Wall
+        labelZh: 全闭源黑盒或强绑定账号
+        shortLabelZh: 黑盒/绑账号
+        score: 0

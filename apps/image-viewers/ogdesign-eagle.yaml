@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Top designer reference board supporting 90+ formats, color search, and tagging offline, weighed down
+    by 323.2 MB Electron and copied libraries.
+  summaryZh: 设计师素材库标杆，90+格式与色系标签检索极强，代价是 323.2MB Electron 体积与拷贝入库。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: webview-or-niche
+    color-and-scale: fast-modern-limited-icc
+    culling-workflow: pro-cull-and-batch
+    format-interop: standard-photo-formats
+    local-privacy: local-catalog-or-tel

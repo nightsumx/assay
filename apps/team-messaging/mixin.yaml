@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Snappy 132 MB Flutter messenger implementing Signal Protocol E2EE and local SQLite, but bound to
+    centralized Mixin accounts.
+  summaryZh: 132MB Flutter 客户端，采用 Signal 端到端加密与本地 SQLite，但强绑定中心化 Mixin 账号网络。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: standard-e2ee
+    client-scale: balanced-scale
+    workflow-craft: functional-chat
+    open-protocol: single-network-api
+    data-autonomy: vendor-cloud

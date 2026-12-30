@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: true
   menubar_ui: true
+expert:
+  summary: Popular 51 MB open-source HAL system EQ with AutoEQ presets, held back by Sentry telemetry, Pro
+    paywalls, and no AU hosting.
+  summaryZh: 热门 51 MB 开源虚拟声卡 EQ，带 AutoEQ 预设，但含 Sentry 遥测、Pro 订阅墙且无 AU。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: system-hal-driver
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: menubar-presets
+    audio-interop: standard-device-eq
+    offline-privacy: local-telemetry-or-upsell

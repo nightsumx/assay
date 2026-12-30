@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: 2.88 GB ByteDance CEF/native short-form editor with fast social templates; heavy bloat, closed
+    drafts, and escalating Pro paywalls.
+  summaryZh: 字节系 2.88 GB 混合架构短视频剪辑器，模板快但体量臃肿，工程封闭且 Pro 付费墙日益收紧。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: mid-timeline-hw
+    editing-craft: template-or-basic-cut
+    interchange-ecosystem: walled-or-gated-export
+    offline-autonomy: cloud-locked-or-walled

@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Heavy 996 MB Electron desktop wrapper for Moonshot's cloud chat; mandatory account, locked history,
+    and zero local model execution.
+  summaryZh: 996 MB Electron 月之暗面纯云端聊天壳，强制登录且数据锁死在云端，不支持任何本地模型运行。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

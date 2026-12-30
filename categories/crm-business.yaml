@@ -1,6 +1,7 @@
 id: crm-business
 name: Invoicing & Business
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Invoicing, billing, document signing, and desktop business tools.
 capabilities:
   - id: pdf_invoice
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to export PDF invoice
+expertDimensions:
+  - id: ledger-engine
+    label: Business Data Engine
+    shortLabel: Core Engine
+    labelZh: 业务数据内核
+    description: Underlying accounting, invoicing, or CRM domain engine powering business records.
+    descriptionZh: 驱动商业单据、账务核算或客户关系管理的底层业务引擎架构。
+    options:
+      - value: double-entry-ledger
+        label: Double-entry ledger & invoicing
+        shortLabel: Full Ledger
+        labelZh: 复式总账与应收应付开票引擎
+        shortLabelZh: 复式总账
+        score: 3
+      - value: dedicated-billing-crm
+        label: Dedicated invoicing or CRM
+        shortLabel: Billing / CRM
+        labelZh: 专职开票计费或团队客户引擎
+        shortLabelZh: 专职业务
+        score: 2
+      - value: narrow-biz-utility
+        label: Viewer, personal CRM or chat
+        shortLabel: Narrow Helper
+        labelZh: 单据查看器、个人CRM或通讯
+        shortLabelZh: 轻量辅助
+        score: 1
+      - value: off-domain-utility
+        label: No invoicing, ledger or CRM
+        shortLabel: No Biz Engine
+        labelZh: 无开票、账务或CRM业务内核
+        shortLabelZh: 非本域工具
+        score: 0
+  - id: financial-fidelity
+    label: Tax, FX & Ledger Scale
+    shortLabel: Tax & Scale
+    labelZh: 财税精度规模
+    description: Depth of multi-currency math, VAT/tax rules, e-invoice compliance, and large-book scale.
+    descriptionZh: 多币种汇率精度、税制合规、电子发票标准与多年期大账本承载能力。
+    options:
+      - value: audit-grade-compliance
+        label: Audit-grade tax, FX & e-invoice
+        shortLabel: Audit-Grade
+        labelZh: 审计级多币种账务或法定电票
+        shortLabelZh: 审计合规级
+        score: 3
+      - value: smb-multi-currency
+        label: SMB multi-currency or validator
+        shortLabel: SMB Scale
+        labelZh: 中小微多币种计费或电票核验
+        shortLabelZh: 中小微规模
+        score: 2
+      - value: team-pipeline-only
+        label: CRM pipelines without accounting
+        shortLabel: Pipeline Only
+        labelZh: 仅客户线索或会话流，无财税
+        shortLabelZh: 无财税核算
+        score: 1
+      - value: no-financial-model
+        label: No financial or CRM data model
+        shortLabel: No Biz Model
+        labelZh: 无财务账务或客户交易数据模型
+        shortLabelZh: 无业务模型
+        score: 0
+  - id: workflow-automation
+    label: Automation & Workflow
+    shortLabel: Workflow
+    labelZh: 流程与自动化
+    description: Batch billing, recurring rules, template control, and scripting or API automation craft.
+    descriptionZh: 批量开票、周期规则、自定义模板、快捷键与脚本或API自动化效率。
+    options:
+      - value: scriptable-batch-craft
+        label: Batch, templates & automation
+        shortLabel: Pro Automation
+        labelZh: 批量流转、深度模板与自动化
+        shortLabelZh: 高效自动化
+        score: 3
+      - value: structured-business-flow
+        label: Recurring rules & solid workflow
+        shortLabel: Solid Flow
+        labelZh: 支持周期规则与常规业务流转
+        shortLabelZh: 标准业务流
+        score: 2
+      - value: manual-narrow-flow
+        label: Manual steps or single-task UI
+        shortLabel: Basic / Manual
+        labelZh: 以手动操作为主或单一辅助流
+        shortLabelZh: 基础手动
+        score: 1
+      - value: unrelated-workflow
+        label: No business workflow support
+        shortLabel: Non-Business
+        labelZh: 无开票、记账或客户流转流程
+        shortLabelZh: 无业务流
+        score: 0
+  - id: accounting-interop
+    label: Standards & Interop
+    shortLabel: Standards
+    labelZh: 标准与生态互通
+    description: Support for open accounting/e-invoice formats (EN 16931, OFX, CSV) and ecosystem bridges.
+    descriptionZh: 对开源账务与电子发票标准（EN 16931、OFX、CSV）及周边生态的互通能力。
+    options:
+      - value: open-e-invoice-ledger-std
+        label: Open ledger or EN 16931 stds
+        shortLabel: Open Standards
+        labelZh: 支持开放账务与电子发票标准
+        shortLabelZh: 开放财税标准
+        score: 3
+      - value: api-csv-ecosystem
+        label: CSV/API bridges & integrations
+        shortLabel: API / CSV
+        labelZh: 提供API集成、网银或CSV导出
+        shortLabelZh: 接口与表格
+        score: 2
+      - value: proprietary-silo
+        label: Proprietary file or closed SaaS
+        shortLabel: Closed Silo
+        labelZh: 专有文件格式或封闭云端生态
+        shortLabelZh: 封闭孤岛
+        score: 1
+      - value: no-biz-interop
+        label: No accounting or CRM standards
+        shortLabel: No Biz Stds
+        labelZh: 无财税、发票或CRM互操作标准
+        shortLabelZh: 无业务互通
+        score: 0
+  - id: data-sovereignty
+    label: Offline & Ownership
+    shortLabel: Ownership
+    labelZh: 离线与数据主权
+    description: Local-first offline autonomy, open exit format, account independence, and telemetry hygiene.
+    descriptionZh: 本地离线自治、无强制云端账号墙、开放可迁移存储与零遥测隐私表现。
+    options:
+      - value: local-open-clean
+        label: Local open files, no account
+        shortLabel: Local & Clean
+        labelZh: 纯本地开放存储，无账号零遥测
+        shortLabelZh: 纯本地开放
+        score: 3
+      - value: local-first-caveat
+        label: Local-first, closed DB or SDK
+        shortLabel: Local+Caveat
+        labelZh: 本地优先含专有库或遥测SDK
+        shortLabelZh: 本地有妥协
+        score: 2
+      - value: local-account-locked
+        label: Local cache with account lock
+        shortLabel: Account-Locked
+        labelZh: 本地运行但绑定厂商账号锁
+        shortLabelZh: 本地绑账号
+        score: 1
+      - value: cloud-first-wall
+        label: Cloud-first, mandatory account
+        shortLabel: Cloud-First
+        labelZh: 云端主导且强制登录厂商账号
+        shortLabelZh: 云端强绑定
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: Closed-source 611 MB Electron multi-chain hot wallet relying on vendor APIs, lacking hardware signing
+    and UTXO coin control.
+  summaryZh: 611 MB 闭源 Electron 多链热钱包，依赖厂商云接口，缺硬件签名与 UTXO 币控。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    node-engine: vendor-cloud-api
+    tx-privacy-control: basic-auto-tx
+    power-workflow: consumer-companion
+    hw-standards: no-hw-interop
+    privacy-autonomy: opaque-closed-wall

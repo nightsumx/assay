@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Offline Electron drag-and-drop block builder exporting Bootstrap HTML, but requires account login,
+    emits heavy markup, and paywalls code.
+  summaryZh: 离线 Electron 拖拽积木建站工具，虽可导出 HTML，但强制登录、代码冗余且连代码编辑器都需付费解锁。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: basic-wrapper-helper
+    output-fidelity: bloated-or-narrow
+    power-workflow: basic-or-single-step
+    standards-interop: walled-or-proprietary
+    data-ownership: account-or-cloud-tied

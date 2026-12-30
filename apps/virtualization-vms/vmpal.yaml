@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Commercial 372 MB native Apple Silicon VM manager from TablePlus Inc supporting macOS/Windows/Linux,
+    shipping Sentry crash telemetry.
+  summaryZh: TablePlus 团队推出的 372 MB 商业原生 Apple 芯片虚拟机管理器，支持多系统一键部署，内置 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: focused-os-solid
+    ownership-autonomy: commercial-license-tel

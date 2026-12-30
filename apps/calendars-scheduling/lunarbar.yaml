@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 0.9 MB sandboxed MIT Swift menu bar calendar with lunar dates, EventKit read-through, and zero
+    telemetry; glance-focused rather than full scheduler.
+  summaryZh: 0.9MB沙盒开源原生菜单栏农历日历，直读EventKit且零遥测，适合轻量速览而非重度排程。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: eventkit-companion
+    scheduling-depth: compact-menubar-or-basic
+    power-workflow: standard-gui-shortcuts
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: local-zero-telemetry

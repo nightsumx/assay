@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Off-domain 52.5 MB native Swift/AppKit system process and CPU/GPU monitor by Dave Plummer with zero
+    telemetry; not a GTD to-do manager.
+  summaryZh: 52.5 MB 原生系统进程与硬件监控器（Dave Plummer 出品），零遥测，误入待办分类的非 GTD 工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: non-gtd-utility
+    scale-footprint: no-task-backlog
+    keyboard-workflow: no-task-capture
+    interoperability: isolated-island
+    ownership-privacy: local-with-tradeoff

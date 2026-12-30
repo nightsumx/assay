@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Feature-rich 619 MB Electron K8s IDE with deep Helm and cluster tooling, undermined by mandatory Lens
+    ID login and paywalls.
+  summaryZh: 功能完备的老牌 619 MB Electron K8s IDE，但强制 Lens ID 登录与商业付费墙劝退极客。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: solid-medium-load
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: mandatory-account-wall

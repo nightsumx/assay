@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 267.5 MB GPL-3.0 exploratory spatial statistics suite with linked maps, LISA, and open GIS formats,
+    but GUI-first without CLI.
+  summaryZh: 267.5 MB 开源空间统计与 ESDA 桌面套件，支持 LISA 聚类与开放 GIS 格式，但脚本化需另配库。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: cas-numerical-kernel
+    precision-scale: extended-prec-matrix
+    power-workflow: gui-interactive
+    standards-interop: open-scientific-eco
+    offline-autonomy: pure-offline-clean

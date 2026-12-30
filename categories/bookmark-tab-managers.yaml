@@ -1,6 +1,7 @@
 id: bookmark-tab-managers
 name: Bookmarks & Links
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Browser pickers, link routers, and bookmark organizers.
 capabilities:
   - id: url_rules
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open routed URL
+expertDimensions:
+  - id: link-engine
+    label: Link & Tab Engine
+    shortLabel: Link Engine
+    labelZh: 链接引擎
+    description: Underlying macOS mechanism for intercepting URLs, managing bookmarks, or indexing browser tabs.
+    descriptionZh: 底层拦截 URL 路由、同步书签库或跨浏览器检索标签页的系统机制。
+    options:
+      - value: system-url-hook-engine
+        label: Native URL Handler / Deep Link
+        shortLabel: URL/Deep Link
+        labelZh: 系统URL拦截与深链引擎
+        shortLabelZh: 系统级拦截
+        score: 3
+      - value: cross-browser-indexer
+        label: Cross-Browser Tab/Mark Indexer
+        shortLabel: Tab/Mark Index
+        labelZh: 跨浏览器书签或标签页索引器
+        shortLabelZh: 跨浏览器索引
+        score: 2
+      - value: single-browser-workspace
+        label: Single-Browser Space Manager
+        shortLabel: In-Browser
+        labelZh: 单浏览器侧栏与标签空间
+        shortLabelZh: 浏览器内置
+        score: 1
+      - value: no-link-engine
+        label: No Link or Bookmark Engine
+        shortLabel: Off-Domain
+        labelZh: 无书签、标签或链接路由引擎
+        shortLabelZh: 非本领域
+        score: 0
+  - id: routing-scale
+    label: Rule & Scale Fidelity
+    shortLabel: Scale & Rules
+    labelZh: 规则与规模
+    description: Precision and speed across large bookmark stores, complex URL rules, browser profiles, or many tabs.
+    descriptionZh: 应对海量书签去重检活、复杂 URL 规则重写、多配置文件分发或百级标签检索的上限。
+    options:
+      - value: pro-rules-high-scale
+        label: Complex Rules / 10k+ Scale
+        shortLabel: Pro Rules/10k
+        labelZh: 复杂规则与万级书签规模
+        shortLabelZh: 万级与深规则
+        score: 3
+      - value: fast-lookup-mid-scale
+        label: Instant Search / Multi-Context
+        shortLabel: Fast Search
+        labelZh: 毫秒级模糊检索与跨上下文跳转
+        shortLabelZh: 毫秒级检索
+        score: 2
+      - value: heavy-browser-bound
+        label: Heavy Footprint / Scoped Scale
+        shortLabel: Heavy / Scoped
+        labelZh: 高占用且仅限单应用内标签规模
+        shortLabelZh: 重型单域
+        score: 1
+      - value: no-domain-scale
+        label: No Bookmark or Routing Scale
+        shortLabel: None
+        labelZh: 无书签索引或链接路由能力
+        shortLabelZh: 无相关能力
+        score: 0
+  - id: workflow-automation
+    label: Workflow & Scripting
+    shortLabel: Workflow
+    labelZh: 效率与脚本
+    description: Keyboard-first speed, programmable rules/CLI/AppleScript, and zero-friction daily link ergonomics.
+    descriptionZh: 纯键盘直达速度、可编程规则/CLI/AppleScript 自动化及零阻力日常交互。
+    options:
+      - value: scriptable-system-workflow
+        label: Scriptable + System Dispatch
+        shortLabel: Script+Auto
+        labelZh: 可编程脚本与系统级自动分发
+        shortLabelZh: 脚本+自动
+        score: 3
+      - value: global-hotkey-ergonomics
+        label: Global Hotkey Search / Switch
+        shortLabel: Global Hotkey
+        labelZh: 全局热键跨浏览器速搜与切换
+        shortLabelZh: 全局热键
+        score: 2
+      - value: in-app-sidebar-workflow
+        label: In-App Sidebar & Session CLI
+        shortLabel: In-App / CLI
+        labelZh: 单应用侧栏快捷键与会话CLI
+        shortLabelZh: 内置快捷键
+        score: 1
+      - value: no-link-workflow
+        label: No Bookmark or Link Workflow
+        shortLabel: None
+        labelZh: 无书签检索或链接快捷流
+        shortLabelZh: 无快捷流
+        score: 0
+  - id: browser-interop
+    label: Cross-Browser Interop
+    shortLabel: Interop
+    labelZh: 跨端与标准
+    description: Breadth across macOS browsers, profiles, macOS apps, and open bookmark or URL configuration formats.
+    descriptionZh: 兼容多浏览器与多配置文件、系统应用联动及开放书签/规则格式的互通能力。
+    options:
+      - value: multi-browser-open-std
+        label: Multi-Browser + Open Formats
+        shortLabel: Multi+Open
+        labelZh: 全浏览器多配置与开放格式互通
+        shortLabelZh: 全浏览+开放
+        score: 3
+      - value: multi-browser-read-only
+        label: Multi-Browser Read / Switch
+        shortLabel: Multi-Read
+        labelZh: 多浏览器书签读取或标签直达
+        shortLabelZh: 多浏览读取
+        score: 2
+      - value: single-engine-ecosystem
+        label: Single Browser + Web Ext
+        shortLabel: Single+Ext
+        labelZh: 单浏览器与扩展商店生态
+        shortLabelZh: 单引擎扩展
+        score: 1
+      - value: no-browser-interop
+        label: No Browser / Bookmark Interop
+        shortLabel: None
+        labelZh: 不与浏览器书签或标签体系互通
+        shortLabelZh: 无浏览器互通
+        score: 0
+  - id: ownership-privacy
+    label: Ownership & Privacy
+    shortLabel: Privacy
+    labelZh: 隐私与自主
+    description: Local-first storage, zero telemetry SDKs, offline autonomy, and clean standard-format export.
+    descriptionZh: 本地优先存储、零遥测 SDK、无强制账号墙及标准格式无损迁出能力。
+    options:
+      - value: local-clean-portable
+        label: Local-First + Zero Telemetry
+        shortLabel: Local+Clean
+        labelZh: 纯本地离线零遥测与开放导出
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-minor-compromise
+        label: Local-First w/ SDK or Partial
+        shortLabel: Local+Tradeoff
+        labelZh: 本地为主含遥测或限导出
+        shortLabelZh: 本地含妥协
+        score: 2
+      - value: telemetry-or-cloud-tied
+        label: Heavy Telemetry / Cloud-Tied
+        shortLabel: Telemetry/Tied
+        labelZh: 含多项遥测或强依赖外部云服务
+        shortLabelZh: 重遥测或云绑
+        score: 1
+      - value: cloud-locked-telemetry
+        label: Cloud-First + Account Lock-in
+        shortLabel: Cloud Locked
+        labelZh: 云端强制账号与遥测且迁出受限
+        shortLabelZh: 云端强锁死
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 334 MB open-source Electron browser for synced multi-viewport preview with zero account; lacks deep
+    a11y or CI tooling.
+  summaryZh: 334MB 开源多视口同步预览浏览器，纯本地免登录无遥测，但缺深度无障碍审计与自动化。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: manual-gui-only
+    standards-interop: standard-import-export
+    local-autonomy: local-offline-no-account

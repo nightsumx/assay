@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 252.7 MB Electron wireless casting client locked to Airtame meeting-room hardware and cloud
+    management, not a general remote tool.
+  summaryZh: 252.7 MB Electron 无线投屏端，强绑定 Airtame 会议硬件与云管，非通用远程工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    protocol-engine: cloud-or-wrapper
+    throughput-latency: throttled-or-heavy
+    ops-workflow: basic-single-session
+    protocol-standards: hardware-or-off-domain
+    autonomy-privacy: vendor-relay-no-acct

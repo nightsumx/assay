@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: true
   menubar_ctrl: true
+expert:
+  summary: 13 MB GPL-3.0 native AppKit RSS podcast player storing plain audio and SQLite locally with OPML;
+    lacks silence trim and cloud sync.
+  summaryZh: 13 MB 开源原生 RSS 播客播放器，纯本地 SQLite 与音频存储支持 OPML，缺静音跳过与云同步。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: native-audio-dsp
+    audio-fidelity: lossy-basic-playback
+    workflow-ergonomics: menubar-cli-or-pro
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-first-zero-acct

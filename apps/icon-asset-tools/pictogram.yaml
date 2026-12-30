@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 9.9 MB native macOS app icon customizer that auto-restores icons after app updates; zero telemetry,
+    limited strictly to app icon swaps.
+  summaryZh: 9.9 MB 原生应用图标替换器，应用更新后可自动恢复自定义图标，零遥测但仅做单机换标。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: os-icon-wrapper
+    output-fidelity: bitmap-slot-basic
+    asset-workflow: fast-drag-auto
+    format-interop: macos-icon-only
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 352 MB GPL 32-bit float RAW developer with AMaZE/RCD demosaicing, CLI batching, and plain-text .pp3
+    sidecars, hindered by dated GTK UI.
+  summaryZh: 352MB开源32位浮点RAW冲印引擎，带CLI批处理与纯文本.pp3伴生文件，唯GTK界面陈旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    imaging-pipeline: custom-raw-gpu
+    color-scale: pro-32bit-color
+    workflow-batch: pro-batch-layers
+    standards-interop: open-pro-standards
+    local-autonomy: local-zero-telemetry

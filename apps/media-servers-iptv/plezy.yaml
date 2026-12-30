@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: Sandboxed 223MB GPL-3.0 Flutter+mpv client unifying Plex, Jellyfin, and Emby with 4K HDR/ASS direct
+    play, embedding only Sentry.
+  summaryZh: 223MB沙盒GPL开源Flutter+mpv聚合客户端，通吃Plex/Jellyfin/Emby与4K HDR/ASS，仅含Sentry报错。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: capable-daily-ui
+    protocol-interop: open-multi-protocol
+    local-sovereignty: local-commercial-or-sdk

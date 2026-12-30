@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Modern Rust N64 emulator using parallel-RDP over MoltenVK (80.9 MB, sandboxed) with Netplay and RA;
+    lean UI lacks deep shaders.
+  summaryZh: Rust编写的现代N64模拟器（80.9MB沙盒），MoltenVK+parallel-RDP高精度，界面偏极简。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: reference-fidelity
+    power-workflow: solid-tools
+    standards-ecosystem: full-open-ecosystem
+    offline-sovereignty: pure-oss-offline

@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: true
   offline-local: true
+expert:
+  summary: Clean multi-DB SQL client with zero telemetry, held back by a 1.18 GB Electron bundle and paywalled
+    Pro imports.
+  summaryZh: 界面清爽且零遥测的多库 SQL 客户端，但 1.18 GB Electron 体积偏重且高阶导入导出收费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: medium-workload-lag
+    power-workflow: streamlined-basic
+    protocol-interop: standard-core-interop
+    local-autonomy: pure-local-clean

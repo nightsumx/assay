@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: Bloated 510 MB JVM companion for Cycliq bike dashcams shipping Mixpanel telemetry; off-domain with
+    zero photo/RAW editing.
+  summaryZh: 510MB JVM骑行记录仪配套客户端，含Mixpanel遥测且完全不具备照片与RAW编辑能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: no-imaging-scale
+    workflow-batch: minimal-or-offdomain
+    standards-interop: walled-garden-only
+    local-autonomy: cloud-locked-or-tracked

@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: Crisp 18 MB sandboxed native menu-bar calendar for one-click meeting joins and camera checks, with no
+    call media engine.
+  summaryZh: 18 MB原生沙盒菜单栏日程与一键入会工具，支持会前摄像头预览，但不含实时音视频通话引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: launcher-only
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: pro-team-flow
+    protocol-interop: enterprise-bridges
+    privacy-autonomy: local-selfhost

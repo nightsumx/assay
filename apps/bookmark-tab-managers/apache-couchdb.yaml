@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 166.7 MB macOS bundle for Apache CouchDB NoSQL JSON database server; offers no browser
+    bookmark or link management."
+  summaryZh: 非本领域：166.7 MB Apache CouchDB 文档数据库服务包，零遥测本地运行，非书签工具。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-clean-portable

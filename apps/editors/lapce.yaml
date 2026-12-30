@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 90.3 MB Rust GPU editor with xi-rope, built-in modal editing, and LSP, held back by a tiny WASI
+    plugin ecosystem.
+  summaryZh: 90.3 MB Rust 原生 GPU 编辑器，内置模态编辑与 LSP，但 WASI 插件生态仍非常薄弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: gpu-native-rope
+    scale-latency: fast-daily
+    keyboard-craft: palette-pro
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

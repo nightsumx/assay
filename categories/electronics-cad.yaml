@@ -1,6 +1,7 @@
 id: electronics-cad
 name: Electronics & PCB CAD
 domain: AI & Data
+deepBenchmarked: true
 tagline: PCB layout, circuit simulators, logic analyzers, and FPGA tools.
 capabilities:
   - id: schematic_pcb
@@ -21,3 +22,160 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Design rule check speed on 4-layer board
+expertDimensions:
+  - id: eda-engine
+    label: EDA & Signal Engine
+    shortLabel: Core Engine
+    labelZh: 核心引擎
+    description: Underlying CAD/DRC geometry engine, real-time DSP/capture pipeline, or hardware control stack.
+    descriptionZh: 底层原理图/PCB几何与DRC引擎，或实时硬件采集与DSP处理内核。
+    options:
+      - value: native-eda-cad
+        label: Native C++/Qt EDA & DRC Engine
+        shortLabel: Native EDA
+        labelZh: 原生原理图PCB与DRC引擎
+        shortLabelZh: 原生EDA
+        score: 3
+      - value: web-eda-or-dsp
+        label: Web-Shell EDA or Live DSP Engine
+        shortLabel: Web EDA / DSP
+        labelZh: Web壳EDA或实时DSP引擎
+        shortLabelZh: Web/采集
+        score: 2
+      - value: basic-signal-util
+        label: Basic Control / Signal Utility
+        shortLabel: Signal Util
+        labelZh: 基础控制或音频信号小工具
+        shortLabelZh: 信号辅助
+        score: 1
+      - value: non-eda-app
+        label: Non-Electronics Domain Tool
+        shortLabel: Off-Domain
+        labelZh: 非电子CAD领域通用软件
+        shortLabelZh: 非电子领域
+        score: 0
+  - id: design-signal-depth
+    label: Board & Signal Ceiling
+    shortLabel: Scale/Depth
+    labelZh: 设计采集上限
+    description: Capability ceiling for multi-layer PCB DRC/3D layout or high-rate hardware signal analysis.
+    descriptionZh: 多层PCB设计、DRC/3D装配校验或高速硬件信号采集解码的工程上限。
+    options:
+      - value: full-pcb-3d
+        label: Full Schematic, PCB, DRC & 3D
+        shortLabel: Full PCB+3D
+        labelZh: 原理图、多层PCB与3D视图
+        shortLabelZh: 完整PCB
+        score: 3
+      - value: deep-hw-capture
+        label: Deep Multi-Channel HW Capture
+        shortLabel: HW Capture
+        labelZh: 多通道逻辑或宽带射频采集
+        shortLabelZh: 硬采解码
+        score: 2
+      - value: narrow-monitor
+        label: Single-Link Rig or Audio Scope
+        shortLabel: Narrow Scope
+        labelZh: 单链路控台或音频级示波显示
+        shortLabelZh: 单点辅助
+        score: 1
+      - value: no-circuit-scope
+        label: No Circuit or Signal Capability
+        shortLabel: No EDA/Lab
+        labelZh: 无电路设计、仿真或仪器能力
+        shortLabelZh: 无电路功能
+        score: 0
+  - id: automation-workflow
+    label: CLI & Lab Automation
+    shortLabel: Automation
+    labelZh: 脚本与自动化
+    description: Headless CLI builds, programmable protocol analyzers, RPC control, and scripted batch workflows.
+    descriptionZh: 无头CLI构建、可编程协议解析插件、RPC远程控制与批量自动化能力。
+    options:
+      - value: cli-sdk-scriptable
+        label: CLI / Python SDK / gRPC API
+        shortLabel: CLI / API
+        labelZh: 无头CLI与脚本API自动化
+        shortLabelZh: CLI/脚本
+        score: 3
+      - value: rpc-macro-control
+        label: TCP/XML-RPC or Extension API
+        shortLabel: RPC / Ext
+        labelZh: RPC远程接口、宏或扩展脚本
+        shortLabelZh: RPC/扩展
+        score: 2
+      - value: gui-only-workflow
+        label: GUI-Driven Workflow Only
+        shortLabel: GUI Only
+        labelZh: 仅图形界面手动操作或桥接
+        shortLabelZh: 纯图形界面
+        score: 1
+      - value: rigid-companion
+        label: Rigid Consumer Shell / No API
+        shortLabel: Rigid / No API
+        labelZh: 封闭消费级外壳且无自动化
+        shortLabelZh: 无自动化
+        score: 0
+  - id: standards-interop
+    label: EDA & HW Standards
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open manufacturing/signal formats (Gerber, STEP, SoapySDR, VCD, ADIF) and
+      multi-vendor hardware.
+    descriptionZh: 对Gerber、STEP、SoapySDR、VCD、ADIF等开放标准及多厂商硬件生态的兼容性。
+    options:
+      - value: open-eda-hw-std
+        label: Open EDA / Multi-Vendor HW Std
+        shortLabel: Open EDA/HW
+        labelZh: 开放制造格式或跨厂硬件标准
+        shortLabelZh: 开放标准
+        score: 3
+      - value: partial-vendor-std
+        label: Standard Export / Vendor HW
+        shortLabel: Std Export
+        labelZh: 标准导出但绑定特定硬件生态
+        shortLabelZh: 半开放标准
+        score: 2
+      - value: non-eda-open-fmt
+        label: Niche Audio or Non-EDA Formats
+        shortLabel: Niche Formats
+        labelZh: 仅支持音频或非电子行业格式
+        shortLabelZh: 非电子格式
+        score: 1
+      - value: proprietary-walled
+        label: Vendor-Locked / Closed Ecosystem
+        shortLabel: Vendor-Locked
+        labelZh: 单一厂商私有协议或封闭生态
+        shortLabelZh: 厂商封闭
+        score: 0
+  - id: offline-sovereignty
+    label: Offline & Data Control
+    shortLabel: Local/Privacy
+    labelZh: 离线与隐私
+    description: Zero-account offline execution, plain human-readable local files, and absence of telemetry SDKs.
+    descriptionZh: 免账号完全离线运行、明文标准本地存储及无第三方遥测SDK的自主度。
+    options:
+      - value: airgapped-plain-clean
+        label: 100% Offline, Open Files, 0 SDK
+        shortLabel: Offline+Clean
+        labelZh: 纯离线、开放本地文件零遥测
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: offline-proprietary-or-tel
+        label: Offline w/ Binary or Telemetry
+        shortLabel: Offline/Mixed
+        labelZh: 可离线但含私有格式或遥测
+        shortLabelZh: 离线含瑕疵
+        score: 2
+      - value: telemetry-or-unsigned
+        label: Telemetry SDK or Unsigned Legacy
+        shortLabel: Tel / Unsigned
+        labelZh: 含商业遥测SDK或无签名老包
+        shortLabelZh: 遥测/无签
+        score: 1
+      - value: account-cloud-gated
+        label: Account Activation or Cloud Wall
+        shortLabel: Account/Cloud
+        labelZh: 强制账号激活或强绑定云端
+        shortLabelZh: 账号/云绑定
+        score: 0

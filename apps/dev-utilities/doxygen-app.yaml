@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Battle-tested C++ source doc generator with full CLI and Doxyfile automation; dated GUI wrapper
+    around native engine.
+  summaryZh: 久经考验的C++多语言文档生成引擎，CLI与Doxyfile生态成熟，但macOS图形壳较为陈旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

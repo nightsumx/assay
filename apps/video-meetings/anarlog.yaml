@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: MIT open-source native Swift meeting notepad capturing system audio bot-free with local SQLite,
+    Whisper, and Ollama/BYOK.
+  summaryZh: MIT开源原生Swift无Bot会议笔记，本地SQLite存储并支持端侧Whisper与Ollama/BYOK。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: native-audio-cap
+    av-fidelity-load: solid-hd
+    meeting-workflow: power-craft
+    protocol-interop: open-standards
+    privacy-autonomy: local-selfhost

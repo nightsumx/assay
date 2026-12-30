@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: true
+expert:
+  summary: Apache-2.0 Electron AI suite (625 MB) with local OOXML editing and CLI agent skills; AI workflows
+    rely on cloud APIs.
+  summaryZh: 625MB Electron 开源 AI 办公套件，支持本地 OOXML 与 CLI，高阶 AI 依赖云端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    document-engine: hybrid-web-core
+    scale-fidelity: medium-scale-solid
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-with-caveat

@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Tiny 30 MB native macOS companion for a cloud-locked hotspot prototyping service, bundling Heap
+    analytics with minimal local capability.
+  summaryZh: 仅 30MB 的云端原型配套客户端，含 Heap 行为追踪，脱离云端几乎无独立编辑与导出能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: wireframe-or-narrow
+    workflow-automation: manual-gui-only
+    format-interop: closed-cloud-silo
+    data-autonomy: cloud-locked-tracked

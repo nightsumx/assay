@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: 47 MB native BitTorrent-derived P2P engine saturating LAN/WAN on terabyte trees with zero cloud or
+    telemetry, though closed-source.
+  summaryZh: 47 MB 原生 P2P 块级同步引擎，TB 级目录跑满内网带宽且无云端依赖，仅协议闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: block-delta
+    scale-throughput: line-rate-scale
+    power-controls: cli-rules-pro
+    protocol-interop: multi-or-selfhost
+    privacy-sovereignty: local-p2p-zero-cloud

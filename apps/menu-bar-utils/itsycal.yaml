@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: 2.9 MB native EventKit menu bar calendar with instant hotkey navigation and zero telemetry,
+    deliberately minimal in scope.
+  summaryZh: 2.9 MB 经典原生 EventKit 菜单栏小日历，键盘响应极快且零遥测，功能克制精简。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: keyboard-rich
+    ecosystem-interop: open-interop
+    privacy-autonomy: local-zero-telemetry

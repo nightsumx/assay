@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Korean subscription e-book app (254.7 MB Flutter, Sentry) locked to paid Millie accounts and
+    encrypted cache with zero export.
+  summaryZh: 254.7 MB Flutter 韩国订阅制电子书客户端，含 Sentry 遥测，强制付费账号且加密缓存无法导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    render-engine: storefront-drm-viewer
+    scale-fidelity: heavy-or-basic-ceiling
+    power-workflow: basic-or-paywalled
+    format-interop: walled-drm-ecosystem
+    data-ownership: drm-cloud-locked

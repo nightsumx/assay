@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Tiny 8.3 MB sandboxed native shortcut cheat-sheet overlay that teaches app hotkeys on hold, with zero
+    telemetry or cloud login.
+  summaryZh: 仅 8.3 MB 的原生沙盒快捷键提示浮层，按住修饰键即可学习当前应用热键，零遥测但非闪卡工具。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-minor-tradeoff

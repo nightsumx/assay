@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 51.1 MB native archive browser with Quick Look, presets, AppleScript/CLI, and 30+ formats; paid
+    closed-source license.
+  summaryZh: 51.1 MB 原生全能归档管理器，兼顾免解压编辑、Quick Look、CLI 与 30+ 格式，闭源收费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-multi-codec
+    scale-throughput: multicore-aes-split
+    workflow-ergonomics: browse-ql-cli
+    format-standards: full-modern-rw
+    offline-privacy: closed-zero-telemetry

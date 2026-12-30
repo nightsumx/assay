@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 168 MB offline Electron wrapper for JPG/PNG/GIF/WebP batch compression with 0 telemetry; no AVIF/CLI,
+    free batch cap.
+  summaryZh: 168MB 零遥测离线 Electron 图片批量压缩工具，支持 JPG/PNG/GIF/WebP，无 AVIF 与 CLI 且免费限次。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: standard-encoder-gui
+    fidelity-and-scale: solid-batch-basic-meta
+    automation-workflow: manual-drag-drop-only
+    codec-breadth: core-web-and-heic
+    offline-privacy: local-zero-telemetry

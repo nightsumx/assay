@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Fast 101.2 MB native macOS folder browser with ColorSync ICC, RAW, EXIF/IPTC editing, and batch
+    culling; trades off Sentry crash telemetry.
+  summaryZh: 101.2MB 原生免导入看图与选片器，支持 ColorSync 校色与 RAW/EXIF，遗憾内置 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: native-gpu-pipeline
+    color-and-scale: pro-icc-and-scale
+    culling-workflow: pro-cull-and-batch
+    format-interop: standard-photo-formats
+    local-privacy: local-catalog-or-tel

@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 5.8 MB veteran USB/BT HID mouse driver with chording, precision accel curves, cursor snap, and
+    per-app profiles; closed paid binary.
+  summaryZh: 5.8MB老牌HID级鼠标驱动，支持组合键、精准加速度曲线与分应用配置，零遥测极低延迟但闭源付费。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: hid-or-os-native
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: deep-programmable-rules
+    hardware-standards: universal-hid-or-std
+    privacy-config-ownership: zero-tel-closed-local

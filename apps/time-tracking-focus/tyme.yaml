@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 51 MB freelance time and billing tracker with strong PM/export integrations; relies on
+    manual/trigger timers plus Sentry.
+  summaryZh: 51MB原生自由职业计时与开票工具，导出与PM集成全面，但偏手动/触发计时且内置Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: high-precision-native
+    workflow-automation: rich-workflow
+    interoperability: open-api-and-export
+    data-sovereignty: local-with-sdk

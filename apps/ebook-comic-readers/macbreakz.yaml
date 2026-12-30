@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Off-domain 38.1 MB native macOS ergonomic break timer and RSI prevention utility; clean and offline,
+    but not a book or comic reader.
+  summaryZh: 跨类误入的 38.1 MB 原生久坐防劳损休息提醒工具，纯本地无遥测，但并非电子书或漫画阅读器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: local-zero-telemetry

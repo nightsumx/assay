@@ -14,3 +14,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: Ultra-lean 11.5 MB built-in macOS Catalyst app with E2EE and VideoToolbox HEVC, but locked inside
+    Apple's OS garden.
+  summaryZh: 仅11.5 MB系统内置Catalyst视频通话，端到端加密与硬解能效极佳，但受限于苹果封闭生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: hidpi-lean
+    meeting-workflow: standard-ui
+    protocol-interop: walled-garden
+    privacy-autonomy: e2ee-or-local-plus

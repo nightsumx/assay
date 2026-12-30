@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 7.3 MB native WebKit full-page webpage screenshot tool with zero telemetry; captures URLs but does
+    not optimize batches.
+  summaryZh: 7.3MB 轻量原生网页长截图工具，零遥测，仅负责抓取网页成图，不具备图片压缩批处理能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: narrow-format-subset
+    offline-privacy: local-zero-telemetry

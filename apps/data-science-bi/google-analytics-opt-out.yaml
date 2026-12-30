@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Off-domain 16.5 MB native Safari extension wrapper that blocks Google Analytics tracking; provides no
+    data analysis features.
+  summaryZh: 跨界收录的 16.5 MB Safari 拦截扩展，仅用于屏蔽 Google Analytics 追踪，无数据分析能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: off-domain-workflow
+    standards-interop: no-ds-interop
+    local-sovereignty: offline-local-limited

@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Zero-identifier PQ-ratchet E2EE messenger with self-hostable SMP relays and portable encrypted
+    SQLite, trading off a 493 MB JVM desktop and basic UX.
+  summaryZh: 无任何用户 ID 的后量子加密通信标杆，支持自建中继与本地导出，代价是 493MB JVM 桌面端与极简交互。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: zero-meta-e2ee
+    client-scale: heavy-or-limited
+    workflow-craft: basic-mobile-port
+    open-protocol: self-hostable-open
+    data-autonomy: local-sovereign

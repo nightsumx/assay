@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Tauri runtime firewall (85 MB) gating AI coding-agent shell commands, secret reads, and MCP calls; no
+    OS network filtering.
+  summaryZh: 85 MB Tauri AI 编程代理运行时护栏，拦截高危命令、密钥读取与 MCP 调用，不做系统级网络过滤。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: manual-or-heavy
+    open-standards: structured-export
+    local-autonomy: local-closed

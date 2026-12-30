@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 175 MB native sandboxed ExifTool GUI covering EXIF, IPTC, XMP, and RAW with Apple Photos extension;
+    hefty bundle for a tagger.
+  summaryZh: 175 MB 原生沙盒版 ExifTool 照片元数据编辑器，完整覆盖 EXIF/IPTC/XMP 与 RAW 并支持照片扩展，但包体偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: bridge-or-nfo
+    batch-scale: folder-batch
+    automation-craft: template-batch
+    format-standards: broad-open-standards
+    local-autonomy: paid-offline-clean

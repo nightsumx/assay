@@ -1,5 +1,7 @@
 id: launchers-clipboard
 name: Launchers & Clipboard
+domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Always-resident macOS launchers, clipboard managers, and shortcut helpers.
 capabilities:
   - id: app-launcher
@@ -23,4 +25,147 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Hotkey press to interactive command bar.
-domain: Capture & Desktop
+expertDimensions:
+  - id: core-engine
+    label: Core Engine
+    shortLabel: Core Engine
+    labelZh: 核心引擎
+    description: Resident daemon architecture, OS hook depth, and runtime footprint.
+    descriptionZh: 常驻进程架构、系统钩子深度与运行时体量开销。
+    options:
+      - value: lean-native-core
+        label: Lean Pure-Native Core
+        shortLabel: Lean Native
+        labelZh: 轻量纯原生低开销内核
+        shortLabelZh: 轻量纯原生
+        score: 3
+      - value: hybrid-js-runtime
+        label: Native Host + JS/Node Runtime
+        shortLabel: Native + JS
+        labelZh: 原生壳内嵌JS/Node运行
+        shortLabelZh: 原生+JS
+        score: 2
+      - value: rich-ui-native
+        label: Rich-UI Native Shelf/Monitor
+        shortLabel: Rich-UI Native
+        labelZh: 富界面原生托盘或监控壳
+        shortLabelZh: 富界面原生
+        score: 2
+      - value: legacy-or-minimal
+        label: Minimal or Legacy Core
+        shortLabel: Minimal/Legacy
+        labelZh: 极简轮询或陈旧代码内核
+        shortLabelZh: 极简/陈旧
+        score: 1
+  - id: scale-fidelity
+    label: Speed & Data Fidelity
+    shortLabel: Speed/Scale
+    labelZh: 响应与负载
+    description: Instant latency under deep indexes/history, rich UTI fidelity, and secret-pasteboard filtering.
+    descriptionZh: 大索引与长历史下的瞬时响应、富格式保真及敏感剪贴板过滤能力。
+    options:
+      - value: instant-pro-scale
+        label: Instant Scale + Rich/Deep
+        shortLabel: Pro Scale
+        labelZh: 大库瞬时响应且全格式深索引
+        shortLabelZh: 大库瞬时
+        score: 3
+      - value: solid-focused-scope
+        label: Fast Everyday / Focused Scope
+        shortLabel: Solid Scope
+        labelZh: 日常流畅或专注单点富格式
+        shortLabelZh: 日常流畅
+        score: 2
+      - value: plain-or-shallow
+        label: Plain-Text or Shallow History
+        shortLabel: Plain/Shallow
+        labelZh: 仅纯文本或历史容量检索受限
+        shortLabelZh: 纯文本/浅层
+        score: 1
+  - id: power-ergonomics
+    label: Keyboard & Flow Craft
+    shortLabel: Flow Craft
+    labelZh: 键盘流效率
+    description: Zero-mouse speed, composable action chains, modal chords, and batch paste workflows.
+    descriptionZh: 无鼠标操作速度、多步动作链、模态键位与批量粘贴工作流效率。
+    options:
+      - value: keyboard-composable
+        label: Full Keyboard + Action Chains
+        shortLabel: Action Chains
+        labelZh: 纯键盘流与多步可组合动作链
+        shortLabelZh: 全键盘动作链
+        score: 3
+      - value: fast-keyboard-utility
+        label: Fast Keyboard Single-Purpose
+        shortLabel: Fast Utility
+        labelZh: 高频单点功能与快捷键盘流
+        shortLabelZh: 高频快捷键
+        score: 2
+      - value: pointer-or-menu
+        label: Pointer-Heavy or Basic Menu
+        shortLabel: Pointer/Menu
+        labelZh: 偏鼠标交互或基础菜单栏列表
+        shortLabelZh: 偏鼠标/基础
+        score: 1
+  - id: extensibility
+    label: Scripts & Ecosystem
+    shortLabel: Ecosystem
+    labelZh: 插件与生态
+    description: Custom plugin/script SDK, CLI/URL automation hooks, and community extension breadth.
+    descriptionZh: 自定义脚本与插件接口、自动化触发能力及社区扩展生态丰富度。
+    options:
+      - value: rich-open-ecosystem
+        label: Rich Plugin SDK & Ecosystem
+        shortLabel: Rich Ecosystem
+        labelZh: 成熟插件架构与庞大社区生态
+        shortLabelZh: 成熟插件生态
+        score: 3
+      - value: scriptable-plugins
+        label: Scriptable Actions or Plugins
+        shortLabel: Script/Plugins
+        labelZh: 支持自定义脚本动作或开源插件
+        shortLabelZh: 支持脚本插件
+        score: 2
+      - value: basic-hooks-rules
+        label: Basic Shortcuts/URL/Rules
+        shortLabel: Basic Hooks
+        labelZh: 仅基础快捷指令或过滤规则
+        shortLabelZh: 基础联动
+        score: 1
+      - value: closed-zero-ext
+        label: Closed Single-Purpose Utility
+        shortLabel: No Extensions
+        labelZh: 封闭单一功能无扩展脚本接口
+        shortLabelZh: 无扩展能力
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Local Data
+    shortLabel: Privacy/Data
+    labelZh: 隐私与离线
+    description: Zero-telemetry offline execution, open/portable local storage, and freedom from cloud lock-in.
+    descriptionZh: 零遥测纯本地离线运行、开放可导出存储及免云端订阅锁死。
+    options:
+      - value: zero-tel-open-local
+        label: Zero Telemetry + Open Local
+        shortLabel: Zero-Tel Open
+        labelZh: 零遥测离线且本地数据开放
+        shortLabelZh: 零遥测开放
+        score: 3
+      - value: local-closed-or-crash
+        label: Local-First (Closed DB/Crash)
+        shortLabel: Local/Crash
+        labelZh: 纯本地但闭源库或仅含崩溃上报
+        shortLabelZh: 本地/仅崩溃
+        score: 2
+      - value: local-with-analytics
+        label: Local App + Analytics SDKs
+        shortLabel: Analytics SDK
+        labelZh: 本地运行但内嵌行为分析遥测
+        shortLabelZh: 含分析遥测
+        score: 1
+      - value: cloud-lock-or-heavy-tel
+        label: Cloud-Locked or Heavy Tracking
+        shortLabel: Cloud/Tracked
+        labelZh: 云订阅锁死或多重分析遥测
+        shortLabelZh: 云锁/重遥测
+        score: 0

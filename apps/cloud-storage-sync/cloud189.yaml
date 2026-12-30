@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: China Telecom's 209 MB Electron cloud drive with real-name account binding, basic sync, and no open
+    protocol or E2EE support.
+  summaryZh: 电信 209 MB Electron 网盘，强绑定实名账号，无开放协议与端到端加密。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: basic-wrapper
+    scale-throughput: throttled-or-na
+    power-controls: basic-gui
+    protocol-interop: walled-garden
+    privacy-sovereignty: scanned-walled-cloud

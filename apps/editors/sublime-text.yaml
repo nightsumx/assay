@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: false
   extensions: true
+expert:
+  summary: 140 MB C++ GPU-accelerated speed benchmark for instant launch and 100MB+ files, needing packages for
+    LSP and no built-in terminal.
+  summaryZh: 140 MB C++ GPU 渲染标杆，瞬开且百兆文件丝滑、零遥测，但无内置终端且 LSP 靠插件补齐。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: gpu-native-rope
+    scale-latency: instant-huge
+    keyboard-craft: modal-scriptable
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-zero-telemetry

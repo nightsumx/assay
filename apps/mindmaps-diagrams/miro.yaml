@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Leading multiplayer cloud whiteboard in a 309.3 MB Electron shell with Sentry; strong facilitation,
+    severe cloud lock-in.
+  summaryZh: 团队协作白板标杆，但 309.3 MB Electron 壳含 Sentry，纯云端强制账号且缺乏无损开放导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: freeform-whiteboard
+    scale-fluidity: solid-mid-scale
+    power-workflow: mouse-heavy-basic
+    format-interop: walled-raster-pdf
+    offline-ownership: cloud-mandatory

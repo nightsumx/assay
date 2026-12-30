@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Classic 12.4 MB Objective-C commit graph and hunk stager with zero telemetry; aging codebase lacks
+    3-way merge and lags on huge diffs.
+  summaryZh: 经典 12.4 MB ObjC 轻量提交图与块级暂存工具，零遥测，但架构老旧缺三方合并且大差异易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: legacy-limited
+    git-workflow: diff-merge-specialist
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Open-source 228 MB Electron Git GUI with clean commit graph and zero telemetry; basic diff/rebase
+    depth and heavy Chromium footprint.
+  summaryZh: 228 MB Electron 开源 Git 图形工具，提交图直观且零遥测，但变基合并深度有限且内存占用偏高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: electron-wrapper
+    scale-and-diff: small-repo-basic
+    git-workflow: diff-merge-specialist
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

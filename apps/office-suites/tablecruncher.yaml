@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 4.5 MB native C++ CSV powerhouse handling multi-hundred-MB tables with JS macros, regex, and zero
+    telemetry; no XLSX formulas.
+  summaryZh: 4.5MB 原生 C++ 轻骑兵，流畅处理数百 MB CSV 并支持 JS 宏与正则、零遥测，不支持 XLSX 公式。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: native-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

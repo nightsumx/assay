@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: SIL's 53.8 MB visual editor compiling native macOS .keylayout XML bundles with dead-key layers; zero
+    background daemon after install.
+  summaryZh: SIL出品的macOS原生.keylayout XML键位编辑器，安装后零后台常驻开销，但编辑器本身53.8MB且仅改静态布局。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: hid-or-os-native
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: per-app-or-layers
+    hardware-standards: universal-hid-or-std
+    privacy-config-ownership: zero-tel-auditable

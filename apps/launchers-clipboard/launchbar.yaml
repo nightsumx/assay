@@ -16,3 +16,18 @@ capabilities:
   snippets: true
   offline-local: true
   extensions: true
+expert:
+  summary: 27.3 MB zero-telemetry Cocoa veteran with adaptive indexing, Instant Send, and scriptable bundles;
+    smaller modern plugin ecosystem.
+  summaryZh: 27.3 MB 老牌零遥测原生启动器，自适应缩写索引与 Instant Send 极快，但社区插件偏少。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: keyboard-composable
+    extensibility: scriptable-plugins
+    privacy-autonomy: zero-tel-open-local

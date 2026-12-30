@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: true
   export_csv: true
+expert:
+  summary: Classic 104 MB Qt/C++ SQLite and SQLCipher editor linked directly to libsqlite3; rock-solid offline
+    but dated UX.
+  summaryZh: 104 MB 经典 Qt/C++ SQLite 与 SQLCipher 客户端，直连引擎且纯离线，但界面和补全较陈旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    driver-arch: native-wire
+    grid-scale: streaming-lean
+    sql-workflow: basic-browser
+    engine-breadth: single-specialist
+    local-autonomy: pure-local

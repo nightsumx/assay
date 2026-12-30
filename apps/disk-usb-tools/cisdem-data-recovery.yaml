@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Bloated 534.3 MB native recovery scanner for APFS/HFS+/FAT/NTFS with zero static telemetry, but free
+    tier only previews before a paywall.
+  summaryZh: 534MB臃肿原生恢复工具，支持APFS/NTFS且无静态遥测，但免费仅预览、恢复全卡付费墙。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: reliable-scoped
+    power-workflow: heavy-or-paywalled
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: closed-local-clean

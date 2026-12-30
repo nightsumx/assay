@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 146 MB Apache OSS LDAP directory workbench with offline LDIF/schema editing; rock-solid for LDAP but
+    not web/HTTP testing.
+  summaryZh: 146MB Apache 开源 LDAP 目录调试器，离线无损导出 LDIF，但不面向网页与 HTTP 测试。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inspection-engine: lightweight-client-or-adjacent
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: manual-gui-only
+    standards-interop: standard-import-export
+    local-autonomy: local-offline-no-account

@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: Pins third-party app icons and unread badges into the menu bar with zero telemetry, but carries a
+    heavy 56.3 MB Tauri footprint.
+  summaryZh: 将常用应用图标与未读角标常驻菜单栏且零遥测，但 Tauri 架构导致体积达 56.3 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: tauri-webview
+    resident-footprint: heavy-resident
+    workflow-control: mouse-configurable
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 5.2 MB MIT Bluetooth audio-sharing utility for dual AirPods; no animation or motion
+    graphics functionality.
+  summaryZh: 被误归类的 5.2 MB 开源双副 AirPods 音频共享小工具，与动画创作毫无关联。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

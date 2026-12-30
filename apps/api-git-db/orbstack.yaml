@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Virtualization.framework container and Linux VM engine with sub-second boot and full Docker/K8s CLI
+    parity; bundles Sentry SDK.
+  summaryZh: 基于苹果虚拟化框架的秒启容器与 Linux 引擎，完整兼容 Docker/K8s 且低耗，内置 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: high-throughput-lean
+    power-workflow: pro-keyboard-scriptable
+    protocol-interop: broad-open-standards
+    local-autonomy: local-telemetry-sub

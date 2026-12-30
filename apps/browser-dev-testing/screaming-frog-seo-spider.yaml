@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 942 MB JVM technical SEO crawler with headless Chromium rendering, SQLite scale, and CLI automation;
+    heavy RAM footprint.
+  summaryZh: 942MB JVM 专业级 SEO 爬虫，支持无头 JS 渲染、百万级爬取与 CLI 调度，内存占用偏高。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: purpose-built-inspection-engine
+    scale-and-fidelity: high-scale-high-fidelity
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: open-standards-and-extensible
+    local-autonomy: local-offline-no-account

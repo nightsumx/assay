@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: true
   offline_local: true
+expert:
+  summary: 12.2 MB MIT native notch teleprompter with on-device voice word tracking and zero telemetry; a
+    delivery tool, not a deck maker.
+  summaryZh: 12.2 MB MIT 开源原生刘海提词器，支持端侧语音跟读与 Sidecar 且零遥测，专攻提词而非制稿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: standard-media-interop
+    offline-autonomy: local-zero-telemetry

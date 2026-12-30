@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 299 MB open-source Electron REST client running fully offline with HAR/OpenAPI export, but aging UI
+    and weak CI tooling.
+  summaryZh: 299MB 开源离线 REST 客户端，免登录支持 HAR/OpenAPI，但迭代趋缓且缺 CI 自动化。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inspection-engine: lightweight-client-or-adjacent
+    scale-and-fidelity: light-or-constrained
+    automation-workflow: manual-gui-only
+    standards-interop: standard-import-export
+    local-autonomy: local-offline-no-account

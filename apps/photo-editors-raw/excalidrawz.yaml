@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: true
   no_sub: true
+expert:
+  summary: 164 MB MIT-licensed native macOS Excalidraw whiteboard client; great for vector diagrams, off-domain
+    for photo/RAW editing.
+  summaryZh: 164MB MIT开源原生Excalidraw白板客户端，适合手绘架构图，与照片RAW修图无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: no-imaging-scale
+    workflow-batch: minimal-or-offdomain
+    standards-interop: narrow-vendor-format
+    local-autonomy: local-zero-telemetry

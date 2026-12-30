@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: 1.10 GB GPL-3.0 Electron live-chat aggregator merging YouTube/Twitch/Kick/TikTok with OBS overlays
+    and webhooks; huge disk footprint.
+  summaryZh: 1.1 GB GPL 开源多平台直播弹幕聚合器，支持 OBS 叠加层与硬件联动，但 Electron 包体极重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: cross-platform-api
+    feed-throughput: smooth-multi-feed
+    power-workflow: deck-keys-automation
+    protocol-openness: multi-platform-bridge
+    data-sovereignty: clean-client-hosted

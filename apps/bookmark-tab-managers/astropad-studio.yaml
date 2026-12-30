@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 154.2 MB subscription iPad drawing-tablet mirror app with Sentry telemetry; unrelated to
+    bookmarks or URL routing."
+  summaryZh: 非本领域：154.2 MB 订阅制 iPad 绘屏镜像工具，需账号且含 Sentry 遥测，非书签类软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: telemetry-or-cloud-tied

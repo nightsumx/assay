@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: 32.4 MB native offline disk/archive indexer using proprietary .dcmd catalogs (CSV export only) and
+    bundling Firebase / Google Analytics SDK.
+  summaryZh: 32.4MB原生离线磁盘与压缩包索引器，采用专有.dcmd库且内置Firebase/GA遥测SDK。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: file-level-only
+    write-integrity: reliable-scoped
+    power-workflow: clean-gui-workflow
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: bundled-telemetry

@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Off-domain 276.1 MB AGPL-3.0 Qt utility for iOS/iPadOS MobileGestalt customization; zero telemetry,
+    but unrelated to macOS image viewing.
+  summaryZh: 276.1MB Qt 开源 iOS 设备配置定制工具，零遥测但属于跨界误入，无 macOS 看图能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

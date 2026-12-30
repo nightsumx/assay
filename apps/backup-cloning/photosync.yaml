@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Lightweight 13 MB menu bar receiver for wireless mobile photo/video sync to Mac; media-only and
+    bundles AppCenter telemetry.
+  summaryZh: 13 MB 手机照片视频无线传输配套接收端，仅面向媒体同步，且包含 AppCenter 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: device-raw-imager
+    integrity-recovery: extract-or-audit
+    automation-cli: scheduled-gui
+    destinations-format: local-nas-standard
+    ownership-privacy: local-tel-or-paywall

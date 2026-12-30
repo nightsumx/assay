@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Featherweight 31.7 MB native mind mapper with fast large-tree rendering, local .smmx XML, and zero
+    account; lacks scripting.
+  summaryZh: 仅 31.7 MB 的原生轻量思维导图，大树流畅、纯本地 .smmx XML 且免账号，但无脚本扩展。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: structured-tree-grid
+    scale-fluidity: high-density-fluid
+    power-workflow: fast-authoring-ui
+    format-interop: good-export-niche
+    offline-ownership: local-first-open

@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: true
   offline_local: true
+expert:
+  summary: GPL-3.0 multi-screen stage presentation engine with NDI/MIDI/OSC cues and local JSON shows, hampered
+    by 344.6 MB Electron and Sentry.
+  summaryZh: GPL-3.0 多屏舞台播控引擎，支持 NDI/MIDI 与本地 JSON，缺点是 344.6 MB Electron 含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-with-telemetry-or-db

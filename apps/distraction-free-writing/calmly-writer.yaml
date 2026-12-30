@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Minimal Markdown writer with focus mode and clean DOCX/PDF export, weighed down by a 403 MB Electron
+    shell and single-doc scope.
+  summaryZh: 主打专注模式的极简 Markdown 写作器，支持本地纯文件与常规导出，但 403 MB Electron 偏重且仅适合单篇。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: web-or-helper
+    manuscript-scale: short-to-essay
+    writing-workflow: focused-drafting
+    publishing-interop: standard-doc-export
+    local-ownership: plain-local-clean

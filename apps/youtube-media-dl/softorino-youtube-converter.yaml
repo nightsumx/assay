@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 33.1 MB native downloader built to push 4K video, MP3, and ringtones directly to iOS devices; narrow
+    site list and subscription gate.
+  summaryZh: 33.1MB原生下载器，主打一键推送视频与铃声到iOS设备；站点少且采用订阅付费门槛。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: hd-4k-basic
+    batch-workflow: single-url-manual
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

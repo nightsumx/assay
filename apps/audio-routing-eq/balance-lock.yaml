@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: 19 MB native menu-bar utility that solely fixes macOS L/R output balance drift; zero telemetry, but
+    no EQ or routing features.
+  summaryZh: 19 MB 原生菜单栏小工具，专治 macOS 左右声道偏移 bug，零遥测但无 EQ 或路由功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: basic-gain-control
+    workflow-ergonomics: manual-windowed
+    audio-interop: closed-fx-or-single
+    offline-privacy: offline-open-clean

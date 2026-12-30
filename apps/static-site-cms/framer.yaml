@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Cloud-first React visual builder with strong motion craft and CMS, but requires an account, ships
+    Sentry, and blocks HTML export.
+  summaryZh: 云端 React 可视化建站与动效工具，交互出众，但强制账号、含 Sentry 且无法导出纯静态 HTML。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: visual-plus-code
+    standards-interop: hosted-lockin-or-na
+    data-ownership: cloud-locked-or-na

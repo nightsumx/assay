@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: Off-domain 23.7 MB native Final Cut Pro library and render-cache cleaner by Hedge bundling Sentry;
+    not a display utility.
+  summaryZh: 非显示工具：Hedge出品的23.7MB原生FCP资源库与渲染缓存清理器，内置Sentry遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: non-display-scope
+    display-footprint: lean-native-daemon
+    workflow-automation: manual-gui-only
+    hardware-standards: no-display-interop
+    offline-privacy: telemetry-sdk-bundled

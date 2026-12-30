@@ -1,6 +1,7 @@
 id: file-transfer-lan
 name: LAN Share & AirDrop Alt
 domain: Security & Network
+deepBenchmarked: true
 tagline: Cross-platform local file sharing, AirDrop alternatives, and phone bridges.
 capabilities:
   - id: cross_os
@@ -21,3 +22,159 @@ metrics:
     unit: MB/s
     direction: higher-is-better
     description: Sustained Wi-Fi 6E transfer speed
+expertDimensions:
+  - id: transfer-engine
+    label: Transfer Engine
+    shortLabel: Engine
+    labelZh: 传输引擎
+    description: Underlying local discovery, peer encryption, or device bridge transport architecture.
+    descriptionZh: 底层局域网发现、端到端加密通道或设备桥接传输架构。
+    options:
+      - value: lan-e2e-direct
+        label: Zero-Config LAN + E2E P2P
+        shortLabel: LAN E2E P2P
+        labelZh: 零配置局域网端到端直连
+        shortLabelZh: 局域网直连
+        score: 3
+      - value: device-ssh-direct
+        label: Direct USB/Wi-Fi or SFTP Bridge
+        shortLabel: Device / SFTP
+        labelZh: 设备直连或SFTP加密通道
+        shortLabelZh: 设备/SSH
+        score: 2
+      - value: relay-or-cloud
+        label: Cloud Relay or Legacy FTP
+        shortLabel: Relay / FTP
+        labelZh: 云端中继或传统FTP传输
+        shortLabelZh: 中继/FTP
+        score: 1
+      - value: non-transfer
+        label: Not a File Transfer Engine
+        shortLabel: Non-Transfer
+        labelZh: 非文件传输专用架构
+        shortLabelZh: 非传输工具
+        score: 0
+  - id: throughput-scale
+    label: Throughput & Scale
+    shortLabel: Throughput
+    labelZh: 传输极限
+    description: Ability to saturate LAN or USB bandwidth on multi-GB files and bulk folders without caps.
+    descriptionZh: 面对大体积文件与整目录批量传输时的满速吞吐与无上限能力。
+    options:
+      - value: uncapped-line-rate
+        label: Uncapped Line-Rate & Folders
+        shortLabel: Line-Rate
+        labelZh: 满速无上限且支持整目录
+        shortLabelZh: 满速无上限
+        score: 3
+      - value: solid-lan-usb
+        label: Fast LAN/USB with Minor Limits
+        shortLabel: Fast / Limits
+        labelZh: 高速直连但吞吐或配额受限
+        shortLabelZh: 高速略受限
+        score: 2
+      - value: throttled-or-capped
+        label: Relay-Throttled or Size-Capped
+        shortLabel: Capped / Relay
+        labelZh: 受中继限速或体积冷存受限
+        shortLabelZh: 限速或受限
+        score: 1
+      - value: no-bulk-transfer
+        label: No Bulk File Transfer Path
+        shortLabel: No Bulk Xfer
+        labelZh: 无批量文件传输能力
+        shortLabelZh: 无批量传输
+        score: 0
+  - id: transfer-workflow
+    label: Transfer Workflow
+    shortLabel: Workflow
+    labelZh: 传输操控
+    description: Daily ergonomics including Share Sheet, Finder mount, auto-accept, clipboard drop, or CLI.
+    descriptionZh: 日常拖拽、访达挂载、系统分享、自动接收及CLI批处理效率。
+    options:
+      - value: zero-friction-pro
+        label: Share Sheet, Auto-Accept, or CLI
+        shortLabel: Pro Workflow
+        labelZh: 支持分享/自动接收或CLI
+        shortLabelZh: 高效全能
+        score: 3
+      - value: smooth-gui-drop
+        label: Smooth Drag-Drop / Mount / QR
+        shortLabel: Smooth GUI
+        labelZh: 流畅拖拽/挂载或扫码直传
+        shortLabelZh: 流畅图形化
+        score: 2
+      - value: manual-friction
+        label: Manual Codes, Ads, or Dated UI
+        shortLabel: Manual / Dated
+        labelZh: 手动配对/广告或陈旧界面
+        shortLabelZh: 手动较繁琐
+        score: 1
+      - value: off-domain-ux
+        label: No File Transfer Workflow
+        shortLabel: Not Transfer
+        labelZh: 无文件传输交互流程
+        shortLabelZh: 无传输流程
+        score: 0
+  - id: cross-os-interop
+    label: Cross-OS Interop
+    shortLabel: Interop
+    labelZh: 跨端协议
+    description: Open protocol interoperability across macOS, iOS, Android, Windows, Linux, and browsers.
+    descriptionZh: 跨越 macOS/iOS/Android/Win/Linux 及浏览器的开放协议互通能力。
+    options:
+      - value: open-all-os
+        label: All OS + Open Protocol or Web
+        shortLabel: All OS + Open
+        labelZh: 全平台开放协议或网页免装
+        shortLabelZh: 全端开放
+        score: 3
+      - value: standard-partial-os
+        label: Standard Protocol or OS Gaps
+        shortLabel: Std / Partial
+        labelZh: 标准协议但缺移动端或单生态
+        shortLabelZh: 标准但缺端
+        score: 2
+      - value: proprietary-single-eco
+        label: Proprietary or Single-Vendor
+        shortLabel: Single-Vendor
+        labelZh: 私有协议或单一厂商生态
+        shortLabelZh: 单一生态
+        score: 1
+      - value: no-transfer-interop
+        label: No File Transfer Interop
+        shortLabel: No Transfer
+        labelZh: 无跨设备文件传输互通
+        shortLabelZh: 无传输互通
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: True air-gapped LAN autonomy, zero mandatory account, and verified telemetry cleanliness.
+    descriptionZh: 断网局域网可用性、免账号自主权及实测零遥测纯净度。
+    options:
+      - value: oss-offline-clean
+        label: OSS, Offline-First, Zero Tel
+        shortLabel: OSS Airgap
+        labelZh: 开源纯离线且零遥测零账号
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-zero-telemetry
+        label: Local/P2P, No Account, Zero Tel
+        shortLabel: Zero-Tel Local
+        labelZh: 本地/P2P免账号零遥测
+        shortLabelZh: 免账号零遥测
+        score: 2
+      - value: telemetry-or-relay
+        label: Telemetry SDK or Cloud Relay
+        shortLabel: Tel / Relay
+        labelZh: 含遥测SDK或依赖云中继
+        shortLabelZh: 遥测/云中继
+        score: 1
+      - value: cloud-account-walled
+        label: Mandatory Cloud Account + Tel
+        shortLabel: Cloud Walled
+        labelZh: 强制云账号且含遥测追踪
+        shortLabelZh: 强云账号锁
+        score: 0

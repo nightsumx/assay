@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Compact 4.5 MB NCH dictation transcription tool built for foot pedals and variable speech playback,
+    off-domain for Hi-Fi music listening.
+  summaryZh: 4.5MB 听写转录工具，主打脚踏板与人声变速，不属于高保真音乐播放器范畴。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: non-hifi-utility
+    dsp-scale: lossy-or-offdomain
+    library-workflow: headless-or-offdomain
+    formats-protocols: lossy-or-non-audio
+    offline-autonomy: local-or-selfhosted-caveat

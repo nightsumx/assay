@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: AGPL-3.0 Tauri image and video upscaler using Metal/ANE with 50+ built-in and custom Safetensors
+    models; heavy 1.04 GB bundle, no CLI.
+  summaryZh: AGPL 开源 Metal/ANE 图文与视频超分修复工具，支持 50+ 模型与自定义 Safetensors，离线零遥测但包体达 1 GB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: native-metal-ane
+    fidelity-scale: pro-multi-modal
+    batch-workflow: gui-batch-presets
+    model-ecosystem: open-weights-multi
+    offline-privacy: pure-offline-zero-tel

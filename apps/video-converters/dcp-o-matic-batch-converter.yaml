@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Unattended queue runner for encoding multiple DCP-o-matic projects, duplicating a full 362.7 MB
+    runtime stack just for batching.
+  summaryZh: DCP-o-matic专职无人值守批处理队列，但仅做队列就重复打包了完整362.7MB运行时。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: preset-pipeline
+    fidelity-throughput: solid-hd-4k
+    batch-automation: gui-batch-queue
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

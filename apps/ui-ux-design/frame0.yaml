@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Offline-first Electron hand-drawn wireframer (439 MB) with local single-file storage and MCP
+    automation, limited to low-fi exports.
+  summaryZh: 439MB Electron 离线手绘线框工具，单文件本地存储并支持 MCP，但仅限低保真与基础导出。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: wireframe-or-narrow
+    workflow-automation: solid-gui-shortcuts
+    format-interop: basic-export-silo
+    data-autonomy: local-clean-offline

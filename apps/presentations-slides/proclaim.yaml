@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Cloud-synced church presentation suite in a heavy 714.2 MB Chromium-CEF shell, tightly locked to
+    Faithlife accounts and closed formats.
+  summaryZh: 714.2 MB Chromium-CEF 云同步教堂演示套件，支持舞台监控屏，但强绑定 Faithlife 账号与封闭生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    presentation-engine: canvas-web-suite
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: mouse-template-heavy
+    format-interop: closed-proprietary-silo
+    offline-autonomy: cloud-locked-saas

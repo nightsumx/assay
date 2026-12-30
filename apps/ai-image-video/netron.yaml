@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 513 MB MIT Electron neural-network graph visualizer covering ONNX, Core ML, Safetensors, and GGUF;
+    read-only inspection, no inference.
+  summaryZh: MIT 开源神经网络结构可视化标杆，通吃 ONNX/CoreML/Safetensors，纯离线零遥测但不执行推理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: visual-adjacent
+    batch-workflow: single-item-manual
+    model-ecosystem: open-weights-multi
+    offline-privacy: pure-offline-zero-tel

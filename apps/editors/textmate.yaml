@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: false
   extensions: true
+expert:
+  summary: 37 MB GPL native Mac classic that pioneered bundles and snippets, remaining featherlight and offline
+    but lacking LSP.
+  summaryZh: 37 MB 开源原生 Mac 经典，开创代码片段与 Bundle 体系，轻量离线但缺乏现代 LSP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: fast-daily
+    keyboard-craft: palette-pro
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

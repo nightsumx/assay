@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 18.4 MB zero-telemetry native launcher bundling clipboard, notes, and superlinks for $20; lacks
+    third-party plugin SDK.
+  summaryZh: 18.4 MB 零遥测原生买断启动器，内置剪贴板与超级链接，但尚无第三方插件生态。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: fast-keyboard-utility
+    extensibility: basic-hooks-rules
+    privacy-autonomy: local-closed-or-crash

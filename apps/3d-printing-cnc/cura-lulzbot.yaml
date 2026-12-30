@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Aging Qt Cura fork (633.5 MB) exclusively bundling LulzBot profiles; works offline cleanly but trails
+    upstream Cura and Orca.
+  summaryZh: LulzBot 专用旧版 Qt Cura 分支（633.5 MB），纯离线无遥测，但包体臃肿且特性远落后上游切片器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: dated-or-basic
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

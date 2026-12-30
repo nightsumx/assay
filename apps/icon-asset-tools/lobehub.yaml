@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: Off-domain 529.9 MB Electron open-source AI chat workspace; zero telemetry SDKs, but completely
+    unrelated to icon or mockup tools.
+  summaryZh: 跨类误入的 529.9 MB 开源 Electron AI 对话客户端，零遥测但与图标样机工具毫不相关。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: cloud-assisted-hybrid

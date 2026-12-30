@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Ultra-fast 27 MB native dual-pane commander with Action Palette, built-in terminal, and Lua plugins,
+    but no built-in remote VFS.
+  summaryZh: 27 MB 极速原生双栏管理器，带命令面板、内置终端与 Lua 插件，无内置远程协议。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: high-scale-async
+    power-workflow: full-kbd-shell
+    interop-vfs: local-archives-ext
+    privacy-ownership: closed-offline-zero-tel

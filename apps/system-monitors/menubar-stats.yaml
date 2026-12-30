@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 29 MB sandboxed native modular menu bar monitor with zero telemetry; needs an external helper for SMC
+    sensors and lacks export.
+  summaryZh: 29 MB 沙盒原生模块化状态栏监控，零遥测但读温度风扇需装外置插件，且无数据导出或限充。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-readonly
+    sampling-efficiency: balanced-native
+    workflow-control: rich-live-hud
+    interoperability: display-only-silo
+    privacy-autonomy: local-zero-telemetry

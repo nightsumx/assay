@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Fast 300 MB local-first BYOK/Ollama Electron client with MCP and clean export, but closed-source with
+    no embedded GGUF/MLX engine.
+  summaryZh: 300 MB 本地优先多模型客户端，支持 Ollama、MCP 与干净导出，零遥测但闭源且无内置推理引擎。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: pro-local-workloads
+    workflow-craft: multi-model-mcp
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

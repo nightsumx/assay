@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: 277.2 MB Electron diary with mood, weather, GPS, prompts, and ZIP/PDF export, weighed down by
+    Electron bloat and cloud-sync reliance.
+  summaryZh: 277.2 MB Electron 专用日记，支持心情天气定位与模板，但体积沉重且强依赖云同步。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: dedicated-journal
+    archive-scale: heavy-or-basic-scale
+    capture-workflow: structured-daily-flow
+    format-interop: rich-export-ecosystem
+    privacy-autonomy: telemetry-or-hybrid-sync

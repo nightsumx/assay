@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Multi-monitor cursor edge-wrapping and teleport tool across arbitrary layouts, burdened by a 355 MB
+    Electron runtime and Sentry.
+  summaryZh: 支持多屏光标边界穿越与自定义跳转，但仅做鼠标事件钩子却套壳355MB Electron并含Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: system-toggle-hook
+    display-footprint: bloated-electron
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: macos-media-apis
+    offline-privacy: telemetry-sdk-bundled

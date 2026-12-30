@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 753 MB LEGO Education robotics IDE misclassified via Homebrew cask name collision with Spike Email;
+    not an email client.
+  summaryZh: 753 MB 乐高教育机器人编程套件，因 Homebrew 包名与 Spike 邮件冲突而误入，并非邮件客户端。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    sync-engine: no-mail-engine
+    mailbox-scale: not-applicable
+    triage-workflow: no-triage-workflow
+    protocol-interop: no-mail-protocols
+    privacy-ownership: off-domain-or-locked

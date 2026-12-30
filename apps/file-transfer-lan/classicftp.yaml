@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Tiny 3.6 MB native FTP/FTPS client with zero telemetry, but lacks SFTP, LAN peer discovery, and
+    modern transfer workflows.
+  summaryZh: 仅 3.6 MB 零遥测原生 FTP/FTPS 客户端，但不支持 SFTP 与局域网发现，界面陈旧且仅适合传统服务器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: relay-or-cloud
+    throughput-scale: throttled-or-capped
+    transfer-workflow: manual-friction
+    cross-os-interop: proprietary-single-eco
+    offline-privacy: local-zero-telemetry

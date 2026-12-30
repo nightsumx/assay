@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: MIT Swift Accessibility bridge bringing Copilot and LLMs into Xcode; zero telemetry, relies on cloud
+    AI by default.
+  summaryZh: MIT开源Swift桥接工具，通过辅助功能把Copilot接入Xcode，无遥测但默认走云端AI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: webview-managed-toolbox
+    scale-fidelity: mid-payload-ram-bound
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: telemetry-or-cloud-api

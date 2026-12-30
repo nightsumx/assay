@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Ultra-light 1.4 MB GPL-3.0 live socket and code-signing inspector with VirusTotal lookup; read-only
+    visibility, no blocking.
+  summaryZh: 1.4 MB GPL-3.0 实时网络连接与签名审计工具，支持 JSON 导出与 VT 校验，仅监测不阻断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: lean-native-gui
+    open-standards: structured-export
+    local-autonomy: oss-local-only

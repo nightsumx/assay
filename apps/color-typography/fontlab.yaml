@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 428 MB Qt veteran font editor with deep OpenType, variable, and Python scripting power; heavier UI
+    than native macOS tools.
+  summaryZh: 428MB Qt 老牌专业字体编辑器，OpenType/可变字体与脚本深厚，零遥测但体积重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: pro-studio-grade
+    workflow-automation: scripted-auto-pro
+    format-interop: open-standards-rich
+    local-privacy: pure-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 3.7 MB MIT Apple Silicon floating HUD for P/E clocks, GPU, memory pressure, and processes; zero
+    telemetry, no history or control.
+  summaryZh: 3.7 MB MIT 开源悬浮监控窗，实时看 M 芯片大小核频率与内存压力，零遥测但无历史导出与硬件控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: deep-hw-readonly
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: rich-live-hud
+    interoperability: display-only-silo
+    privacy-autonomy: oss-zero-telemetry

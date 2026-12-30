@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Open-source 413.4 MB Electron comic/EPUB reader with Sharp/MuPDF scaling, RTL/webtoon modes, and
+    OPDS/SMB/WebDAV/S3 support.
+  summaryZh: 413.4 MB Electron 开源漫画/EPUB 阅读器，支持竖漫、双页与 OPDS/SMB/WebDAV，代价是内存偏高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: web-or-studio-canvas
+    scale-fidelity: solid-everyday-scale
+    power-workflow: focused-reading-craft
+    format-interop: broad-open-ecosystem
+    data-ownership: local-zero-telemetry

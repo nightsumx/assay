@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 74.9 MB native Swift/MLX local AI video, audio, and LoRA training studio for Apple Silicon; demands
+    18–48 GB RAM and bundles PostHog.
+  summaryZh: 74.9 MB 原生 MLX 本地 AI 视频与角色 LoRA 工作台，支持时间线导出，但内存门槛高且内置 PostHog 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: native-metal-ane
+    fidelity-scale: pro-multi-modal
+    batch-workflow: gui-batch-presets
+    model-ecosystem: open-weights-multi
+    offline-privacy: offline-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Compact 12.2 MB native macOS USB flasher for 8BitDo controllers and keyboards, limited to one-shot
+    online firmware updates.
+  summaryZh: 12.2MB原生8BitDo固件升级工具，体积轻巧无遥测，仅支持单一品牌联网刷写固件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: focused-single-task
+    automation-ergonomics: minimal-one-shot
+    hardware-breadth: single-vendor-line
+    local-privacy: local-vendor-offline

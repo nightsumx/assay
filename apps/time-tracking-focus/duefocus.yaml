@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Cloud workforce tracker with PM integrations and manager screenshots; stale unverified macOS cask
+    with near-zero active installs.
+  summaryZh: 主打PM集成与截屏监工的云端追踪器，但macOS安装包长期失修未通过实测，活跃度极低。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: bloated-or-stale
+    workflow-automation: basic-controls
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-surveillance

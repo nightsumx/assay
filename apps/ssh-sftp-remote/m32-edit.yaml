@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 37.2 MB native LAN remote exclusively for Midas M32 audio mixing consoles; zero SSH, SFTP, or general
+    remote desktop utility.
+  summaryZh: 37.2 MB Midas M32 数字调音台专属局域网遥控端，不提供通用 SSH 或远程桌面功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: off-domain-engine
+    throughput-latency: no-remote-workload
+    ops-workflow: unrelated-workflow
+    protocol-standards: hardware-or-off-domain
+    autonomy-privacy: direct-zero-telemetry

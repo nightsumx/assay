@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Deep native USB/Wi-Fi iOS bridge with full backups and CLI automation, traded against 777 MB bloat,
+    Sentry, and Apple-only lock.
+  summaryZh: 强悍的原生 iOS USB/Wi-Fi 传输备份与 CLI 工具，但 777 MB 体积庞大、含 Sentry 且仅限苹果生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: device-ssh-direct
+    throughput-scale: uncapped-line-rate
+    transfer-workflow: zero-friction-pro
+    cross-os-interop: proprietary-single-eco
+    offline-privacy: telemetry-or-relay

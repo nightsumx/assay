@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: true
+expert:
+  summary: 16 MB Apache-2.0 zero-telemetry pioneer of noun-verb launching and plugins, held back by an aging
+    Obj-C codebase.
+  summaryZh: 16 MB 开源零遥测对象-动作范式先驱，键盘组合强大但老旧 Obj-C 架构维护偏慢。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: legacy-or-minimal
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: keyboard-composable
+    extensibility: scriptable-plugins
+    privacy-autonomy: zero-tel-open-local

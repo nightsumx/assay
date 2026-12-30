@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Cloud kanban and project planning SaaS wrapped in a 469 MB Electron shell; miscategorized with zero
+    network diagnostics.
+  summaryZh: 469 MB Electron 封装的云端项目看板 SaaS，被误归入网络分类，强依赖账号且无网络诊断功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: cloud-account-wall

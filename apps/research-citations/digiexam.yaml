@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 96.1 MB locked-down school exam proctoring client misclassified here; offers zero citation,
+    bibliography, or LaTeX tools.
+  summaryZh: 96.1 MB 校园锁屏考试监考客户端，属于错归本分类软件，不含任何文献管理或 LaTeX 排版功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    core-architecture: unrelated-domain-app
+    scale-fidelity: no-research-workload
+    academic-workflow: non-research-flow
+    standards-interop: no-academic-standards
+    local-ownership: cloud-account-lock

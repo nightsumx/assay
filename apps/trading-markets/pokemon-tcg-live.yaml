@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Misclassified 646 MB cloud-only digital trading card game with locked account state and zero
+    financial market functionality.
+  summaryZh: 误归类的 646MB 集换式卡牌网游，全云端锁死账户，与金融行情及投资组合管理无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    market-engine: non-market
+    analytics-scale: no-analytics
+    pro-workflow: off-workflow
+    ecosystem-interop: no-interop
+    data-sovereignty: tracked-locked

@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: true
   offline_history: true
+expert:
+  summary: Apache-2.0 AI quant desktop with MCP agent backtesting and multi-CEX routing, though heavy at 654 MB
+    Electron and early-stage.
+  summaryZh: 开源 AI 量化桌面端，支持多所执行与回测风控，但 654MB Electron 偏重且生态尚处早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    market-engine: pro-engine
+    analytics-scale: active-retail
+    pro-workflow: script-multi
+    ecosystem-interop: broker-agnostic
+    data-sovereignty: local-workspace

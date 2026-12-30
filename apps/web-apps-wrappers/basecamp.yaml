@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Heavy 588 MB single-vendor Electron shell locked exclusively to Basecamp's cloud service, bundling
+    Sentry with no multi-site use.
+  summaryZh: 588 MB 重型 Electron 单站点壳，仅服务 Basecamp 云端工作区并含 Sentry，无通用封装价值。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: single-site-wrapper
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: cloud-locked-service

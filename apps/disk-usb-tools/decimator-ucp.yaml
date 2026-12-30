@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Off-domain 100.8 MB USB control panel and firmware updater strictly for Decimator SDI/HDMI broadcast
+    converters, not disk or storage media.
+  summaryZh: 非存储类工具：100.8MB广电SDI/HDMI转换器专属USB控制面板，仅用于Decimator硬件配置。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: closed-local-clean

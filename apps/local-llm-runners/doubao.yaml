@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Massive 2.07 GB ByteDance cloud consumer assistant locked to a mandatory account with zero local
+    model execution or open APIs.
+  summaryZh: 高达 2.07 GB 的字节纯云端消费级助手，强制账号且完全封闭，无任何本地模型推理与开放接口。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

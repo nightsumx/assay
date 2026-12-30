@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 15.5 MB MIT-licensed sandboxed EventKit calendar with reminders and meeting links, though it
+    statically bundles the Sentry SDK.
+  summaryZh: 15.5 MB 开源沙盒 EventKit 日历，支持提醒与会议直达，但静态内置了 Sentry 崩溃上报 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: lean-native
+    workflow-control: keyboard-rich
+    ecosystem-interop: open-interop
+    privacy-autonomy: crash-or-cloud-tied

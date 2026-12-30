@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Ant Group cloud wiki in a 461 MB Electron wrapper shipping Sentry telemetry and proprietary Lake
+    format; polished Chinese docs with severe exit lock-in.
+  summaryZh: 蚂蚁集团云端文档知识库中文排版顺手，但 461 MB Electron 含 Sentry 遥测、私有 Lake 格式且强云端锁死。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    knowledge-model: basic-tree-notes
+    scale-performance: cloud-choke-lag
+    power-workflow: gui-centric-basic
+    standards-ecosystem: walled-garden
+    data-ownership: cloud-locked-telemetry

@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: AGPL-3.0 open-SQLite knowledge base with cloned notes, typed relations, self-hosted sync, and full JS
+    scripting inside a 433 MB Electron shell.
+  summaryZh: 开源 SQLite 知识库支持节点克隆、属性关系、自托管同步与全栈 JS 脚本，缺点是 433 MB Electron 且非纯文件存储。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: fast-large-vault
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: open-fmt-modest-eco
+    data-ownership: local-db-or-e2ee

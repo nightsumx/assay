@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Lightweight Qt desktop CAM (170.4 MB) generating 3/4-axis CNC and laser G-code with stock simulation;
+    tailored to Makera Carvera.
+  summaryZh: 轻量 Qt 桌面 CAM（170.4 MB），支持三四轴仿真与通用 G-code，主要围绕 Carvera 调优。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: capable-gui
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

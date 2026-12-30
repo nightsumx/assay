@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: Consumer Chromium security browser from Avast/Gen Digital; off-domain for web testing with zero dev
+    or audit tooling.
+  summaryZh: Avast 消费级安全浏览器，属大厂杀毒生态，无多视口、抓包或前端测试能力。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    inspection-engine: consumer-or-off-domain
+    scale-and-fidelity: no-testing-capability
+    automation-workflow: no-dev-workflow
+    standards-interop: walled-or-irrelevant
+    local-autonomy: vendor-walled-or-telemetry-heavy

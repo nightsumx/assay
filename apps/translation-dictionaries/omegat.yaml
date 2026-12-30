@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 321.3 MB zero-telemetry JVM CAT tool mastering offline TMX/XLIFF/StarDict translation memory;
+    overkill for quick desktop lookups.
+  summaryZh: 321.3 MB 零遥测 JVM 专业 CAT 工具，离线支持 TMX/XLIFF 记忆库，但太重不适合轻量查词。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: window-project-bound
+    format-interop: open-standards-extensible
+    offline-privacy: offline-clean

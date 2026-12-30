@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Native 28 MB resumable downloader for Backblaze Personal cloud vaults; strictly restore-only and
+    locked to Backblaze accounts.
+  summaryZh: Backblaze 个人版云端专用断点续传恢复客户端，免浏览器打包，但仅能恢复且绑定其账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: clone-or-restore
+    automation-cli: manual-gui
+    destinations-format: proprietary-locked
+    ownership-privacy: vendor-vault-acct

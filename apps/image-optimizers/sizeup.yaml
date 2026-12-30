@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 4.7 MB native keyboard-driven macOS window manager with zero telemetry; off-domain with zero image
+    optimization features.
+  summaryZh: 4.7MB 经典原生键盘分屏窗口管理工具，零遥测，但完全不涉及图片压缩或格式转换。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Minimalist 8 MB sandboxed drag-and-drop staging shelf with mouse-only workflow, zero extensibility,
+    and legacy AppCenter SDK.
+  summaryZh: 8 MB 沙盒化拖拽暂存架，纯鼠标单步操作且无扩展能力，内置旧版 AppCenter 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: light-or-sluggish
+    power-workflow: mouse-drag-only
+    interop-vfs: isolated-utility
+    privacy-ownership: bundled-telemetry

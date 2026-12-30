@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: 63 MB native Go + GPU-rendered OSS client covering REST, gRPC, GraphQL, and proxy with plain YAML
+    files, though still early-stage.
+  summaryZh: 仅 63 MB 的 Go 原生 GPU 渲染开源客户端，支持多协议与 Git 纯文本托管，但生态与打磨尚处早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    network-engine: native-net-core
+    traffic-scale: high-throughput-lean
+    debug-workflow: solid-script-workflow
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: git-plain-zero-tel

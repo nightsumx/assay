@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 58.1 MB native macOS multi-protocol client (IPSec, OpenVPN, AnyConnect) with rich Wi-Fi triggers;
+    closed-source, Sentry, no WireGuard.
+  summaryZh: 58.1 MB 原生多协议客户端，支持 IPSec/OpenVPN 与自动触发，缺 WireGuard 含 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: legacy-ssl-ovpn
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: pro-routing-scripts
+    open-standards: byo-open-configs
+    privacy-autonomy: audited-or-clean

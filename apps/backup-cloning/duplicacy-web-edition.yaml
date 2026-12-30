@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Lock-free chunked E2EE dedup engine supporting local, NAS, and S3/B2 with multi-machine concurrency;
+    GUI requires paid license.
+  summaryZh: 无锁块级去重加密引擎，支持多机并发及本地/NAS/S3 目标，但 Web GUI 需付费授权。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: dedup-or-apfs
+    integrity-recovery: crypto-verified
+    automation-cli: full-auto-cli
+    destinations-format: multi-cloud-open
+    ownership-privacy: local-e2ee-clean

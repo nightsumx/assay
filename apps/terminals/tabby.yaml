@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 414 MB MIT Electron terminal with rich SSH/SFTP/serial tooling, ligatures, and YAML config, weighed
+    down by Chromium memory.
+  summaryZh: 414 MB MIT 开源 Electron 终端，SSH/SFTP 与插件生态完善且零遥测，但内存占用高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: electron-xterm
+    perf-ceiling: heavy-sluggish
+    workflow-power: rich-multiplex-ops
+    protocol-standards: modern-vt-or-ext
+    local-autonomy: plain-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: Off-domain 45.9 MB native wallpaper-layer desktop clock; clean zero-telemetry offline app, but
+    creates no icons or mockups.
+  summaryZh: 跨类误入的 45.9 MB 原生壁纸层桌面时钟，纯离线零遥测，但不提供任何图标或样机功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: pure-offline-zero-tel

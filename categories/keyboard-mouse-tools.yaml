@@ -1,6 +1,7 @@
 id: keyboard-mouse-tools
 name: Keyboard & Mouse
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Key remappers, mouse smoothers, trackpad gestures, and shortcuts.
 capabilities:
   - id: remap_keys
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Added event tap latency
+expertDimensions:
+  - id: input-hook-engine
+    label: Input Hook Engine
+    shortLabel: Hook Engine
+    labelZh: 输入底层引擎
+    description: How the app intercepts HID hardware, OS input events, or native keyboard tables.
+    descriptionZh: 应用拦截底层 HID 硬件、系统输入事件或原生键位表的方式。
+    options:
+      - value: hid-or-os-native
+        label: Direct HID / IOKit / OS Native
+        shortLabel: HID / OS-Level
+        labelZh: 直连HID或系统原生表
+        shortLabelZh: 硬件/原生
+        score: 3
+      - value: cgeventtap-multitouch
+        label: CGEventTap / Multitouch Hook
+        shortLabel: CGEventTap
+        labelZh: 系统事件钩子或多点触控层
+        shortLabelZh: 事件钩子
+        score: 2
+      - value: os-service-hook
+        label: AX / TIS / Media Service API
+        shortLabel: AX / OS API
+        labelZh: 辅助功能/输入法/媒体接口
+        shortLabelZh: 系统服务层
+        score: 1
+      - value: overlay-or-bridge
+        label: Overlay / App Automation Bridge
+        shortLabel: Overlay/Bridge
+        labelZh: 屏幕覆层或单应用桥接
+        shortLabelZh: 覆层/桥接
+        score: 0
+  - id: latency-footprint
+    label: Latency & Overhead
+    shortLabel: Latency/Cost
+    labelZh: 延迟与开销
+    description: Input responsiveness, high-refresh scroll fidelity, and resident footprint.
+    descriptionZh: 输入响应延迟、高刷滚动精度与后台常驻资源开销。
+    options:
+      - value: lean-native-or-zero-daemon
+        label: Low-Latency Lean Native
+        shortLabel: Lean Native
+        labelZh: 低延迟轻量原生或零常驻
+        shortLabelZh: 轻量低延迟
+        score: 3
+      - value: moderate-native
+        label: Native Daemon (Moderate Cost)
+        shortLabel: Solid Native
+        labelZh: 原生常驻但开销或延迟中等
+        shortLabelZh: 常规原生
+        score: 2
+      - value: heavy-native-suite
+        label: Heavy Resident Suite / IPC
+        shortLabel: Heavy Native
+        labelZh: 重型常驻套件或跨进程桥接
+        shortLabelZh: 重型常驻
+        score: 1
+      - value: electron-heavyweight
+        label: Heavy Electron Runtime (>200MB)
+        shortLabel: Electron Heavy
+        labelZh: 重型Electron体积庞大
+        shortLabelZh: 极重运行时
+        score: 0
+  - id: workflow-control
+    label: Rules & Workflow Depth
+    shortLabel: Rule Depth
+    labelZh: 规则与操控
+    description: Granularity of per-app/device profiles, chording, gestures, layers, and triggers.
+    descriptionZh: 分应用/分设备规则、组合键、手势、分层映射与触发器深度。
+    options:
+      - value: deep-programmable-rules
+        label: Per-App/Device + Chords/Layers
+        shortLabel: Deep Rules
+        labelZh: 分应用/设备与组合分层
+        shortLabelZh: 深度可编程
+        score: 3
+      - value: per-app-or-layers
+        label: Per-App Rules / Multi-Layer
+        shortLabel: Per-App/Layer
+        labelZh: 分应用规则或多手势分层
+        shortLabelZh: 分应用/分层
+        score: 2
+      - value: single-purpose-utility
+        label: Focused Single-Task Utility
+        shortLabel: Single-Task
+        labelZh: 单一任务轻量工具配置极简
+        shortLabelZh: 单一功能
+        score: 1
+      - value: narrow-workaround
+        label: Narrow Bug-Fix Companion Only
+        shortLabel: Bug-Fix Only
+        labelZh: 仅限单一软件的临时补丁
+        shortLabelZh: 单软件补丁
+        score: 0
+  - id: hardware-standards
+    label: Device & Format Reach
+    shortLabel: Device Reach
+    labelZh: 硬件与生态
+    description: Breadth across third-party HID hardware, OS standards, and config/automation ecosystems.
+    descriptionZh: 对第三方键鼠硬件的兼容广度、系统标准格式与生态集成度。
+    options:
+      - value: universal-hid-or-std
+        label: Universal HID / OS Standard
+        shortLabel: Universal/Std
+        labelZh: 全品牌键鼠兼容或系统标准
+        shortLabelZh: 全硬件/标准
+        score: 3
+      - value: broad-macos-devices
+        label: Broad Mice / Trackpad / Apps
+        shortLabel: Broad macOS
+        labelZh: 通用外设/触控板或主流应用
+        shortLabelZh: 通用外设
+        score: 2
+      - value: apple-touch-or-narrow
+        label: Apple Touch / Narrow Scope
+        shortLabel: Narrow Scope
+        labelZh: 仅限苹果触控设备或窄场景
+        shortLabelZh: 窄硬件/场景
+        score: 1
+      - value: single-vendor-locked
+        label: Single-Vendor / Single-App Lock
+        shortLabel: Vendor-Locked
+        labelZh: 绑定单一厂商硬件或单一宿主
+        shortLabelZh: 单厂商锁定
+        score: 0
+  - id: privacy-config-ownership
+    label: Privacy & Config Exit
+    shortLabel: Privacy/Exit
+    labelZh: 隐私与配置
+    description: Zero telemetry under Input Monitoring, offline autonomy, and plain-text config portability.
+    descriptionZh: 输入监控权限下的零遥测隐私、离线自治与明文配置可迁移性。
+    options:
+      - value: zero-tel-auditable
+        label: Zero Telemetry + Auditable/Open
+        shortLabel: Clean & Open
+        labelZh: 零遥测且源码可审或开放标准
+        shortLabelZh: 零遥测/可审
+        score: 3
+      - value: zero-tel-closed-local
+        label: Zero Telemetry, Closed Binary
+        shortLabel: Clean Closed
+        labelZh: 零遥测离线但闭源专有配置
+        shortLabelZh: 零遥测闭源
+        score: 2
+      - value: crash-telemetry-sdk
+        label: Closed + Crash Telemetry SDK
+        shortLabel: Crash SDK
+        labelZh: 闭源且内嵌崩溃遥测SDK
+        shortLabelZh: 含崩溃遥测
+        score: 1
+      - value: analytics-tracker-sdk
+        label: Analytics SDK Under Input Hook
+        shortLabel: Analytics SDK
+        labelZh: 输入权限下内嵌分析追踪
+        shortLabelZh: 含分析追踪
+        score: 0

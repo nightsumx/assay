@@ -1,6 +1,7 @@
 id: project-kanban
 name: Project & Kanban
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Issue trackers, Kanban boards, Gantt charts, and sprint planners.
 capabilities:
   - id: kanban_board
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: View transition latency
+expertDimensions:
+  - id: scheduling-engine
+    label: Scheduling Engine
+    shortLabel: Engine
+    labelZh: 排期引擎
+    description: Depth of the underlying scheduling, dependency, and board execution model.
+    descriptionZh: 底层任务依赖计算、关键路径排期与看板执行模型深度。
+    options:
+      - value: cpm-resource
+        label: CPM & Resource Leveling
+        shortLabel: CPM+Leveling
+        labelZh: 关键路径与资源平衡调度
+        shortLabelZh: 关键路径
+        score: 3
+      - value: relational-board
+        label: Agile Boards & Dependencies
+        shortLabel: Boards+Deps
+        labelZh: 敏捷看板与多视图依赖
+        shortLabelZh: 敏捷看板
+        score: 2
+      - value: task-kanban-basic
+        label: Task Lists & Basic Kanban
+        shortLabel: Lists/Kanban
+        labelZh: 任务清单与基础看板
+        shortLabelZh: 清单看板
+        score: 1
+      - value: non-scheduler
+        label: Adjacent Utility / Non-PM
+        shortLabel: Non-PM Tool
+        labelZh: 周边轻量工具无排期能力
+        shortLabelZh: 非排期类
+        score: 0
+  - id: scale-responsiveness
+    label: Scale & Speed
+    shortLabel: Scale/Speed
+    labelZh: 规模与响应
+    description: Ability to handle large multi-project backlogs with low interaction latency.
+    descriptionZh: 承载大型多项目待办与复杂甘特图时的响应速度与运行时开销。
+    options:
+      - value: native-high-scale
+        label: Native Engine, Large Projects
+        shortLabel: Native Scale
+        labelZh: 原生引擎流畅承压大项目
+        shortLabelZh: 原生大项目
+        score: 3
+      - value: cloud-enterprise-scale
+        label: Cloud Scale, Web Overhead
+        shortLabel: Cloud Scale
+        labelZh: 云端大项目含网页壳开销
+        shortLabelZh: 云端可扩展
+        score: 2
+      - value: local-heavy-or-small
+        label: Mid-Scale or Dated Runtime
+        shortLabel: Mid / Dated
+        labelZh: 中小规模或老旧重客户端
+        shortLabelZh: 中规偏重
+        score: 1
+      - value: no-project-scale
+        label: No Active Backlog Engine
+        shortLabel: Utility Only
+        labelZh: 无项目级待办扩展架构
+        shortLabelZh: 无项目规模
+        score: 0
+  - id: power-workflow
+    label: Workflow & Scripting
+    shortLabel: Automation
+    labelZh: 键盘与脚本
+    description: Keyboard-first triage ergonomics, native scripting, and rule automation depth.
+    descriptionZh: 键盘流操控效率、本地脚本扩展能力与自动化规则深度。
+    options:
+      - value: native-scriptable
+        label: Keyboard + Native Scripting
+        shortLabel: Keys+Scripts
+        labelZh: 全键盘且支持原生脚本
+        shortLabelZh: 原生脚本
+        score: 3
+      - value: palette-cloud-rules
+        label: ⌘K Palette & Cloud Rules
+        shortLabel: ⌘K + Rules
+        labelZh: 命令面板与云端自动化
+        shortLabelZh: 面板+规则
+        score: 2
+      - value: basic-shortcuts
+        label: Basic Shortcuts / Manual
+        shortLabel: Basic Keys
+        labelZh: 基础快捷键以手动为主
+        shortLabelZh: 基础操作
+        score: 1
+      - value: template-only
+        label: One-Shot Setup / No Triage
+        shortLabel: One-Shot
+        labelZh: 单次模板生成无任务流转
+        shortLabelZh: 无工作流
+        score: 0
+  - id: interoperability
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open PM interchange formats, developer webhooks, and API ecosystems.
+    descriptionZh: 对开放项目格式（MS Project/XML）与研发 API 生态的兼容互通度。
+    options:
+      - value: open-pm-standards
+        label: MS Project & Open PM Formats
+        shortLabel: PM Standards
+        labelZh: 兼容MS Project等开放标准
+        shortLabelZh: 开放PM标准
+        score: 3
+      - value: rich-dev-ecosystem
+        label: Rich API & Dev/SaaS Hooks
+        shortLabel: API Ecosystem
+        labelZh: 丰富API与研发SaaS生态
+        shortLabelZh: 研发API
+        score: 2
+      - value: limited-connectors
+        label: Basic Export / Narrow Sync
+        shortLabel: Basic Sync
+        labelZh: 基础导出与有限生态集成
+        shortLabelZh: 有限集成
+        score: 1
+      - value: isolated-utility
+        label: Isolated / No PM Data Sync
+        shortLabel: Isolated
+        labelZh: 孤立工具无项目数据互通
+        shortLabelZh: 孤立无互通
+        score: 0
+  - id: data-ownership
+    label: Offline & Ownership
+    shortLabel: Ownership
+    labelZh: 离线与主权
+    description: Offline autonomy, local file or self-hosted ownership, and absence of telemetry SDKs.
+    descriptionZh: 本地离线自主权、免账号或自托管能力及客户端追踪 SDK 情况。
+    options:
+      - value: local-first-autonomous
+        label: Local-First, Zero Account
+        shortLabel: Local-First
+        labelZh: 纯本地优先免账号离线
+        shortLabelZh: 纯本地免登
+        score: 3
+      - value: self-host-or-lan
+        label: Self-Host or On-Prem Server
+        shortLabel: Self-Host
+        labelZh: 支持自托管或局域网私有化
+        shortLabelZh: 可自托管
+        score: 2
+      - value: cloud-partial-offline
+        label: Cloud Account, Clean Binary
+        shortLabel: Cloud Only
+        labelZh: 须登录云端但无追踪SDK
+        shortLabelZh: 云端免追踪
+        score: 1
+      - value: cloud-tracked-lockin
+        label: Cloud Wall + Telemetry SDKs
+        shortLabel: Cloud+Track
+        labelZh: 强云端绑定且内置追踪SDK
+        shortLabelZh: 云端+追踪
+        score: 0

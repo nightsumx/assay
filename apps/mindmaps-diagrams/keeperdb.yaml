@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Misclassified 306.6 MB zero-trust database client from Keeper Security; tied to Keeper vault/PAM with
+    no diagramming engine.
+  summaryZh: 分类错配：实为 Keeper Security 零信任数据库客户端，绑定云端凭据体系，无任何图表绘制能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: non-diagram-host
+    scale-fluidity: not-applicable-canvas
+    power-workflow: no-diagram-workflow
+    format-interop: no-diagram-interop
+    offline-ownership: cloud-mandatory

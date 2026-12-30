@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Electron live HTML/CSS/React canvas with P3 color and MCP coding-agent sync, constrained by mandatory
+    login, cloud state, and PostHog.
+  summaryZh: 实时 HTML/CSS/React 代码画布且原生对接 MCP，但强制登录云端并捆绑 PostHog 行为追踪。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: web-dom-live-canvas
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: cli-mcp-programmable
+    format-interop: rich-ecosystem-prop
+    data-autonomy: cloud-locked-tracked

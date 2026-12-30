@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Sandboxed 30.7 MB Catalyst crossword solver with crisp keyboard navigation and open .puz/.jpz
+    support, limited to paid commercial use.
+  summaryZh: 30.7 MB 沙盒化 Catalyst 填字游戏，键盘导航极佳且兼容 .puz/.jpz，属商业闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: managed-toolkit
+    sim-scale: heavy-or-classic
+    controls-craft: pro-controls
+    mod-standards: standard-formats
+    offline-ownership: closed-offline

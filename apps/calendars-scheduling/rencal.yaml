@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 34 MB MIT Tauri local-first calendar storing plaintext .ics files with Caldir multi-provider sync,
+    Vim hjkl motions, NLP, and zero telemetry.
+  summaryZh: 34MB开源Tauri本地优先日历，纯文本.ics存储配Caldir全协议同步、Vim键位与零遥测，生态尚在成长。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: direct-native-protocol
+    scheduling-depth: focused-planner
+    power-workflow: keyboard-nlp-mastery
+    protocol-interop: open-caldav-multi
+    data-privacy: local-zero-telemetry

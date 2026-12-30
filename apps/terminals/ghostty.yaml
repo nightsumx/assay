@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: 64 MB Zig + Swift Metal terminal combining sub-ms speed, native splits, and Kitty graphics, with
+    bundled Sentry crash reporting.
+  summaryZh: 64 MB Zig+Metal 原生终端，极速低延迟且支持分屏与 Kitty 图像，含 Sentry 崩溃上报。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: low-latency-fast
+    workflow-power: rich-multiplex-ops
+    protocol-standards: full-modern-vt
+    local-autonomy: local-minor-caveat

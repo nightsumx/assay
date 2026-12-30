@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Clean 14 MB free native batch renamer with regex, EXIF/ID3 metadata tokens, and Finder Services,
+    focused purely on renaming.
+  summaryZh: 14 MB 免费原生批量重命名工具，支持正则、元数据与访达服务，零遥测但功能单一。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: solid-daily-scale
+    power-workflow: shortcuts-or-batch
+    interop-vfs: metadata-finder
+    privacy-ownership: closed-offline-zero-tel

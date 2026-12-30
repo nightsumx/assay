@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: false
+expert:
+  summary: Feature-rich visual Git GUI bogged down by a 664 MB Electron runtime, Sentry telemetry, mandatory
+    login, and heavy RAM usage.
+  summaryZh: 可视化 Git 功能丰富，但 664 MB Electron 高占内存、内置 Sentry 且强制登录账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: bloated-throttled
+    power-workflow: strong-gui-craft
+    protocol-interop: narrow-or-proprietary
+    local-autonomy: cloud-account-wall

@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Ultra-lean 31 MB native Xbox Remote Play client for macOS, but Xbox-only and packs Firebase, PostHog,
+    and Segment telemetry SDKs.
+  summaryZh: 31MB 轻量原生 Xbox 串流客户端，但仅限串流主机且内置 Firebase/PostHog/Segment 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    runtime-engine: remote-video-stream
+    memory-launch-perf: lean-clean-exit
+    power-workflow: basic-launch-only
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: drm-vendor-wall

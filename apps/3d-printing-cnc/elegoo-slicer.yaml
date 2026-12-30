@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Clean AGPL OrcaSlicer fork (371.3 MB) with zero telemetry for Elegoo FDM printers; scoped to Elegoo
+    hardware and omits resin line.
+  summaryZh: 爱乐酷 Orca 分支（371.3 MB），纯本地零遥测适配自家 FDM 机型，但机型面窄且不覆盖光固化产品线。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: downstream-cpp-fork
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: capable-gui
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: Off-domain 9.1 MB GPL-3.0 native sandboxed macOS security hygiene checker with zero telemetry; audits
+    OS hardening rather than user tasks.
+  summaryZh: 9.1 MB 开源原生沙盒 Mac 安全体检菜单栏工具，零遥测，属安全合规清单而非个人待办管理器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: non-gtd-utility
+    scale-footprint: no-task-backlog
+    keyboard-workflow: no-task-capture
+    interoperability: isolated-island
+    ownership-privacy: local-with-tradeoff

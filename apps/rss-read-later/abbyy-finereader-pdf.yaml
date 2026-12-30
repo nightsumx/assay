@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: Commercial PDF OCR and document editor miscategorized here; provides zero RSS, OPML, or web
+    read-later features.
+  summaryZh: 商业 PDF OCR 与文档编辑套件，属分类误入，不含任何 RSS 订阅或网页稍后读功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

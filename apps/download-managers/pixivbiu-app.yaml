@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 276.4 MB MIT Electron batch scraper built exclusively for Pixiv artworks and ugoira; requires Pixiv
+    login and ignores other protocols.
+  summaryZh: 276.4 MB 开源 Electron 仅专攻 Pixiv 插画与动图批量抓取，需登录 P 站且不支持通用协议。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: js-or-single-target
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: niche-or-proprietary-net
+    privacy-autonomy: account-gated-service

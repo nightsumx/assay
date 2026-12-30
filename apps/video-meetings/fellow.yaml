@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Structured team meeting agenda and AI note workspace with CRM sync, saddled with a heavy 545 MB
+    Electron shell and cloud lock.
+  summaryZh: 偏重团队议程与CRM联动的会议纪要平台，但545 MB Electron客户端偏重且数据托管于云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: pro-team-flow
+    protocol-interop: enterprise-bridges
+    privacy-autonomy: cloud-account

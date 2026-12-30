@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Sandboxed 12 MB native Touch Bar audio visualizer; read-only spectrum display with zero routing,
+    per-app volume, or EQ control.
+  summaryZh: 12 MB 沙盒原生 Touch Bar 音频频谱可视化工具，只读显示，不具备路由或调音能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: no-routing-engine
+    dsp-routing-depth: no-audio-dsp
+    workflow-ergonomics: heavy-or-unrelated
+    audio-interop: closed-fx-or-single
+    offline-privacy: offline-open-clean

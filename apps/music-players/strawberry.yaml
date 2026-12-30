@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Off-domain 508 MB Electron AI web browser (strawberrybrowser.com) packaged under the strawberry cask
+    name, not Strawberry Music Player.
+  summaryZh: 同名误收的 508MB Electron AI 浏览器（strawberrybrowser.com），并非 Strawberry 音乐播放器。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-pipeline: non-hifi-utility
+    dsp-scale: lossy-or-offdomain
+    library-workflow: headless-or-offdomain
+    formats-protocols: lossy-or-non-audio
+    offline-autonomy: vendor-account-gated

@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 94.8 MB Qt retro FPS source port for classic Doom, Heretic, and Hexen games; misclassified here with
+    zero AI image or video capability.
+  summaryZh: 94.8 MB Qt 复古 FPS 游戏引擎移植版，与 AI 图像生成、视频处理或超分完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: pure-offline-zero-tel

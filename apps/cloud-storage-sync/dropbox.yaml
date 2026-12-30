@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Mature block-delta, LAN sync, and File Provider reliability undermined by a 712 MB Electron shell and
+    no zero-knowledge E2EE.
+  summaryZh: 块级差分、局域网同步与虚拟盘极稳，但 712 MB 体积臃肿且缺乏零知识加密。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: block-delta
+    scale-throughput: steady-mainstream
+    power-controls: selective-gui
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: standard-cloud

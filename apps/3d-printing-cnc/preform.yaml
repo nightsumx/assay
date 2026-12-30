@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Proprietary Qt SLA/SLS prep tool (1,081 MB) with industry-leading auto-supports, strictly locked to
+    Formlabs .form hardware.
+  summaryZh: Formlabs 专有 Qt 切片软件（1.08 GB），光固化自动支撑顶尖，但完全锁死自家 .form 生态。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: pro-grade-fidelity
+    pro-workflow: capable-gui
+    hardware-ecosystem: walled-or-non-fab
+    offline-autonomy: offline-cloud-nudge

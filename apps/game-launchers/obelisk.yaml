@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: GPL-3.0 108 MB Apple Silicon launcher unifying Steam, Epic, GOG, and Xbox via Voile/D3DMetal with
+    zero telemetry, still early-stage.
+  summaryZh: 108MB 开源 Apple Silicon 原生启动器，借 Voile/D3DMetal 聚合四大商店且零遥测，生态尚新。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: lean-clean-exit
+    power-workflow: guided-presets
+    ecosystem-interop: multi-store-open-std
+    offline-ownership: local-offline-clean

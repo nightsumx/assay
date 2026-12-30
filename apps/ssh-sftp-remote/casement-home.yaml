@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 13.8 MB native Apple Silicon host streaming single app windows P2P over DTLS with zero telemetry,
+    limited to its own clients.
+  summaryZh: 13.8 MB 原生主机端，DTLS 点对点零遥测串流单应用窗口，但仅兼容自家客户端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: direct-zero-telemetry

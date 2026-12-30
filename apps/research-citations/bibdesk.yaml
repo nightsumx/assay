@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 36.9 MB native Cocoa BibTeX manager with AutoFile and AppleScript on plain .bib files; lacks CSL and
+    built-in PDF annotation.
+  summaryZh: 36.9 MB 原生 BibTeX 工具，直读 .bib 且支持 AutoFile，缺 CSL 与内置批注。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

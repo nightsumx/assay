@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Custom C++/WASM WebGL canvas inside Electron with unmatched design systems, plugins, and MCP/API
+    tooling, bound to cloud-first .fig.
+  summaryZh: Electron 套壳 C++/WASM WebGL 引擎，设计系统与插件生态绝对霸主，但强依赖云端与私有格式。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: full-system-proto
+    workflow-automation: cli-mcp-programmable
+    format-interop: rich-ecosystem-prop
+    data-autonomy: cloud-first-export

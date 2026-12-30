@@ -1,6 +1,7 @@
 id: bluetooth-peripherals
 name: Bluetooth & Peripherals
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: AirPods switchers, Bluetooth battery monitors, and hardware utilities.
 capabilities:
   - id: instant_connect
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory staying resident in menu bar
+expertDimensions:
+  - id: hardware-bus
+    label: Hardware Bus Engine
+    shortLabel: Bus Engine
+    labelZh: 底层驱动架构
+    description: Depth of low-level macOS driver, audio HAL, raw bus, or real-time device protocol integration.
+    descriptionZh: 底层硬件驱动、系统音频/HID总线或实时外设协议的接入深度。
+    options:
+      - value: system-hal-bus
+        label: HAL / DriverKit / Raw Bus
+        shortLabel: HAL / Raw Bus
+        labelZh: 底层驱动与原始总线直控
+        shortLabelZh: 底层直控
+        score: 3
+      - value: native-bt-vendor
+        label: Native BT / Vendor HID
+        shortLabel: Native Proto
+        labelZh: 原生蓝牙或厂商外设协议
+        shortLabelZh: 原生协议
+        score: 2
+      - value: legacy-cloud-bridge
+        label: Legacy / Cloud-Gated Client
+        shortLabel: Legacy Bridge
+        labelZh: 旧版或云端受限客户端
+        shortLabelZh: 旧版受限
+        score: 1
+      - value: host-os-only
+        label: Host OS Only (No Peripherals)
+        shortLabel: Host Only
+        labelZh: 仅本机状态无外设控制
+        shortLabelZh: 无外设控
+        score: 0
+  - id: control-depth
+    label: Control Depth & Scale
+    shortLabel: Control Depth
+    labelZh: 控制深度
+    description: Real-time hardware control ceiling from multi-channel DSP/DMX/bus tools down to basic status indicators.
+    descriptionZh: 从多通道实时DSP/总线/灯光控制台到基础状态显示的能力上限。
+    options:
+      - value: pro-realtime-control
+        label: Pro Multi-Channel / DSP / Bus
+        shortLabel: Pro Real-Time
+        labelZh: 专业实时多通道与底层深控
+        shortLabelZh: 专业深控
+        score: 3
+      - value: rich-hardware-cfg
+        label: Rich Profiles & Live Tuning
+        shortLabel: Rich Profiles
+        labelZh: 完整硬件配置与实时调校
+        shortLabelZh: 深度配置
+        score: 2
+      - value: focused-single-task
+        label: Focused Single-Function Tool
+        shortLabel: Single-Task
+        labelZh: 单一硬件任务轻量实用工具
+        shortLabelZh: 单一实用
+        score: 1
+      - value: cosmetic-basic
+        label: Basic Indicator / Remote Only
+        shortLabel: Basic Status
+        labelZh: 仅基础状态显示或媒体遥控
+        shortLabelZh: 基础展示
+        score: 0
+  - id: automation-ergonomics
+    label: Automation & Workflow
+    shortLabel: Workflow
+    labelZh: 自动化操控
+    description: Support for CLI, Shortcuts, MIDI/OSC triggers, per-app profiles, and zero-friction daily control.
+    descriptionZh: 对命令行、快捷指令、MIDI/OSC触发、分应用规则与快捷操控的支持。
+    options:
+      - value: cli-script-hotkeys
+        label: CLI / Shortcuts / MIDI / Per-App
+        shortLabel: CLI / Auto
+        labelZh: 支持CLI/快捷指令/分应用规则
+        shortLabelZh: 全自动操控
+        score: 3
+      - value: power-utility-ux
+        label: Fast Utility / Auto-Trigger
+        shortLabel: Auto / Fast UX
+        labelZh: 自动触发或高效原生调试流
+        shortLabelZh: 高效原生
+        score: 2
+      - value: gui-click-manual
+        label: Manual GUI Config Only
+        shortLabel: Manual GUI
+        labelZh: 仅图形界面手动配置操作
+        shortLabelZh: 纯手动界面
+        score: 1
+      - value: minimal-one-shot
+        label: Minimal / One-Shot Wizard
+        shortLabel: One-Shot UI
+        labelZh: 极简单向向导或点击读取
+        shortLabelZh: 极简单向
+        score: 0
+  - id: hardware-breadth
+    label: Hardware Openness
+    shortLabel: Hardware
+    labelZh: 协议与兼容
+    description: Breadth of open protocol and cross-brand peripheral compatibility versus single-vendor lock-in.
+    descriptionZh: 对通用标准协议与跨品牌外设的兼容广度，对比单一厂商硬件锁定。
+    options:
+      - value: universal-open-std
+        label: Universal Open Standards
+        shortLabel: Open Standards
+        labelZh: 通用开放标准兼容跨品牌外设
+        shortLabelZh: 通用开放
+        score: 3
+      - value: multi-vendor-pro
+        label: Multi-Vendor Pro Ecosystem
+        shortLabel: Multi-Vendor
+        labelZh: 跨多个主流品牌硬件协议兼容
+        shortLabelZh: 跨厂兼容
+        score: 2
+      - value: single-vendor-line
+        label: Single-Vendor Hardware Line
+        shortLabel: Single Vendor
+        labelZh: 仅支持单一品牌旗下硬件设备
+        shortLabelZh: 单厂限定
+        score: 1
+      - value: legacy-walled-or-none
+        label: Legacy Walled / No External HW
+        shortLabel: Walled / None
+        labelZh: 封闭旧系生态或无外部硬件
+        shortLabelZh: 封闭无外设
+        score: 0
+  - id: local-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Zero-telemetry offline execution, open local configuration portability, and freedom from cloud accounts.
+    descriptionZh: 无遥测纯离线运行、配置本地可迁移性，以及是否免账号免云端依赖。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Local, Zero Telemetry
+        shortLabel: Local Clean
+        labelZh: 纯本地离线运行且零遥测SDK
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-vendor-offline
+        label: Local Core, Closed/Online FW
+        shortLabel: Local Closed
+        labelZh: 本地可用但配置闭源或联网固件
+        shortLabelZh: 本地闭源
+        score: 2
+      - value: local-with-telemetry
+        label: Local Core + Telemetry SDK
+        shortLabel: Telemetry SDK
+        labelZh: 本地核心功能但内置遥测SDK
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: cloud-account-telemetry
+        label: Account-Gated + Telemetry
+        shortLabel: Cloud + Tel
+        labelZh: 强制账号云端绑定且含遥测
+        shortLabelZh: 账号+遥测
+        score: 0

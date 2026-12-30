@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 363 MB Electron Chinese audio platform with vast licensed shows, crippled by closed encrypted
+    streams, cluttered ads, and no RSS.
+  summaryZh: 363 MB Electron 中文音频平台，有声书内容全但界面臃肿广告多、加密封闭且完全不支持 RSS。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: lossy-basic-playback
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: closed-streaming-silo
+    offline-privacy: cloud-drm-lockin

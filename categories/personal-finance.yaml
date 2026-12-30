@@ -1,6 +1,7 @@
 id: personal-finance
 name: Finance & Budgeting
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Local-first personal finance, double-entry accounting, and budgeting.
 capabilities:
   - id: local_ledger
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Startup time on 50k transactions
+expertDimensions:
+  - id: ledger-engine
+    label: Ledger Engine
+    shortLabel: Ledger Core
+    labelZh: 记账内核
+    description: Underlying accounting model from multi-account/PTA ledgers to single-purpose tax or market tools.
+    descriptionZh: 底层账本架构，区分完整复式/纯文本记账、专项账本、年度报税行情与非财务应用。
+    options:
+      - value: full-ledger
+        label: Full Multi-Account / PTA Ledger
+        shortLabel: Full Ledger
+        labelZh: 完整多账户/复式纯文本账本
+        shortLabelZh: 完整账本
+        score: 3
+      - value: focused-ledger
+        label: Envelope / Domain Ledger
+        shortLabel: Domain Ledger
+        labelZh: 信封预算或专项财税账本
+        shortLabelZh: 专项账本
+        score: 2
+      - value: tax-market-tool
+        label: Annual Tax / Market Terminal
+        shortLabel: Tax / Market
+        labelZh: 年度报税软件或行情终端
+        shortLabelZh: 报税/行情
+        score: 1
+      - value: non-finance
+        label: Non-Ledger / Off-Domain
+        shortLabel: Non-Ledger
+        labelZh: 非财务记账类工具
+        shortLabelZh: 非财务类
+        score: 0
+  - id: financial-depth
+    label: Financial Fidelity
+    shortLabel: Depth & Scale
+    labelZh: 财务深度
+    description: Handles multi-currency FX, investment lots, multi-year ledgers, and complex financial analytics.
+    descriptionZh: 多币种汇率、投资持仓成本、多年期大账本吞吐与复杂财报分析能力。
+    options:
+      - value: multi-asset-pro
+        label: Multi-Currency & Investments
+        shortLabel: Multi-Asset
+        labelZh: 多币种/投资/多年期大账本
+        shortLabelZh: 多币种投资
+        score: 3
+      - value: core-finance
+        label: Core Budget / Tax / Markets
+        shortLabel: Core Finance
+        labelZh: 核心预算/当季报税/深度行情
+        shortLabelZh: 核心财税
+        score: 2
+      - value: basic-legacy
+        label: Basic Tracker / Legacy Year
+        shortLabel: Basic / Legacy
+        labelZh: 基础记账/过期财年/行情浏览
+        shortLabelZh: 基础/旧版
+        score: 1
+      - value: no-finance-math
+        label: No Financial Engine
+        shortLabel: None
+        labelZh: 无财务计算与报表能力
+        shortLabelZh: 无财务算力
+        score: 0
+  - id: workflow-automation
+    label: Workflow & Automation
+    shortLabel: Automation
+    labelZh: 效率自动化
+    description: Keyboard entry speed, rule-based auto-categorization, scripting/CLI, and bank or OCR ingest.
+    descriptionZh: 键盘快录、规则自动分类、脚本/CLI 扩展以及银行/OCR 批量入账效率。
+    options:
+      - value: scriptable-auto
+        label: Keyboard / Script / Auto-Sync
+        shortLabel: Auto + Script
+        labelZh: 键盘快录/脚本化/自动入账
+        shortLabelZh: 自动+脚本
+        score: 3
+      - value: rules-guided
+        label: Rules / Bank Feeds / Wizards
+        shortLabel: Rules / Feeds
+        labelZh: 规则分类/银行直连/向导批录
+        shortLabelZh: 规则/直连
+        score: 2
+      - value: manual-legacy
+        label: Manual Entry / Legacy Wizard
+        shortLabel: Manual/Legacy
+        labelZh: 手工录入为主或陈旧向导
+        shortLabelZh: 手工/旧UI
+        score: 1
+      - value: no-fin-workflow
+        label: No Finance Workflow
+        shortLabel: None
+        labelZh: 无财务记账与对账流程
+        shortLabelZh: 无财务流
+        score: 0
+  - id: interoperability
+    label: Interoperability
+    shortLabel: Standards
+    labelZh: 格式互通
+    description: Support for open financial formats (OFX/QIF/CSV/PTA), lossless export, and extensible ecosystem.
+    descriptionZh: 对 OFX/QIF/CSV/纯文本账本等开放金融标准、无损导出及插件生态的支持度。
+    options:
+      - value: open-std-extensible
+        label: Open Standards & Extensible
+        shortLabel: Open + API
+        labelZh: 开放标准格式且支持生态扩展
+        shortLabelZh: 开放+扩展
+        score: 3
+      - value: standard-io
+        label: OFX / CSV / Tax Standard I/O
+        shortLabel: OFX/CSV I/O
+        labelZh: 主流账单/税务标准互通
+        shortLabelZh: 标准互通
+        score: 2
+      - value: limited-export
+        label: Proprietary / Limited Export
+        shortLabel: Limited I/O
+        labelZh: 专有格式为主、仅支持有限导出
+        shortLabelZh: 有限导出
+        score: 1
+      - value: closed-or-none
+        label: Closed Cloud / No Fin Formats
+        shortLabel: Locked / None
+        labelZh: 封闭云端或无财务标准格式
+        shortLabelZh: 封闭/无互通
+        score: 0
+  - id: data-sovereignty
+    label: Data Sovereignty
+    shortLabel: Sovereignty
+    labelZh: 数据主权
+    description: Local-first open ledger ownership, offline autonomy, zero vendor account wall, and zero telemetry.
+    descriptionZh: 本地优先开放存储、离线自主运行、免厂商账号强制登录与零遥测隐私保障。
+    options:
+      - value: local-open-offline
+        label: Local Open DB, Zero Telemetry
+        shortLabel: Local + Zero
+        labelZh: 本地开放存储、免账号且零遥测
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-prop-offline
+        label: Local Proprietary, No Account
+        shortLabel: Local Prop.
+        labelZh: 本地专有库、离线可用免强登
+        shortLabelZh: 本地专有
+        score: 2
+      - value: gated-or-telemetry
+        label: Account / Cloud / Telemetry
+        shortLabel: Gated / Tel.
+        labelZh: 依赖账号/云端或含遥测组件
+        shortLabelZh: 受限/遥测
+        score: 1
+      - value: cloud-locked-or-na
+        label: Cloud-Locked / No Fin Data
+        shortLabel: Cloud / N/A
+        labelZh: 云端锁死或非本地财务账本
+        shortLabelZh: 云锁/非账本
+        score: 0

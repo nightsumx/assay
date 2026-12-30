@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Featherweight 21 MB native macOS backup, clone, and folder sync tool for local and NAS disks, but
+    lacks direct cloud sync protocols.
+  summaryZh: 21 MB 原生本地与 NAS 增量备份/同步工具，零云端依赖，但不支持直连公有云。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: steady-mainstream
+    power-controls: selective-gui
+    protocol-interop: multi-or-selfhost
+    privacy-sovereignty: local-p2p-zero-cloud

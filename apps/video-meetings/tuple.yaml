@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Gold-standard 172 MB native macOS pair-programming app with 5K/60fps sharing and dual control, zero
+    SDKs, proprietary cloud.
+  summaryZh: 172 MB原生Swift结对编程利器，5K/60帧共享与双光标控屏极丝滑且零遥测，唯协议私有。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: hidpi-lean
+    meeting-workflow: power-craft
+    protocol-interop: closed-cross-os
+    privacy-autonomy: e2ee-or-local-plus

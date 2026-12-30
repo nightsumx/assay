@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Feature-rich OSS GraphQL IDE with subscriptions, JS scripts, and plugins, weighed down by a 492 MB
+    Electron bundle and Sentry SDK.
+  summaryZh: 老牌开源 GraphQL IDE，支持订阅、脚本与插件，但 492 MB Electron 偏重且含 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: heavy-electron-lag
+    debug-workflow: solid-script-workflow
+    protocol-interop: single-protocol-niche
+    local-autonomy: local-db-or-light-tel

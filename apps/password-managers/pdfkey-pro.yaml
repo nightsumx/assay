@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: Single-purpose 187 MB JVM utility that removes PDF restrictions offline; misfiled here and offers
+    zero credential vault or autofill features.
+  summaryZh: 187 MB JVM 离线解除 PDF 密码限制的小工具，并非凭据保险库，无任何密码管理或填充能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: breach-or-non-vault
+    autofill-auth-fidelity: no-web-autofill
+    dev-power-workflow: single-purpose-ui
+    standards-interop: no-vault-interop
+    vault-sovereignty: local-first-zero-tel

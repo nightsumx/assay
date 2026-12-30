@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Gold-standard 616 MB open-source W3C SVG vector editor with CLI batch export and Python plugins;
+    GTK/Cairo lags on huge Mac files.
+  summaryZh: 616MB开源SVG标杆矢量工具，命令行与插件强且零遥测，但GTK/Cairo在Mac大稿易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: cross-plat-canvas
+    precision-scale: solid-with-ceiling
+    pro-workflow: deep-pro-ergonomics
+    format-interop: open-std-ecosystem
+    local-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 184.3 MB enterprise font manager with strong Adobe auto-activation plugins, locked behind mandatory
+    Extensis account and cloud sync.
+  summaryZh: 184.3MB 企业级字体管理器，Adobe 自动激活插件成熟，但强制绑定 Extensis 账号与云字库。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: solid-production
+    workflow-automation: scripted-auto-pro
+    format-interop: standard-interop
+    local-privacy: cloud-account-locked

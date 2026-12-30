@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: true
   offline_local: true
+expert:
+  summary: Miscategorized 24.4 MB GPL-3.0 offline macOS screenshot and annotation utility; purely an image
+    capture tool, not an audio editor.
+  summaryZh: 误归类的 24.4 MB GPL-3.0 离线截图与标注工具，纯图像捕获用途，不含音频剪辑或 DAW 功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: local-plain-offline

@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: GPL-2.0 hand-drawn 2D bitmap/vector frame animator with onion skinning and open .pclx archives; lacks
+    tween curves and rigs.
+  summaryZh: 开源传统手绘逐帧动画软件，支持洋葱皮与开放 .pclx 工程，但无补间曲线且大图易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: frame-or-dom-engine
+    render-fidelity: lightweight-raster-bound
+    timeline-workflow: basic-frame-or-review
+    format-interop: web-or-video-standard
+    local-autonomy: open-local-zero-tel

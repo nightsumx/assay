@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Off-domain 14.3 MB macOS Dock animation and appearance tweaker; clean local utility with zero
+    image-viewing or gallery functionality.
+  summaryZh: 跨界归类的 14.3MB macOS Dock 外观与动画调节工具，本地零遥测但无任何看图功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

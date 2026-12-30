@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: 13.8 MB sandboxed WebKit browser with unmatched Apple Silicon battery life, held back by sparse
+    extensions and classic tab UX.
+  summaryZh: 13.8MB沙盒原生WebKit，Apple Silicon续航与内存无敌，短板是扩展稀缺无侧栏标签。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: native-webkit
+    resource-discipline: lean-efficient
+    tab-workspace-ux: classic-tab-strip
+    web-ext-ecosystem: limited-ext-shim
+    privacy-telemetry: privacy-first

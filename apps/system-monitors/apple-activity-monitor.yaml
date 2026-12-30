@@ -14,3 +14,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: Built-in 4.7 MB Mach/BSD process and GPU diagnostics tool with zero telemetry, lacking thermal
+    sensors, fan curves, or menu bar HUD.
+  summaryZh: 4.7 MB 原生进程与 GPU 诊断工具，零遥测可导报告，但缺温度、风扇控制与状态栏图。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    sensor-engine: deep-hw-readonly
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: rich-live-hud
+    interoperability: open-export-ecosystem
+    privacy-autonomy: local-zero-telemetry

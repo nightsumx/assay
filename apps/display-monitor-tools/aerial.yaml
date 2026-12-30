@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Native 17.4 MB AVFoundation screensaver streaming/caching 4K HDR Apple TV aerials with zero
+    telemetry; strictly a screensaver.
+  summaryZh: 17.4MB原生AVFoundation屏保，零遥测播放缓存4K HDR航拍视频，但不支持常驻桌面壁纸。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: gpu-video-overlay
+    display-footprint: lean-native-daemon
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: macos-media-apis
+    offline-privacy: oss-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: 89.3 MB open-source Qt flasher with streaming decompression, SHA-256 read-back verify, headless
+    SSH/Wi-Fi presets, CLI mode, and zero telemetry.
+  summaryZh: 89.3MB开源Qt原生块刷写标杆，流式解压+SHA-256校验+无头SSH/Wi-Fi预设与CLI，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    disk-io-engine: native-raw-block
+    write-integrity: verified-guarded
+    power-workflow: pro-scriptable-fast
+    format-fs-breadth: multi-fs-open-images
+    privacy-autonomy: oss-or-builtin-clean

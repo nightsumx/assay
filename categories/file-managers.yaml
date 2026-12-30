@@ -1,6 +1,7 @@
 id: file-managers
 name: File Managers
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Dual-pane file managers, Finder replacements, and batch renamers.
 capabilities:
   - id: dual_pane
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to list a 10,000-file directory
+expertDimensions:
+  - id: fs-engine
+    label: FS Engine & Core
+    shortLabel: FS Engine
+    labelZh: 文件引擎
+    description: Underlying filesystem architecture, native AppKit/C++ integration, and runtime footprint.
+    descriptionZh: 底层文件系统架构、macOS 原生引擎集成与运行时开销。
+    options:
+      - value: native-full-vfs
+        label: Native AppKit/C++ VFS Manager
+        shortLabel: Native VFS
+        labelZh: 原生全功能文件引擎
+        shortLabelZh: 原生引擎
+        score: 3
+      - value: native-utility
+        label: Native Single-Purpose Utility
+        shortLabel: Native Tool
+        labelZh: 原生单一功能文件工具
+        shortLabelZh: 原生单能
+        score: 2
+      - value: hybrid-crossplat
+        label: Hybrid / Cross-Platform Core
+        shortLabel: Hybrid/VM
+        labelZh: 跨平台混合或虚拟机内核
+        shortLabelZh: 跨端内核
+        score: 1
+      - value: electron-wrapper
+        label: Heavy Electron Chromium Core
+        shortLabel: Electron
+        labelZh: 重型Electron外壳
+        shortLabelZh: 重型套壳
+        score: 0
+  - id: scale-ceiling
+    label: Scale & Throughput
+    shortLabel: Scale
+    labelZh: 大目录性能
+    description: Responsiveness on massive directories, large batch queues, and memory discipline.
+    descriptionZh: 海量文件目录浏览、大批量重命名队列与内存控制能力。
+    options:
+      - value: high-scale-async
+        label: 100k+ Files & Async Queues
+        shortLabel: 100k+ Async
+        labelZh: 十万级目录与高吞吐异步队列
+        shortLabelZh: 十万级稳
+        score: 3
+      - value: solid-daily-scale
+        label: Smooth Daily & Medium Batches
+        shortLabel: Daily Scale
+        labelZh: 日常目录与中等批量流畅
+        shortLabelZh: 日常流畅
+        score: 2
+      - value: light-or-sluggish
+        label: Minimal Scope or VM Overhead
+        shortLabel: Light/Slow
+        labelZh: 轻量无批量或跨端启动迟缓
+        shortLabelZh: 轻量/偏慢
+        score: 1
+      - value: heavy-electron-lag
+        label: Bloated Runtime & Scale Lag
+        shortLabel: Heavy Bloat
+        labelZh: 数百兆臃肿开销与大目录卡顿
+        shortLabelZh: 臃肿卡顿
+        score: 0
+  - id: power-workflow
+    label: Keyboard & Automation
+    shortLabel: Workflow
+    labelZh: 键盘与自动化
+    description: Orthodox/Vim keyboard ergonomics, integrated terminal, scripting, and batch power.
+    descriptionZh: 双栏/Vim 键盘操控、内置终端、脚本扩展与批量自动化效率。
+    options:
+      - value: full-kbd-shell
+        label: Full Keyboard + Shell/Script
+        shortLabel: Keys+Shell
+        labelZh: 全键盘双栏配终端或脚本自动化
+        shortLabelZh: 键盘+终端
+        score: 3
+      - value: shortcuts-or-batch
+        label: Strong Shortcuts or Batch Rules
+        shortLabel: Keys / Batch
+        labelZh: 丰富快捷键或强正则批量规则
+        shortLabelZh: 快捷/批量
+        score: 2
+      - value: basic-gui-helper
+        label: GUI-Centric or Single Action
+        shortLabel: Basic GUI
+        labelZh: 图形交互为主或单一触发动作
+        shortLabelZh: 基础交互
+        score: 1
+      - value: mouse-drag-only
+        label: Mouse-Only Drag Utility
+        shortLabel: Mouse Only
+        labelZh: 纯鼠标拖放无键盘自动化
+        shortLabelZh: 纯鼠标操作
+        score: 0
+  - id: interop-vfs
+    label: Protocols & Ecosystem
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Built-in SFTP/S3/WebDAV/SMB VFS, transparent archive browsing, and plugin standards.
+    descriptionZh: 内置远程文件协议、压缩包直览、元数据标准与插件扩展生态。
+    options:
+      - value: full-remote-vfs
+        label: Multi-Protocol VFS + Archives
+        shortLabel: Remote VFS
+        labelZh: 多协议远程挂载与压缩包直览
+        shortLabelZh: 全协议VFS
+        score: 3
+      - value: local-archives-ext
+        label: Local FS + Archives / Plugins
+        shortLabel: Local+Ext
+        labelZh: 本地卷配压缩包或开放插件扩展
+        shortLabelZh: 本地+扩展
+        score: 2
+      - value: metadata-finder
+        label: Standard Metadata / Finder API
+        shortLabel: Meta/Finder
+        labelZh: 标准元数据或访达终端联动
+        shortLabelZh: 元数据联动
+        score: 1
+      - value: isolated-utility
+        label: Local Drag-Only / No Plugins
+        shortLabel: Isolated
+        labelZh: 仅本地拖放无协议或插件扩展
+        shortLabelZh: 无协议扩展
+        score: 0
+  - id: privacy-ownership
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与自主
+    description: Open-source auditability, zero telemetry SDKs, offline autonomy, and plain-file exit.
+    descriptionZh: 源码可审计性、零遥测 SDK、纯离线自主运行与无锁死退出。
+    options:
+      - value: oss-plain-zero-tel
+        label: OSS + Plain Files + 0 Telemetry
+        shortLabel: OSS 0-Tel
+        labelZh: 开源零遥测直操本地纯文件
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-offline-zero-tel
+        label: Offline Plain Files + 0 Tel
+        shortLabel: Offline 0-Tel
+        labelZh: 闭源纯离线零遥测无数据锁死
+        shortLabelZh: 离线零遥测
+        score: 2
+      - value: db-index-or-sub
+        label: Indexed DB or Subscription Auth
+        shortLabel: DB / Sub Auth
+        labelZh: 本地索引库层或订阅账户鉴权
+        shortLabelZh: 索引/订阅
+        score: 1
+      - value: bundled-telemetry
+        label: Bundles Third-Party Telemetry
+        shortLabel: Telemetry SDK
+        labelZh: 内置第三方遥测追踪SDK
+        shortLabelZh: 含遥测SDK
+        score: 0

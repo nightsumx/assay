@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: true
+expert:
+  summary: Open-source local SQLite auto-tracker with modular watchers and REST API; 178 MB Qt/Python bundle
+    runs heavier than native Swift.
+  summaryZh: 开源纯本地SQLite自动追踪器，插件生态与API完备，但178MB Qt/Python常驻开销高于原生应用。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: mid-overhead-or-scope
+    workflow-automation: rules-and-scripting
+    interoperability: open-api-and-export
+    data-sovereignty: local-zero-telemetry

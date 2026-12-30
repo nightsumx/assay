@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: Chromium fork with Workspaces, Tab Islands, and sidebar tools, compromised by closed-source ad-tech,
+    partner promos, and telemetry.
+  summaryZh: 提供工作区与标签岛的Chromium分支，但闭源且充斥合作推广、广告组件与商业遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: heavy-overhead
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: heavy-tel-or-gated

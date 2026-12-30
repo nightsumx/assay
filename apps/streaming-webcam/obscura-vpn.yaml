@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Off-domain 49 MB native obfuscated multi-hop VPN client requiring a paid Obscura subscription,
+    unrelated to streaming or cameras.
+  summaryZh: 跨类误入的 49 MB 原生多跳混淆 VPN 客户端，需付费订阅，无任何流媒体功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: account-or-cloud-push

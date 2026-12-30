@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: 475 MB sandboxed Catalyst app powered by custom Metal/CoreML diffusion kernels and gRPC server;
+    single-modality image/video only.
+  summaryZh: 475 MB 沙盒应用，自研 Metal/CoreML 推理内核与 gRPC 服务，但仅专注生图视频且界面偏杂。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: single-modality-local
+    scale-ceiling: deep-engine-rag
+    power-workflow: power-gui
+    protocol-interop: open-api-no-mcp
+    privacy-autonomy: offline-zero-sdk

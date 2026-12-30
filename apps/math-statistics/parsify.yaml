@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 211.3 MB deprecated MIT Electron notepad calculator with plugin hooks; offline-safe, but unmaintained
+    and bloated for basic math.
+  summaryZh: 211.3 MB 已停更的 MIT 开源 Electron 便签计算器，纯离线无遥测但缺乏维护且运行时冗余偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: notepad-basic-parser
+    precision-scale: standard-float-handheld
+    power-workflow: gui-interactive
+    standards-interop: legacy-calc-formats
+    offline-autonomy: pure-offline-clean

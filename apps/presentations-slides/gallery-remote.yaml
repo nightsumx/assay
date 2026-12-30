@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 60.6 MB sandboxed Flutter app for local Wi-Fi photo slideshows across devices with zero cloud
+    accounts, but no slide authoring.
+  summaryZh: 60.6 MB 沙盒 Flutter 局域网相册投屏工具，免账号零遥测，但仅限图片轮播无幻灯片编辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: heavy-or-basic-output
+    workflow-craft: mouse-template-heavy
+    format-interop: partial-export-walled
+    offline-autonomy: local-zero-telemetry

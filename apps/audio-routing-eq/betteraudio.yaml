@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: true
   menubar_ui: true
+expert:
+  summary: 19 MB sandboxed Swift menu-bar mixer with per-app volume, EQ, routing, CLI, and Raycast support,
+    lacking AU hosting or buses.
+  summaryZh: 19 MB 原生菜单栏混音器，支持分应用音量/EQ/路由与 CLI/Raycast，但不支持 AU 插件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: user-space-per-app
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: instant-automatable
+    audio-interop: standard-device-eq
+    offline-privacy: offline-open-clean

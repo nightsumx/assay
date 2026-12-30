@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: EDRLab's 310.7 MB Readium reference reader leading on EPUB3, Readium LCP, OPDS, and WCAG
+    accessibility despite its Electron footprint.
+  summaryZh: EDRLab 出品 Readium 参考实现，EPUB3、LCP、OPDS 与无障碍标杆，但 310.7 MB Electron 偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: high-scale-accurate
+    power-workflow: focused-reading-craft
+    format-interop: broad-open-ecosystem
+    data-ownership: local-zero-telemetry

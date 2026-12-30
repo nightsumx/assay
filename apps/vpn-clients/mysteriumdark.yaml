@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: true
   no_logs: true
+expert:
+  summary: MIT-licensed 524 MB Electron dVPN routing WireGuard over paid P2P residential exit nodes; heavy
+    footprint and untrusted peer risk.
+  summaryZh: 524 MB 臃肿 Electron 开源 dVPN，经付费 P2P 住宅节点出口，体量巨大且存在未知出口风险。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tunnel-engine: p2p-proxy-or-admin
+    perf-footprint: bloated-or-proxy-lag
+    power-workflow: consumer-toggles
+    open-standards: p2p-proxy-network
+    privacy-autonomy: proxy-peer-risk

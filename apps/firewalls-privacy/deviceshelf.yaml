@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Local-first native LAN scanner (121 MB) auditing subnet hosts, open ports, and TLS/SSH exposure; no
+    macOS app egress blocking.
+  summaryZh: 121 MB 本地优先原生局域网扫描与协议安全审计工具，无强制云账号，但不拦截本机应用出站流量。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: lean-native-gui
+    open-standards: structured-export
+    local-autonomy: local-closed

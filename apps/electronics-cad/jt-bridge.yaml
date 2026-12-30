@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Sandboxed 36 MB native macOS UDP bridge between WSJT-X and radio loggers; niche ham utility, zero EDA
+    utility.
+  summaryZh: 36MB原生沙盒macOS桥接工具，连接WSJT-X与电台日志软件，属小众通联胶水，无EDA功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    eda-engine: basic-signal-util
+    design-signal-depth: narrow-monitor
+    automation-workflow: gui-only-workflow
+    standards-interop: partial-vendor-std
+    offline-sovereignty: airgapped-plain-clean

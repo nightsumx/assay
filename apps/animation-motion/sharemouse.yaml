@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Misclassified 4.4 MB native software-KVM tool sharing mouse and keyboard across machines; offers zero
+    animation capabilities.
+  summaryZh: 被误归类的 4.4 MB 原生多机键鼠共享软件 KVM 工具，零遥测，但完全不涉及动画制作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: closed-local-offline

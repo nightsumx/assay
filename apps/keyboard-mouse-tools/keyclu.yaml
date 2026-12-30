@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 11.2 MB BSD-licensed Accessibility menu scraper surfacing active app shortcuts on double-Cmd with
+    zero telemetry, discovery-only.
+  summaryZh: 11.2MB BSD开源快捷键速查面板，双击Cmd实时抓取当前应用菜单快捷键，零遥测但仅作查询。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: os-service-hook
+    latency-footprint: moderate-native
+    workflow-control: single-purpose-utility
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: LGPL CuraEngine C++ slicer with Python/Qt UI (474.6 MB) and 400+ settings plus rich plugin store;
+    heavier UI and no native STEP.
+  summaryZh: LGPL 开源切片器（474.6 MB），插件生态极强，但 Python/Qt 界面偏重且默认无原生 STEP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: power-automation
+    hardware-ecosystem: open-multi-vendor
+    offline-autonomy: pure-local-clean

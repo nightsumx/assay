@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: Native 179 MB cloud password manager with broad browser support, permanently scarred by its 2022
+    encrypted-vault breach and metadata exposure.
+  summaryZh: 老牌云密码库虽有原生客户端与基础 CLI，但 2022 年保险库泄露与明文 URL 元数据硬伤难消。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    crypto-vault-arch: breach-or-non-vault
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: quick-access-cli
+    standards-interop: custom-broad-interop
+    vault-sovereignty: vendor-cloud-clean

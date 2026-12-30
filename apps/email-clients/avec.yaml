@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 276 MB Electron AI triage client for Gmail using swipe cards and voice replies; locked to Gmail with
+    cloud AI ingestion.
+  summaryZh: 276 MB Electron 套件，主打 Gmail 卡片滑选与语音回复，绑定 Gmail 且邮件需经云端 AI 处理。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: online-or-bloated
+    triage-workflow: basic-or-single-use
+    protocol-interop: single-provider-locked
+    privacy-ownership: cloud-relay-or-tracked

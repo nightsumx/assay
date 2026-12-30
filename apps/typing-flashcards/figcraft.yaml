@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Off-domain 635 MB open-source native UI design tool with CLI/MCP automation and offline files,
+    miscategorized under learning.
+  summaryZh: 635 MB 开源原生界面设计工具，支持离线本地文件与 CLI/MCP，但属于被误归类的非学习类软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: non-learning-tool
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: pure-local-clean

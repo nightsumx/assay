@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 103 MB native screen and video capture app with basic mic recording; not a waveform
+    editor or multitrack DAW.
+  summaryZh: 误归类的 103 MB 原生录屏与视频采集工具，仅支持基础伴音录制，并非波形编辑器或专业多轨 DAW。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: local-proprietary-or-auth

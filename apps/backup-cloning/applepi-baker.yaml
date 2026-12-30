@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Lightweight 8 MB native raw disk/SD imager with Linux partition shrinking; manual GUI only with no
+    incremental backups.
+  summaryZh: 8 MB 原生 SD 卡与磁盘原始镜像工具，支持分区压缩，但仅限手动操作且无增量备份。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: device-raw-imager
+    integrity-recovery: clone-or-restore
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

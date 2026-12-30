@@ -14,3 +14,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: true
+expert:
+  summary: Built-in 8 MB Catalyst timer and alarm with zero telemetry; lacks activity logging, distraction
+    blocking, and any export.
+  summaryZh: 系统内置8MB零遥测基础时钟与倒计时，但无项目计时、无自动追踪、无屏蔽且无法导出数据。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    tracking-engine: basic-countdown
+    precision-efficiency: mid-overhead-or-scope
+    workflow-automation: no-workflow
+    interoperability: isolated-silo
+    data-sovereignty: local-zero-telemetry

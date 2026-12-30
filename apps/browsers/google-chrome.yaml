@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: Web compatibility and V8 speed benchmark, but bloats to 1.5 GB with background updaters, heavy
+    telemetry, and MV3 adblock limits.
+  summaryZh: 网页兼容与V8速度基准，但包体膨胀至1.5GB，伴随重度遥测、后台常驻与MV3限制。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: extreme-bloat
+    tab-workspace-ux: classic-tab-strip
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: heavy-tel-or-gated

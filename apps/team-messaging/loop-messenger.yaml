@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Commercial 262 MB Electron corporate messenger with Mattermost-style channels and threads, lacking
+    E2EE and open federation.
+  summaryZh: 262MB Electron 商业企业团队聊天端，具备常规频道与话题串，但无端到端加密且受限于专有平台。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: balanced-scale
+    workflow-craft: functional-chat
+    open-protocol: single-network-api
+    data-autonomy: vendor-cloud

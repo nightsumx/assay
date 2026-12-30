@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: 31.5 MB native Swift Apple Notes extension adding Markdown, slash commands, backlinks, and templates,
+    but bundles Sentry and Notes DB.
+  summaryZh: 31.5 MB 原生苹果备忘录插件，提供 Markdown、双链与模板，但含 Sentry 且绑定原生库。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: companion-or-adjacent
+    archive-scale: solid-mainstream-scale
+    capture-workflow: keyboard-automation-pro
+    format-interop: proprietary-store-bound
+    privacy-autonomy: telemetry-or-hybrid-sync

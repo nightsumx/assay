@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: true
   offline_history: true
+expert:
+  summary: Polished 144 MB AGPL local-SQLite multi-asset portfolio tracker with zero account or telemetry,
+    lighter on deep tax-lot edge cases than PP.
+  summaryZh: 144MB 开源本地 SQLite 资产组合追踪器，零账号零遥测界面现代，复杂税批深度略逊于 PP。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    market-engine: pro-engine
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: broker-agnostic
+    data-sovereignty: local-first-clean

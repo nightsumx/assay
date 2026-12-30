@@ -1,6 +1,7 @@
 id: image-optimizers
 name: Image Optimizers & Batch
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Lossy/lossless PNG/JPEG/WebP/AVIF compressors and batch converters.
 capabilities:
   - id: modern_codecs
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: higher-is-better
     description: Average size reduction on UI screenshots
+expertDimensions:
+  - id: compression-engine
+    label: Compression Engine
+    shortLabel: Codec Engine
+    labelZh: 压缩引擎
+    description: Underlying image codec and optimization pipeline powering compression and format conversion.
+    descriptionZh: 驱动图片压缩与格式转换的底层编解码及优化引擎。
+    options:
+      - value: multi-codec-perceptual
+        label: Perceptual / Multi-Codec Engine
+        shortLabel: Multi-Codec
+        labelZh: 感知优化与多编解码引擎
+        shortLabelZh: 感知多引擎
+        score: 3
+      - value: standard-encoder-gui
+        label: Standard Lossy/Lossless Wrapper
+        shortLabel: Std Encoders
+        labelZh: 标准有损与无损编码封装
+        shortLabelZh: 标准编解码
+        score: 2
+      - value: single-format-utility
+        label: Narrow Single-Format Converter
+        shortLabel: Single-Format
+        labelZh: 单一格式基础转换引擎
+        shortLabelZh: 单一格式
+        score: 1
+      - value: non-optimizer
+        label: Not an Image Optimizer
+        shortLabel: Off-Domain
+        labelZh: 非图片压缩或批量转换工具
+        shortLabelZh: 非本品类
+        score: 0
+  - id: fidelity-and-scale
+    label: Fidelity & Batch Scale
+    shortLabel: Fidelity/Bulk
+    labelZh: 色彩与批量
+    description: Color profile safety, selective EXIF/IPTC control, and large-folder batch throughput.
+    descriptionZh: 色彩配置与元数据精准控制，以及大批量图片处理吞吐上限。
+    options:
+      - value: icc-exif-pro-batch
+        label: ICC/EXIF Control + Pro Bulk
+        shortLabel: ICC+Pro Bulk
+        labelZh: 色管与元数据精控+大批量
+        shortLabelZh: 色管+大批量
+        score: 3
+      - value: solid-batch-basic-meta
+        label: Good Batch + Basic Meta Strip
+        shortLabel: Good Bulk
+        labelZh: 常规批量与基础元数据清理
+        shortLabelZh: 常规批量
+        score: 2
+      - value: light-batch-limited
+        label: Light Batch / Minimal Controls
+        shortLabel: Light Batch
+        labelZh: 轻量批量与基础画质调节
+        shortLabelZh: 轻量批量
+        score: 1
+      - value: no-image-batch
+        label: No Image Batch Pipeline
+        shortLabel: No Batch
+        labelZh: 无图片批量优化流水线
+        shortLabelZh: 无批量优化
+        score: 0
+  - id: automation-workflow
+    label: Automation & Workflow
+    shortLabel: Automation
+    labelZh: 自动化工作流
+    description: Support for CLI scripting, watched folders, clipboard interception, and reusable batch pipelines.
+    descriptionZh: 对命令行脚本、文件夹监听、剪贴板自动压缩与可复用流水线的支持。
+    options:
+      - value: cli-watch-system-hooks
+        label: CLI + Watch/Clipboard/Scripting
+        shortLabel: CLI+Watch+Auto
+        labelZh: CLI/监听/剪贴板/系统脚本
+        shortLabelZh: 全链路自动
+        score: 3
+      - value: presets-and-cli-or-actions
+        label: Reusable Presets / Multi-Action
+        shortLabel: Presets/Action
+        labelZh: 可复用多步骤预设或脚本导出
+        shortLabelZh: 预设/脚本
+        score: 2
+      - value: manual-drag-drop-only
+        label: Manual Drag-and-Drop GUI Only
+        shortLabel: Drag-Drop Only
+        labelZh: 仅支持手动拖拽界面操作
+        shortLabelZh: 仅手动拖拽
+        score: 1
+      - value: unrelated-workflow
+        label: Non-Image-Pipeline Workflow
+        shortLabel: Off-Domain
+        labelZh: 非图片优化与批处理流程
+        shortLabelZh: 非本品类
+        score: 0
+  - id: codec-breadth
+    label: Format & Codec Breadth
+    shortLabel: Codec Breadth
+    labelZh: 格式覆盖度
+    description: Coverage of modern web codecs (WebP, AVIF, JXL), Apple HEIC, SVG, and professional RAW/PSD formats.
+    descriptionZh: 对 WebP/AVIF/JXL 现代网络格式、HEIC、SVG 及专业 RAW/PSD 的覆盖广度。
+    options:
+      - value: pro-and-nextgen-codecs
+        label: AVIF/WebP/HEIC + Pro Formats
+        shortLabel: AVIF+WebP+Pro
+        labelZh: 现代新格式及专业RAW全覆盖
+        shortLabelZh: 全格式覆盖
+        score: 3
+      - value: core-web-and-heic
+        label: Core Web + HEIC (JPG/PNG/WebP)
+        shortLabel: JPG/PNG/WebP
+        labelZh: 主流网络格式与HEIC支持
+        shortLabelZh: 主流格式
+        score: 2
+      - value: narrow-format-subset
+        label: Narrow Format Subset Only
+        shortLabel: Narrow Subset
+        labelZh: 仅覆盖极少数特定图片格式
+        shortLabelZh: 少数格式
+        score: 1
+      - value: no-image-codec-role
+        label: Non-Image-Codec Application
+        shortLabel: Non-Image
+        labelZh: 无图片格式编解码能力
+        shortLabelZh: 非图片格式
+        score: 0
+  - id: offline-privacy
+    label: Offline & Telemetry
+    shortLabel: Offline/Priv
+    labelZh: 离线与隐私
+    description: On-device offline execution without accounts, cloud uploads, or embedded tracking SDKs.
+    descriptionZh: 纯本地离线执行、免账号免上传及安装包遥测 SDK 洁净度。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Offline, 0 Telemetry SDK
+        shortLabel: Local / 0 Tel
+        labelZh: 纯本地离线且实测零遥测
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-crash-telemetry
+        label: Offline Local (Crash/Unprobed)
+        shortLabel: Local+Crash
+        labelZh: 本地离线(含崩溃SDK或未测)
+        shortLabelZh: 本地+崩溃
+        score: 2
+      - value: local-analytics-sdk
+        label: Local App + Analytics SDK
+        shortLabel: Local+Track
+        labelZh: 本地运行但含行为统计SDK
+        shortLabelZh: 含统计遥测
+        score: 1
+      - value: cloud-synced-telemetry
+        label: Cloud-Synced / Account + Tel
+        shortLabel: Cloud+Track
+        labelZh: 云端同步依赖且含遥测SDK
+        shortLabelZh: 云端+遥测
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Native 158 MB multi-pane (1–4) Finder-style manager with extensible SFTP/S3/cloud plugins and
+    workspaces, sandboxed on macOS.
+  summaryZh: 158 MB 原生 1–4 栏访达风格管理器，插件覆盖 SFTP/S3/网盘与工作区，采用沙盒运行。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: solid-daily-scale
+    power-workflow: full-kbd-shell
+    interop-vfs: full-remote-vfs
+    privacy-ownership: closed-offline-zero-tel

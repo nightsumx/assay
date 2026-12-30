@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: true
   batch_playlist: true
+expert:
+  summary: 253.5 MB MIT Electron music player streaming audio from YouTube and Reddit; zero local file
+    downloading despite category listing.
+  summaryZh: 253.5MB开源Electron音乐播放器，仅流播YouTube与Reddit音源，不支持本地下载。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: walled-platform
+    local-autonomy: stream-no-archive

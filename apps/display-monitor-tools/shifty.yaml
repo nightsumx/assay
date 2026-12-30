@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: 42.9 MB GPL-3.0 Swift Night Shift controller adding per-app/domain rules and schedules, but bundles
+    AppCenter telemetry SDK.
+  summaryZh: 42.9MB开源夜览增强工具，支持按应用与网站自动开关，但打包AppCenter遥测SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: gpu-video-overlay
+    display-footprint: moderate-native
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: macos-media-apis
+    offline-privacy: telemetry-sdk-bundled

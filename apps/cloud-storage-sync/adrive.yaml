@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Alibaba's 411 MB Electron consumer drive with basic folder sync, closed APIs, server-side scanning,
+    and non-VIP speed caps.
+  summaryZh: 阿里 411 MB Electron 网盘，非会员限速且接口封闭，仅适合基础存取。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: basic-wrapper
+    scale-throughput: throttled-or-na
+    power-controls: basic-gui
+    protocol-interop: walled-garden
+    privacy-sovereignty: scanned-walled-cloud

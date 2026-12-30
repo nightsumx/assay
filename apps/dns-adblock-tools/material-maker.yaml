@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 260 MB MIT procedural PBR texture authoring tool built on Godot with zero telemetry; off-domain for
+    DNS, hosts, or ad blocking.
+  summaryZh: 260MB基于Godot的MIT开源程序化PBR材质工具，零遥测；与DNS及广告拦截完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: oss-offline-zero-tel

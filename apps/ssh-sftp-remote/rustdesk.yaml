@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: true
   multi_session: true
+expert:
+  summary: AGPL-3.0 71.6 MB sandboxed Flutter+Rust remote desktop with HW codecs and self-hostable relays, zero
+    mandatory cloud or SDKs.
+  summaryZh: AGPL 开源 71.6 MB 沙盒远程桌面，支持硬解、局域网直连与自建中继，零追踪无强制云端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: high-throughput-low-lat
+    ops-workflow: pro-remote-control
+    protocol-standards: single-open-standard
+    autonomy-privacy: direct-zero-telemetry

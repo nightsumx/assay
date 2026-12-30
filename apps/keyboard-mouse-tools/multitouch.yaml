@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 29.2 MB commercial MultitouchSupport gesture engine mapping taps and swipes to shortcuts and window
+    snapping; Apple touch hardware only.
+  summaryZh: 29.2MB闭源多点触控手势工具，可定制多指轻点与窗口贴靠且零遥测，但常驻较重且仅限苹果触控硬件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: heavy-native-suite
+    workflow-control: per-app-or-layers
+    hardware-standards: apple-touch-or-narrow
+    privacy-config-ownership: zero-tel-closed-local

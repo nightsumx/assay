@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Ultra-lean 15.6 MB open-source SwiftUI workspace for Claude Code and Codex CLIs with zero telemetry;
+    off-domain as a web app wrapper.
+  summaryZh: 15.6 MB 开源原生 SwiftUI AI 编程代理工作台，零遥测纯本地，但并非通用网页应用封装器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    wrapper-engine: non-wrapper-app
+    resource-discipline: no-web-scale
+    workspace-workflow: off-domain-ux
+    web-extensibility: no-web-ecosystem
+    autonomy-privacy: local-clean

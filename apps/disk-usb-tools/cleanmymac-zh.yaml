@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: 262 MB Catalyst macOS junk cleaner and Space Lens suite with Segment/Sentry telemetry; offers no
+    block flashing, recovery, or SMART tools.
+  summaryZh: 262MB系统缓存清理套件，内置Segment与Sentry遥测；无块设备刷写、恢复或SMART能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: file-level-only
+    write-integrity: unverified-or-risky
+    power-workflow: heavy-or-paywalled
+    format-fs-breadth: os-cleanup-only
+    privacy-autonomy: bundled-telemetry

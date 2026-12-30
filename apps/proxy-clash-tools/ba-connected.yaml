@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized 317.3 MB Electron BrightSign digital signage authoring suite; completely unrelated to
+    proxy tools.
+  summaryZh: 被误归类的 317.3 MB Electron 数字标牌编排工具（BrightSign），并非代理软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: closed-zero-telemetry

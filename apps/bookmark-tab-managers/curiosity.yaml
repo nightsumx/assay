@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: "Off-domain: 5.5 MB Apache-2.0 sandboxed SwiftUI Reddit client with zero telemetry; strictly a Reddit
+    reader, not a link manager."
+  summaryZh: 非本领域：5.5 MB Apache 开源原生 SwiftUI Reddit 客户端，零遥测但非书签管理器。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: telemetry-or-cloud-tied

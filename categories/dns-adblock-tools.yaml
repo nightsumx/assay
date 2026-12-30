@@ -1,6 +1,7 @@
 id: dns-adblock-tools
 name: DNS, Hosts & Ad Block
 domain: Security & Network
+deepBenchmarked: true
 tagline: System-wide ad blockers, DoH/DoT DNS clients, and /etc/hosts managers.
 capabilities:
   - id: doh_dot
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Added local resolver latency
+expertDimensions:
+  - id: interception-layer
+    label: Interception Layer
+    shortLabel: Intercept
+    labelZh: 拦截层级
+    description: "How traffic or hostnames are intercepted: OS-level DNS/TLS proxy, /etc/hosts or WebKit rules, or none."
+    descriptionZh: 流量与域名的拦截机制：系统级DNS/TLS代理、Hosts/Safari内容拦截，或无拦截能力。
+    options:
+      - value: system-dns-proxy
+        label: System-wide DNS / MITM proxy
+        shortLabel: System Proxy
+        labelZh: 系统级DNS或MITM代理拦截
+        shortLabelZh: 系统级代理
+        score: 3
+      - value: hosts-or-content-blocker
+        label: OS /etc/hosts or Safari blocker
+        shortLabel: Hosts / Safari
+        labelZh: 系统Hosts或Safari内容拦截
+        shortLabelZh: 表控/扩展
+        score: 2
+      - value: niche-dns-or-mail-filter
+        label: Niche DNS node or non-web filter
+        shortLabel: Niche Filter
+        labelZh: 专用DNS节点或单应用过滤
+        shortLabelZh: 专用过滤
+        score: 1
+      - value: no-dns-adblock-engine
+        label: No DNS, hosts, or adblock engine
+        shortLabel: Off-Domain
+        labelZh: 无DNS/Hosts/广告拦截引擎
+        shortLabelZh: 非本域工具
+        score: 0
+  - id: filtering-scale
+    label: Filter Scale & Speed
+    shortLabel: Scale & Speed
+    labelZh: 规则与开销
+    description: Ability to apply large filter lists or DNS inspection with minimal memory and browsing latency.
+    descriptionZh: 承载大规模过滤规则或DNS审计时的内存占用与浏览延迟控制能力。
+    options:
+      - value: full-lean-filtering
+        label: Full rule lists, lean footprint
+        shortLabel: Lean Full
+        labelZh: 全量规则集且资源占用极轻
+        shortLabelZh: 轻量全能
+        score: 3
+      - value: lean-scoped-engine
+        label: Lean native, scoped coverage
+        shortLabel: Lean Scoped
+        labelZh: 原生轻量但过滤范围受限
+        shortLabelZh: 轻量专精
+        score: 2
+      - value: heavy-or-adjacent
+        label: Heavy runtime or adjacent scope
+        shortLabel: Heavy/Narrow
+        labelZh: 重型运行时或边缘过滤场景
+        shortLabelZh: 偏重/边缘
+        score: 1
+      - value: no-filtering-scale
+        label: No DNS or ad-block filtering
+        shortLabel: None
+        labelZh: 无DNS或广告过滤能力
+        shortLabelZh: 无拦截能力
+        score: 0
+  - id: power-workflow
+    label: Rule & Profile UX
+    shortLabel: Rule Workflow
+    labelZh: 规则切换流
+    description: Speed of switching profiles, authoring custom rules, syncing remote lists, or auditing via CLI.
+    descriptionZh: 多环境方案切换、自定义规则编写、远程订阅同步及命令行审计的日常效率。
+    options:
+      - value: profiles-and-live-rules
+        label: 1-click profiles & live rules
+        shortLabel: Profiles+Rules
+        labelZh: 一键方案切换与实时规则编排
+        shortLabelZh: 方案+规则
+        score: 3
+      - value: cli-or-single-purpose
+        label: CLI audit or zero-config toggle
+        shortLabel: Focused / CLI
+        labelZh: 命令行审计或极简单一开关
+        shortLabelZh: 极简/CLI
+        score: 2
+      - value: high-friction-setup
+        label: Manual node or heavy setup UX
+        shortLabel: Heavy Setup
+        labelZh: 高门槛节点配置与手动指向
+        shortLabelZh: 高门槛配置
+        score: 1
+      - value: off-domain-workflow
+        label: Unrelated to DNS/hosts workflow
+        shortLabel: Off-Domain
+        labelZh: 非DNS/Hosts日常工作流
+        shortLabelZh: 无关工作流
+        score: 0
+  - id: standards-interop
+    label: List & DNS Standards
+    shortLabel: Standards
+    labelZh: 协议与标准
+    description: Support for open EasyList/AdGuard syntax, standard /etc/hosts, RFC DNS packets, or WebKit JSON.
+    descriptionZh: 对EasyList/AdGuard规则、标准Hosts、RFC DNS协议或WebKit标准的兼容度。
+    options:
+      - value: open-filter-standards
+        label: EasyList, /etc/hosts, or RFC DNS
+        shortLabel: Open Lists/DNS
+        labelZh: 兼容标准Hosts/EasyList/DNS
+        shortLabelZh: 开放标准链
+        score: 3
+      - value: platform-or-proxy-std
+        label: WebKit JSON, HTTP proxy, or HNS
+        shortLabel: Scoped Std
+        labelZh: 支持WebKit/代理/HNS标准
+        shortLabelZh: 特定标准
+        score: 2
+      - value: non-dns-ecosystem
+        label: Adjacent standard (mail filter)
+        shortLabel: Adjacent Std
+        labelZh: 仅支持邮件过滤等相邻标准
+        shortLabelZh: 相邻标准
+        score: 1
+      - value: no-domain-standards
+        label: No DNS or ad-block standards
+        shortLabel: None
+        labelZh: 不涉及DNS或广告过滤标准
+        shortLabelZh: 无相关标准
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与自治
+    description: Local-first offline operation, open-source auditability, bundled telemetry SDKs, and account walls.
+    descriptionZh: 离线本地运行能力、开源可审计性、内置遥测SDK情况及是否强制云端账号。
+    options:
+      - value: oss-offline-zero-tel
+        label: OSS, offline-first, 0 telemetry
+        shortLabel: OSS Offline
+        labelZh: 开源离线运行且零遥测SDK
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-zero-tel
+        label: Local-first, 0 telemetry SDKs
+        shortLabel: Local 0-Tel
+        labelZh: 本地运行零遥测(闭源/混合)
+        shortLabelZh: 本地零遥测
+        score: 2
+      - value: bundled-telemetry-sdk
+        label: Bundles Sentry/Mixpanel SDKs
+        shortLabel: Telemetry SDK
+        labelZh: 内置Sentry/Mixpanel遥测SDK
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: cloud-account-walled
+        label: Cloud-first SaaS & account wall
+        shortLabel: Cloud Account
+        labelZh: 强依赖云端账户与SaaS后端
+        shortLabelZh: 云端强绑定
+        score: 0

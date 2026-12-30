@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: 30.5 MB native Homebrew GUI managing formulae, casks, taps, orphans, and cache purges with Brewfile
+    support; paid prebuilt binary.
+  summaryZh: 30.5MB原生Homebrew全能前端，支持公式、软件源、孤儿依赖与缓存清理及Brewfile导出；预编译版付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: exact-transparent
+    power-workflow: pro-drilldown
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: zero-tel-proprietary

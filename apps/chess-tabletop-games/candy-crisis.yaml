@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: Lean 10.7 MB GPL-2.0 Mac port of the 1999 falling-block puzzle game with zero telemetry, strictly
+    limited to classic arcade matches.
+  summaryZh: 仅 10.7 MB 的 GPL 开源经典下落消除解谜游戏，零遥测纯离线，仅含基础街机模式。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: minimal-scope
+    controls-craft: basic-controls
+    mod-standards: closed-or-fixed
+    offline-ownership: foss-zero-tel

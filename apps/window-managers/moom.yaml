@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Polished 13.3 MB window manager with saved multi-display layout snapshots, auto-arrange, and
+    AppleScript; closed $15 buyout.
+  summaryZh: 13.3 MB 老牌精致窗口管理器，支持多屏布局快照自动恢复与 AppleScript；零遥测闭源 $15 买断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: scriptable-pro
+    config-interop: standard-plist-export
+    privacy-auditability: closed-zero-telemetry

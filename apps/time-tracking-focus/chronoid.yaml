@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 87 MB Swift auto-tracker storing logs in local SQLite with MCP hooks and site blocking; ships
+    Sentry and TelemetryDeck.
+  summaryZh: 87MB原生自动追踪器，支持本地SQLite、MCP与网页屏蔽，但内置Sentry与TelemetryDeck遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rules-and-scripting
+    interoperability: open-api-and-export
+    data-sovereignty: local-with-sdk

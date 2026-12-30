@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Off-domain MIT local-first envelope budgeting app (369 MB Electron); zero firewall, traffic
+    inspection, or macOS security role.
+  summaryZh: 错配分类的 MIT 开源本地记账工具（369 MB Electron），不具备任何防火墙或安全审计能力。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: off-domain
+    enforcement-depth: no-defense
+    ops-workflow: rigid-bloat
+    open-standards: walled-or-none
+    local-autonomy: oss-local-only

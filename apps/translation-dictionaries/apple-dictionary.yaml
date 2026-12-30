@@ -14,3 +14,18 @@ capabilities:
   offline_dict: true
   ocr_capture: true
   menubar_agent: true
+expert:
+  summary: Built-in 13.9 MB sandboxed DictionaryServices viewer with instant Cmd+Ctrl+D lookup and zero
+    telemetry; lacks full-sentence MT.
+  summaryZh: 系统内置 13.9 MB 沙盒词典，原生三指/快捷键秒查且零遥测，但无长句神经翻译。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: instant-system-wide
+    format-interop: macos-system-interop
+    offline-privacy: offline-clean

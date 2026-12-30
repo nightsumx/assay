@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 397.4 MB full-spec Wondershare editor with OCR and forms, heavily marred by SensorsData tracking,
+    mandatory account login, and AI upsells.
+  summaryZh: 397.4 MB 全功能 PDF 编辑与 OCR 套件，但捆绑神策遥测、强绑万兴账号且充斥订阅与 AI 弹窗推销。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: full-pro-edit
+    batch-automation: upsell-friction
+    standards-interop: iso-full-spec
+    privacy-autonomy: account-tracked

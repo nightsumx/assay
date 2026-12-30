@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: GPL-2.0 JVM DLNA/UPnP server with broad legacy TV/console compatibility and zero telemetry, trading
+    modern UI polish for heavy 393MB Java runtime.
+  summaryZh: GPL开源JVM DLNA/UPnP服务器，老旧电视与主机兼容性极佳且纯本地零遥测，但393MB Java界面陈旧。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: managed-av-pipeline
+    playback-fidelity: solid-hd-4k
+    theater-workflow: single-purpose-basic
+    protocol-interop: open-multi-protocol
+    local-sovereignty: pure-local-clean

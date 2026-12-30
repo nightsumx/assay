@@ -1,6 +1,7 @@
 id: chess-tabletop-games
 name: Native & Strategy Games
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Open-source strategy, chess, puzzle, and native desktop games.
 capabilities:
   - id: apple_silicon
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Sustained Retina frame rate
+expertDimensions:
+  - id: game-engine
+    label: Game Engine
+    shortLabel: Engine
+    labelZh: 游戏引擎
+    description: Native C++/GPU simulation or rendering engine versus managed runtimes, web shells, and non-games.
+    descriptionZh: 评估底层是原生 C++/GPU 游戏引擎、托管框架、网页套壳还是非游戏工具。
+    options:
+      - value: native-cpp-engine
+        label: Native C++ / GPU Engine
+        shortLabel: Native C++/GPU
+        labelZh: 原生 C++ 游戏引擎
+        shortLabelZh: 原生引擎
+        score: 3
+      - value: managed-toolkit
+        label: Managed VM / Qt / Catalyst
+        shortLabel: VM / Qt App
+        labelZh: 托管运行时或 Qt 原生框架
+        shortLabelZh: 托管/Qt
+        score: 2
+      - value: web-vtt-shell
+        label: Web / Tauri Thin Client
+        shortLabel: Web Shell
+        labelZh: Web/Tauri 网页套壳端
+        shortLabelZh: 网页套壳
+        score: 1
+      - value: non-game-util
+        label: Non-Game Utility (Miscat)
+        shortLabel: Non-Game
+        labelZh: 非游戏桌面工具（误入分类）
+        shortLabelZh: 非游戏
+        score: 0
+  - id: sim-scale
+    label: Sim Scale & Footprint
+    shortLabel: Sim & Scale
+    labelZh: 模拟规模体量
+    description: Simulation depth, multiplayer or AI ceiling, and bundle-to-depth efficiency.
+    descriptionZh: 衡量策略模拟深度、联机/AI 上限以及包体与运行效率。
+    options:
+      - value: deep-efficient
+        label: Deep Sim / Lean Footprint
+        shortLabel: Deep & Lean
+        labelZh: 深度策略模拟且体量克制
+        shortLabelZh: 深度轻量
+        score: 3
+      - value: heavy-or-classic
+        label: Heavy 3D or Classic Mid-Scale
+        shortLabel: Heavy / Retro
+        labelZh: 重型 3D 或经典中规模作品
+        shortLabelZh: 重型/经典
+        score: 2
+      - value: minimal-scope
+        label: Arcade Mini-Game / Online-Only
+        shortLabel: Mini / Online
+        labelZh: 小型街机玩法或依赖云端房间
+        shortLabelZh: 轻量/云端
+        score: 1
+      - value: no-game-loop
+        label: No Game Loop (Off-Domain)
+        shortLabel: No Game Loop
+        labelZh: 无游戏模拟循环（非游戏）
+        shortLabelZh: 无游戏循环
+        score: 0
+  - id: controls-craft
+    label: Controls & Power UX
+    shortLabel: Controls UX
+    labelZh: 操控与体验
+    description: Keyboard hotkeys, gamepad and Retina craft, replays, and competitive ergonomics.
+    descriptionZh: 评估快捷键体系、手柄/高分屏适配、录像回放与对局操控手感。
+    options:
+      - value: pro-controls
+        label: Hotkeys, Replays & Pro UX
+        shortLabel: Pro Hotkeys
+        labelZh: 完备快捷键、回放与专业操控
+        shortLabelZh: 硬核操控
+        score: 3
+      - value: solid-controls
+        label: Solid Keyboard & Pad Controls
+        shortLabel: Solid Controls
+        labelZh: 键鼠与手柄基础操控成熟
+        shortLabelZh: 操控良好
+        score: 2
+      - value: basic-controls
+        label: Basic Arcade Keys or Web UI
+        shortLabel: Basic / Web
+        labelZh: 极简按键或网页端交互体验
+        shortLabelZh: 基础交互
+        score: 1
+      - value: off-domain-ux
+        label: Non-Game Utility Interface
+        shortLabel: Off-Domain
+        labelZh: 非游戏应用界面（分类不符）
+        shortLabelZh: 非游戏界面
+        score: 0
+  - id: mod-standards
+    label: Mods & Open Standards
+    shortLabel: Mods & Std
+    labelZh: 模组与标准
+    description: Support for open game protocols (UCI/PGN/.puz), mod SDKs, custom maps, and self-hosted servers.
+    descriptionZh: 考察开放游戏协议（UCI/PGN/.puz）、模组 SDK、自定义地图与自建联机服。
+    options:
+      - value: rich-open-eco
+        label: Mod SDK / Open Protocol Eco
+        shortLabel: Mod / Open Eco
+        labelZh: 完整模组生态或开放协议体系
+        shortLabelZh: 开放模组
+        score: 3
+      - value: standard-formats
+        label: Open Formats / Custom Servers
+        shortLabel: Open Formats
+        labelZh: 支持开放文件格式或自建服务器
+        shortLabelZh: 开放格式
+        score: 2
+      - value: closed-or-fixed
+        label: Fixed Content / Closed Service
+        shortLabel: Fixed / Closed
+        labelZh: 固定关卡内容或封闭联机平台
+        shortLabelZh: 固定/封闭
+        score: 1
+      - value: unrelated-eco
+        label: Unrelated Tool Ecosystem
+        shortLabel: Unrelated
+        labelZh: 非游戏领域生态（误入分类）
+        shortLabelZh: 非游戏生态
+        score: 0
+  - id: offline-ownership
+    label: Offline & Ownership
+    shortLabel: Offline/Own
+    labelZh: 离线与主权
+    description: DRM-free offline play, zero telemetry SDKs, no mandatory vendor account, and portable saves.
+    descriptionZh: 衡量免账号完全离线运行、零遥测 SDK 以及本地存档的可迁移性。
+    options:
+      - value: foss-zero-tel
+        label: FOSS, Offline & Zero Telemetry
+        shortLabel: FOSS Offline
+        labelZh: 开源纯离线且零遥测追踪
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-offline
+        label: Closed-Source, Offline, No Tel
+        shortLabel: Closed Offline
+        labelZh: 闭源但支持纯离线且无遥测
+        shortLabelZh: 闭源纯离线
+        score: 2
+      - value: telemetry-bundled
+        label: Offline App With Telemetry SDK
+        shortLabel: Has Telemetry
+        labelZh: 本地运行但内嵌第三方遥测
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: cloud-account-wall
+        label: Online Account / Cloud Bound
+        shortLabel: Cloud Bound
+        labelZh: 强依赖账号与官方云端房间
+        shortLabelZh: 云端强绑定
+        score: 0

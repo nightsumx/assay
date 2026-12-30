@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 25.6 MB open-source CGEventTap scroll smoother and direction reverser with per-app exceptions; zero
+    telemetry, no button remapping.
+  summaryZh: 25.6MB开源平滑滚动与独立滚轮反转工具，支持分应用白名单且零遥测，但无按键映射且体积偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: moderate-native
+    workflow-control: per-app-or-layers
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

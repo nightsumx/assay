@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Industrial 2/3-way text, image, binary, and folder diff/merge tool (204 MB JVM); zero telemetry, but
+    not a standalone Git repo GUI.
+  summaryZh: 工业级二/三方文本、图像、二进制与目录对比合并工具，零遥测但依赖 204 MB JVM 且不含完整 Git 仓库管理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: monorepo-pro-diff
+    git-workflow: diff-merge-specialist
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-zero-telemetry

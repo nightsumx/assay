@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: true
   offline_local: true
+expert:
+  summary: AGPL Qt statistical GUI wrapping R (2.79 GB) for Bayesian and frequentist APA tables; massive bundle
+    with minimal scripting.
+  summaryZh: AGPL 开源 Qt+R 贝叶斯与经典统计工具（2.79 GB），学术出表极强但体积庞大且脚本化弱。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: visual-stats-engine
+    data-scale: in-memory-hundreds-k
+    repro-automation: gui-manual-only
+    standards-interop: open-formats-focused
+    local-sovereignty: offline-plain-files

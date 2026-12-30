@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 69.7 MB native open-source port of Pangea's 1999 3D Mac classic with widescreen and gamepad fixes,
+    limited to its fixed retro campaign.
+  summaryZh: 69.7 MB 原生开源重制版 1999 经典 3D 动作游戏，适配宽屏手柄零遥测，内容为固定关卡。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: heavy-or-classic
+    controls-craft: solid-controls
+    mod-standards: closed-or-fixed
+    offline-ownership: foss-zero-tel

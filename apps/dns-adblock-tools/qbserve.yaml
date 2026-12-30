@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: false
   low_overhead: false
+expert:
+  summary: 11.1 MB native indie automatic time tracker with local storage and zero telemetry; off-domain for
+    DNS, hosts, or ad blocking.
+  summaryZh: 11.1MB原生本地零遥测自动时间追踪软件；属效率统计工具，无DNS、Hosts或广告拦截功能。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: local-zero-tel

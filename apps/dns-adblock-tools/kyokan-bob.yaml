@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 331.6 MB Electron Handshake (HNS) decentralized DNS node and wallet; not an ad blocker and ships
+    Mixpanel plus Sentry SDKs.
+  summaryZh: 331.6MB Electron去中心化DNS(Handshake)节点钱包，非广告拦截器且内置Mixpanel与Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: niche-dns-or-mail-filter
+    filtering-scale: heavy-or-adjacent
+    power-workflow: high-friction-setup
+    standards-interop: platform-or-proxy-std
+    privacy-autonomy: bundled-telemetry-sdk

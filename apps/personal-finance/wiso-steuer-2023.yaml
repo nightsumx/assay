@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 1.33 GB Qt German ELSTER tax software locked to the 2023 filing year; solid German tax rules but
+    bloated single-year Buhl silo.
+  summaryZh: 1.33 GB Qt 德国 2023 财年旧版报税软件，税务规则深但单年臃肿且锁死 Buhl 生态。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

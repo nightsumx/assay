@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: 622 MB Electron AI universal search launcher for SaaS connectors—not a file sync daemon or local
+    drive mounter.
+  summaryZh: 622 MB Electron 跨应用 AI 搜索启动器，并非文件同步或网盘挂载客户端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: no-sync-engine
+    scale-throughput: throttled-or-na
+    power-controls: no-sync-controls
+    protocol-interop: walled-garden
+    privacy-sovereignty: standard-cloud

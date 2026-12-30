@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Sandboxed 55 MB Flutter clipboard history manager with zero telemetry, not a long-form drafting or
+    document publishing editor.
+  summaryZh: 55 MB 沙盒化 Flutter 剪贴板历史工具，本地离线零遥测，但并非长文写作或文档出版编辑器。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: local-pkg-offline

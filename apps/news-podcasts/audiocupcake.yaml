@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: Tiny 6.9 MB native macOS audio leveler targeting ACX RMS/peak specs offline; single-purpose mastering
+    tool with paid MP3 peak mode.
+  summaryZh: 6.9 MB 原生离线响度标准化工具，达标 ACX 播客与有声书规范，功能单一且峰值限制需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-audio-dsp
+    audio-fidelity: pro-dsp-or-hires
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-first-zero-acct

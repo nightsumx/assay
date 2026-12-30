@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Polished 216 MB Electron REST client inheriting HTTPie's clean UX, but lacks gRPC, GraphQL, MITM
+    proxying, and serious test automation.
+  summaryZh: 界面清爽的 216 MB Electron REST 客户端，适合轻度手动发包，但缺 gRPC/抓包/脚本自动化且偏向云同步。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: heavy-electron-lag
+    debug-workflow: basic-manual-craft
+    protocol-interop: single-protocol-niche
+    local-autonomy: cloud-nudged-lockin

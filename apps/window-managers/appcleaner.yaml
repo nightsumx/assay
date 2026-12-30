@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: false
   offline-local: true
+expert:
+  summary: Tiny 7.2 MB zero-telemetry drag-and-drop app uninstaller scanning related plists and caches; closed
+    source with no CLI.
+  summaryZh: 7.2 MB 极简零遥测拖拽卸载器，精准清理关联偏好与缓存；闭源且无 CLI 与批量自动化能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: simple-presets
+    config-interop: gui-plist-only
+    privacy-auditability: closed-zero-telemetry

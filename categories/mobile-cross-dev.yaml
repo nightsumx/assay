@@ -1,6 +1,7 @@
 id: mobile-cross-dev
 name: Mobile & Embedded Dev
 domain: Dev & Code
+deepBenchmarked: true
 tagline: Android, iOS, Flutter, Arduino, and hardware/serial development IDEs.
 capabilities:
   - id: device_bridge
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time from click to interactive workspace
+expertDimensions:
+  - id: target-architecture
+    label: Target & Driver Core
+    shortLabel: Target Core
+    labelZh: 底层桥接架构
+    description: How directly the tool drives device bridges, compilers, profilers, or hardware buses.
+    descriptionZh: 工具直连设备总线、编译器、性能探针或硬件驱动的底层架构深度。
+    options:
+      - value: full-native-pipeline
+        label: Full SDK / Hardware Bus Pipeline
+        shortLabel: Full Native
+        labelZh: 完整原生工具链或底层驱动
+        shortLabelZh: 原生直连
+        score: 3
+      - value: hybrid-bridge-wrapper
+        label: CLI / Daemon or VM Bridge Layer
+        shortLabel: Bridge Layer
+        labelZh: 桥接守护进程或虚拟机层
+        shortLabelZh: 桥接层
+        score: 2
+      - value: thin-utility-launcher
+        label: Thin Utility / Launcher Shell
+        shortLabel: Thin Utility
+        labelZh: 轻量单功能工具或启动器
+        shortLabelZh: 轻量外壳
+        score: 1
+      - value: legacy-or-off-domain
+        label: Legacy Broken Bridge / Off-Scope
+        shortLabel: Legacy/Off
+        labelZh: 陈旧失修协议或非开发范畴
+        shortLabelZh: 陈旧/偏离
+        score: 0
+  - id: debug-perf-ceiling
+    label: Debug & Scale Ceiling
+    shortLabel: Perf Ceiling
+    labelZh: 性能诊断上限
+    description: Throughput, hardware accuracy, and stability under large builds, traces, or device streams.
+    descriptionZh: 面对大型工程、底层硬件追踪或高速设备流时的吞吐量、保真度与稳定性。
+    options:
+      - value: pro-grade-fidelity
+        label: Frame / Bus-Accurate Pro Scale
+        shortLabel: Pro Fidelity
+        labelZh: 帧级或总线级高负载保真
+        shortLabelZh: 专业级上限
+        score: 3
+      - value: heavy-capable
+        label: High Capability, Heavy Footprint
+        shortLabel: Capable/Heavy
+        labelZh: 能力扎实但内存或体积偏重
+        shortLabelZh: 扎实偏重
+        score: 2
+      - value: basic-consumer-tier
+        label: Basic / Small-Scale Only
+        shortLabel: Small Scale
+        labelZh: 仅适合轻量或小规模场景
+        shortLabelZh: 轻量有限
+        score: 1
+      - value: bottlenecked-or-na
+        label: Stalled, Unreliable, or Off-Task
+        shortLabel: Flaky / N/A
+        labelZh: 卡顿断连或偏离核心负载
+        shortLabelZh: 易断/无关
+        score: 0
+  - id: dev-workflow
+    label: Dev Workflow & CLI
+    shortLabel: Workflow/CLI
+    labelZh: 脚本与工作流
+    description: Keyboard ergonomics, headless CLI/CI scriptability, live hot-reload, and batch efficiency.
+    descriptionZh: 快捷键操控、命令行与 CI 自动化能力、真机热重载及高频调试效率。
+    options:
+      - value: cli-automation-first
+        label: CLI/CI Scriptable + Live Reload
+        shortLabel: CLI + Hot
+        labelZh: 支持命令行自动化与热重载
+        shortLabelZh: 高阶自动化
+        score: 3
+      - value: strong-gui-craft
+        label: Polished GUI + Solid Shortcuts
+        shortLabel: Polished GUI
+        labelZh: 图形交互高效且快捷顺手
+        shortLabelZh: 高效图形流
+        score: 2
+      - value: point-and-click-basic
+        label: GUI-Only / Basic Utility Flow
+        shortLabel: GUI-Only
+        labelZh: 纯点击交互或缺少批处理
+        shortLabelZh: 纯点选操作
+        score: 1
+      - value: friction-heavy
+        label: Single-Button or High-Friction
+        shortLabel: High Friction
+        labelZh: 单步向导或交互陈旧低效
+        shortLabelZh: 低效/单步
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open protocols (ADB, Perfetto, USB-Serial, MTP), multi-target export, and plugins.
+    descriptionZh: 对 ADB、Perfetto、串口、MTP 等开放协议、多平台目标与插件生态的支持广度。
+    options:
+      - value: open-multi-target
+        label: Open Protocols & Broad Ecosystem
+        shortLabel: Open & Broad
+        labelZh: 开放标准与广泛硬件平台生态
+        shortLabelZh: 开放全生态
+        score: 3
+      - value: domain-standard
+        label: Standard Protocol, Focused Scope
+        shortLabel: Focused Std
+        labelZh: 遵循标准协议但聚焦单一领域
+        shortLabelZh: 标准单领域
+        score: 2
+      - value: vendor-ecosystem
+        label: Vendor-Scoped Hardware / Engine
+        shortLabel: Vendor Scoped
+        labelZh: 绑定特定芯片或商业引擎生态
+        shortLabelZh: 厂商绑定
+        score: 1
+      - value: siloed-or-niche
+        label: Single-Vendor Silo / Off-Domain
+        shortLabel: Siloed/Niche
+        labelZh: 单一硬件专用或偏离移动生态
+        shortLabelZh: 封闭/小众
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Telemetry
+    shortLabel: Offline/Priv
+    labelZh: 离线与隐私
+    description: Ability to build, flash, and debug 100% offline with zero mandatory account or telemetry SDKs.
+    descriptionZh: 能否零账号完全离线编译调试，且无强制云服务或第三方遥测 SDK。
+    options:
+      - value: clean-local-oss
+        label: 100% Offline, No Account/SDKs
+        shortLabel: Pure Offline
+        labelZh: 纯离线无账号且零遥测依赖
+        shortLabelZh: 纯离线纯净
+        score: 3
+      - value: offline-with-caveats
+        label: Offline Core, Optional Cloud/Tel
+        shortLabel: Mostly Local
+        labelZh: 核心可离线但含遥测或云服务
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: cloud-upsell-hybrid
+        label: Local Edit, Cloud Build/Firmware
+        shortLabel: Cloud Hybrid
+        labelZh: 本地操作但构建或固件依赖云
+        shortLabelZh: 云端混合
+        score: 1
+      - value: account-gated
+        label: Mandatory Account / License Wall
+        shortLabel: Account Wall
+        labelZh: 强制厂商账号登录与授权校验
+        shortLabelZh: 强绑账号
+        score: 0

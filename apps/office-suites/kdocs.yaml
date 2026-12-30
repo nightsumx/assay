@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: Kingsoft cloud-first collaborative office client with strong CJK web workflows, but mandatory login
+    and cloud lock-in.
+  summaryZh: 金山系云原生在线协作办公客户端，中文协同与表单顺手，但强制账号登录且文档强绑定云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    document-engine: basic-wrapper
+    scale-fidelity: medium-scale-solid
+    power-workflow: rich-gui-pro
+    format-interop: partial-or-proprietary
+    offline-privacy: cloud-account-wall

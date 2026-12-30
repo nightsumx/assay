@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Offline 168 MB JVM desktop MS Project alternative with real CPM, EVM, WBS, and .mpp/.xml
+    compatibility, traded for clunky Swing ergonomics.
+  summaryZh: 168 MB 离线 JVM 桌面排期工具，具备完整关键路径、挣值分析与 MS Project 兼容，唯界面生硬。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: cpm-resource
+    scale-responsiveness: local-heavy-or-small
+    power-workflow: basic-shortcuts
+    interoperability: open-pm-standards
+    data-ownership: local-first-autonomous

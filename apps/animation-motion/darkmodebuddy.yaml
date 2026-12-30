@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 5.7 MB BSD utility toggling macOS Dark Mode via ambient light sensor; zero animation or
+    motion features.
+  summaryZh: 被误归类的 5.7 MB 开源工具，按环境光自动切换深色模式，完全不涉及动画创作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

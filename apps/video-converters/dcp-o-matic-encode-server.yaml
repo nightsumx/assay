@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Headless LAN worker node accelerating distributed JPEG2000 cinema encoding, shipping a 363 MB stack
+    useless without the main app.
+  summaryZh: 局域网分布式JPEG2000院线编码节点，可分担多机算力，但363MB且须配合主程序运行。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: preset-pipeline
+    fidelity-throughput: reference-grade
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

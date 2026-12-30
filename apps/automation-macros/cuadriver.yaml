@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: 50 MB MIT-licensed macOS AX driver for non-focus-stealing AI agent control via CLI and MCP, but
+    bundles PostHog telemetry.
+  summaryZh: 50MB MIT开源AI代理桌面驱动，支持不抢焦点的后台AX与MCP控制，但含PostHog。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: multi-event-instant
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: local-with-telemetry

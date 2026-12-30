@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: Veteran 35.6 MB native bookmark manager with cross-browser sync, deduplication, and dead-link checks;
+    dense legacy Cocoa UI.
+  summaryZh: 35.6 MB 老牌原生书签管家，跨浏览器同步、去重与死链检测极强，但界面偏旧且上手陡峭。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: system-url-hook-engine
+    routing-scale: pro-rules-high-scale
+    workflow-automation: scriptable-system-workflow
+    browser-interop: multi-browser-open-std
+    ownership-privacy: local-clean-portable

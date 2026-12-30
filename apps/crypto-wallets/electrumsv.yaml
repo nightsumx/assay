@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 79 MB open-source Bitcoin SV desktop wallet using SQLite storage, coin control, and USB hardware
+    signers in a niche ecosystem.
+  summaryZh: 79 MB 开源 BSV 桌面钱包，采用 SQLite 存储并支持币控与 USB 硬件，但生态小众。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: multisig-desktop
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: open-sdk-or-notor

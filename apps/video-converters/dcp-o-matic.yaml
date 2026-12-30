@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: GPL cinema DCP mastering engine encoding 12-bit XYZ JPEG2000 from FFmpeg inputs, split across bulky
+    365 MB companion apps.
+  summaryZh: 开源院线DCP母版引擎，支持12-bit JPEG2000编码，但365MB体积且批处理需另开组件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: gui-batch-queue
+    format-breadth: domain-standard
+    offline-autonomy: pure-offline-local

@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Tiny 13.5 MB FLTK serial CAT transceiver controller and XML-RPC daemon for ham radios; no CAD or lab
+    capture.
+  summaryZh: 13.5MB极简FLTK串口电台CAT控制器与XML-RPC守护程序，无电路设计或仪器采集功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: basic-signal-util
+    design-signal-depth: narrow-monitor
+    automation-workflow: rpc-macro-control
+    standards-interop: partial-vendor-std
+    offline-sovereignty: airgapped-plain-clean

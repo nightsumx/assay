@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: All-in-one cloud PM combining milestones, Kanban, and team chat inside a bulky 620 MB Electron app
+    with Sentry tracking and cloud lock-in.
+  summaryZh: 整合里程碑、看板与聊天的云端项目工具，但 620 MB Electron 客户端臃肿且内置 Sentry 追踪。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-tracked-lockin

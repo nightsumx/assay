@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Local-first P2P CRDT object graph with zero-account sovereignty, weighed down by a 621 MB Electron
+    shell and lossy Markdown export.
+  summaryZh: 去中心化本地对象图谱免账号离线，但 621 MB Electron 包体偏重且导出丢失对象关系。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: gui-centric-basic
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: local-db-or-e2ee

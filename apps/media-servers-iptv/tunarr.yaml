@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: Zlib-licensed local virtual-TV server turning Plex/Jellyfin/Emby libraries into scheduled
+    HDHomeRun/M3U channels via FFmpeg VideoToolbox.
+  summaryZh: Zlib开源本地虚拟电视台服务器，借助FFmpeg硬转将自有片库编排为标准HDHomeRun/M3U直播频道。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: solid-hd-4k
+    theater-workflow: pro-theater-admin
+    protocol-interop: open-multi-protocol
+    local-sovereignty: pure-local-clean

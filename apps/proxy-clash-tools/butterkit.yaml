@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized App Store screenshot & asset studio (264.5 MB native, PostHog SDK); has no proxy
+    functionality.
+  summaryZh: 被误归类的 App Store 截图与营销素材工具（264.5 MB，含 PostHog），无代理能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: single-telemetry-sdk

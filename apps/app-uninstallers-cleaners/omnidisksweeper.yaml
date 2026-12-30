@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Free 15.6 MB Miller-column disk scanner sorting folders live by size for instant Trash cleanup; no
+    visual map or APFS snapshot detail.
+  summaryZh: 15.6MB免费分栏式磁盘扫描器，按体积实时排序并直接移入废纸篓；无可视化图表与APFS快照解析。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: exact-transparent
+    power-workflow: structured-batch
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: zero-tel-free

@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Modern 7.5 MB MIT Bartender replacement with hidden sections, Ice Bar, and search; sandboxed with
+    zero telemetry.
+  summaryZh: 7.5 MB 现代 MIT 开源菜单栏管理器，支持多分区、二级栏与搜索，沙盒零遥测完胜重型竞品。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: rich-customizable
+    config-interop: standard-plist-export
+    privacy-auditability: oss-zero-telemetry

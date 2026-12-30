@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Aging 181 MB GPL Qt/GStreamer local library player with EQ, ReplayGain, and tagging, held back by
+    stagnant macOS maintenance and Sentry SDK.
+  summaryZh: 181MB 老牌 GPL Qt/GStreamer 曲库播放器，带均衡器与标签管理，但 macOS 维护停滞且含 Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: generic-media-engine
+    dsp-scale: solid-eq-lossless
+    library-workflow: polished-daily
+    formats-protocols: open-lossless-standard
+    offline-autonomy: local-or-selfhosted-caveat

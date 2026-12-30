@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: true
   offline_local: true
+expert:
+  summary: Miscategorized 29.8 MB GPL-3.0 native screenshot, screen recorder, and local OCR tool; lacks any DAW
+    or audio editing features.
+  summaryZh: 误归类的 29.8 MB GPL-3.0 原生截图录屏与本地 OCR 工具，不含任何音频处理或 DAW 能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: local-plain-offline

@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: true
+expert:
+  summary: 254 MB Rust wgpu/Metal terminal with full Lua programmability, built-in SSH mux, ligatures, and
+    Sixel/Kitty/iTerm2 graphics.
+  summaryZh: 254 MB Rust Metal 终端，全量 Lua 编程、内置 SSH 复用且通吃主流图像协议，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: low-latency-fast
+    workflow-power: programmable-power
+    protocol-standards: full-modern-vt
+    local-autonomy: plain-zero-tel

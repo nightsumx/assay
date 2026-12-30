@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: Battle-tested 548 MB Qt octree point-cloud and LiDAR analysis powerhouse handling 10M+ points offline
+    with CLI batching, not meant for CAD authoring.
+  summaryZh: 548 MB 开源点云与激光雷达分析利器，轻松吞吐千万级点云并支持 CLI 批处理，但不用于 CAD 建模。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: heavy-production
+    parametric-scripting: parametric-or-batch
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

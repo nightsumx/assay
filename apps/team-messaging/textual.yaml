@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Gold-standard 22 MB sandboxed native Cocoa IRCv3 client with ZNC integration, plain-text logs, and
+    AppleScript plugins, lacking modern E2EE.
+  summaryZh: 22MB 沙盒化原生 Cocoa IRCv3 典范，ZNC 托管、纯文本日志与脚本插件俱全，唯独缺少现代端到端加密。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: native-lean
+    workflow-craft: keyboard-threaded
+    open-protocol: open-federated
+    data-autonomy: local-sovereign

@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 12.2 MB MIT read-only fan/temp widget undermined by bundling three analytics SDKs (Firebase, Segment,
+    TelemetryDeck).
+  summaryZh: 12.2 MB 开源只读风扇温度工具，无调速能力却塞入 Firebase 等三重统计 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: basic-or-wrapper
+    sampling-efficiency: narrow-or-heavy
+    workflow-control: passive-viewer
+    interoperability: display-only-silo
+    privacy-autonomy: analytics-or-account

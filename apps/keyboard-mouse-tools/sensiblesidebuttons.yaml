@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 2.1 MB GPL-2.0 CGEventTap daemon translating mouse buttons 4/5 into native 3-finger swipe navigation;
+    razor-lean, strictly one toggle.
+  summaryZh: 2.1MB GPL开源极简工具，将鼠标侧键4/5映射为系统三指前进后退手势，零遥测且功能单一专注。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: single-purpose-utility
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

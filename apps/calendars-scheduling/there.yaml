@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 12 MB sandboxed open-source Swift menu bar timezone tracker for distributed teams; clean lightweight
+    utility, but no calendar sync and ships PostHog.
+  summaryZh: 12MB开源原生团队时区菜单栏工具，轻巧直观但无日历协议同步功能，且内置PostHog遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: wrapper-or-offdomain
+    scheduling-depth: clock-or-tracker-only
+    power-workflow: standard-gui-shortcuts
+    protocol-interop: no-cal-protocol
+    data-privacy: direct-local-telem

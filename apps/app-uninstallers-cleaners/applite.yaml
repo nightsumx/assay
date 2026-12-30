@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: true
   offline_local: true
+expert:
+  summary: 15.5 MB MIT open-source SwiftUI frontend for Homebrew Casks with batch updates and zap uninstalls;
+    scoped strictly to Brew apps.
+  summaryZh: 15.5MB MIT开源SwiftUI Homebrew客户端，支持批量更新与zap深度卸载；仅限Brew应用生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: exact-transparent
+    power-workflow: structured-batch
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: zero-tel-free

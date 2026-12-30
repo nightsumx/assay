@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 33 MB cross-device blocker using a local proxy/VPN filter and Locked Mode; requires cloud
+    account and ships Segment/Firebase.
+  summaryZh: 33MB原生跨端代理屏蔽器，支持锁定模式，但强制云账号、无数据导出且含Segment与Firebase。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rich-workflow
+    interoperability: limited-interop
+    data-sovereignty: cloud-account-saas

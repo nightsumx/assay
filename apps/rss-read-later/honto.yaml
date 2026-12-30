@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 7.8 MB native DRM-locked Japanese ebook viewer tied to honto accounts; off-domain and closed to RSS
+    or export.
+  summaryZh: 7.8 MB 原生日本 honto 平台 DRM 电子书客户端，强账号锁死且非 RSS 工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

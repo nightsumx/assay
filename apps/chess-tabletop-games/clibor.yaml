@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Miscategorized 30.4 MB sandboxed native Swift clipboard manager with zero telemetry—a productivity
+    utility, not a tabletop game.
+  summaryZh: 误入分类的 30.4 MB 沙盒化原生 Swift 剪贴板管理工具，零遥测但并非游戏软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: closed-offline

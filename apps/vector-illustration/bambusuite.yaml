@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Massive 2.1 GB Qt 2D vector-tracing and laser/blade-cutting companion for Bambu Lab hardware;
+    overkill for general illustration.
+  summaryZh: 重达2.1GB的Qt激光雕刻与切割伴侣，支持位图转矢量与路径编排，但强绑定拓竹硬件且过于臃肿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: specialized-2d-tool
+    precision-scale: narrow-task-fidelity
+    pro-workflow: single-purpose-flow
+    format-interop: partial-or-siloed-io
+    local-autonomy: account-or-cloud-push

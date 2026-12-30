@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 621.1 MB Electron local-first visual/source editor for LaTeX, Typst, and Markdown with SyncTeX and
+    Git; hefty shell footprint.
+  summaryZh: 621.1 MB Electron 本地优先 LaTeX/Typst/MD 编辑器，支持可视化与 Git，但客户端最重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: cross-platform-local
+    scale-fidelity: medium-project-scale
+    academic-workflow: focused-daily-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

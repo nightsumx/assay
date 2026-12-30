@@ -13,3 +13,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: MIT open-source llama.cpp desktop runner with LocalDocs folder RAG and offline GGUF support, held
+    back by dated GUI and no MCP/BYOK.
+  summaryZh: MIT 开源本地 GGUF 运行器，内置 LocalDocs 文档检索，但界面偏旧且缺少 BYOK 与 MCP。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: multi-doc-session
+    power-workflow: basic-window
+    protocol-interop: open-api-no-mcp
+    privacy-autonomy: offline-crash-sdk

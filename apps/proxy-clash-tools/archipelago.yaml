@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized 3 MB MIT-licensed terminal emulator (native, zero telemetry); has no proxy or
+    rule-routing engine.
+  summaryZh: 被误归类的 3 MB 开源终端模拟器（MIT，零遥测），不具备任何代理转发或分流能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: .NET/SkiaSharp + FFmpeg open-source motion editor with C# plugins and JSON projects; heavier and
+    slower than native Metal NLEs.
+  summaryZh: 基于 .NET、Skia 与 FFmpeg 的开源动效剪辑器，支持插件扩展，但非原生渲染上限有限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: mid-timeline-hw
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Featherweight 1.3 MB native menu bar hotkey to toggle YubiKey HID OTP and stop accidental touches;
+    companion utility only.
+  summaryZh: 1.3 MB 原生菜单栏小工具，用快捷键开关 YubiKey HID 防止误触输码，仅作硬件辅助。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: basic-utility-crypto
+    scale-efficiency: capable-midweight
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: documented-open-spec
+    privacy-autonomy: airgap-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: 50.6 MB open-source gold standard wrapping multi-core 7z/ZSTD/Brotli, AES-256, splits, and CLI; lacks
+    interactive browser.
+  summaryZh: 50.6 MB 开源标杆，集成多核 7z/ZSTD/Brotli、AES-256、分卷与 CLI，唯一短板是缺交互式浏览。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: native-multi-codec
+    scale-throughput: multicore-aes-split
+    workflow-ergonomics: cli-or-browse
+    format-standards: full-modern-rw
+    offline-privacy: oss-zero-telemetry

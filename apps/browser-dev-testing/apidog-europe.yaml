@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 751 MB EU-hosted Electron build of Apidog with OpenAPI design, mocking, and CI CLI; mandates cloud
+    account and heavy RAM.
+  summaryZh: 751MB Apidog 欧盟数据合规版，集接口设计/Mock/CLI 测试于一体，强依赖云账号且体量臃肿。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: standard-import-export
+    local-autonomy: cloud-account-gated

@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Heavy 559 MB Electron ham-radio Maidenhead grid map and WSJT-X QSO tracker; strictly radio logging,
+    not PCB CAD.
+  summaryZh: 559MB Electron业余无线电网格地图与WSJT-X通联追踪器，纯电台日志辅助，非PCB设计工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: basic-signal-util
+    design-signal-depth: narrow-monitor
+    automation-workflow: gui-only-workflow
+    standards-interop: partial-vendor-std
+    offline-sovereignty: offline-proprietary-or-tel

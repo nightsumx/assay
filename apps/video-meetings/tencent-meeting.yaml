@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Native Qt conferencing staple with top weak-network audio FEC and noise cancel, tied to a 487 MB
+    bundle and Tencent cloud.
+  summaryZh: 原生Qt视频会议主力，弱网抗丢包与降噪体验出色，但487 MB体积偏大且强绑定腾讯生态账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: solid-hd
+    meeting-workflow: pro-team-flow
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-account

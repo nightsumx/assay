@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 28.8 MB native natural-language calculator with plain-text notes, JS plugins, and CLI, though
+    closed-source and bundles Sentry.
+  summaryZh: 28.8 MB 原生自然语言便签计算器，支持纯文本、JS 插件与 CLI 联动，但闭源收费且含 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: notepad-basic-parser
+    precision-scale: standard-float-handheld
+    power-workflow: keyboard-rpn-automation
+    standards-interop: portable-math-plugins
+    offline-autonomy: offline-minor-caveat

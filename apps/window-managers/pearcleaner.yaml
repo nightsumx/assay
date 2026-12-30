@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: false
   offline-local: true
+expert:
+  summary: Open-source 13.8 MB uninstaller adding Homebrew awareness, orphan sweeps, lipo arch trimming, and CLI
+    over basic cleaners.
+  summaryZh: 13.8 MB 开源零遥测卸载工具，在基础清理外补齐 Homebrew 联动、残留扫描、架构瘦身与 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: rich-customizable
+    config-interop: portable-open-eco
+    privacy-auditability: oss-zero-telemetry

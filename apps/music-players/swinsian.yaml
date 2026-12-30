@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: "58.9 MB native macOS collector benchmark: CoreAudio Hog/auto-rate, 100k+ SQLite library, regex batch
+    tagger, AppleScript, zero telemetry; no DSD/CUE."
+  summaryZh: 58.9MB macOS 本地曲库标杆，独占切采样率、十万曲秒搜、正则批改标签且零遥测，仅缺 DSD/CUE。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: pro-dsp-scale
+    library-workflow: power-curator
+    formats-protocols: open-lossless-standard
+    offline-autonomy: pure-local-clean

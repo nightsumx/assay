@@ -16,3 +16,18 @@ capabilities:
   git-builtin: false
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 22.8 MB Rust Skia/Metal GUI front-end pairing instant GPU rendering with Neovim's full LSP and Lua
+    ecosystem offline.
+  summaryZh: 22.8 MB Rust GPU 前端，零遥测离线直连 Neovim 完整 Lua 与 LSP 生态，唯需自配环境。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: gpu-native-rope
+    scale-latency: instant-huge
+    keyboard-craft: modal-scriptable
+    lsp-ecosystem: full-lsp-ecosystem
+    autonomy-privacy: local-zero-telemetry

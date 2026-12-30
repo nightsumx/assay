@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 163 MB Qt non-destructive filter/LUT photo editor with 32-bit analog tiles and batch presets, lacking
+    pixel layers or masking.
+  summaryZh: 163MB Qt无损滤镜与LUT批处理调色器，32位管线且免账号，但不支持图层蒙版。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: solid-16bit-raw
+    workflow-batch: fast-focused-flow
+    standards-interop: standard-raster-raw
+    local-autonomy: local-zero-telemetry

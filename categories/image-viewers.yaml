@@ -1,6 +1,7 @@
 id: image-viewers
 name: Image Viewers & Galleries
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Instant image viewers, reference boards, and photo asset managers.
 capabilities:
   - id: instant_open
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to decode next 24MP photo
+expertDimensions:
+  - id: render-engine
+    label: Image Render Engine
+    shortLabel: Render Engine
+    labelZh: 渲染解码内核
+    description: Graphics pipeline, hardware image decoding, and native macOS integration.
+    descriptionZh: 底层图形渲染管线、硬件图像解码架构与原生系统集成度。
+    options:
+      - value: native-gpu-pipeline
+        label: Native CoreImage / Metal / GL
+        shortLabel: Native GPU
+        labelZh: 原生图形与硬件解码
+        shortLabelZh: 原生硬解
+        score: 3
+      - value: cross-platform-imaging
+        label: Cross-Platform Native Imaging
+        shortLabel: Cross-Platform
+        labelZh: 跨平台原生图像引擎
+        shortLabelZh: 跨平台引擎
+        score: 2
+      - value: webview-or-niche
+        label: Web/Electron or Niche Viewer
+        shortLabel: Web / Niche
+        labelZh: Web容器或专用视觉工具
+        shortLabelZh: Web/专用
+        score: 1
+      - value: non-viewer-utility
+        label: Non-Viewer / Off-Domain App
+        shortLabel: Off-Domain
+        labelZh: 非看图类跨界工具
+        shortLabelZh: 非看图类
+        score: 0
+  - id: color-and-scale
+    label: Color & Scale Ceiling
+    shortLabel: Color & Scale
+    labelZh: 色彩与性能
+    description: ICC/Display P3 color accuracy, RAW/modern codec decoding, and large-folder speed.
+    descriptionZh: ICC/Display P3 色彩管理、RAW 与现代格式解码及海量图库承载力。
+    options:
+      - value: pro-icc-and-scale
+        label: Full ICC/P3 + RAW & High Scale
+        shortLabel: ICC + Hi-Scale
+        labelZh: 完整ICC校色与大图高吞吐
+        shortLabelZh: ICC+高吞吐
+        score: 3
+      - value: fast-modern-limited-icc
+        label: Fast Browse, Basic Color Mgmt
+        shortLabel: Fast / Ltd ICC
+        labelZh: 快速解码但色彩管理有限
+        shortLabelZh: 快读基础色
+        score: 2
+      - value: niche-visual-scope
+        label: Niche Visual / Single-Use Scope
+        shortLabel: Niche Visual
+        labelZh: 仅限壁纸或专用图像场景
+        shortLabelZh: 专用视觉
+        score: 1
+      - value: no-image-pipeline
+        label: No General Image Pipeline
+        shortLabel: No Imaging
+        labelZh: 无通用图像查看管线
+        shortLabelZh: 无看图能力
+        score: 0
+  - id: culling-workflow
+    label: Culling & Batch Craft
+    shortLabel: Culling Craft
+    labelZh: 选片与批处理
+    description: Keyboard-first triage, star/color rating, metadata tagging, and batch operations.
+    descriptionZh: 全键盘高速选片、星标与元数据标引、以及批量转换/重命名效率。
+    options:
+      - value: pro-cull-and-batch
+        label: Keyboard Cull, Metadata & Batch
+        shortLabel: Cull + Batch
+        labelZh: 键盘选片与元数据批处理
+        shortLabelZh: 选片+批处理
+        score: 3
+      - value: fast-keyboard-browse
+        label: Fast Keyboard Browse & Triage
+        shortLabel: Key Browse
+        labelZh: 流畅键盘浏览与基础筛选
+        shortLabelZh: 键盘速览
+        score: 2
+      - value: basic-single-task
+        label: Single-Purpose Utility Flow
+        shortLabel: Single-Task
+        labelZh: 单一视觉任务流程
+        shortLabelZh: 单一任务
+        score: 1
+      - value: irrelevant-workflow
+        label: No Image Culling Workflow
+        shortLabel: No Cull Flow
+        labelZh: 无图像选片与管理流程
+        shortLabelZh: 无图像流程
+        score: 0
+  - id: format-interop
+    label: Formats & Metadata
+    shortLabel: Formats
+    labelZh: 格式与元数据
+    description: Support for RAW, modern codecs (AVIF/HEIC/WebP), archives, and open EXIF/XMP/IPTC.
+    descriptionZh: 对 RAW、AVIF/HEIC/WebP 现代格式、压缩包直读及 EXIF/XMP/IPTC 标准的支持。
+    options:
+      - value: encyclopedic-open-meta
+        label: Broad Codecs, Archives & XMP
+        shortLabel: RAW + XMP/Zip
+        labelZh: 全格式含RAW与XMP
+        shortLabelZh: 全格式XMP
+        score: 3
+      - value: standard-photo-formats
+        label: Standard Photo / Archive Formats
+        shortLabel: Standard Photo
+        labelZh: 主流图片或压缩包格式
+        shortLabelZh: 主流格式
+        score: 2
+      - value: narrow-format-set
+        label: Specialized / Narrow Format Set
+        shortLabel: Narrow Formats
+        labelZh: 仅限特定专用格式
+        shortLabelZh: 专用格式
+        score: 1
+      - value: no-image-interop
+        label: Not an Image Format Tool
+        shortLabel: No Img Formats
+        labelZh: 不处理通用图像格式
+        shortLabelZh: 无图像格式
+        score: 0
+  - id: local-privacy
+    label: Local Files & Privacy
+    shortLabel: Local & Priv
+    labelZh: 本地与隐私
+    description: Zero-import plain-folder browsing, offline autonomy, and absence of telemetry SDKs.
+    descriptionZh: 免导入直读本地文件夹、纯离线运行能力与无遥测 SDK 的隐私洁净度。
+    options:
+      - value: plain-folder-zero-tel
+        label: Zero-Import Local, No Telemetry
+        shortLabel: Plain / Clean
+        labelZh: 免导入直读本地且零遥测
+        shortLabelZh: 直读无遥测
+        score: 3
+      - value: local-catalog-or-tel
+        label: Local DB / Library or Crash SDK
+        shortLabel: Local DB / Tel
+        labelZh: 本地封装库或含崩溃遥测
+        shortLabelZh: 本地库/遥测
+        score: 2
+      - value: cloud-fed-or-walled
+        label: Online-Dependent / Partial Lock
+        shortLabel: Cloud-Fed
+        labelZh: 依赖联网拉取或轻度锁定
+        shortLabelZh: 联网依赖
+        score: 1
+      - value: analytics-or-account-lock
+        label: Heavy Analytics or Account Wall
+        shortLabel: Tracked / Acct
+        labelZh: 含多路追踪或强账号锁定
+        shortLabelZh: 追踪/强账号
+        score: 0

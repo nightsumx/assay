@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Battle-tested JVM MITM proxy with deep rewrite and throttling rules, hampered by dated Swing UI and
+    memory growth on long traces.
+  summaryZh: 久经考验的 JVM 抓包代理，断点改写与限速扎实，但 Swing 界面老旧且长时抓包内存上涨。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: jvm-protocol-runtime
+    scale-performance: solid-daily-scale
+    power-workflow: strong-gui-craft
+    protocol-interop: standard-core-interop
+    local-autonomy: pure-local-clean

@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Offline-first Qt laser CAD/CAM (845.1 MB) driving DSP, GRBL, and Galvo lasers with vector editing and
+    zero telemetry; paid license.
+  summaryZh: 离线 Qt 激光 CAD/CAM 标杆（845.1 MB），通吃 DSP/GRBL/振镜激光器且零遥测，需商业付费授权。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: pro-grade-fidelity
+    pro-workflow: power-automation
+    hardware-ecosystem: open-multi-vendor
+    offline-autonomy: pure-local-clean

@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: MIT open-source E2EE secrets manager for team .env workflows and self-hosting, offering zero browser
+    autofill or WebAuthn passkeys.
+  summaryZh: 面向团队 .env 与 CI/CD 的 MIT 开源端到端密钥管理工具，不含任何网页填充或通行密钥。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: no-web-autofill
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: open-vault-standard
+    vault-sovereignty: self-host-or-byo-cloud

@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: SUSE's OSS Lima/k3s desktop pairing containerd or moby with local Kubernetes; heaviest bundle in
+    class at 1.5 GB Electron.
+  summaryZh: SUSE 开源本地容器与 k3s 方案，支持 containerd/moby 切换，但 1.5 GB 包体全场最重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: heavy-footprint
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

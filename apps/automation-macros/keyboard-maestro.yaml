@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: "87.1 MB native macOS automation gold standard: triggers, text expansion, OCR, and Shell/AppleScript
+    with zero telemetry."
+  summaryZh: 87.1MB原生macOS自动化天花板，覆盖全事件触发、缩写展开、OCR与脚本，零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: multi-event-instant
+    scripting-power: full-code-and-flow
+    interop-standards: exportable-integrations
+    local-autonomy: pure-local-clean

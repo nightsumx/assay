@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Compact 20.1 MB Amiga UAE engine with WHDLoad, shaders, and netplay; relies on OpenGL and external
+    Launcher for library UX.
+  summaryZh: 20.1MB轻量Amiga核心，支持WHDLoad与联机，仍用OpenGL且重度依赖外部启动器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

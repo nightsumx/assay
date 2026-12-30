@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 36.9 MB MIT React Native launcher with clipboard and calendar; approachable OSS base, but lacks
+    plugin SDK and ships Sentry.
+  summaryZh: 36.9 MB 开源 React Native 启动器，自带剪贴板与日历，但缺插件生态且含 Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: hybrid-js-runtime
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: fast-keyboard-utility
+    extensibility: basic-hooks-rules
+    privacy-autonomy: local-closed-or-crash

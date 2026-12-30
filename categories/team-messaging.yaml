@@ -1,6 +1,7 @@
 id: team-messaging
 name: Team & Encrypted Chat
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Workspace messengers, E2EE chat, Matrix, IRC, and XMPP clients.
 capabilities:
   - id: e2ee
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory after 10 min connected idle
+expertDimensions:
+  - id: protocol-crypto
+    label: Protocol & E2EE
+    shortLabel: Protocol
+    labelZh: 协议与加密
+    description: Underlying transport protocol architecture and end-to-end encryption guarantees.
+    descriptionZh: 底层通信协议架构与端到端加密安全保障级别。
+    options:
+      - value: zero-meta-e2ee
+        label: Zero-Meta / P2P Verified E2EE
+        shortLabel: Zero-Meta E2EE
+        labelZh: 无元数据或P2P端到端加密
+        shortLabelZh: 零元数据加密
+        score: 3
+      - value: standard-e2ee
+        label: Audited E2EE (OMEMO/Olm/Signal)
+        shortLabel: Audited E2EE
+        labelZh: 成熟端到端加密协议
+        shortLabelZh: 标准端到端
+        score: 2
+      - value: tls-team-chat
+        label: TLS Server / Legacy OTR Chat
+        shortLabel: TLS / Legacy
+        labelZh: 服务端TLS传输或旧式OTR
+        shortLabelZh: TLS传输
+        score: 1
+      - value: non-e2ee-opaque
+        label: Proprietary Cloud / Non-Chat
+        shortLabel: Opaque / Off
+        labelZh: 闭源云端无加密或非通信架构
+        shortLabelZh: 闭源无加密
+        score: 0
+  - id: client-scale
+    label: Client Speed & Scale
+    shortLabel: Speed & Scale
+    labelZh: 性能与规模
+    description: Bundle footprint, idle memory discipline, and responsiveness in high-volume rooms.
+    descriptionZh: 客户端体积与内存控制，以及多频道大群高并发下的响应表现。
+    options:
+      - value: native-lean
+        label: Native Lean & High Throughput
+        shortLabel: Native Lean
+        labelZh: 原生轻量且高并发流畅
+        shortLabelZh: 原生轻量
+        score: 3
+      - value: balanced-scale
+        label: Solid Org Scale (130-330 MB)
+        shortLabel: Solid Scale
+        labelZh: 多群稳健但体积中等
+        shortLabelZh: 多群稳健
+        score: 2
+      - value: heavy-or-limited
+        label: Heavy Runtime or Limited Scale
+        shortLabel: Heavy / Limit
+        labelZh: 运行时偏重或规模受限
+        shortLabelZh: 偏重受限
+        score: 1
+      - value: bloated-or-slow
+        label: 600MB+ Bloat or Non-Chat Lag
+        shortLabel: Bloated / Lag
+        labelZh: 极度臃肿或无实时群聊引擎
+        shortLabelZh: 臃肿滞后
+        score: 0
+  - id: workflow-craft
+    label: Threads & Keyboard UX
+    shortLabel: Workflow UX
+    labelZh: 会话与键盘流
+    description: Topic threading, full-text search speed, keyboard navigation, and multi-workspace ergonomics.
+    descriptionZh: 话题串结构、全文检索速度、全键盘操控与多工作区切换体验。
+    options:
+      - value: keyboard-threaded
+        label: Keyboard-First & Deep Threading
+        shortLabel: Keys + Threads
+        labelZh: 全键盘驱动与深度话题串
+        shortLabelZh: 全键盘话题
+        score: 3
+      - value: functional-chat
+        label: Multi-Room Search & Shortcuts
+        shortLabel: Solid Chat UX
+        labelZh: 多群检索与常规桌面快捷键
+        shortLabelZh: 常规桌面流
+        score: 2
+      - value: basic-mobile-port
+        label: Basic Chat / Mobile-Centric UX
+        shortLabel: Basic / Mobile
+        labelZh: 基础聊天或移动端移植交互
+        shortLabelZh: 基础聊天风
+        score: 1
+      - value: non-team-ux
+        label: No Team Chat Workflow
+        shortLabel: No Team UX
+        labelZh: 无团队沟通与多频道工作流
+        shortLabelZh: 非团队沟通
+        score: 0
+  - id: open-protocol
+    label: Protocol & Ecosystem
+    shortLabel: Open Standard
+    labelZh: 协议开放度
+    description: Open federated standards, self-hosting freedom, and bot, bridge, or plugin interoperability.
+    descriptionZh: 是否遵循开放联邦标准、支持私有自托管及机器人与插件互通生态。
+    options:
+      - value: open-federated
+        label: Open Federated Protocol (IETF+)
+        shortLabel: Open Federated
+        labelZh: 开放联邦标准协议可跨服互通
+        shortLabelZh: 开放联邦
+        score: 3
+      - value: self-hostable-open
+        label: Self-Hostable Open Server/Relay
+        shortLabel: Self-Hostable
+        labelZh: 支持自托管与开放API或中继
+        shortLabelZh: 可自托管
+        score: 2
+      - value: single-network-api
+        label: Single Network / Limited Bridge
+        shortLabel: Single Network
+        labelZh: 单一专有网络或有限集成
+        shortLabelZh: 单一网络
+        score: 1
+      - value: walled-garden
+        label: Closed Silo / Non-Messaging
+        shortLabel: Closed Silo
+        labelZh: 封闭生态孤岛或非通信协议
+        shortLabelZh: 封闭孤岛
+        score: 0
+  - id: data-autonomy
+    label: Ownership & Telemetry
+    shortLabel: Data Autonomy
+    labelZh: 数据主权隐私
+    description: Freedom from mandatory vendor accounts, local history portability, and zero telemetry SDKs.
+    descriptionZh: 免厂商账号绑定、本地历史可导出掌控及零第三方遥测追踪。
+    options:
+      - value: local-sovereign
+        label: Local-First, Portable, Zero Tel
+        shortLabel: Local & Clean
+        labelZh: 免账号本地可导出且零遥测
+        shortLabelZh: 本地主权
+        score: 3
+      - value: self-host-anon
+        label: Self-Hosted / Anon ID, Zero Tel
+        shortLabel: Self-Host/Anon
+        labelZh: 可自托管或匿名ID且零遥测
+        shortLabelZh: 自托管匿名
+        score: 2
+      - value: vendor-cloud
+        label: Vendor Account or Cloud-First
+        shortLabel: Vendor Cloud
+        labelZh: 依赖厂商账号或云端托管
+        shortLabelZh: 厂商云端
+        score: 1
+      - value: locked-or-tracked
+        label: Locked Cloud or Analytics SDKs
+        shortLabel: Locked / Track
+        labelZh: 云端锁死或内置多重遥测SDK
+        shortLabelZh: 锁死或追踪
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Aging 1.7 GB Wine frontend with stale install scripts and poor Apple Silicon 3D support, largely
+    outclassed by CrossOver and Porting Kit.
+  summaryZh: 1.7 GB 的老旧 Wine 前端，脚本年久失修且在 Apple 芯片上图形支持落后，已明显逊于 CrossOver 与 Porting Kit。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: legacy-wrapper-emu
+    perf-gpu-fidelity: legacy-or-stream
+    lifecycle-workflow: minimal-manual
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: true
+expert:
+  summary: Open-source native Swift static blog generator publishing Markdown/Stencil sites to IPFS and ENS with
+    zero account or server lock-in.
+  summaryZh: 开源原生 Swift 静态博客生成器，支持 Markdown 编排与 IPFS/ENS 去中心化直发，零账号无遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: lean-semantic-fast
+    power-workflow: visual-plus-code
+    standards-interop: open-host-neutral
+    data-ownership: local-sovereign-clean

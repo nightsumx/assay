@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Clean 2.3 MB native offline utility for looking up Apple device manufacture dates by serial number;
+    not a file transfer tool.
+  summaryZh: 2.3 MB 零遥测离线苹果序列号出厂日期查询小工具，完全不具备局域网或设备文件传输功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: local-zero-telemetry

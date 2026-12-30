@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 175 MB native sandboxed video tagger for MP4/MKV/MOV chapters, artwork, and TMDB lookup; clean UI but
+    large bundle and remux cost.
+  summaryZh: 175 MB 原生视频标签编辑器，支持 MP4/MKV/MOV 元数据与 TMDB 刮削，交互顺手但包体积偏大且大批量受限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: bridge-or-nfo
+    batch-scale: folder-batch
+    automation-craft: template-batch
+    format-standards: domain-standard
+    local-autonomy: paid-offline-clean

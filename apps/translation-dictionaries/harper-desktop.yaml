@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: true
   menubar_agent: true
+expert:
+  summary: Apache-2.0 Rust local grammar checker with zero telemetry and instant offline linting; no translation
+    or deep semantic rewrites.
+  summaryZh: Apache-2.0 开源 Rust 本地语法检查器，纯离线零遥测且响应极快，但不做翻译与深度语义改写。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: macos-system-interop
+    offline-privacy: offline-clean

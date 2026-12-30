@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 555 MB Electron server-provisioning utility for self-hosted Shadowsocks keys, not a macOS VPN client;
+    heavy wrapper with Sentry.
+  summaryZh: 555 MB Electron Shadowsocks 服务端部署工具，并非本机 VPN 客户端，体量臃肿。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tunnel-engine: p2p-proxy-or-admin
+    perf-footprint: bloated-or-proxy-lag
+    power-workflow: minimal-or-nonclient
+    open-standards: open-proto-managed
+    privacy-autonomy: audited-or-clean

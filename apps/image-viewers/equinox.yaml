@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Clean 11.1 MB MIT-licensed Swift tool for creating macOS solar and time-based dynamic HEIC
+    wallpapers; not a general photo viewer.
+  summaryZh: 11.1MB 开源原生动态 HEIC 壁纸生成器，纯本地零遥测，但仅限壁纸制作而非通用看图。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: webview-or-niche
+    color-and-scale: niche-visual-scope
+    culling-workflow: basic-single-task
+    format-interop: narrow-format-set
+    local-privacy: plain-folder-zero-tel

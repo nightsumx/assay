@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: 41 MB native grammar checker and light editor shipping Amplitude and Sentry SDKs; relies on cloud
+    APIs rather than offline manuscript authoring.
+  summaryZh: 41 MB 原生语法校对与轻编辑工具，内置 Amplitude/Sentry 遥测且核心校对依赖云端接口，非长文主力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    text-engine: web-or-helper
+    manuscript-scale: short-to-essay
+    writing-workflow: auxiliary-workflow
+    publishing-interop: niche-or-inline
+    local-ownership: analytics-or-cloud-api

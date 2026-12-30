@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Heavy .NET desktop prototyper excelling at conditional logic and data-driven flows, hampered by dated
+    UI and proprietary .rp files.
+  summaryZh: 292MB .NET 桌面原型工具，擅长复杂条件逻辑与数据交互，但界面陈旧且 .rp 格式封闭。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: solid-gui-shortcuts
+    format-interop: basic-export-silo
+    data-autonomy: local-tel-or-auth

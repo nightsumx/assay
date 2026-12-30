@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Local-first E2EE workspace over Any-Sync with zero telemetry, but ships a 621 MB Electron bundle and
+    custom graph format.
+  summaryZh: 基于 Any-Sync 的本地优先端到端加密工作台，零遥测但 621 MB Electron 较重且格式专属。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: heavy-runtime
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: custom-format-export
+    privacy-autonomy: opt-cloud-zero-tel

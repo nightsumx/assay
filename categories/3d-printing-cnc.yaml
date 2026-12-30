@@ -1,6 +1,7 @@
 id: 3d-printing-cnc
 name: 3D Printing & CNC
 domain: Photo & Design
+deepBenchmarked: true
 tagline: 3D printer slicers, G-code visualizers, and laser/CNC controllers.
 capabilities:
   - id: multi_printer
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to slice standard 3DBenchy
+expertDimensions:
+  - id: slicing-engine
+    label: Toolpath Engine
+    shortLabel: Engine
+    labelZh: 路径引擎
+    description: Underlying C++ slicing or CAM kernel, multi-threading, and geometry pipeline.
+    descriptionZh: 底层切片或 CAM 刀路内核、多线程架构与几何计算管线。
+    options:
+      - value: upstream-cpp-kernel
+        label: Upstream Native C++ Kernel
+        shortLabel: Upstream C++
+        labelZh: 原生上游 C++ 内核
+        shortLabelZh: 原生上游
+        score: 3
+      - value: downstream-cpp-fork
+        label: Vendor Fork C++ Engine
+        shortLabel: Vendor Fork
+        labelZh: 厂商分支 C++ 内核
+        shortLabelZh: 厂商分支
+        score: 2
+      - value: legacy-or-web-wrapper
+        label: Legacy Kernel or Electron Wrap
+        shortLabel: Legacy / Web
+        labelZh: 旧版内核或网页封装
+        shortLabelZh: 旧版/网页
+        score: 1
+      - value: non-fabrication-tool
+        label: No Fabrication Toolpath Engine
+        shortLabel: No Toolpath
+        labelZh: 无制造刀路或切片引擎
+        shortLabelZh: 无切片引擎
+        score: 0
+  - id: toolpath-fidelity
+    label: Toolpath Fidelity
+    shortLabel: Fidelity
+    labelZh: 路径精度
+    description: Geometry fidelity, variable-width/support algorithms, and complex model scale.
+    descriptionZh: 几何精度、变宽/支撑/刀路算法上限及复杂多件模型处理能力。
+    options:
+      - value: pro-grade-fidelity
+        label: Pro CAD/STEP, Arachne & CAM
+        shortLabel: Pro Fidelity
+        labelZh: 专业高精度切片与刀路
+        shortLabelZh: 专业高精度
+        score: 3
+      - value: solid-mainstream
+        label: Solid Slicing & Support Engine
+        shortLabel: Solid Engine
+        labelZh: 主流可用精度与支撑
+        shortLabelZh: 主流精度
+        score: 2
+      - value: dated-or-basic
+        label: Dated / Basic Toolpaths Only
+        shortLabel: Basic / Old
+        labelZh: 算法陈旧或仅基础路径
+        shortLabelZh: 基础/陈旧
+        score: 1
+      - value: no-toolpath-gen
+        label: No G-Code / Toolpath Output
+        shortLabel: No Output
+        labelZh: 不生成制造路径或代码
+        shortLabelZh: 无刀路输出
+        score: 0
+  - id: pro-workflow
+    label: Pro Workflow
+    shortLabel: Workflow
+    labelZh: 专业工作流
+    description: Calibration tools, CLI/API automation, modifier control, and direct machine control.
+    descriptionZh: 校准套件、CLI/脚本自动化、局部修改器与直连设备控制效率。
+    options:
+      - value: power-automation
+        label: CLI, Calibration & Direct Ctrl
+        shortLabel: CLI + Pro
+        labelZh: CLI与校准直连全套专业流
+        shortLabelZh: 专业全套
+        score: 3
+      - value: capable-gui
+        label: Strong GUI & Device Controls
+        shortLabel: Strong GUI
+        labelZh: 图形操控与设备联动完善
+        shortLabelZh: 图形高效
+        score: 2
+      - value: constrained-or-gated
+        label: Basic / Dated or Paywall-Gated
+        shortLabel: Basic / Gated
+        labelZh: 功能受限、陈旧或付费墙阻断
+        shortLabelZh: 受限/陈旧
+        score: 1
+      - value: non-fab-workflow
+        label: Not a Fabrication Workflow
+        shortLabel: Off-Domain
+        labelZh: 非打印或CNC制造流程
+        shortLabelZh: 非制造工具
+        score: 0
+  - id: hardware-ecosystem
+    label: Hardware & Standards
+    shortLabel: Ecosystem
+    labelZh: 硬件与标准
+    description: Multi-vendor machine coverage, open G-code/3MF/STEP formats, and plugin breadth.
+    descriptionZh: 跨品牌机型覆盖度、G-code/3MF/STEP 开放格式与插件生态。
+    options:
+      - value: open-multi-vendor
+        label: Open Formats & Multi-Vendor
+        shortLabel: Open Multi
+        labelZh: 开放格式且全品牌通用
+        shortLabelZh: 全品牌开放
+        score: 3
+      - value: multi-brand-proprietary
+        label: Multi-Brand w/ Binary Formats
+        shortLabel: Multi Binary
+        labelZh: 多品牌但依赖专有切片格式
+        shortLabelZh: 多牌专有
+        score: 2
+      - value: single-vendor-open-out
+        label: Single-Brand Scope, Open G-Code
+        shortLabel: Single Brand
+        labelZh: 单品牌为主、输出通用代码
+        shortLabelZh: 单牌通用码
+        score: 1
+      - value: walled-or-non-fab
+        label: Proprietary Walled / Off-Domain
+        shortLabel: Walled / N/A
+        labelZh: 全封闭专有或非制造生态
+        shortLabelZh: 封闭/无关
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Privacy
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Offline local-file autonomy, zero mandatory accounts, and clean telemetry posture.
+    descriptionZh: 纯本地文件离线运行、免强制登录与无遥测追踪的自主程度。
+    options:
+      - value: pure-local-clean
+        label: Offline Local, Zero Telemetry
+        shortLabel: Pure Local
+        labelZh: 纯本地离线且零遥测追踪
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: offline-cloud-nudge
+        label: Offline Capable, Cloud Nudge
+        shortLabel: Cloud Nudge
+        labelZh: 可离线但强推云端或专有封装
+        shortLabelZh: 可离线推云
+        score: 2
+      - value: offline-with-telemetry
+        label: Offline Capable, Telemetry SDK
+        shortLabel: Telemetry SDK
+        labelZh: 可离线但内置遥测追踪 SDK
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: account-gated
+        label: Mandatory Login / Cloud Gate
+        shortLabel: Account Gate
+        labelZh: 强制账号登录或广告遥测门禁
+        shortLabelZh: 强制登录
+        score: 0

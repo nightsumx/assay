@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Live React/CSS canvas in Electron publishing directly to production web with strong responsive
+    layout, locked to vendor cloud hosting.
+  summaryZh: 基于实时 React/CSS 画布直出上线网站，响应式与动效强，但源码不可完整导出且锁死云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: web-dom-live-canvas
+    design-system-scale: full-system-proto
+    workflow-automation: solid-gui-shortcuts
+    format-interop: rich-ecosystem-prop
+    data-autonomy: cloud-locked-tracked

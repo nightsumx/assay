@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: 1.4 MB menu-bar helper enabling NTFS write via external NTFS-3G/macFUSE; zero telemetry, but fragile
+    on dirty NTFS drives and requires kext setup.
+  summaryZh: 1.4MB菜单栏工具，借NTFS-3G/macFUSE实现NTFS读写；零遥测但需装内核扩展且脏卷易挂载失败。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: unverified-or-risky
+    power-workflow: clean-gui-workflow
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: closed-local-clean

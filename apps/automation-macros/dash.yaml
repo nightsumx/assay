@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 40.1 MB native offline API doc browser with fast SQLite-backed snippet expansion; includes AppCenter
+    crash/telemetry SDK.
+  summaryZh: 40.1MB原生离线文档浏览器兼极速SQLite缩写展开，但内嵌AppCenter遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: visual-or-macro-vars
+    interop-standards: exportable-integrations
+    local-autonomy: local-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Polished object-based PKM with contextual backlinks in a 467 MB Electron app, held back by
+    cloud-first lock-in and lossy schema export.
+  summaryZh: 类型化对象笔记设计精致，但 467 MB Electron 壳偏重、强绑定云端账号且导出会扁平化结构。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

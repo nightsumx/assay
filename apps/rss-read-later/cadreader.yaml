@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 257.5 MB Qt DWG/DXF CAD drawing viewer by Glodon; off-domain engineering viewer with no RSS or
+    article reading.
+  summaryZh: 257.5 MB Qt 广联达 CAD 看图工具，属工程图纸查看器误入，不具备订阅阅读功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

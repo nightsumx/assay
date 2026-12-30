@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: "Off-domain: 271 MB Apache-2.0 Electron controller for ThingM USB RGB status LEDs; offers no bookmark
+    or link-routing features."
+  summaryZh: 非本领域：271 MB Electron USB 指示灯控制工具，零遥测开源，但不具备书签或链接路由能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-minor-compromise

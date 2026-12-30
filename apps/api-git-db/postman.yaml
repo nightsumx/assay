@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: false
+expert:
+  summary: Broad API scripting and test ecosystem undermined by mandatory cloud login, slow Electron runtime,
+    and capped local runner runs.
+  summaryZh: 脚本与接口测试生态成熟，但强制云账号登录、Electron 卡顿且限制免费版局部批量运行次数。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: bloated-throttled
+    power-workflow: strong-gui-craft
+    protocol-interop: narrow-or-proprietary
+    local-autonomy: cloud-account-wall

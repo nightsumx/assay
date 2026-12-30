@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 314 MB Electron cloud meeting recorder built around intrusive call bots and CRM sync; zero local ASR
+    or system-wide dictation.
+  summaryZh: 314 MB Electron 云端会议录制，强依赖入场 Bot 与 CRM 同步，无本地识别及全局听写。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: cloud-bot-only
+    capture-scale: bot-or-side-feature
+    workflow-craft: rigid-workflow
+    open-interop: hybrid-saas-integrations
+    privacy-autonomy: cloud-locked-audio

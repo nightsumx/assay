@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: 43.1 MB AGPL-3.0 Tauri local-first GTD suite storing plain data.json with WebDAV/folder/iCloud sync
+    and zero telemetry; younger ecosystem.
+  summaryZh: 43.1 MB 开源 Tauri 全流程 GTD，纯本地 JSON 支持 WebDAV 与文件夹同步且零遥测，生态仍在成长。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: instant-scalable
+    keyboard-workflow: solid-quick-capture
+    interoperability: os-or-calendar-sync
+    ownership-privacy: local-zero-telemetry

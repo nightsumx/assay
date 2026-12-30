@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Off-domain 2.4 MB Jamf open-source IT admin tool generating macOS TCC/PPPC MDM configuration
+    profiles; completely unrelated to image viewing.
+  summaryZh: 2.4MB Jamf 开源 MDM 隐私权限配置文件生成工具，面向 IT 运维，与图片查看毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

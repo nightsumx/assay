@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: 10.7 MB GPL-3.0 AppKit switcher with fuzzy search and live tab drill-in across major browsers; lacks
+    persistent bookmarks or routing.
+  summaryZh: 10.7 MB GPL 原生切换器，支持跨浏览器实时标签模糊直达且零遥测，不含持久书签管理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: cross-browser-indexer
+    routing-scale: fast-lookup-mid-scale
+    workflow-automation: global-hotkey-ergonomics
+    browser-interop: multi-browser-read-only
+    ownership-privacy: local-clean-portable

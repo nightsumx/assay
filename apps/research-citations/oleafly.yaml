@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: true
   offline_local: true
+expert:
+  summary: AGPL-3.0 local-first Overleaf alternative bundling Tectonic, Typst, Biber, Pandoc, and Git; 502.6 MB
+    bundle is still maturing.
+  summaryZh: 开源本地 Overleaf 替代品，内置 Tectonic/Typst/Biber 与 Git，502.6 MB 仍在成熟期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: medium-project-scale
+    academic-workflow: deep-automation-flow
+    standards-interop: open-standards-hub
+    local-ownership: plain-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: true
   offline_local: true
+expert:
+  summary: Miscategorized 31 MB MIT Swift/Metal screenshot, OCR, and screen recorder utility; contains no audio
+    editing or DAW capabilities.
+  summaryZh: 误归类的 31 MB 开源 Swift/Metal 截图录屏与本地 OCR 工具，不具备任何音频编辑或 DAW 功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: local-plain-offline

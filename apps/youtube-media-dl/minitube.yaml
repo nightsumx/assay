@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 108 MB Qt desktop YouTube player with basic single-video saving and no Google login; lacks
+    multi-site, playlist batch, and 4K remuxing.
+  summaryZh: 108MB Qt桌面YouTube播放器，免登录可单条保存，但不支持多站、批量或4K混流。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: single-site-dl
+    media-fidelity: audio-or-sd-only
+    batch-workflow: single-url-manual
+    site-codec-breadth: yt-or-audio-narrow
+    local-autonomy: plain-unsandboxed

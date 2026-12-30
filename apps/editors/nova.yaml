@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: Polished Mac-native Panic IDE with built-in LSP and remote tools, trading cross-platform plugins and
+    shipping Sentry/TelemetryDeck.
+  summaryZh: Panic 原生 Mac IDE，带 LSP 与远程工具，但插件池较窄且含 Sentry/TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: fast-daily
+    keyboard-craft: gui-centric
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-with-telemetry

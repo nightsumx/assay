@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 5.6 MB native encrypted DNS privacy client backed by NextDNS cloud profiles;
+    completely unrelated to audio editing.
+  summaryZh: 误归类的 5.6 MB 原生加密 DNS 隐私客户端，依赖 NextDNS 云端配置，与音频编辑和 DAW 无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: cloud-first-lockin

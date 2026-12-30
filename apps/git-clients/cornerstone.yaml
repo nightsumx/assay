@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Sandboxed 31 MB Catalyst Subversion (SVN) client by Assembla with zero telemetry; strictly SVN-only
+    with no Git support.
+  summaryZh: Assembla 出品的 31 MB 沙盒化 Subversion (SVN) 客户端，零遥测但仅限集中式 SVN，不支持 Git。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    vcs-engine: non-git-vcs
+    scale-and-diff: small-repo-basic
+    git-workflow: non-git-workflow
+    interop-standards: proprietary-silo
+    local-autonomy: central-server-bound

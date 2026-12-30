@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: 145.2 MB Trend Micro all-in-one cleaner with disk map and uninstaller; embeds both AppCenter and
+    Firebase analytics behind paid walls.
+  summaryZh: 145.2MB趋势科技全能清理套件，含磁盘图与卸载功能；同时内嵌AppCenter与Firebase双遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: preset-blackbox
+    power-workflow: wizard-checklist
+    ecosystem-scope: local-presets-only
+    privacy-autonomy: telemetry-suite

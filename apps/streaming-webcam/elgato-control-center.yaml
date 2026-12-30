@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Sandboxed 35 MB native Wi-Fi controller for Elgato studio lights with Stream Deck automation,
+    hardware-locked to Elgato and shipping Sentry.
+  summaryZh: 35 MB 沙盒原生 Elgato 灯光控制端，支持 Stream Deck 联动但绑定自家灯具且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    av-pipeline: companion-or-receiver
+    stream-fidelity: basic-control-or-playback
+    studio-workflow: presets-and-automation
+    broadcast-interop: vendor-hw-locked
+    local-privacy: local-telemetry-or-cloud

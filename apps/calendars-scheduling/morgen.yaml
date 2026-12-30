@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 330 MB Electron scheduler combining open CalDAV, Google, O365, and iCloud with time-blocking and zero
+    bundled telemetry, but requires cloud account.
+  summaryZh: 330MB Electron多账号排程器，罕见兼容开放CalDAV且无三方遥测，但强依赖Morgen云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: full-pro-scheduler
+    power-workflow: fast-capture-command
+    protocol-interop: open-caldav-multi
+    data-privacy: cloud-account-clean

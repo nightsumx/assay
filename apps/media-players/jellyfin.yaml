@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: true
+expert:
+  summary: GPL-2.0 client embedding libmpv inside a heavy 469 MB Qt WebEngine shell for direct-play self-hosted
+    media with zero vendor cloud lock.
+  summaryZh: GPL开源自建媒体客户端，内嵌mpv实现直连硬解且无云账号锁，但Qt WebEngine体积达469 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: web-hybrid-or-system
+    fidelity-ceiling: solid-hd-multitrack
+    power-workflow: casual-gui-only
+    format-interop: broad-domain-std
+    offline-autonomy: local-with-caveat

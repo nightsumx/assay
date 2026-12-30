@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: false
   devtools: true
+expert:
+  summary: Gold-standard anonymous Gecko browser with onion routing and strict anti-fingerprinting, trading off
+    speed, extensions, and sessions.
+  summaryZh: 匿名性金标准Gecko浏览器，强制洋葱路由与极致防指纹，代价为高延迟、无状态与无扩展。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: minimal-restricted
+    web-ext-ecosystem: no-extensions
+    privacy-telemetry: hardened-zero-tel

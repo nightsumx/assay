@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: Lean 69 MB native Swift recorder with 100% on-device STT, speaker voiceprints, local MCP, and zero
+    cloud or telemetry.
+  summaryZh: 69 MB原生Swift无Bot会议录制器，全端侧转写与声纹识别，支持本地MCP与Markdown导出且零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: native-audio-cap
+    av-fidelity-load: hidpi-lean
+    meeting-workflow: power-craft
+    protocol-interop: open-standards
+    privacy-autonomy: local-selfhost

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Chromium multi-session browser for isolated cookie tabs; misclassified via name match and provides
+    zero site-building features.
+  summaryZh: 基于 Chromium 的多会话隔离浏览器，因名称误入建站分类，不具备博客或网页构建能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: not-site-engine
+    output-fidelity: no-web-output
+    power-workflow: no-publishing-flow
+    standards-interop: hosted-lockin-or-na
+    data-ownership: cloud-locked-or-na

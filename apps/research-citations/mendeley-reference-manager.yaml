@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 571.4 MB Electron Elsevier cloud rewrite requiring login; sluggish at scale with degraded offline
+    autonomy and BibTeX sync.
+  summaryZh: 571.4 MB Electron 爱思唯尔云端重构版，强制登录且大型库卡顿，离线自主性与 BibTeX 同步退步。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    core-architecture: cloud-electron-shell
+    scale-fidelity: snippet-or-throttled
+    academic-workflow: basic-manual-flow
+    standards-interop: walled-or-partial-interop
+    local-ownership: cloud-account-lock

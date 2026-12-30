@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 53.4 MB sandboxed audio metadata tagger using a spreadsheet grid and Sentry SDK; handy for MP3/FLAC
+    tags, off-domain for office work.
+  summaryZh: 53.4MB 音频标签表格工具且含 Sentry 遥测，适用于 MP3/FLAC 批量修标签，不属于办公软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: non-office-util
+    scale-fidelity: no-office-scale
+    power-workflow: narrow-single-task
+    format-interop: non-office-formats
+    offline-privacy: offline-with-caveat

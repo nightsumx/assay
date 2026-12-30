@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 13.3 MB native macOS client for millions of cloud vector icons with instant recoloring;
+    account-walled with AppCenter and Sentry SDKs.
+  summaryZh: 13.3 MB 原生百万级云端矢量图标客户端，拖拽变色流畅，但强制账号订阅且内置 AppCenter 与 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asset-engine: vector-catalog-engine
+    output-fidelity: pro-vector-3d
+    asset-workflow: fast-drag-auto
+    format-interop: apple-or-cloud-std
+    offline-privacy: cloud-account-walled

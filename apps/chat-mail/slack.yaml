@@ -15,3 +15,18 @@ capabilities:
   email: false
   e2ee: false
   native-notify: true
+expert:
+  summary: Enterprise team-chat standard with best-in-class Cmd+K workflows and integrations, taxed by Electron
+    RAM and a 90-day free wall.
+  summaryZh: 企业团队聊天标杆，Cmd+K与插件生态无敌，但Electron吃内存、无E2EE且免费限90天。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: electron-app
+    scale-speed: solid-scale
+    power-workflow: keyboard-mastery
+    protocol-interop: bridged-api
+    privacy-ownership: cloud-exportable

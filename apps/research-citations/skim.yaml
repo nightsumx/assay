@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 19.5 MB native PDFKit academic reader with instant SyncTeX reload, CLI, and AppleScript; focused
+    strictly on PDF reading.
+  summaryZh: 19.5 MB 原生 PDFKit 学术阅读器，SyncTeX 自动刷新与脚本生态顶尖，专注阅读与批注。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

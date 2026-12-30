@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: Strong cross-app English grammar overlay via macOS Accessibility, but requires cloud login, uploads
+    text, and ships Segment/Sentry.
+  summaryZh: 跨应用英文语法润色准确度高，但强制登录、通过辅助功能实时上传输入文本且含 Segment/Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    lookup-engine: thin-cloud-wrapper
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: hotkey-focused
+    format-interop: closed-ecosystem
+    offline-privacy: cloud-account-walled

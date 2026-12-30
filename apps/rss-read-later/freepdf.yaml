@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 913.2 MB AGPL-3.0 Qt PDF viewer and annotator; heavy document reader miscategorized here with zero
+    RSS support.
+  summaryZh: 913.2 MB AGPL 开源 Qt PDF 阅读标注器，包体庞大且属分类误入，无 RSS 能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

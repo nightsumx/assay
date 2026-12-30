@@ -1,6 +1,7 @@
 id: office-suites
 name: Office & Spreadsheets
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Word processors, spreadsheets, and full desktop office suites.
 capabilities:
   - id: ooxml
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open and recalc large workbook
+expertDimensions:
+  - id: document-engine
+    label: Document Engine
+    shortLabel: Doc Engine
+    labelZh: 文档引擎
+    description: Underlying typesetting, layout, or tabular grid engine powering editing and rendering.
+    descriptionZh: 驱动文档排版、公式计算或大表格渲染的底层核心引擎。
+    options:
+      - value: native-core
+        label: Native Layout/Grid Engine
+        shortLabel: Native Core
+        labelZh: 原生排版或高速表格内核
+        shortLabelZh: 原生内核
+        score: 3
+      - value: hybrid-web-core
+        label: CEF/WebView Office Engine
+        shortLabel: CEF/Web Core
+        labelZh: Web或CEF混合办公内核
+        shortLabelZh: 混合内核
+        score: 2
+      - value: basic-wrapper
+        label: Basic Text/Web Wrapper
+        shortLabel: Basic Wrapper
+        labelZh: 轻量文本控件或网页套壳
+        shortLabelZh: 轻量套壳
+        score: 1
+      - value: non-office-util
+        label: Non-Office Utility
+        shortLabel: Non-Office
+        labelZh: 非办公文档专用工具
+        shortLabelZh: 非办公工具
+        score: 0
+  - id: scale-fidelity
+    label: Scale & Fidelity
+    shortLabel: Scale & Fid.
+    labelZh: 负载与精度
+    description: Handling of massive spreadsheets, long structured manuscripts, and complex layout/formula fidelity.
+    descriptionZh: 处理超大表格、超长学术文档及复杂公式与排版时的极限负载与还原精度。
+    options:
+      - value: heavy-scale-pro
+        label: Large Docs/Sheets & Pro Engine
+        shortLabel: Heavy-Duty
+        labelZh: 百万行表格或千页专业排版
+        shortLabelZh: 重度级
+        score: 3
+      - value: medium-scale-solid
+        label: Solid Mid-Scale Office Engine
+        shortLabel: Mid-Scale
+        labelZh: 中等文档与表格流畅运行
+        shortLabelZh: 中度流畅
+        score: 2
+      - value: light-doc-only
+        label: Light Docs or Small Tables Only
+        shortLabel: Light Only
+        labelZh: 仅适合轻量短文或小型表格
+        shortLabelZh: 仅轻量级
+        score: 1
+      - value: no-office-scale
+        label: Not Built for Office Editing
+        shortLabel: N/A Editing
+        labelZh: 不提供文档排版或表格能力
+        shortLabelZh: 无办公编辑
+        score: 0
+  - id: power-workflow
+    label: Power Workflow
+    shortLabel: Workflow
+    labelZh: 高阶效率流
+    description: Keyboard efficiency, macro/SQL/CLI/agent automation, and batch or structured authoring workflows.
+    descriptionZh: 键盘操控、宏/SQL/CLI/Agent 自动化以及批量或结构化写作效率。
+    options:
+      - value: script-cli-power
+        label: Macros, CLI, SQL or Agent API
+        shortLabel: Script / CLI
+        labelZh: 支持脚本、命令行或SQL查询
+        shortLabelZh: 强自动化
+        score: 3
+      - value: rich-gui-pro
+        label: Rich GUI Styles, Macros or API
+        shortLabel: Rich GUI Pro
+        labelZh: 完备图形界面样式与扩展能力
+        shortLabelZh: 进阶图形流
+        score: 2
+      - value: minimal-gui
+        label: Minimal GUI, Few Power Tools
+        shortLabel: Minimal GUI
+        labelZh: 极简图形编辑，缺乏批处理
+        shortLabelZh: 基础编辑
+        score: 1
+      - value: narrow-single-task
+        label: Narrow Single-Purpose Utility
+        shortLabel: Single-Task
+        labelZh: 单一外围工具，非办公工作流
+        shortLabelZh: 单一外围
+        score: 0
+  - id: format-interop
+    label: Format & Standards
+    shortLabel: Format Std.
+    labelZh: 格式互通
+    description: Compatibility with open ISO standards (ODF, CSV) and Microsoft OOXML (DOCX/XLSX/PPTX).
+    descriptionZh: 对 ODF、CSV 开放标准以及微软 OOXML（DOCX/XLSX/PPTX）的原生兼容深度。
+    options:
+      - value: multi-std-suite
+        label: Full OOXML + ODF Suite Support
+        shortLabel: OOXML + ODF
+        labelZh: 全套兼容主流办公标准格式
+        shortLabelZh: 全格式互通
+        score: 3
+      - value: single-std-focused
+        label: Strong Single-Domain Standard
+        shortLabel: Domain Std.
+        labelZh: 精通单一开放标准格式编辑
+        shortLabelZh: 单标准专精
+        score: 2
+      - value: partial-or-proprietary
+        label: Proprietary Core, Partial Export
+        shortLabel: Partial Export
+        labelZh: 私有格式为主，仅部分导出
+        shortLabelZh: 部分导出
+        score: 1
+      - value: non-office-formats
+        label: Non-Office Format Focus
+        shortLabel: Off-Domain
+        labelZh: 仅处理音频标签或文件解包
+        shortLabelZh: 非办公格式
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Local plain-file autonomy, zero mandatory accounts, and absence of bundled telemetry SDKs.
+    descriptionZh: 本地明文存储、免账号完全离线运行以及静态扫描零遥测 SDK 程度。
+    options:
+      - value: offline-zero-tel
+        label: 100% Offline, Zero Telemetry
+        shortLabel: Clean Offline
+        labelZh: 纯本地完全离线且零遥测
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: offline-with-caveat
+        label: Offline Local + Telemetry/Cloud
+        shortLabel: Local + Caveat
+        labelZh: 本地离线但含遥测或云耦合
+        shortLabelZh: 本地有妥协
+        score: 2
+      - value: local-heavy-telemetry
+        label: Local + Telemetry & Cloud Push
+        shortLabel: Telemetry Push
+        labelZh: 可离线但内置遥测与强推云
+        shortLabelZh: 遥测强推云
+        score: 1
+      - value: cloud-account-wall
+        label: Mandatory Cloud Account Lock-In
+        shortLabel: Cloud Lock-In
+        labelZh: 强制登录账号与云端存储锁死
+        shortLabelZh: 强制云锁死
+        score: 0

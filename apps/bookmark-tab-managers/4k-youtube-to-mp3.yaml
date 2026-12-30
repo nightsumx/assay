@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 653.2 MB Qt audio downloader converting media URLs to local MP3/OGG files; no bookmark,
+    tab, or browser routing."
+  summaryZh: 非本领域：653.2 MB Qt 音频下载工具，仅用于提取影音链接为本地音频，不含书签路由功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-clean-portable

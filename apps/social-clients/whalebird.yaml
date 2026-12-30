@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: 663 MB GPL-3.0 Electron Slack-style Fediverse client for Mastodon/Pleroma/Misskey with streaming and
+    shortcuts; heavier than Fedistar.
+  summaryZh: 663 MB GPL 开源 Slack 风格联邦宇宙客户端，支持多账号流与快捷键，但比同作者 Fedistar 重得多。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: cross-platform-api
+    feed-throughput: smooth-multi-feed
+    power-workflow: shortcuts-multi-acct
+    protocol-openness: open-federated-multi
+    data-sovereignty: sovereign-zero-tel

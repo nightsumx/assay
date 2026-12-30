@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Lean 83 MB C++/Flutter hybrid combining HTTP/3 MITM proxy and API testing with Python scripts and
+    zero bundled telemetry.
+  summaryZh: 83 MB C++/Flutter 混合抓包与接口双栖工具，支持 HTTP/3 与 Python 脚本且零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: compiled-core-web-ui
+    scale-performance: high-throughput-lean
+    power-workflow: pro-keyboard-scriptable
+    protocol-interop: broad-open-standards
+    local-autonomy: pure-local-clean

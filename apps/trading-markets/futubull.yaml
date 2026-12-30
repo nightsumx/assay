@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Feature-rich HK/US/CN broker desk with LV2 depth, options chains, and OpenAPI, weighed down by a
+    bloated 1.76 GB CEF bundle.
+  summaryZh: 港美A多市场深度行情与期权链齐全并带OpenAPI，但1.76GB CEF安装包极其臃肿。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: institutional-math
+    pro-workflow: script-multi
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: cloud-clean

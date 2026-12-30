@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: 1.15 GB Electron hybrid client with bundled local runner, Knowledge Stacks RAG, and zero telemetry,
+    but legacy cask is deprecated.
+  summaryZh: 1.15 GB 混合客户端，内置本地推理与知识库且零遥测，但闭源无 MCP 且原 Homebrew 包已废弃。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: multi-doc-session
+    power-workflow: power-gui
+    protocol-interop: open-api-no-mcp
+    privacy-autonomy: offline-zero-sdk

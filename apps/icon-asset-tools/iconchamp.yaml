@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: 14.1 MB native macOS app and system icon themer; narrow theming scope, helper/Pro friction on modern
+    macOS, ships AppCenter SDK.
+  summaryZh: 14.1 MB 原生 macOS 应用及系统图标主题替换器，系统图标受限且内置 AppCenter 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: os-icon-wrapper
+    output-fidelity: bitmap-slot-basic
+    asset-workflow: manual-single-step
+    format-interop: macos-icon-only
+    offline-privacy: local-with-telemetry

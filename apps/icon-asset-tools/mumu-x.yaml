@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 19.7 MB native AI-assisted emoji and Unicode symbol quick-picker; zero telemetry SDKs, but outputs
+    text glyphs and relies on cloud AI.
+  summaryZh: 19.7 MB 原生 AI 语义 Emoji 与符号快选器，零遥测但仅输文本字符且核心检索依赖云端 AI。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: os-icon-wrapper
+    output-fidelity: bitmap-slot-basic
+    asset-workflow: manual-single-step
+    format-interop: macos-icon-only
+    offline-privacy: cloud-assisted-hybrid

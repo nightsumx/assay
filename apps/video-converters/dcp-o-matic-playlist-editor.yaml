@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Assembles cinema screening playlists (SPL) for DCP servers with zero video transcoding or subtitle
+    editing, in a 362.7 MB app.
+  summaryZh: 专职编排DCP院线放映片单（SPL）的辅助工具，无视频转码或字幕功能，却占362.7MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: basic-throughput
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

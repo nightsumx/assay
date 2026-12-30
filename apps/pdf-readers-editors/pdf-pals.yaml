@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 226.7 MB sandboxed native AI chat-with-PDF reader (BYOK/Ollama + OCR) with Sentry; read-only LLM
+    wrapper that cannot edit PDFs.
+  summaryZh: 226.7 MB 沙盒原生 AI 文档问答工具（支持自填 Key 与 Ollama），含 Sentry 遥测且只读不能写回编辑 PDF。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: apple-pdfkit
+    fidelity-depth: single-domain
+    batch-automation: gui-manual
+    standards-interop: read-only-io
+    privacy-autonomy: multi-tel-cloud

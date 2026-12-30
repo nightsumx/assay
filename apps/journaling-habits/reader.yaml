@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: 330.3 MB cloud-first read-it-later and annotation app with fast keyboard triage and Markdown sync,
+    but mandates a Readwise account.
+  summaryZh: 330.3 MB 云端稍后阅读与批注工具，键盘体验与 Markdown 同步极佳，但强制 Readwise 账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: companion-or-adjacent
+    archive-scale: solid-mainstream-scale
+    capture-workflow: keyboard-automation-pro
+    format-interop: rich-export-ecosystem
+    privacy-autonomy: cloud-account-walled

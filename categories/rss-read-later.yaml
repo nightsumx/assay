@@ -1,6 +1,7 @@
 id: rss-read-later
 name: RSS & Read-Later
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: RSS/Atom feed readers, newsletters, and offline read-it-later apps.
 capabilities:
   - id: offline_read
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to refresh 1,000 feed items
+expertDimensions:
+  - id: feed-engine
+    label: Feed & Reader Engine
+    shortLabel: Feed Engine
+    labelZh: 订阅渲染引擎
+    description: How feeds and web articles are fetched, parsed, cached locally, and rendered cleanly.
+    descriptionZh: 订阅抓取、本地缓存与纯净正文解析渲染的核心架构。
+    options:
+      - value: native-parser-sqlite
+        label: Native Parser + SQLite
+        shortLabel: Native+SQLite
+        labelZh: 原生解析与SQLite本地库
+        shortLabelZh: 原生解析库
+        score: 3
+      - value: cross-runtime-local
+        label: Cross-Platform Local DB
+        shortLabel: Cross+LocalDB
+        labelZh: 跨端运行时配本地数据库
+        shortLabelZh: 跨端本地库
+        score: 2
+      - value: cloud-wrapper-or-niche
+        label: Cloud Wrapper / Niche Stream
+        shortLabel: Cloud/Niche
+        labelZh: 云端壳或单一垂直信息流
+        shortLabelZh: 云端/垂直流
+        score: 1
+      - value: no-feed-engine
+        label: No RSS / Read-Later Engine
+        shortLabel: No Feed Eng
+        labelZh: 无RSS或稍后读解析引擎
+        shortLabelZh: 无订阅引擎
+        score: 0
+  - id: article-fidelity
+    label: Extraction & Scale
+    shortLabel: Extract/Scale
+    labelZh: 正文提取性能
+    description: Full-text reader extraction, permanent web archiving, and responsiveness across large queues.
+    descriptionZh: 全文去噪提取、网页归档保真度与海量未读条目的流畅度。
+    options:
+      - value: fast-fulltext-archive
+        label: Fast Queue + Full-Text Mode
+        shortLabel: Fast+FullText
+        labelZh: 高速队列与内置全文提取
+        shortLabelZh: 高速全文提取
+        score: 3
+      - value: clean-extract-heavy
+        label: Full-Text / Archive (Heavy)
+        shortLabel: FullText/Hvy
+        labelZh: 全文提取或归档但内存重
+        shortLabelZh: 重型全文归档
+        score: 2
+      - value: summary-or-scoped
+        label: Feed Summary / Scoped View
+        shortLabel: Summary Only
+        labelZh: 仅原生摘要或限定单源视图
+        shortLabelZh: 仅摘要/单源
+        score: 1
+      - value: no-article-pipeline
+        label: No Article Reading Pipeline
+        shortLabel: No Pipeline
+        labelZh: 无文章抓取与阅读管线
+        shortLabelZh: 无阅读管线
+        score: 0
+  - id: triage-workflow
+    label: Triage & Rules Craft
+    shortLabel: Triage Craft
+    labelZh: 速览筛选操控
+    description: Keyboard-first unread triage, smart folders, auto-rules, and bulk filtering ergonomics.
+    descriptionZh: 全键盘未读速览、智能分组、自动规则与批量筛选效率。
+    options:
+      - value: keyboard-rules-smart
+        label: Full Keyboard + Smart Rules
+        shortLabel: Keys+Rules
+        labelZh: 全键盘速览与智能规则过滤
+        shortLabelZh: 全键+规则
+        score: 3
+      - value: keyboard-triage-basic
+        label: Fast Keyboard Triage
+        shortLabel: Fast Key Nav
+        labelZh: 快捷键流式阅读与基础筛选
+        shortLabelZh: 快捷流式读
+        score: 2
+      - value: mouse-collection-ui
+        label: Manual Tags / Mouse-First
+        shortLabel: Mouse/Tags
+        labelZh: 偏鼠标操作与手动标签整理
+        shortLabelZh: 手动标签整理
+        score: 1
+      - value: no-reading-triage
+        label: No Feed / Queue Triage
+        shortLabel: No Triage
+        labelZh: 无信息流或待读队列管理
+        shortLabelZh: 无待读管理
+        score: 0
+  - id: feed-standards
+    label: Feed & Sync Standards
+    shortLabel: Feed Std/Sync
+    labelZh: 订阅同步标准
+    description: Support for RSS/Atom/JSON Feed, lossless OPML portability, and open multi-backend sync APIs.
+    descriptionZh: 对RSS/Atom/JSON Feed、OPML无损迁移及主流开放同步协议的支持。
+    options:
+      - value: multi-protocol-opml
+        label: RSS/Atom + OPML + Multi-Sync
+        shortLabel: OPML+MultiSync
+        labelZh: 全协议订阅+OPML+多端同步
+        shortLabelZh: 全协议多同步
+        score: 3
+      - value: open-reader-opml
+        label: RSS/Atom + OPML + Single API
+        shortLabel: OPML+OpenAPI
+        labelZh: 标准订阅+OPML+单一API
+        shortLabelZh: 标准+单同步
+        score: 2
+      - value: proprietary-or-single-api
+        label: Vendor API / Single Platform
+        shortLabel: Vendor/Single
+        labelZh: 专有云接口或单一平台源
+        shortLabelZh: 单源/云接口
+        score: 1
+      - value: no-feed-standards
+        label: No RSS / OPML / Bookmark Std
+        shortLabel: No Feed Std
+        labelZh: 不支持RSS或OPML标准
+        shortLabelZh: 无订阅标准
+        score: 0
+  - id: offline-autonomy
+    label: Offline Read Autonomy
+    shortLabel: Offline/Own
+    labelZh: 离线阅读自主
+    description: Offline article caching without mandatory vendor accounts, cloud paywalls, or telemetry SDKs.
+    descriptionZh: 文章本地离线缓存、免账号使用、零遥测与无损导出能力。
+    options:
+      - value: local-archive-zero-account
+        label: Local Cache, No Account/Tel
+        shortLabel: Local+NoAcct
+        labelZh: 免账号本地离线且零遥测
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-cache-account
+        label: Local Cache, Account Required
+        shortLabel: Local+Account
+        labelZh: 本地缓存但需外部平台账号
+        shortLabelZh: 缓存需账号
+        score: 2
+      - value: cloud-first-paywalled
+        label: Cloud-First / Paid Offline
+        shortLabel: Cloud/PaidOff
+        labelZh: 云端优先且离线归档需付费
+        shortLabelZh: 云优先/付费
+        score: 1
+      - value: no-offline-reader-archive
+        label: No Offline Reading Archive
+        shortLabel: No Archive
+        labelZh: 无RSS或网页离线阅读存档
+        shortLabelZh: 无阅读存档
+        score: 0

@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Independent 648 MB Gecko fork removing Mozilla telemetry while keeping vertical tabs, containers, and
+    full MV2 extension support.
+  summaryZh: 648MB独立Gecko分支，剥离Mozilla遥测并保留侧栏标签、容器与完整MV2扩展。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: privacy-first

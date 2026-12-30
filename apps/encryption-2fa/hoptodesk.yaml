@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Compact 32.8 MB E2EE remote desktop tool miscategorized under encryption; encrypts screen relays
+    rather than vaults or 2FA.
+  summaryZh: 32.8 MB 端到端加密远程桌面，仅加密远程会话而非文件或 2FA，属于本品类偏题软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: transport-or-offdomain
+    scale-efficiency: capable-midweight
+    power-workflow: minimal-or-mismatch
+    crypto-standards: walled-or-offdomain
+    privacy-autonomy: telemetry-or-cloud-sync

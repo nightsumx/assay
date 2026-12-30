@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 110.9 MB Qt client for the closed slsknet P2P music network with strong wishlists, but single-peer
+    queues and mandatory network login.
+  summaryZh: 110.9 MB Qt 客户端接入 slsknet 封闭 P2P 音乐网络，心愿单强但单源排队且需注册网络账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: dedicated-custom-core
+    throughput-scale: basic-single-or-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: niche-or-proprietary-net
+    privacy-autonomy: account-gated-service

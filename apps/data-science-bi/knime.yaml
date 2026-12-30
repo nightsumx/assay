@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Heavy JVM visual ETL and ML workbench (1.29 GB) with streaming large-table engine, CLI batching, and
+    thousands of nodes.
+  summaryZh: 重型 JVM 可视化 ETL 与机器学习平台（1.29 GB），流式大表与节点生态极强，但工程格式专有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    compute-engine: visual-stats-engine
+    data-scale: multi-million-columnar
+    repro-automation: code-cli-repro
+    standards-interop: open-polyglot-ecosystem
+    local-sovereignty: offline-local-limited

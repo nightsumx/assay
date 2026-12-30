@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: AGPL Bambu/Orca fork (419.7 MB) tuned for QIDI heated-chamber FDM printers with Fluidd/Klipper LAN
+    tab; narrow single-brand scope.
+  summaryZh: 启迪基于 Orca 的 AGPL 分支（419.7 MB），内置恒温腔体与 Fluidd 局域网控制，仅主攻自家机型。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: downstream-cpp-fork
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: capable-gui
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

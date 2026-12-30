@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 18.2 MB open-source BeardedSpice successor routing media keys across Now Playing, browsers, and
+    Sonos, limited to playback control.
+  summaryZh: 18.2MB开源媒体键路由器，支持系统播放源、浏览器插件与Sonos切换，零遥测但仅限媒体控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: os-service-hook
+    latency-footprint: moderate-native
+    workflow-control: single-purpose-utility
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

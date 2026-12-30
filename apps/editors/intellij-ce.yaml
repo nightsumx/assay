@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 3.5 GB JVM IDE with deep PSI refactoring for Java/Kotlin, paying steep disk/RAM overhead while CE
+    casks are deprecated.
+  summaryZh: 3.5 GB 重型 JVM IDE，Java/Kotlin 语义重构顶尖，但内存冷启开销大且独立社区版已弃用。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    text-engine: jvm-psi-ide
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-with-telemetry

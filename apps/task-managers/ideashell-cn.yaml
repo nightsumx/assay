@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: China-region 369.6 MB Electron AI voice-to-card capture tool bundling Sentry; built for cloud voice
+    notes rather than structured GTD execution.
+  summaryZh: 369.6 MB 国区 Electron 语音转卡片笔记工具，含 Sentry 且强绑定云端 AI，并非结构化 GTD 管理器。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: flat-or-capture-list
+    scale-footprint: constrained-scale
+    keyboard-workflow: basic-capture-ui
+    interoperability: siloed-integrations
+    ownership-privacy: cloud-locked-walled

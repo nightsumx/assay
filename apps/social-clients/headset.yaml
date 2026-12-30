@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: Miscategorized 254 MB MIT Electron music player streaming YouTube audio curated from Reddit
+    subreddits rather than a social client.
+  summaryZh: 归类错位：实为 254 MB Electron 音乐播放器，拉取 Reddit 与 YouTube 歌单，非社交互动客户端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

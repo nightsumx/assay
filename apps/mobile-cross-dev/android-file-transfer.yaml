@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 5.7 MB discontinued Google MTP file browser for macOS; tiny footprint but notoriously flaky on modern
+    macOS—use OpenMTP or ADB.
+  summaryZh: 5.7 MB 谷歌已停更的 macOS MTP 传文件工具，体积虽小但极易断连卡死，建议换 OpenMTP 或 ADB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    target-architecture: legacy-or-off-domain
+    debug-perf-ceiling: bottlenecked-or-na
+    dev-workflow: friction-heavy
+    standards-interop: vendor-ecosystem
+    offline-autonomy: offline-with-caveats

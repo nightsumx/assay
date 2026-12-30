@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Lightweight 67 MB Tauri API client with clean REST/GraphQL/WebSocket basics, lacking deep proxy
+    debugging and large-JSON speed.
+  summaryZh: 67 MB 轻量 Tauri 开源接口客户端，基础协议齐全且可自托管，但大载荷解析与高阶调试较浅。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    engine-architecture: compiled-core-web-ui
+    scale-performance: medium-workload-lag
+    power-workflow: streamlined-basic
+    protocol-interop: standard-core-interop
+    local-autonomy: pure-local-clean

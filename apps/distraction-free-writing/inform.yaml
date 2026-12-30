@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: true
   offline_local: true
+expert:
+  summary: Sandboxed 126 MB native OSS IDE for natural-language interactive fiction with Skein testing,
+    compiling to Glulx/Z-code rather than books.
+  summaryZh: 126 MB 原生开源自然语言互动小说 IDE，零遥测纯文本源码并带测试图谱，但仅编译故事包非传统书稿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-single-editor
+    manuscript-scale: chapter-or-formatted
+    writing-workflow: focused-drafting
+    publishing-interop: niche-or-inline
+    local-ownership: plain-local-clean

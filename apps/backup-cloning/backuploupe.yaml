@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Fast 20 MB native Time Machine diff indexer for auditing snapshot growth; read-only inspector that
+    never runs backups.
+  summaryZh: 20 MB 原生 Time Machine 快照差异与空间分析器，定位增量极快，但仅只读索引不执行备份。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

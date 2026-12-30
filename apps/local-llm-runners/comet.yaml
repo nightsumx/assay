@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: 687 MB Perplexity AI browser executing cloud search agents; off-domain here with zero local GGUF/MLX
+    inference or offline autonomy.
+  summaryZh: Perplexity 出品的 687 MB 云端 AI 浏览器，无本地权重推理与离线能力，属于跨品类云端工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: basic-local-or-quick
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: 133 MB Qt Bitcoin Cash SPV wallet with CashFusion privacy, coin control, multi-vendor USB hardware,
+    CLI/RPC, and zero telemetry.
+  summaryZh: 133 MB Qt BCH 轻钱包，支持 CashFusion 混币、币控、多品牌硬件与 CLI，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: protocol-privacy-lab
+    power-workflow: cli-psbt-pro
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: foss-tor-zero-tel

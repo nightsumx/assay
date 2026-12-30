@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Open-source Chromium fork with fast Rust ad-blocking and MV2 support, though cluttered by optional
+    Crypto, VPN, and Leo AI extras.
+  summaryZh: 开源Chromium分支，自带Rust拦截器并保留MV2，但内置加密钱包与AI等冗余模块。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: privacy-first

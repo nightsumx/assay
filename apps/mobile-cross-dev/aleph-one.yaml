@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 31.8 MB GPL-3.0 native port of Bungie's Marathon FPS engine; clean open-source game runtime,
+    miscategorized as mobile dev tooling.
+  summaryZh: 31.8 MB GPL-3.0 原生《马拉松》老牌 FPS 游戏引擎运行端，纯离线开源，但属游戏引擎并非移动开发工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: legacy-or-off-domain
+    debug-perf-ceiling: bottlenecked-or-na
+    dev-workflow: friction-heavy
+    standards-interop: siloed-or-niche
+    offline-autonomy: clean-local-oss

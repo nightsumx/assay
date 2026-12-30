@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 736.3 MB native US 2024 tax filing suite with deep IRS logic and brokerage import; single-year
+    disposable format locked to Intuit ID.
+  summaryZh: 736 MB 原生美国 2024 报税套件，支持券商导入与 IRS 校验；单年专有格式且强绑 Intuit 账号。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: core-finance
+    workflow-automation: rules-guided
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

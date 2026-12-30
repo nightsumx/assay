@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 409.9 MB Catalyst PDF mind-map and flashcard tool for deep study; proprietary DB, weak BibTeX flow,
+    and Firebase/Mixpanel SDKs.
+  summaryZh: 409.9 MB Catalyst 导图阅读器，私有库且 BibTeX 弱，含 Firebase/Mixpanel 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: cross-platform-local
+    scale-fidelity: medium-project-scale
+    academic-workflow: focused-daily-flow
+    standards-interop: walled-or-partial-interop
+    local-ownership: local-with-telemetry

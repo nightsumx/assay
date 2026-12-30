@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 1.37 GB Chromium CEF AI search client with mandatory cloud account and Sentry SDK; lacks
+    invoicing, ledger, or CRM tools.
+  summaryZh: 误归类的 1.37 GB Chromium AI 搜索客户端，强绑云账号且含 Sentry，无开票、账务或 CRM 能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: cloud-first-wall

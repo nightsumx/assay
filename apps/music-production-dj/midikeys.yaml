@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: Tiny 6.9 MB Apache-2.0 floating QWERTY-to-MIDI keyboard with zero telemetry; single-purpose with no
+    synth or routing.
+  summaryZh: 6.9 MB Apache开源悬浮电脑键盘MIDI输入器，零遥测即开即用，仅做基础触发无路由编曲。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: basic-utility
+    timing-scale: casual-ceiling
+    power-workflow: fixed-utility
+    protocol-interop: narrow-midi
+    offline-autonomy: open-zero-tel

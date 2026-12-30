@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: NASA GISS 61.1 MB offline scientific array plotter for geo-referenced netCDF, HDF, and GRIB datasets;
+    strictly scientific, not a photo viewer.
+  summaryZh: NASA 出品 61.1MB 离线科研绘图器，专攻 netCDF/HDF/GRIB 气象格点数据，非日常相册工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: webview-or-niche
+    color-and-scale: niche-visual-scope
+    culling-workflow: basic-single-task
+    format-interop: narrow-format-set
+    local-privacy: plain-folder-zero-tel

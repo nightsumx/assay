@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 21.3 MB sandboxed OSS battery menu bar icon customizer with zero telemetry, limited to basic charge
+    display without SMC control.
+  summaryZh: 21.3 MB 沙盒开源电池图标美化工具，零遥测但仅支持基础电量展示，无 SMC 限充与深度传感。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: basic-or-wrapper
+    sampling-efficiency: narrow-or-heavy
+    workflow-control: passive-viewer
+    interoperability: display-only-silo
+    privacy-autonomy: oss-zero-telemetry

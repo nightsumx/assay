@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: true
   offline_local: true
+expert:
+  summary: Clean 12.1 MB MIT-licensed native utility that disables Bluetooth on Mac sleep; handy radio helper
+    but not a network analyzer.
+  summaryZh: 12.1 MB MIT 开源原生小工具，仅负责休眠自动关蓝牙，零遥测但非网络抓包或分析工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: probe-utility
+    diagnostic-depth: basic-status
+    pro-workflow: solid-gui-automation
+    standards-interop: minimal-interop
+    offline-privacy: offline-zero-telemetry

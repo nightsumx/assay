@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Open-source Original Xbox LLE emulator (53.5 MB) with MoltenVK scaling and System Link; needs
+    BIOS/HDD dumps, ~80% compat.
+  summaryZh: 开源初代Xbox底层模拟器（53.5MB），支持MoltenVK超分与局域网联机，需自备BIOS/HDD。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

@@ -15,3 +15,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: Apache-2.0 Electron aggregator wrapping 100+ web chat/mail apps with optional accountless mode, at
+    steep multi-webview RAM cost.
+  summaryZh: Apache开源网页聊天邮箱聚合壳，免账号无遥测，但每服务独立占内存且无统一本地搜索。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sync-engine: webview-wrapper
+    scale-speed: no-local-index
+    power-workflow: basic-workflow
+    protocol-interop: bridged-api
+    privacy-ownership: partial-privacy

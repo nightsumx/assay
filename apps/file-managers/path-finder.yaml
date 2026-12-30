@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Feature-rich 74 MB native Finder replacement with modular panes, Drop Stack, and terminal, held back
+    by subscription auth friction.
+  summaryZh: 74 MB 模块化原生访达替代品，带内置终端与暂存栈，但订阅账户鉴权体验较重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: solid-daily-scale
+    power-workflow: full-kbd-shell
+    interop-vfs: local-archives-ext
+    privacy-ownership: db-index-or-sub

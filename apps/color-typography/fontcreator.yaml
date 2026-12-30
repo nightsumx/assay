@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 274 MB native macOS port of High-Logic's pro OpenType and variable font editor with zero telemetry;
+    smaller Mac plugin ecosystem.
+  summaryZh: 274MB 原生移植专业字体编辑器，支持可变字体与 OpenType 且零遥测，Mac 插件生态偏小。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: pro-studio-grade
+    workflow-automation: streamlined-gui
+    format-interop: standard-interop
+    local-privacy: pure-local-zero-tel

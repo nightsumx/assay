@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Modern 123.1 MB Tauri/WebKit AGPL reader on foliate-js with parallel panes, TTS, and Markdown export,
+    though OPDS/plugins lag Calibre.
+  summaryZh: 123.1 MB Tauri/foliate-js 开源阅读器，支持对照阅读、TTS 与无损导出，生态略逊 Calibre。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: high-scale-accurate
+    power-workflow: pro-library-automation
+    format-interop: open-standard-subset
+    data-ownership: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: 336 MB Electron AI meeting recorder with PostHog telemetry and mandatory Plaud cloud account;
+    off-domain for local file transfer.
+  summaryZh: 336 MB Electron AI 会议录音与云转写客户端，强制 Plaud 云账号且含 PostHog 遥测，非文件传输工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: cloud-account-walled

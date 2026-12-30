@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 113 MB native SwiftUI client talking directly to Google Calendar API with NLP, menu bar join, and
+    Raycast, but Google-only with PostHog/Sentry.
+  summaryZh: 113MB原生SwiftUI客户端，直连Google日历API且支持NLP与Raycast，但仅限谷歌并含PostHog/Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    cal-engine: direct-native-protocol
+    scheduling-depth: focused-planner
+    power-workflow: fast-capture-command
+    protocol-interop: major-cloud-limited
+    data-privacy: direct-local-telem

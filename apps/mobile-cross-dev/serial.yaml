@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 44.5 MB native macOS serial terminal with built-in user-space FTDI/CP210x/CH340 drivers; paid
+    closed-source GUI, no CLI mode.
+  summaryZh: 44.5 MB 原生串口终端，内置免驱 FTDI/CH340 用户态驱动极稳定；闭源收费且偏重图形交互。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    target-architecture: full-native-pipeline
+    debug-perf-ceiling: pro-grade-fidelity
+    dev-workflow: strong-gui-craft
+    standards-interop: open-multi-target
+    offline-autonomy: clean-local-oss

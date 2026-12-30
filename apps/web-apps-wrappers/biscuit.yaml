@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Open-source 362 MB Electron workspace browser with zero telemetry, account-free isolation, and
+    hibernation, but no Chrome extensions.
+  summaryZh: 开源零遥测 362 MB Electron 多应用工作区，免账号支持隔离与休眠，但缺失 Chrome 扩展生态。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    wrapper-engine: electron-multi-app
+    resource-discipline: heavy-isolated
+    workspace-workflow: solid-workspace
+    web-extensibility: custom-url-scripts
+    autonomy-privacy: local-clean

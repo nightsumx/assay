@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: false
   devtools: true
+expert:
+  summary: Tor Project-built Gecko browser engineered for uniform anti-fingerprinting without Tor routing,
+    trading off profiles and persistence.
+  summaryZh: Tor团队联合打造的防指纹Gecko浏览器，免洋葱延迟，但默认无状态且不建议装额外扩展。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: minimal-restricted
+    web-ext-ecosystem: limited-ext-shim
+    privacy-telemetry: hardened-zero-tel

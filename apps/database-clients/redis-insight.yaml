@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Official 388 MB Electron Redis workbench with Memory Analyzer, Profiler, Slowlog, and Redis Stack
+    support; Redis-only.
+  summaryZh: Redis 官方 388 MB Electron 工作台，自带内存分析、慢日志与模块支持，仅限 Redis 生态。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: single-specialist
+    local-autonomy: local-commercial-gate

@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Open-source 513 MB Qt music notation and score playback suite with MusicXML/MIDI standards, CLI
+    export, and zero telemetry.
+  summaryZh: 513 MB 开源 Qt 乐谱制作与音乐学习套件，支持 MusicXML/MIDI 标准与 CLI 批处理，纯本地零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: pro-scale-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-std-rich-eco
+    local-autonomy: pure-local-clean

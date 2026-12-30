@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: Lean 8.7 MB Apache-2.0 SwiftUI builder for verified Windows ARM64/x64 ISOs; sandboxed and
+    telemetry-free, but outputs ISOs without USB flashing.
+  summaryZh: 8.7MB开源沙盒SwiftUI工具，校验构建Windows ARM64/x64 ISO；零遥测但不直接刷写USB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: reliable-scoped
+    power-workflow: clean-gui-workflow
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: oss-or-builtin-clean

@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 100 MB sandboxed native Cocoa client from Tencent with fast local IMAP/POP3/Exchange storage; aging
+    UX and closed local store.
+  summaryZh: 100 MB 腾讯原生沙盒客户端，支持 IMAP/POP3/Exchange 本地极速检索，闭源存储且交互偏传统。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: solid-desktop-flow
+    protocol-interop: universal-open-std
+    privacy-ownership: direct-or-e2ee-caveat

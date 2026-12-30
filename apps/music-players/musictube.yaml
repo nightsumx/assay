@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: 102.5 MB Qt YouTube music video client that only streams lossy online audio with no local library,
+    lossless formats, or offline autonomy.
+  summaryZh: 102.5MB Qt 版 YouTube 音乐视频客户端，仅播在线有损流，无本地曲库与无损离线能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: non-hifi-utility
+    dsp-scale: lossy-or-offdomain
+    library-workflow: headless-or-offdomain
+    formats-protocols: lossy-or-non-audio
+    offline-autonomy: vendor-account-gated

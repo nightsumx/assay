@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Off-domain 49 MB open-source UPnP/DLNA media casting utility for smart TVs; clean local networking
+    tool with zero art features.
+  summaryZh: 错分品类的49MB开源UPnP/DLNA局域网投屏工具，轻量零遥测但完全不属于图形插画软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-zero-telemetry

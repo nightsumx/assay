@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: "0.2 MB native macOS man: URL handler that renders local Unix man pages in browsers; not an RSS or
+    read-later app."
+  summaryZh: 0.2 MB 原生 man 协议转浏览器手册查看器，极简无依赖但并非 RSS 或稍后读软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

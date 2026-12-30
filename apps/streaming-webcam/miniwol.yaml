@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Off-domain 3.6 MB native Wake-on-LAN network utility sending local magic packets, with zero video,
+    audio, or webcam capabilities.
+  summaryZh: 跨类误入的 3.6 MB 原生局域网 Wake-on-LAN 唤醒小工具，与音视频直播无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: offline-zero-telemetry

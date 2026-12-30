@@ -15,3 +15,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: false
+expert:
+  summary: Built-in 6.6 MB CoreText terminal with zero setup and tiny idle weight, held back by CPU rendering
+    and no 24-bit TrueColor.
+  summaryZh: 系统自带 6.6 MB CoreText 终端，极省内存但仍不支持 24 位真彩色与 GPU 渲染。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: cpu-modest
+    workflow-power: minimal-single-pane
+    protocol-standards: legacy-vt
+    local-autonomy: local-minor-caveat

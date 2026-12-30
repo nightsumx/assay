@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Legacy 433 MB JavaFX commercial client strictly for MQTT brokers and Sparkplug B, outpaced by leaner
+    modern tooling outside IoT niches.
+  summaryZh: 433 MB 传统 JavaFX 闭源商业 MQTT 客户端，仅适用老派物联网与 Sparkplug B 调试，界面与性能均已落伍。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: heavy-electron-lag
+    debug-workflow: basic-manual-craft
+    protocol-interop: single-protocol-niche
+    local-autonomy: local-db-or-light-tel

@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Swift/AppKit shell over bundled Chromium (732 MB) with standout Spaces UX, but requires an account,
+    drains battery, and is frozen.
+  summaryZh: Swift外壳套Chromium(732MB)，空间工作流惊艳，但强制登录、耗电偏高且已停更。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: heavy-overhead
+    tab-workspace-ux: power-workspace
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: heavy-tel-or-gated

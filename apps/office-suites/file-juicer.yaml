@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 7.1 MB native Cocoa asset extractor pulling media from PDFs and Office archives; zero telemetry, but
+    not a document or sheet editor.
+  summaryZh: 7.1MB 原生文件解包工具，仅用于从文档或 PDF 提取内置图片与媒体，并非办公编辑器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: non-office-util
+    scale-fidelity: no-office-scale
+    power-workflow: narrow-single-task
+    format-interop: non-office-formats
+    offline-privacy: offline-zero-tel

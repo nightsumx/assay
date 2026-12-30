@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Global 369.6 MB Electron AI voice-capture inbox bundling Sentry; strong for audio memos and Markdown
+    export but lacks a true GTD engine.
+  summaryZh: 369.6 MB 国际版 Electron 语音闪念采集应用，内嵌 Sentry 且强依赖云端 AI，缺少完整 GTD 调度。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: flat-or-capture-list
+    scale-footprint: constrained-scale
+    keyboard-workflow: basic-capture-ui
+    interoperability: siloed-integrations
+    ownership-privacy: cloud-locked-walled

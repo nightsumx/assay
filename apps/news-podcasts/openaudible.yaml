@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: true
   menubar_ctrl: true
+expert:
+  summary: 247 MB JVM Audible downloader converting books to DRM-free M4B/MP3 with batch GUI, though full
+    conversion requires a paid license key.
+  summaryZh: 247 MB JVM Audible 批量下载转码工具，导出无锁 M4B/MP3，但完整转换需付费授权且体积偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-files-auth

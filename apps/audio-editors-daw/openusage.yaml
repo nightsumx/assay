@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: true
   offline_local: true
+expert:
+  summary: Miscategorized 57.1 MB MIT menu bar tracker for AI coding quotas containing PostHog telemetry;
+    unrelated to audio editing or DAWs.
+  summaryZh: 误归类的 57.1 MB MIT 开源 AI 订阅额度状态栏监控工具，含 PostHog 遥测，与音频编辑无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: account-or-telemetry

@@ -14,3 +14,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: Lean 30 MB built-in macOS IMAP/Exchange client with lossless mbox export, held back by basic
+    shortcuts and Spotlight quirks.
+  summaryZh: 30MB系统内置原生邮件，支持标准IMAP与无损mbox导出，但快捷键弱且大邮箱检索依赖Spotlight。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    sync-engine: native-protocol
+    scale-speed: solid-scale
+    power-workflow: basic-workflow
+    protocol-interop: open-federated
+    privacy-ownership: partial-privacy

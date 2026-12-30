@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Blazing 38 MB native C++/Qt power client for Slack and Discord with dense keyboard ergonomics,
+    hampered by closed source and stalled maintenance.
+  summaryZh: 38MB 极致轻量原生 C++/Qt 客户端，全键盘操纵 Slack/Discord 丝滑无比，但闭源绑定第三方云且更新停滞。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: native-lean
+    workflow-craft: keyboard-threaded
+    open-protocol: single-network-api
+    data-autonomy: vendor-cloud

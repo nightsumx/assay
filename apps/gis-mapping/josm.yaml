@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: 217.4 MB GPL-2.0 JVM OpenStreetMap editor with unmatched keyboard topology tools and plugins;
+    OSM-focused, not full raster GIS.
+  summaryZh: 217.4 MB 开源 OSM 矢量编辑器，键盘拓扑与插件生态顶尖，聚焦 OSM 制图而非全能栅格 GIS。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: dedicated-geo-viewer
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: scriptable-batch-pro
+    open-standards: focused-open-formats
+    offline-autonomy: full-offline-local

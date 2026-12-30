@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: GPL-3.0 multi-protocol downloader with dynamic chunking, TLS fingerprinting, media sniffing, CLI, and
+    aria2 RPC; 138.3 MB runtime.
+  summaryZh: GPL 开源多协议下载器，具备动态分片、TLS 指纹、流媒体嗅探与 CLI/RPC，包体 138.3 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: dedicated-custom-core
+    throughput-scale: gigabit-high-scale
+    workflow-automation: full-rpc-cli-browser
+    protocol-breadth: multi-protocol-open
+    privacy-autonomy: oss-zero-tel-local

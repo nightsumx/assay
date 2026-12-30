@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: true
   offline_local: true
+expert:
+  summary: MIT-licensed offline Electron GUI for PNG/JPEG/WebP/SVG compression with 0 telemetry; heavy 340 MB
+    shell, no AVIF/CLI.
+  summaryZh: MIT 开源本地图片压缩工具，零遥测支持 PNG/JPG/WebP/SVG，但 Electron 体积达 340MB 且无 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compression-engine: standard-encoder-gui
+    fidelity-and-scale: light-batch-limited
+    automation-workflow: manual-drag-drop-only
+    codec-breadth: core-web-and-heic
+    offline-privacy: local-zero-telemetry

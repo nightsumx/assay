@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Enterprise video conferencing suite for corporate rooms and webinars, weighed down by a 636 MB
+    Electron shell and closed cloud.
+  summaryZh: 面向企业会议与网络研讨会的商用平台，636 MB Electron客户端臃肿且生态封闭。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: severe-bloat
+    meeting-workflow: standard-ui
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-account

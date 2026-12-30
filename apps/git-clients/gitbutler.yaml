@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Rust-backed virtual-branch Git client for parallel stacked commits; its workspace branch conflicts
+    with concurrent raw Git CLI use.
+  summaryZh: Rust 驱动的虚拟分支与堆叠提交客户端，并行开发顺手，但工作区机制易与原生 Git CLI 操作冲突。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: small-repo-basic
+    git-workflow: focused-git-workflow
+    interop-standards: constrained-interop
+    local-autonomy: local-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 569.9 MB Electron font manager with Google Fonts sync and clean preview; bundles Sentry and paywalls
+    auto-activation.
+  summaryZh: 569.9MB Electron 字体管家，带 Google 字体同步，含 Sentry 且自动激活收费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: heavy-web-shell
+    precision-scale: solid-production
+    workflow-automation: streamlined-gui
+    format-interop: standard-interop
+    local-privacy: local-minor-compromise

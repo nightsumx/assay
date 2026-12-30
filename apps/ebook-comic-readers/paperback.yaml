@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Lightweight 107.3 MB native MIT reader focused on VoiceOver, Braille, and TTS across
+    EPUB/PDF/DOCX/audio, without comic or OPDS tools.
+  summaryZh: 107.3 MB 原生 MIT 无障碍阅读器，深度适配旁白、盲文与语音朗读，支持多文档但缺漫画与 OPDS。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: solid-everyday-scale
+    power-workflow: focused-reading-craft
+    format-interop: open-standard-subset
+    data-ownership: local-zero-telemetry

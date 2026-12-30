@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Lightweight 72 MB sandboxed native macOS HK/US retail broker client with zero telemetry, but basic
+    charting and single-broker lock-in.
+  summaryZh: 72MB 轻量原生沙盒港美股券商端且无遥测，但图表分析偏基础并锁定于单一券商账户。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: basic-snapshot
+    pro-workflow: gui-click
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: cloud-clean

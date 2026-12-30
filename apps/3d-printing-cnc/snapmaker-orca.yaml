@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Sandboxed AGPL OrcaSlicer fork (454.1 MB) for Snapmaker FDM/IDEX printers; bundles PostHog analytics
+    and drops laser/CNC modules.
+  summaryZh: Snapmaker 沙盒 Orca 分支（454.1 MB），适配 FDM 但含 PostHog 遥测且无激光/CNC。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: downstream-cpp-fork
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: capable-gui
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: offline-with-telemetry

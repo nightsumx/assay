@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: Apache-2.0 self-hostable WebRTC conferencing with E2EE and zero account wall, wrapped in a heavy 486
+    MB Electron shell.
+  summaryZh: Apache-2.0开源可自托管WebRTC会议，免账号且支持E2EE，但486 MB Electron壳偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: solid-hd
+    meeting-workflow: standard-ui
+    protocol-interop: open-standards
+    privacy-autonomy: local-selfhost

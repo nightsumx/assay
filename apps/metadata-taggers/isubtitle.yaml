@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 60 MB native MP4/M4V soft-subtitle, chapter, and TMDB metadata muxer; solid for Apple TV libraries
+    but lacks MKV/WebM support.
+  summaryZh: 60 MB 原生 MP4/M4V 软字幕、章节与 TMDB 元数据封装工具，适配 Apple TV 生态但局限于苹果容器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: bridge-or-nfo
+    batch-scale: small-batch
+    automation-craft: template-batch
+    format-standards: narrow-container
+    local-autonomy: paid-offline-clean

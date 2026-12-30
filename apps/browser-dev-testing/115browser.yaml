@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 301 MB Chinese Chromium consumer browser tied to 115 Cloud Drive; lacks web dev, viewport, or HTTP
+    testing tools.
+  summaryZh: 301MB 国产 Chromium 消费级浏览器，主攻 115 网盘生态，无前端与接口测试能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: consumer-or-off-domain
+    scale-and-fidelity: no-testing-capability
+    automation-workflow: no-dev-workflow
+    standards-interop: walled-or-irrelevant
+    local-autonomy: vendor-walled-or-telemetry-heavy

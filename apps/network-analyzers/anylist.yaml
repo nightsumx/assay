@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Lean 5.3 MB native grocery list and recipe manager; completely off-domain for network analysis and
+    requires a vendor cloud account.
+  summaryZh: 5.3 MB 原生购物清单与食谱应用，完全不属于网络分析范畴，且需登录厂商云账号同步。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: cloud-account-wall

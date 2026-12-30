@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 21.9 MB commercial WebKit wrapper adding PiP and ad-blocking to YouTube; includes Bugsnag SDK and
+    offers zero video downloading.
+  summaryZh: 21.9MB付费YouTube网页套壳客户端，含Bugsnag遥测SDK且完全不提供视频下载。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: walled-platform
+    local-autonomy: tel-or-platform-lock

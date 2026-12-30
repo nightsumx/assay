@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: C + OpenGL SIMD terminal defining Kitty graphics and keyboard protocols with Python kittens, carrying
+    a 245 MB Python bundle.
+  summaryZh: C+OpenGL 极速终端，领衔 Kitty 图像键盘协议与 Kittens 扩展，包体 245 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: opengl-gpu
+    perf-ceiling: low-latency-fast
+    workflow-power: programmable-power
+    protocol-standards: full-modern-vt
+    local-autonomy: plain-zero-tel

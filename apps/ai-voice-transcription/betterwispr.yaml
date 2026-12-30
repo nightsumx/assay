@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: Open-source local dictation using Parakeet, WhisperKit, and Apple Speech with Ollama cleanup; binary
+    unmeasured and v2 pivoted paid.
+  summaryZh: 本地 Parakeet/WhisperKit 开源听写，支持 Ollama 润色；安装包未实测且后续版本转向收费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: fast-native-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: open-models-basic-io
+    privacy-autonomy: airgapped-zero-telemetry

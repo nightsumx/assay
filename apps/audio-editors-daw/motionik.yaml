@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 339 MB Electron auto-zoom screen recorder and demo video editor with watermarked free
+    exports; not an audio DAW.
+  summaryZh: 误归类的 339 MB Electron 自动缩放录屏演示工具，免费导出带水印，并非专业音频编辑或 DAW。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: account-or-telemetry

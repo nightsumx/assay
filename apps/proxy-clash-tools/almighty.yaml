@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized native macOS system-tweak suite (48.1 MB, TelemetryDeck SDK); offers no proxy or
+    traffic routing.
+  summaryZh: 被误归类的原生 macOS 系统开关工具箱（48.1 MB，含 TelemetryDeck），无代理功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: single-telemetry-sdk

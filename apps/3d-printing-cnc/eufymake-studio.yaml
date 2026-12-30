@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Anker AGPL Prusa/Bambu fork (311.4 MB) with consumer-simplified presets for eufyMake printers; remote
+    print features push cloud.
+  summaryZh: 安克旗下 AGPL 切片分支（311.4 MB），面向 eufyMake 做了消费级简化，远程打印深度依赖云端账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    slicing-engine: downstream-cpp-fork
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: offline-cloud-nudge

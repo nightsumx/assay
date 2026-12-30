@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Rust+GPUI AGPL Git client built for huge monorepos with 3-way merge and zero telemetry; hefty 183 MB
+    bundle and young ecosystem.
+  summaryZh: Rust+GPUI 开源大仓 Git 客户端，内置三方合并与零遥测，但 183 MB 体积偏大且生态尚新。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: monorepo-pro-diff
+    git-workflow: full-power-git
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-zero-telemetry

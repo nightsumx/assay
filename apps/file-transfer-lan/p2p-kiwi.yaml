@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: 615 MB open-source WebRTC/MLS E2E screen-sharing and remote-control app with zero telemetry, not a
+    bulk LAN file transfer tool.
+  summaryZh: 615 MB 开源 WebRTC/MLS 端到端加密屏幕共享与远控工具，零遥测免账号，但不负责批量文件传输。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: local-zero-telemetry

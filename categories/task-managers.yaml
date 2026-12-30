@@ -1,6 +1,7 @@
 id: task-managers
 name: Task Managers & GTD
 domain: Communication & Work
+deepBenchmarked: true
 tagline: To-do lists, GTD task managers, and quick-capture inbox tools.
 capabilities:
   - id: quick_entry
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Hotkey to ready input cursor
+expertDimensions:
+  - id: data-model
+    label: Task Engine & Model
+    shortLabel: Task Engine
+    labelZh: 任务引擎
+    description: Underlying GTD data model, recurrence engine, and structural task hierarchy.
+    descriptionZh: 底层 GTD 数据模型、复杂重复规则引擎与任务层级架构。
+    options:
+      - value: full-gtd-engine
+        label: Full GTD / Structured Engine
+        shortLabel: Full GTD
+        labelZh: 完整 GTD 与多维视图引擎
+        shortLabelZh: 完整GTD
+        score: 3
+      - value: native-list-model
+        label: Structured Lists & Smart Views
+        shortLabel: Smart Lists
+        labelZh: 结构化清单与智能视图
+        shortLabelZh: 结构清单
+        score: 2
+      - value: flat-or-capture-list
+        label: Flat List or Capture Frontend
+        shortLabel: Flat / Capture
+        labelZh: 轻量平铺清单或采集前端
+        shortLabelZh: 轻量清单
+        score: 1
+      - value: non-gtd-utility
+        label: Non-Task Utility (Off-Domain)
+        shortLabel: Off-Domain
+        labelZh: 非任务管理用途跨品类工具
+        shortLabelZh: 非任务类
+        score: 0
+  - id: scale-footprint
+    label: Speed & Scale Ceiling
+    shortLabel: Speed & Scale
+    labelZh: 性能与规模
+    description: Local query responsiveness, large-backlog scale, and desktop footprint efficiency.
+    descriptionZh: 大任务库检索响应、启动延迟与桌面端体积资源开销控制。
+    options:
+      - value: instant-scalable
+        label: Instant Native & Large Scale
+        shortLabel: Instant Scale
+        labelZh: 极速轻量且抗大任务库
+        shortLabelZh: 极速大库
+        score: 3
+      - value: responsive-heavy
+        label: Fast Engine, Heavy Shell
+        shortLabel: Fast / Heavy
+        labelZh: 交互流畅但包体偏重
+        shortLabelZh: 流畅偏重
+        score: 2
+      - value: constrained-scale
+        label: Cloud-Bound or Basic Scale
+        shortLabel: Limited Scale
+        labelZh: 云端受限或仅适合小清单
+        shortLabelZh: 规模受限
+        score: 1
+      - value: no-task-backlog
+        label: No Task Backlog Engine
+        shortLabel: No Backlog
+        labelZh: 无任务库调度能力
+        shortLabelZh: 无任务库
+        score: 0
+  - id: keyboard-workflow
+    label: Keyboard & Capture UX
+    shortLabel: Keyboard UX
+    labelZh: 键盘与速记
+    description: Speed of global quick capture, natural-language date parsing, keyboard triage, and scripting.
+    descriptionZh: 全局热键速记、自然语言日期解析、纯键盘流与自动化脚本能力。
+    options:
+      - value: keyboard-nlp-pro
+        label: Keyboard-First, NLP & Script
+        shortLabel: KB+NLP+Script
+        labelZh: 纯键盘流、自然语言与脚本
+        shortLabelZh: 键盘+脚本
+        score: 3
+      - value: solid-quick-capture
+        label: Quick Entry & Core Shortcuts
+        shortLabel: Quick Entry
+        labelZh: 全局速记与常用快捷键完善
+        shortLabelZh: 速记+热键
+        score: 2
+      - value: basic-capture-ui
+        label: Mouse-Heavy or Narrow Capture
+        shortLabel: Basic UX
+        labelZh: 偏鼠标操作或单一采集流
+        shortLabelZh: 基础交互
+        score: 1
+      - value: no-task-capture
+        label: No Task Capture Workflow
+        shortLabel: No Capture
+        labelZh: 无任务采集与待办处理流
+        shortLabelZh: 无采集流
+        score: 0
+  - id: interoperability
+    label: Standards & Ecosystem
+    shortLabel: Interop
+    labelZh: 标准与生态
+    description: Support for open task formats (todo.txt, CalDAV, EventKit), two-way tracker sync, and APIs.
+    descriptionZh: 开放格式（todo.txt/CalDAV/EventKit）、双向工具集成与 API 生态。
+    options:
+      - value: open-standards-hub
+        label: Open Formats or Deep 2-Way
+        shortLabel: Open / 2-Way
+        labelZh: 开放标准格式或深度双向集成
+        shortLabelZh: 开放/双向
+        score: 3
+      - value: os-or-calendar-sync
+        label: EventKit, CalDAV or Rich API
+        shortLabel: API / CalDAV
+        labelZh: 系统框架、日历协议或 API
+        shortLabelZh: 系统/API
+        score: 2
+      - value: siloed-integrations
+        label: Limited Webhooks / Export Only
+        shortLabel: Limited Sync
+        labelZh: 有限云端集成或单向导出
+        shortLabelZh: 集成有限
+        score: 1
+      - value: isolated-island
+        label: Isolated / No Task Interop
+        shortLabel: Isolated
+        labelZh: 孤立存储或无任务协议互通
+        shortLabelZh: 孤立无互通
+        score: 0
+  - id: ownership-privacy
+    label: Ownership & Privacy
+    shortLabel: Ownership
+    labelZh: 数据与隐私
+    description: Local-first offline autonomy, account-free operation, zero telemetry, and clean exit portability.
+    descriptionZh: 本地离线自主权、免账号使用、零遥测 SDK 与无损数据迁移能力。
+    options:
+      - value: local-zero-telemetry
+        label: Local-First, No Account, Clean
+        shortLabel: Local + Clean
+        labelZh: 纯本地免账号零遥测无损导出
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-with-tradeoff
+        label: Offline/E2EE with Minor Caveat
+        shortLabel: Local / E2EE
+        labelZh: 离线可用或加密同步但有取舍
+        shortLabelZh: 离线/加密
+        score: 2
+      - value: cloud-or-telemetry
+        label: Cloud Account or Heavy SDKs
+        shortLabel: Cloud / Track
+        labelZh: 强云端账号或内嵌多家遥测
+        shortLabelZh: 云账号/遥测
+        score: 1
+      - value: cloud-locked-walled
+        label: Cloud-Locked & Weak Exit
+        shortLabel: Cloud-Locked
+        labelZh: 强云端绑定且迁移导出受限
+        shortLabelZh: 云端锁死
+        score: 0

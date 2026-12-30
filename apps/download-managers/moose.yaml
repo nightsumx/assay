@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 188.1 MB MIT Electron app for instant torrent streaming, subtitles, and Chromecast/DLNA casting; JS
+    engine lacks serious seeding scale.
+  summaryZh: 188.1 MB 开源 Electron 种子流式播放与投屏工具，JS 内核不适合大体积重度做种与批量调度。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: js-or-single-target
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: oss-zero-tel-local

@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 141 MB .NET desktop uploader for Amazon Prime cloud backup; stores RAWs remotely but offers no real
+    local RAW editor.
+  summaryZh: 141MB .NET版Amazon云相册同步器，可存RAW原片但无本地专业修图能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    imaging-pipeline: basic-viewer-sync
+    color-scale: 8bit-basic-scale
+    workflow-batch: basic-photo-util
+    standards-interop: walled-garden-only
+    local-autonomy: cloud-locked-or-tracked

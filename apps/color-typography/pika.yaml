@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: 13.4 MB MIT Swift screen color picker with real-time WCAG AA/AAA checks, Display P3/OKLCH output, and
+    zero telemetry.
+  summaryZh: 13.4MB MIT 开源 Swift 拾色器，实时测 WCAG 对比度并支持 P3/OKLCH，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: pro-studio-grade
+    workflow-automation: scripted-auto-pro
+    format-interop: open-standards-rich
+    local-privacy: pure-local-zero-tel

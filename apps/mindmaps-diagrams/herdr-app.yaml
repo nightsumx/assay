@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Misclassified 62.3 MB native AI-agent terminal multiplexer and workspace manager; provides no
+    diagramming or mind-map canvas.
+  summaryZh: 分类错配：实为 62.3 MB 原生 AI 编码代理终端工作区管理工具，不具备思维导图或画布功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: non-diagram-host
+    scale-fluidity: not-applicable-canvas
+    power-workflow: no-diagram-workflow
+    format-interop: no-diagram-interop
+    offline-ownership: local-first-open

@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 56 MB workforce tracker with 30+ PM/payroll integrations; cloud-mandatory surveillance with
+    screenshots and Segment/Sentry.
+  summaryZh: 56MB原生团队考勤客户端，PM与薪酬集成丰富，但属云端监工架构且内置Segment与Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: mid-overhead-or-scope
+    workflow-automation: rich-workflow
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-surveillance

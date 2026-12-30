@@ -14,3 +14,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Built-in Catalyst/WebKit EPUB3/PDF reader (112.1 MB) with clean typography, but FairPlay DRM, Segment
+    SDK, and weak bulk note export.
+  summaryZh: 系统自带 WebKit EPUB3 阅读器，排版精良，但含 FairPlay DRM、Segment 遥测且批注导出弱。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: solid-everyday-scale
+    power-workflow: basic-or-paywalled
+    format-interop: walled-drm-ecosystem
+    data-ownership: local-with-friction

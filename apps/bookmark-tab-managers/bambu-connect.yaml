@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 300.1 MB Electron 3D-printer auth bridge for Bambu Lab hardware requiring vendor
+    sign-in; no bookmark or tab features."
+  summaryZh: 非本领域：300.1 MB 拓竹 3D 打印机 Electron 鉴权桥接工具，强绑账号，不含书签功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: telemetry-or-cloud-tied

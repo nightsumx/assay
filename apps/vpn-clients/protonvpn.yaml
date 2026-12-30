@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 233 MB sandboxed Swiss VPN with WireGuard, Stealth obfuscation, and audited no-logs; includes Sentry
+    and lacks BYO server support.
+  summaryZh: 233 MB 瑞士审计隐私 VPN，支持 WG 与 Stealth 混淆，含 Sentry 且限自家节点。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: modern-wg-mesh
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: managed-profiles
+    open-standards: open-proto-managed
+    privacy-autonomy: audited-or-clean

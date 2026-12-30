@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 355.2 MB native multi-screen video server with edge blending and NDI/DMX cues for live walls, plus
+    Mixpanel SDK and no deck editor.
+  summaryZh: 355.2 MB 原生多屏视频播控服务器，支持边缘融合与 NDI/DMX，但含 Mixpanel 且无幻灯片编辑。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: fast-focused-controls
+    format-interop: standard-media-interop
+    offline-autonomy: local-with-telemetry-or-db

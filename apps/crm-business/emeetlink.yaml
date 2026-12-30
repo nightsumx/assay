@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 65 MB native companion app for EMEET webcam/mic settings and firmware updates; offers no
+    CRM, billing, or business records.
+  summaryZh: 误归类的 65 MB EMEET 摄像头与麦克风硬件配套工具，仅管固件与参数，无商业账务或 CRM 功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: local-first-caveat

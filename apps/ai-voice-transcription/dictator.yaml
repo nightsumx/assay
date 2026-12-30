@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 84 MB native Swift Telegram beta running local Whisper inside a Linux VM with Hermes agent, but
+    tightly bound to Telegram's workflow.
+  summaryZh: 84 MB 原生 Swift，内置 Linux VM 离线跑 Whisper 与代理，但流程紧绑 Telegram。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: local-whisper-cpp
+    capture-scale: heavy-or-basic-dictation
+    workflow-craft: simple-ptt-or-notes
+    open-interop: open-models-basic-io
+    privacy-autonomy: local-with-telemetry-or-opt-cloud

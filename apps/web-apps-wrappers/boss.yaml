@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Sandboxed 294 MB JVM Kotlin/Compose AI-agent operator console with MCP and embedded browser; not a
+    general macOS SSB generator.
+  summaryZh: 294 MB 沙盒化 JVM/Compose AI 代理操作台，内置终端与 MCP 工具箱，不属于通用网页封装工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    wrapper-engine: non-wrapper-app
+    resource-discipline: no-web-scale
+    workspace-workflow: off-domain-ux
+    web-extensibility: no-web-ecosystem
+    autonomy-privacy: local-clean

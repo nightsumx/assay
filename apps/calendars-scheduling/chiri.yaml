@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 10 MB open-source Tauri CalDAV/VTODO task client with WebDAV Push and zero telemetry, focused
+    strictly on tasks rather than event grids.
+  summaryZh: 10MB开源Tauri CalDAV任务客户端，支持WebDAV推送且零遥测，但仅做待办无完整日程视图。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: eventkit-companion
+    scheduling-depth: compact-menubar-or-basic
+    power-workflow: standard-gui-shortcuts
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: local-zero-telemetry

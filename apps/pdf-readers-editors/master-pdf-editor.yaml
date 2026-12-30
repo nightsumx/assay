@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 177.6 MB zero-telemetry custom C++ engine with deep vector, XFA/AcroForm, and cert editing; dated Qt
+    UI and watermarked free tier.
+  summaryZh: 177.6 MB 零遥测自研 C++ 引擎，支持底层对象、XFA 表单与证书签章，缺点是 Qt 界面陈旧且免费版带水印。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: full-pro-edit
+    batch-automation: fast-gui-batch
+    standards-interop: iso-full-spec
+    privacy-autonomy: airgap-clean

@@ -1,6 +1,7 @@
 id: ssh-sftp-remote
 name: SSH, FTP & Remote Desktop
 domain: Dev & Code
+deepBenchmarked: true
 tagline: SFTP/FTP file transfer, SSH managers, VNC, and remote desktop clients.
 capabilities:
   - id: sftp_s3
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time from click to active session
+expertDimensions:
+  - id: protocol-engine
+    label: Transport Engine
+    shortLabel: Transport
+    labelZh: 传输内核
+    description: Core protocol and transport pipeline driving remote shells, file transfers, or display streams.
+    descriptionZh: 驱动远程终端、文件传输或桌面串流的核心协议与底层传输架构。
+    options:
+      - value: native-hw-pipeline
+        label: Native Proto / HW Codec
+        shortLabel: Native / HW
+        labelZh: 原生协议栈或硬件编解码
+        shortLabelZh: 原生/硬解
+        score: 3
+      - value: managed-or-proprietary
+        label: Managed VM / Closed Codec
+        shortLabel: VM / Closed
+        labelZh: 托管运行时或闭源远程引擎
+        shortLabelZh: 托管/闭源
+        score: 2
+      - value: cloud-or-wrapper
+        label: Cloud Relay / Web Wrapper
+        shortLabel: Relay / Web
+        labelZh: 云中继代理或重型套壳
+        shortLabelZh: 云中继/套壳
+        score: 1
+      - value: off-domain-engine
+        label: Non-Remote / Device Specific
+        shortLabel: Off-Domain
+        labelZh: 非通用远程或单设备专用
+        shortLabelZh: 非通用远程
+        score: 0
+  - id: throughput-latency
+    label: Latency & Throughput
+    shortLabel: Perf Ceiling
+    labelZh: 吞吐与延迟
+    description: Sustained transfer saturation, 60-120fps frame pacing, and memory discipline under heavy loads.
+    descriptionZh: 高并发文件吞吐、高帧率低延迟串流及长时间运行的内存控制上限。
+    options:
+      - value: high-throughput-low-lat
+        label: 60-120fps / Multi-Stream
+        shortLabel: 60-120fps+
+        labelZh: 高帧低延迟或多线程满速
+        shortLabelZh: 满速/高帧
+        score: 3
+      - value: solid-daily-perf
+        label: Smooth Interactive / 30-60fps
+        shortLabel: Solid 30-60
+        labelZh: 流畅交互与常规并发吞吐
+        shortLabelZh: 常规流畅
+        score: 2
+      - value: throttled-or-heavy
+        label: High Overhead / Casting Only
+        shortLabel: Heavy / Cast
+        labelZh: 高内存开销或仅限投屏演示
+        shortLabelZh: 偏重/仅投屏
+        score: 1
+      - value: no-remote-workload
+        label: No General Remote Workload
+        shortLabel: N/A Workload
+        labelZh: 无通用远程吞吐与串流能力
+        shortLabelZh: 无远程负载
+        score: 0
+  - id: ops-workflow
+    label: Power-User Workflow
+    shortLabel: Ops Workflow
+    labelZh: 运维工作流
+    description: Keyboard-first multi-session management, SSH keys/tunnels, CLI/automation, and batch operations.
+    descriptionZh: 多会话标签分屏、SSH 密钥隧道、命令行脚本自动化及批量运维效率。
+    options:
+      - value: pro-ops-automation
+        label: Multi-Pane / Keys / CLI
+        shortLabel: Keys + CLI
+        labelZh: 密钥管理与批量自动化工作流
+        shortLabelZh: 密钥/自动化
+        score: 3
+      - value: pro-remote-control
+        label: Multi-Host / Tunnel / Unattend
+        shortLabel: Multi-Host
+        labelZh: 多主机管理与无人值守控制
+        shortLabelZh: 多机运维
+        score: 2
+      - value: basic-single-session
+        label: Basic Single-Task Remote
+        shortLabel: Single-Task
+        labelZh: 基础单会话或临时协助界面
+        shortLabelZh: 基础单会话
+        score: 1
+      - value: unrelated-workflow
+        label: No SSH / Remote Ops Flow
+        shortLabel: No Ops Flow
+        labelZh: 非远程运维与文件管理场景
+        shortLabelZh: 非运维场景
+        score: 0
+  - id: protocol-standards
+    label: Protocol Interop
+    shortLabel: Protocols
+    labelZh: 协议兼容性
+    description: Breadth of open, vendor-neutral protocols (SSH, SFTP, S3, WebDAV, RDP, VNC, Sunshine) vs walled silos.
+    descriptionZh: 对 SSH/SFTP/S3/RDP/VNC 等开放标准协议的覆盖广度，而非绑定私有生态。
+    options:
+      - value: multi-open-standards
+        label: Multi-Protocol Open Standards
+        shortLabel: Multi-Open
+        labelZh: 多开放标准协议全栈互通
+        shortLabelZh: 多标准协议
+        score: 3
+      - value: single-open-standard
+        label: Open Single-Protocol / Self-Host
+        shortLabel: Single Open
+        labelZh: 单一开放协议或开源自托管
+        shortLabelZh: 单协议开放
+        score: 2
+      - value: proprietary-ecosystem
+        label: Proprietary Vendor Protocol
+        shortLabel: Proprietary
+        labelZh: 仅限厂商私有协议或专属端
+        shortLabelZh: 厂商私有
+        score: 1
+      - value: hardware-or-off-domain
+        label: Hardware-Locked / Non-Standard
+        shortLabel: HW-Locked
+        labelZh: 绑定专用硬件或无通用协议
+        shortLabelZh: 硬件绑定
+        score: 0
+  - id: autonomy-privacy
+    label: Autonomy & Privacy
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Direct LAN/self-hosted operation without vendor relays, mandatory accounts, or tracking SDKs.
+    descriptionZh: 无需厂商中继与强制账号的直连/自托管自治度，以及零遥测隐私表现。
+    options:
+      - value: direct-zero-telemetry
+        label: Local / Direct, Zero Telemetry
+        shortLabel: Local 0-SDK
+        labelZh: 纯本地直连且零遥测无账号
+        shortLabelZh: 直连零遥测
+        score: 3
+      - value: direct-opt-cloud-or-sdk
+        label: Local/Direct + Opt Cloud or SDK
+        shortLabel: Direct + Opt
+        labelZh: 支持直连但含可选云或遥测
+        shortLabelZh: 直连有遥测
+        score: 2
+      - value: vendor-relay-no-acct
+        label: Vendor Relay / Closed Cloud
+        shortLabel: Vendor Relay
+        labelZh: 依赖厂商闭源中继或云管
+        shortLabelZh: 厂商云中继
+        score: 1
+      - value: cloud-account-wall
+        label: Mandatory Cloud Account / Track
+        shortLabel: Account Wall
+        labelZh: 强制云账号中继或多项追踪
+        shortLabelZh: 强制云账号
+        score: 0

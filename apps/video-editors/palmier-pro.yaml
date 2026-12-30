@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: GPL-3.0 native Swift Apple Silicon NLE with a built-in MCP server and local transcription; optional
+    paid cloud AI credits.
+  summaryZh: GPL-3.0 原生 Swift 剪辑器，内置 MCP 供 AI 协同剪辑并支持本地转录，云端生成按需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: mid-timeline-hw
+    editing-craft: precision-and-scriptable
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

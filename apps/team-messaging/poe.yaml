@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Off-domain 256 MB Electron wrapper for Quora's cloud AI bot aggregator with mandatory login, locked
+    history, and no team messaging.
+  summaryZh: 错类入榜的 256MB Electron AI 机器人聚合壳，强制 Quora 账号登录、历史锁死云端且非团队通信工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: non-e2ee-opaque
+    client-scale: bloated-or-slow
+    workflow-craft: non-team-ux
+    open-protocol: walled-garden
+    data-autonomy: locked-or-tracked

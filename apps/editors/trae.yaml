@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 1.16 GB ByteDance Electron VS Code fork with free-tier AI builder, carrying heavy footprint, OpenVSX
+    limits, and cloud login.
+  summaryZh: 1.16 GB 字节 Electron 分支，提供免费额度 AI 生成，但体积最重且强绑定云端账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    text-engine: electron-dom
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: cloud-ai-tethered

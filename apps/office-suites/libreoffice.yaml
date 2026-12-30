@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: Full 766 MB open-source C++ office suite with ODF/OOXML depth, headless CLI, Python macros, and zero
+    telemetry; dated UI.
+  summaryZh: 766MB 全能开源 C++ 办公套件最新版，支持多线程计算、无头 CLI 与宏脚本且零遥测，原生感偏弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    document-engine: native-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: script-cli-power
+    format-interop: multi-std-suite
+    offline-privacy: offline-zero-tel

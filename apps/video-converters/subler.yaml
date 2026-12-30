@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: 47.1 MB native OSS MP4/M4V lossless muxer with PGS/VobSub OCR, Apple tagging, and SublerCLI; strictly
+    ISO MP4/MOV family only.
+  summaryZh: 47.1MB原生开源MP4/M4V无损封装神器，内置PGS/VobSub OCR与CLI，仅限MP4/MOV容器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: domain-standard
+    offline-autonomy: pure-offline-local

@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 589 MB sandboxed commercial suite bundling WireGuard VPN with security add-ons; includes Sentry,
+    forced login, and basic routing.
+  summaryZh: 589 MB 臃肿商业安全套件，捆绑 WireGuard 与额外功能，含 Sentry、强制登录且分流简陋。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tunnel-engine: standard-wg-multi
+    perf-footprint: heavy-suite-wrapper
+    power-workflow: consumer-toggles
+    open-standards: vendor-walled-vpn
+    privacy-autonomy: closed-account-tel

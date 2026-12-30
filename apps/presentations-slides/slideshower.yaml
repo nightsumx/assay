@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 10.1 MB sandboxed native photo/video slideshow player for local folders, marred by PostHog telemetry
+    and no slide deck tools.
+  summaryZh: 10.1 MB 沙盒原生本地图片视频幻灯片播放器，无幻灯片制作与演讲者视图，且内嵌 PostHog 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: heavy-or-basic-output
+    workflow-craft: mouse-template-heavy
+    format-interop: standard-media-interop
+    offline-autonomy: local-with-telemetry-or-db

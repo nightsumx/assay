@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Lean 38 MB native SSB generator turning any site into isolated standalone Chromium apps with full
+    Chrome extensions, but bundles AppCenter and Aptabase.
+  summaryZh: 38 MB 原生 SSB 生成器，复用本机 Chromium 打造独立应用并支持完整扩展，但含两款遥测 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: native-ssb-chromium
+    resource-discipline: lean-hibernating
+    workspace-workflow: solid-workspace
+    web-extensibility: full-chrome-ext
+    autonomy-privacy: local-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: Open-source Electron studio (574 MB) for local lip-sync video and TTS/ASR batch pipelines, with
+    optional cloud fallback and Pro workflows.
+  summaryZh: 开源 Electron 数字人换口型与语音批处理工作台，本地可跑但体积达 574 MB 且部分编排需 Pro。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: cross-gpu-runtime
+    fidelity-scale: focused-image-ai
+    batch-workflow: pipeline-cli-batch
+    model-ecosystem: single-format-custom
+    offline-privacy: offline-with-telemetry

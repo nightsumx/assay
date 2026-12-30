@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Heavy 505 MB Electron wrapper hardcoded to Zhipu's cloud ChatGLM portal, requiring vendor login with
+    no general web-wrapper utility.
+  summaryZh: 505 MB 重型 Electron 单站点壳，强绑定智谱清言云端账号，无法封装其他网页或安装扩展。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    wrapper-engine: single-site-wrapper
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: cloud-locked-service

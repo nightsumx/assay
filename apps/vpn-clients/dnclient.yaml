@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: Managed Nebula mesh client (162 MB, zero telemetry SDKs) with fast P2P NAT traversal, tied to
+    Defined's cloud control plane.
+  summaryZh: 162 MB 零遥测原生 Nebula 组网客户端，P2P 穿透高效，但控制面绑定 Defined 云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tunnel-engine: modern-wg-mesh
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: managed-profiles
+    open-standards: open-proto-managed
+    privacy-autonomy: audited-or-clean

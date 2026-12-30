@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: true
   selective_sync: true
+expert:
+  summary: Apache-2.0 Rust/rclone client bringing Files-on-Demand and multi-backend sync across S3, WebDAV, and
+    big clouds with zero telemetry.
+  summaryZh: Apache-2.0 开源 Rust/rclone 同步器，无遥测直连多云与 S3/WebDAV 并支持按需文件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: line-rate-scale
+    power-controls: cli-rules-pro
+    protocol-interop: open-multi-proto
+    privacy-sovereignty: local-p2p-zero-cloud

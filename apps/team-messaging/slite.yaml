@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Off-domain 318 MB Electron SaaS knowledge base with Sentry telemetry and cloud-first docs, not a
+    real-time team or encrypted messenger.
+  summaryZh: 错类入榜的 318MB Electron 云端团队文档知识库，内置 Sentry 遥测且强云端依赖，并非实时通信软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: non-e2ee-opaque
+    client-scale: bloated-or-slow
+    workflow-craft: non-team-ux
+    open-protocol: walled-garden
+    data-autonomy: locked-or-tracked

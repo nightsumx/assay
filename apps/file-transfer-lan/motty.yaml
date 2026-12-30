@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: Fast 73.1 MB Apache-2.0 Go SSH/Mosh workspace with zero-telemetry SFTP/SCP file panels, though
+    requiring SSH servers with no mobile app.
+  summaryZh: 73.1 MB Apache-2.0 开源 Go SSH/Mosh 与 SFTP 文件面板，满速零遥测，但需远端 SSH 服务且缺移动端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: device-ssh-direct
+    throughput-scale: uncapped-line-rate
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: standard-partial-os
+    offline-privacy: oss-offline-clean

@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Cloud call-center VoIP phone with strong CRM/IVR routing, constrained by a 421 MB Electron shell and
+    vendor lock-in.
+  summaryZh: 主打CRM与呼叫中心路由的云端VoIP电话，421 MB Electron壳体偏重且深度依赖云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: pro-team-flow
+    protocol-interop: enterprise-bridges
+    privacy-autonomy: cloud-account

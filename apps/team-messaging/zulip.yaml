@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Apache-2.0 self-hostable team chat with unmatched stream-topic threading, vim-like keyboard flow, and
+    lossless JSON export, minus E2EE.
+  summaryZh: Apache-2.0 开源团队聊天标杆，独创频道+话题串与类 Vim 快捷键效率极高且支持无损导出，但无 E2EE。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: balanced-scale
+    workflow-craft: keyboard-threaded
+    open-protocol: self-hostable-open
+    data-autonomy: self-host-anon

@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: Open-source 4-deck DJ suite with DVS timecode, JS-scriptable MIDI/HID, and SQLite library; lacks
+    native streaming.
+  summaryZh: 开源四碟专业DJ套件，支持DVS时间码、JS控制器脚本与本地SQLite库，无内置云流媒体。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: rt-dsp-pro
+    timing-scale: stage-grade
+    power-workflow: scriptable-pro
+    protocol-interop: multi-protocol
+    offline-autonomy: open-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: true
+expert:
+  summary: AGPL-3.0 HTML5 Canvas suite in 931 MB CEF; top DOCX/XLSX parity, JS macros, and clean offline
+    editing, but heavy footprint.
+  summaryZh: 931MB CEF 开源套件，HTML5 Canvas 带来极高 OOXML 还原度且纯离线零遥测，包体偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: hybrid-web-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: rich-gui-pro
+    format-interop: multi-std-suite
+    offline-privacy: offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: 108 MB C++/Qt live-stream chat engine built for extreme Twitch/IRC velocity with split panes, regex
+    filters, and 7TV/BTTV/FFZ emotes.
+  summaryZh: 108 MB C++/Qt 高并发直播聊天客户端，分屏、正则过滤与三方表情齐全，扛高刷弹幕几乎不卡。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: native-api-engine
+    feed-throughput: high-velocity-lean
+    power-workflow: deck-keys-automation
+    protocol-openness: multi-platform-bridge
+    data-sovereignty: clean-client-hosted

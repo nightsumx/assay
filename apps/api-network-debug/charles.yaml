@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Battle-tested offline HTTPS MITM proxy with deep breakpoints, throttling, and HAR export, showing its
+    age on a 125 MB JVM/Swing UI.
+  summaryZh: 久经考验的离线 HTTPS 抓包代理，断点限速与 HAR 导出完备，但 JVM Swing 界面老旧且高负载易 GC 卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: solid-managed-scale
+    debug-workflow: full-pro-automation
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: git-plain-zero-tel

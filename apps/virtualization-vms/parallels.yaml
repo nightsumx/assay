@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Fastest Metal-backed DirectX 11 Windows VM, Coherence mode, and prlctl CLI on Mac, offset by Qt UI,
+    vendor account, and .pvm lock-in.
+  summaryZh: Mac 上 DirectX 11 与融合模式体验最强的商业虚拟机，提供 prlctl CLI，但强绑定账号与私有 .pvm 格式。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: metal-3d-high-fps
+    lifecycle-workflow: cli-snapshots-auto
+    guest-interop: focused-os-solid
+    ownership-autonomy: account-sub-lockin

@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Lean 9 MB native Cocoa port of FUSE for ZX Spectrum with RZX/TZX support and debugger, but aging
+    OpenGL rendering.
+  summaryZh: 仅9MB的原生Cocoa ZX Spectrum模拟器，支持RZX与调试器，但图形后端较旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

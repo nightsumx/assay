@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 10.1 MB MIT zero-telemetry Swift clipboard manager with instant fuzzy search and concealed-type
+    hygiene; single-purpose by design.
+  summaryZh: 10.1 MB 开源零遥测原生剪贴板，模糊检索极快且严守密码过滤；专注单一场景无插件。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: fast-keyboard-utility
+    extensibility: basic-hooks-rules
+    privacy-autonomy: zero-tel-open-local

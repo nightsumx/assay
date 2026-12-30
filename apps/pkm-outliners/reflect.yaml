@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: Fast E2EE daily-notes backlinked outliner with calendar integration in 465 MB Electron, gated behind
+    a mandatory cloud subscription.
+  summaryZh: 端到端加密日记双链大纲流畅好用，但 465 MB Electron 强绑付费云端账号且扩展生态单薄。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: fast-large-vault
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: Tiny 4 MB GPL-3.0 native receiver rendering local OpenDisplay virtual monitor streams with zero
+    telemetry, no capture or broadcast tools.
+  summaryZh: 4 MB GPL-3.0 原生局域网扩展屏接收端，零遥测低占用，仅负责画面接收无采推能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: companion-or-receiver
+    stream-fidelity: basic-control-or-playback
+    studio-workflow: single-panel-basic
+    broadcast-interop: standard-vcam-or-lan
+    local-privacy: offline-zero-telemetry

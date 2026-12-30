@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: "Off-domain outlier: 32.3 MB GPL-3.0 Quick Look source-code highlighter misclassified into finance
+    with zero accounting functionality."
+  summaryZh: 错归类的 32.3 MB GPL-3.0 代码高亮 Quick Look 插件，无任何个人财务功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: non-finance
+    financial-depth: no-finance-math
+    workflow-automation: no-fin-workflow
+    interoperability: closed-or-none
+    data-sovereignty: cloud-locked-or-na

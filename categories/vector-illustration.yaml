@@ -1,6 +1,7 @@
 id: vector-illustration
 name: Vector & Digital Painting
 domain: Photo & Design
+deepBenchmarked: true
 tagline: SVG vector editors, digital painting studios, and pixel-art tools.
 capabilities:
   - id: clean_svg
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Stroke input-to-display latency
+expertDimensions:
+  - id: canvas-engine
+    label: Canvas & Drawing Core
+    shortLabel: Canvas Engine
+    labelZh: 画布渲染引擎
+    description: Native GPU-accelerated vector/brush rendering pipeline versus CPU/WebGL canvases or non-drawing tools.
+    descriptionZh: 评估底层矢量与笔刷渲染架构是原生 GPU 加速、跨平台 CPU/WebGL 还是非绘图工具。
+    options:
+      - value: gpu-native-vector
+        label: Native Metal/GPU Vector Core
+        shortLabel: Metal Native
+        labelZh: 原生GPU矢量画布
+        shortLabelZh: 原生GPU
+        score: 3
+      - value: cross-plat-canvas
+        label: Cross-Platform 2D/3D Canvas
+        shortLabel: CPU/Qt/WebGL
+        labelZh: 跨平台二维与像素画布
+        shortLabelZh: 跨平台画布
+        score: 2
+      - value: specialized-2d-tool
+        label: Task-Scoped 2D/AI/Print Core
+        shortLabel: Scoped 2D
+        labelZh: 专用二维或AI辅助核
+        shortLabelZh: 专用辅助核
+        score: 1
+      - value: no-drawing-canvas
+        label: No Vector or Painting Engine
+        shortLabel: No Canvas
+        labelZh: 无矢量与绘画渲染引擎
+        shortLabelZh: 无绘图引擎
+        score: 0
+  - id: precision-scale
+    label: Precision & Scale
+    shortLabel: Precision
+    labelZh: 精度与性能
+    description: Complex multi-artboard smoothness, Bezier/color precision, and stylus pressure/tilt fidelity.
+    descriptionZh: 衡量复杂多画板流畅度、贝塞尔曲线与色彩精度及压感笔响应上限。
+    options:
+      - value: pro-artboard-scale
+        label: Smooth Pro Vector & Stylus
+        shortLabel: Pro Smooth
+        labelZh: 原生高帧精准矢量与压感
+        shortLabelZh: 原生高精
+        score: 3
+      - value: solid-with-ceiling
+        label: Capable Canvas, Scale Limits
+        shortLabel: Scale Limit
+        labelZh: 专业绘图但大稿受限
+        shortLabelZh: 大稿受限
+        score: 2
+      - value: narrow-task-fidelity
+        label: Basic 2D/Batch Processing
+        shortLabel: Basic 2D
+        labelZh: 轻量二维或批处理精度
+        shortLabelZh: 轻量处理
+        score: 1
+      - value: not-applicable-scale
+        label: Not a Visual Creation Tool
+        shortLabel: Off-Domain
+        labelZh: 非视觉创作软件
+        shortLabelZh: 非绘图类
+        score: 0
+  - id: pro-workflow
+    label: Pro Craft & Workflow
+    shortLabel: Pro Workflow
+    labelZh: 专业操控效率
+    description: Keyboard-first tool speed, non-destructive symbols/layers, CLI or scripting automation, and batch power.
+    descriptionZh: 评估快捷键效率、非破坏性组件与图层、脚本或命令行批处理及日常创作手感。
+    options:
+      - value: deep-pro-ergonomics
+        label: Shortcuts, Automation & Macros
+        shortLabel: Pro+Script
+        labelZh: 全快捷键与脚本批处理
+        shortLabelZh: 专业可脚本
+        score: 3
+      - value: solid-artist-craft
+        label: Focused Drawing UI, Low Script
+        shortLabel: Artist Craft
+        labelZh: 高效绘图界面但缺脚本
+        shortLabelZh: 实用绘图流
+        score: 2
+      - value: single-purpose-flow
+        label: Narrow Utility or Staging Flow
+        shortLabel: Narrow Flow
+        labelZh: 单一工序或辅助流程
+        shortLabelZh: 单一工序
+        score: 1
+      - value: irrelevant-workflow
+        label: No Illustration Workflow
+        shortLabel: None
+        labelZh: 无插画与矢量工作流
+        shortLabelZh: 无绘图流
+        score: 0
+  - id: format-interop
+    label: Format & Ecosystem
+    shortLabel: Interop
+    labelZh: 格式与生态
+    description: Clean W3C SVG/PDF/PSD interchange, open file schemas, and extensible plugin or brush ecosystems.
+    descriptionZh: 评估标准 SVG/PDF/PSD 无损互通、开放文档格式及插件笔刷生态扩展性。
+    options:
+      - value: open-std-ecosystem
+        label: Open Standards & Rich Plugins
+        shortLabel: Open+Plugins
+        labelZh: 开放标准格式与丰富插件
+        shortLabelZh: 开放+插件
+        score: 3
+      - value: clean-io-limited-ext
+        label: Standard I/O, Small Ecosystem
+        shortLabel: Std I/O
+        labelZh: 主流格式互通但扩展有限
+        shortLabelZh: 标准互通
+        score: 2
+      - value: partial-or-siloed-io
+        label: Siloed Format or Hardware Tie
+        shortLabel: Siloed I/O
+        labelZh: 半封闭格式或绑定硬件云
+        shortLabelZh: 半封闭生态
+        score: 1
+      - value: no-art-interop
+        label: No Graphic Format Interchange
+        shortLabel: No Art I/O
+        labelZh: 无图形与设计格式互通
+        shortLabelZh: 无图形互通
+        score: 0
+  - id: local-autonomy
+    label: Offline & Ownership
+    shortLabel: Ownership
+    labelZh: 离线与主权
+    description: Pure local file ownership, zero mandatory account walls, clean offline use, and telemetry hygiene.
+    descriptionZh: 评估本地文件所有权、是否免账号离线可用以及静态遥测洁净度。
+    options:
+      - value: local-zero-telemetry
+        label: Local-First, Zero Telemetry
+        shortLabel: Local+Clean
+        labelZh: 纯本地文件且零静态遥测
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-with-nags-tel
+        label: Local Files, Ads or Telemetry
+        shortLabel: Local+Tel/Ad
+        labelZh: 支持本地但含遥测或广告
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: account-or-cloud-push
+        label: Account Push or Cloud Tied
+        shortLabel: Cloud/Acct
+        labelZh: 强推账号或依赖云端服务
+        shortLabelZh: 依赖云账号
+        score: 1
+      - value: cloud-walled-locked
+        label: Mandatory Account / Cloud Only
+        shortLabel: Cloud Wall
+        labelZh: 强制账号登录纯云端受控
+        shortLabelZh: 强云端锁死
+        score: 0

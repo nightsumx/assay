@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Offline-first MIT API client storing plain .bru files in Git with CLI runs, trading native speed for
+    a 539 MB Electron shell.
+  summaryZh: 纯离线开源 API 工具，用明文 .bru 文件直连 Git 版本控制，但 539 MB Electron 壳体偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: solid-daily-scale
+    power-workflow: pro-keyboard-scriptable
+    protocol-interop: broad-open-standards
+    local-autonomy: pure-local-clean

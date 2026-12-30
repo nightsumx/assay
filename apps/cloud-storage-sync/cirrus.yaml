@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Tiny 9.1 MB native Swift utility for inspecting iCloud Drive logs and forcing downloads or evictions,
+    not a standalone sync engine.
+  summaryZh: 9.1 MB 原生小工具，专用于诊断 iCloud 日志与强制下载/释放，非独立同步引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: basic-wrapper
+    scale-throughput: constrained-overhead
+    power-controls: basic-gui
+    protocol-interop: walled-garden
+    privacy-sovereignty: e2ee-or-byo-cloud

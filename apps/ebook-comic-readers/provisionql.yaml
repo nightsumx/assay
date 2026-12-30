@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Off-domain 6.8 MB native MIT Quick Look plugin for inspecting Apple .ipa and .mobileprovision files;
+    unrelated to e-books or comics.
+  summaryZh: 跨类误入的 6.8 MB 原生 MIT 开发者快速预览插件，用于查看 ipa 与描述文件，与阅读无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: local-zero-telemetry

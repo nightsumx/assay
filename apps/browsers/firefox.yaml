@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Independent Gecko engine with vertical tabs, Containers, and permanent MV2 freedom, but ships opt-out
+    Mozilla telemetry and ads.
+  summaryZh: 独立Gecko内核，支持容器与永久MV2扩展自由，但默认开启遥测与赞助推荐需手动关闭。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: opt-out-telemetry

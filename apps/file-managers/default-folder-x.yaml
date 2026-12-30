@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Mature 53 MB native macOS Open/Save dialog enhancer with Quick Search and AppleScript, but bundles
+    the Sentry telemetry SDK.
+  summaryZh: 53 MB 老牌原生打开/保存对话框增强工具，支持快速搜索与脚本，但内置 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: solid-daily-scale
+    power-workflow: shortcuts-or-batch
+    interop-vfs: metadata-finder
+    privacy-ownership: bundled-telemetry

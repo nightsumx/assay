@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: Gold-standard Apache-2.0 TLS LAN AirDrop alt spanning all 5 OSes plus web share with Quick Save and
+    zero telemetry in 147 MB Flutter.
+  summaryZh: 跨平台开源局域网快传标杆，全端+网页免装、TLS 满速无上限、自动接收且沙盒零遥测，仅 Flutter 占 147 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: lan-e2e-direct
+    throughput-scale: uncapped-line-rate
+    transfer-workflow: zero-friction-pro
+    cross-os-interop: open-all-os
+    offline-privacy: oss-offline-clean

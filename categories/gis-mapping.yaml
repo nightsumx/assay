@@ -1,6 +1,7 @@
 id: gis-mapping
 name: Maps, GIS & Astronomy
 domain: AI & Data
+deepBenchmarked: true
 tagline: QGIS, GPX route planners, astronomy planetariums, and earth viewers.
 capabilities:
   - id: offline_maps
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Viewport frame rate on vector layers
+expertDimensions:
+  - id: spatial-engine
+    label: Spatial Engine
+    shortLabel: Engine
+    labelZh: 空间内核
+    description: Underlying geospatial compute, catalog ephemeris, or 3D map rendering engine.
+    descriptionZh: 底层地理空间计算、星表历元或三维地图渲染引擎架构。
+    options:
+      - value: full-gis-ephemeris
+        label: Native GIS / Ephemeris Engine
+        shortLabel: Full Spatial
+        labelZh: 原生 GIS 与高精度历元引擎
+        shortLabelZh: 专业空间核
+        score: 3
+      - value: dedicated-geo-viewer
+        label: Dedicated Geo / 3D Map Engine
+        shortLabel: Geo / 3D Map
+        labelZh: 专用矢量地图或三维地球引擎
+        shortLabelZh: 专用地图核
+        score: 2
+      - value: light-track-chart
+        label: Track / Chart Viewer Wrapper
+        shortLabel: Track / Chart
+        labelZh: 轻量轨迹编辑或图表浏览外壳
+        shortLabelZh: 轻量轨迹核
+        score: 1
+      - value: no-spatial-engine
+        label: No Spatial / Map Engine
+        shortLabel: Non-Spatial
+        labelZh: 无地理空间或星图渲染引擎
+        shortLabelZh: 无空间引擎
+        score: 0
+  - id: scale-fidelity
+    label: Scale & Precision
+    shortLabel: Scale
+    labelZh: 规模与精度
+    description: Ceiling for large spatial layers, multi-million star catalogs, CRS math, and GPU smoothness.
+    descriptionZh: 大体积空间图层、亿级星表、坐标系精度与硬件渲染上限。
+    options:
+      - value: massive-dataset-pro
+        label: Large Layers / High Precision
+        shortLabel: Pro Scale
+        labelZh: 大规模图层与高精度历元计算
+        shortLabelZh: 大规模高精度
+        score: 3
+      - value: mid-scale-gpu
+        label: Mid-Scale / GPU Tile Smooth
+        shortLabel: Mid / Smooth
+        labelZh: 中等数据集或流畅硬件瓦片
+        shortLabelZh: 中等规模
+        score: 2
+      - value: single-track-basic
+        label: Single-Track / Light Scope
+        shortLabel: Light Scope
+        labelZh: 单轨迹或轻量级查看范围
+        shortLabelZh: 轻量单轨
+        score: 1
+      - value: minimal-spatial-scope
+        label: No Spatial Scale / Non-GIS
+        shortLabel: None / N/A
+        labelZh: 无空间数据规模或非地理用途
+        shortLabelZh: 无空间能力
+        score: 0
+  - id: pro-workflow
+    label: Automation & Craft
+    shortLabel: Workflow
+    labelZh: 自动化与操控
+    description: Scripting, CLI/batch processing, keyboard-first editing, or observatory automation.
+    descriptionZh: 脚本编程、命令行批处理、键盘高效编辑或天文台自动化能力。
+    options:
+      - value: scriptable-batch-pro
+        label: Scriptable / CLI / Automation
+        shortLabel: Script + CLI
+        labelZh: 完整脚本、命令行或台站自动化
+        shortLabelZh: 脚本自动化
+        score: 3
+      - value: rich-interactive-tools
+        label: Interactive Analysis / Script
+        shortLabel: Power GUI
+        labelZh: 专业交互分析或轻量脚本能力
+        shortLabelZh: 专业交互
+        score: 2
+      - value: basic-gui-viewer
+        label: Basic GUI Viewer / Utility
+        shortLabel: Basic GUI
+        labelZh: 基础图形浏览或单一功能工具
+        shortLabelZh: 基础浏览
+        score: 1
+      - value: no-geo-workflow
+        label: No Geo / Astro Workflow
+        shortLabel: None
+        labelZh: 无地理制图或天文观测工作流
+        shortLabelZh: 无空间流
+        score: 0
+  - id: open-standards
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 开放标准生态
+    description: Support for open GIS/astronomy formats (OGC, GPX, FITS, INDI) and plugin/hardware ecosystems.
+    descriptionZh: 对 OGC、GPX、FITS、INDI 等开放标准及插件与硬件生态的支持广度。
+    options:
+      - value: broad-open-ecosystem
+        label: Full OGC / Open Catalog + Ext
+        shortLabel: Open + Plugins
+        labelZh: 全开放标准协议与丰富插件生态
+        shortLabelZh: 全标准生态
+        score: 3
+      - value: focused-open-formats
+        label: Focused Open Formats / Feeds
+        shortLabel: Open Formats
+        labelZh: 垂直领域开放格式或公开数据源
+        shortLabelZh: 垂直开放格式
+        score: 2
+      - value: proprietary-walled
+        label: Proprietary / Partial Export
+        shortLabel: Walled / Part
+        labelZh: 封闭数据生态或仅支持部分导出
+        shortLabelZh: 封闭生态
+        score: 1
+      - value: no-geo-standards
+        label: No Spatial Standards
+        shortLabel: No Geo Std
+        labelZh: 不支持地理信息或天文标准格式
+        shortLabelZh: 无空间标准
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Ownership
+    shortLabel: Offline
+    labelZh: 离线与主权
+    description: Offline execution on local files/catalogs, zero mandatory account, telemetry hygiene, and clean exit.
+    descriptionZh: 本地文件离线运行能力、免账号门槛、零遥测与数据自由导出程度。
+    options:
+      - value: full-offline-local
+        label: 100% Offline Local & Clean
+        shortLabel: Full Offline
+        labelZh: 纯本地离线运行且免账号零遥测
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: local-online-tiles
+        label: Local Data / Online Feeds
+        shortLabel: Online Feeds
+        labelZh: 免账号但依赖在线瓦片或数据源
+        shortLabelZh: 依赖在线源
+        score: 2
+      - value: vendor-walled-offline
+        label: Vendor Lock / Telemetry
+        shortLabel: Walled / Tel
+        labelZh: 厂商生态绑定或内置遥测采集
+        shortLabelZh: 绑定或遥测
+        score: 1
+      - value: cloud-account-gated
+        label: Mandatory Cloud Account
+        shortLabel: Account Gate
+        labelZh: 强制云账号登录且深度依赖云端
+        shortLabelZh: 强绑定云端
+        score: 0

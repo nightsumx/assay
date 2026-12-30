@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Clean 60 MB native sandboxed Markdown writer with typewriter mode, ambient audio, and zero telemetry,
+    limited to single-file drafts.
+  summaryZh: 60 MB 原生沙盒 Markdown 专注写作器，零遥测纯本地且带打字机滚屏，但缺乏多章节书稿管理能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: native-single-editor
+    manuscript-scale: short-to-essay
+    writing-workflow: focused-drafting
+    publishing-interop: standard-doc-export
+    local-ownership: plain-local-clean

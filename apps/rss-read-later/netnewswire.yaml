@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: "22.7 MB native Swift/Obj-C MIT RSS/Atom/JSON Feed benchmark: SQLite, Reader View, OPML, 9 sync APIs,
+    zero telemetry."
+  summaryZh: 22.7 MB 原生开源标杆，SQLite+正文提取+OPML+多协议同步兼备，纯本地零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: native-parser-sqlite
+    article-fidelity: fast-fulltext-archive
+    triage-workflow: keyboard-rules-smart
+    feed-standards: multi-protocol-opml
+    offline-autonomy: local-archive-zero-account

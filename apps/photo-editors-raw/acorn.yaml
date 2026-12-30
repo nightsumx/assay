@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: Lean 83 MB native Core Image editor with non-destructive filters and scripting, but lacks dedicated
+    pro RAW demosaicing.
+  summaryZh: 83MB原生Core Image无损图层修图器，支持脚本批处理，但缺少专业自研RAW解拜耳。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: solid-16bit-raw
+    workflow-batch: pro-batch-layers
+    standards-interop: standard-raster-raw
+    local-autonomy: local-zero-telemetry

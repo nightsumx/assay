@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Audiophile reference for CoreAudio Hog/DSD, MUSE convolution DSP, and hyperlinked curation, penalized
+    by 689 MB .NET weight and mandatory paid account.
+  summaryZh: 发烧级标杆，独占直出、MUSE 卷积 DSP 与元数据库拉满，但 689MB .NET 体积庞大且强绑付费账号。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: pro-dsp-scale
+    library-workflow: power-curator
+    formats-protocols: audiophile-universal
+    offline-autonomy: vendor-account-gated

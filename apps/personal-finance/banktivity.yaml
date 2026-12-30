@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: Compact 72.7 MB sandboxed Swift/ObjC finance suite with multi-currency investments; subscription
+    Banktivity ID and proprietary store.
+  summaryZh: 72.7 MB 原生沙盒理财与投资账本，无遥测；采用专有本地库且需订阅账号解锁。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: full-ledger
+    financial-depth: multi-asset-pro
+    workflow-automation: rules-guided
+    interoperability: standard-io
+    data-sovereignty: gated-or-telemetry

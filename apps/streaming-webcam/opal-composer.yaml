@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: 197 MB native Metal camera DSP offering DSLR-like optics, but strictly locked to Opal hardware and
+    bundled with Mixpanel plus Sentry.
+  summaryZh: 197 MB 原生 Metal 摄像头调色虚化引擎，画质精细但强锁 Opal 硬件且内置 Mixpanel 与 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    av-pipeline: native-gpu-av
+    stream-fidelity: solid-hw-or-dsp
+    studio-workflow: single-panel-basic
+    broadcast-interop: vendor-hw-locked
+    local-privacy: local-telemetry-or-cloud

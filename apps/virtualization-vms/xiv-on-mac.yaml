@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Sandboxed 409 MB custom Wine + DXMT/MoltenVK launcher delivering high-FPS Final Fantasy XIV on macOS
+    with Dalamud support, single-game only.
+  summaryZh: 409 MB 沙盒定制 Wine/DXMT 启动器，在 macOS 上跑《最终幻想14》帧率极佳且支持 Dalamud，仅限单一游戏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: modern-translation-emu
+    perf-gpu-fidelity: metal-3d-high-fps
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

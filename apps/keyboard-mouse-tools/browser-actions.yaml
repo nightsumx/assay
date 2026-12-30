@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 44.4 MB Apple Shortcuts automation bridge for six desktop browsers; powerful tab/menu actions, but no
+    HID remapping and bundles Sentry.
+  summaryZh: 44.4MB浏览器快捷指令桥接工具，跨6款主流浏览器自动化能力强，但非底层键鼠工具且含Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: overlay-or-bridge
+    latency-footprint: heavy-native-suite
+    workflow-control: per-app-or-layers
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: crash-telemetry-sdk

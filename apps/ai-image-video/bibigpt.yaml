@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: Native macOS (441 MB) cloud-AI video and podcast summarizer with batch queues and Obsidian sync, not
+    a local image or video generator.
+  summaryZh: 原生 macOS 云端音视频总结工具，支持批量队列与 Obsidian 同步，但不具备本地生图或超分能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: cloud-api-only
+    fidelity-scale: visual-adjacent
+    batch-workflow: gui-batch-presets
+    model-ecosystem: fixed-vendor-models
+    offline-privacy: cloud-account-walled

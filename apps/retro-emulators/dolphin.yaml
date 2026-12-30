@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Gold-standard GameCube/Wii emulator with Metal/MoltenVK, ARM64 JIT, Netplay, and RetroAchievements in
+    a 138.5 MB Qt app.
+  summaryZh: 标杆级GC/Wii模拟器，支持Metal/ARM64动态编译、联机与成就，Qt包体138.5MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: reference-fidelity
+    power-workflow: pro-workbench
+    standards-ecosystem: full-open-ecosystem
+    offline-sovereignty: pure-oss-offline

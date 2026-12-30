@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 473 MB Electron wrapper for TuneIn live radio and podcasts; broad station catalog but ad-heavy lossy
+    streams and no OPML export.
+  summaryZh: 473 MB Electron 电台与播客网页壳，台源丰富但插播广告多、音质有损且无法导出 OPML。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: lossy-basic-playback
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: closed-streaming-silo
+    offline-privacy: account-cloud-sync

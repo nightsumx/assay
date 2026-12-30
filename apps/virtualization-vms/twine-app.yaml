@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Miscategorized GPL-3.0 Electron interactive-fiction editor (574 MB) exporting HTML stories—not a
+    hypervisor or compatibility layer.
+  summaryZh: 误入本分类的 GPL 开源 Electron 互动小说编辑器（574 MB），仅导出 HTML 故事，不具备任何虚拟化能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: no-local-runtime
+    perf-gpu-fidelity: not-applicable-vm
+    lifecycle-workflow: off-domain-tool
+    guest-interop: non-vm-format
+    ownership-autonomy: oss-local-zero-tel

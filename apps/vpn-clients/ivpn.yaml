@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: Audited privacy-first VPN with WireGuard, multi-hop, pf firewall, and CLI, penalized by a bloated 365
+    MB Electron UI and Sentry.
+  summaryZh: 隐私审计 VPN，配 WireGuard、多跳、pf 防火墙与 CLI，但 365 MB Electron 壳较重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: modern-wg-mesh
+    perf-footprint: heavy-suite-wrapper
+    power-workflow: pro-routing-scripts
+    open-standards: open-proto-managed
+    privacy-autonomy: audited-or-clean

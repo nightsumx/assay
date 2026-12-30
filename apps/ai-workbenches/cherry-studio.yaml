@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: AGPL open-source multi-provider Electron workbench combining local RAG, MCP, and side-by-side models;
+    790 MB footprint with Sentry.
+  summaryZh: AGPL 开源全能多模型客户端，集成本地知识库与 MCP，但 790 MB 体积偏大且含 Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-arch: multi-provider-router
+    scale-ceiling: deep-engine-rag
+    power-workflow: power-gui
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-crash-sdk

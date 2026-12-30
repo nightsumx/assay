@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 456 MB Qt multi-site downloader with clipboard watch, playlist tracking, and Music export; bulky
+    runtime and commercial trial gate.
+  summaryZh: 456MB Qt多站下载器，支持剪贴板监听与频道追踪，但体积偏大且需付费解锁完整功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: hd-4k-basic
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: true
+expert:
+  summary: 221 MB pure-Rust spreadsheet (Apache-2.0) with MCP automation and zero telemetry; fast core, but
+    young on Excel edge cases.
+  summaryZh: 221MB 纯 Rust 开源电子表格，内置 MCP 自动化且零遥测，内核轻快但复杂 Excel 兼容性尚年轻。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: native-core
+    scale-fidelity: medium-scale-solid
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

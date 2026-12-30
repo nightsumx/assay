@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: 32.8 MB MIT Tauri/Rust minimalist using Silero VAD with Whisper/Parakeet and zero telemetry; verbatim
+    paste first, light on modes.
+  summaryZh: 仅 32.8 MB 的 MIT 开源 Rust/Tauri 极简听写，Silero VAD 配多模型零遥测，重直出轻花活。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: fast-native-dictation
+    workflow-craft: simple-ptt-or-notes
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

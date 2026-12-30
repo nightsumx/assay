@@ -1,6 +1,7 @@
 id: translation-dictionaries
 name: Translation & Dictionaries
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Instant popup translators, offline dictionaries, and OCR readers.
 capabilities:
   - id: hotkey_pop
@@ -21,3 +22,160 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Hotkey to translation popover
+expertDimensions:
+  - id: lookup-engine
+    label: Translation Engine
+    shortLabel: Engine
+    labelZh: 语言引擎
+    description: "Underlying linguistic architecture: local indexed lexicons, on-device OCR/grammar, or cloud neural MT."
+    descriptionZh: 底层语言处理架构：本地索引词典、端侧 OCR/语法引擎，或云端神经翻译。
+    options:
+      - value: multi-hybrid-engine
+        label: Multi-Engine / Extensible Core
+        shortLabel: Multi-Engine
+        labelZh: 多引擎/可扩展词库内核
+        shortLabelZh: 多引擎内核
+        score: 3
+      - value: dedicated-core
+        label: Dedicated Lexical / Neural Core
+        shortLabel: Dedicated Core
+        labelZh: 专用词典/神经/OCR内核
+        shortLabelZh: 专用内核
+        score: 2
+      - value: thin-cloud-wrapper
+        label: Cloud API / Web Wrapper
+        shortLabel: Cloud Wrapper
+        labelZh: 单云端API/网页壳引擎
+        shortLabelZh: 云端壳引擎
+        score: 1
+      - value: off-domain-engine
+        label: Non-Translation General Runtime
+        shortLabel: Off-Domain
+        labelZh: 非翻译专用通用运行时
+        shortLabelZh: 非本域工具
+        score: 0
+  - id: linguistic-fidelity
+    label: Linguistic Depth
+    shortLabel: Fidelity
+    labelZh: 语言准确度
+    description: Accuracy, linguistic nuance, corpus depth, or OCR/grammar precision under real-world text.
+    descriptionZh: 真实长难句翻译、专业词库深度、OCR 复杂排版或语法纠错的准确度上限。
+    options:
+      - value: pro-grade-fidelity
+        label: Pro Corpus / Top Neural / CJK
+        shortLabel: Pro Fidelity
+        labelZh: 专业词库/顶级神经/专精OCR
+        shortLabelZh: 专业级精度
+        score: 3
+      - value: solid-everyday
+        label: Solid Everyday Accuracy
+        shortLabel: Solid Daily
+        labelZh: 主力日常高准确度
+        shortLabelZh: 日常可靠
+        score: 2
+      - value: narrow-basic
+        label: Basic / Single-Purpose Scope
+        shortLabel: Basic Scope
+        labelZh: 基础词义或单一用途
+        shortLabelZh: 基础够用
+        score: 1
+      - value: unspecialized
+        label: No Dedicated Linguistic Model
+        shortLabel: Unspecialized
+        labelZh: 无专用语言翻译或词典能力
+        shortLabelZh: 非语言工具
+        score: 0
+  - id: capture-workflow
+    label: Trigger & Workflow
+    shortLabel: Workflow
+    labelZh: 取词与工作流
+    description: Zero-friction system-wide lookup, selection hotkeys, screenshot OCR, CLI/automation, and batch speed.
+    descriptionZh: 跨应用划词/快捷键响应、截图取词 OCR、菜单栏驻留及命令行或批量工作流效率。
+    options:
+      - value: instant-system-wide
+        label: Zero-Friction Pop + OCR / Auto
+        shortLabel: Instant + OCR
+        labelZh: 极速划词弹窗+OCR/自动化
+        shortLabelZh: 全能极速
+        score: 3
+      - value: hotkey-focused
+        label: Fast Global Hotkey / Overlay
+        shortLabel: Global Hotkey
+        labelZh: 全局快捷键或跨应用浮窗
+        shortLabelZh: 全局快捷键
+        score: 2
+      - value: window-project-bound
+        label: App Window / Project Bound
+        shortLabel: Window Bound
+        labelZh: 需切入主窗口或项目操作
+        shortLabelZh: 窗口内操作
+        score: 1
+      - value: heavy-unrelated
+        label: Heavy Agent UI / No Lookup
+        shortLabel: No Lookup UX
+        labelZh: 重型代理界面无取词交互
+        shortLabelZh: 无取词交互
+        score: 0
+  - id: format-interop
+    label: Formats & Ecosystem
+    shortLabel: Standards
+    labelZh: 格式与生态
+    description: Support for open dictionary/CAT/i18n formats (MDX, EPWING, TMX, XLIFF, JSON) and BYOK/plugin
+      extensibility.
+    descriptionZh: 对开放词典/翻译标准格式（MDX/EPWING/TMX/JSON）及自定义词库、BYOK API 的兼容度。
+    options:
+      - value: open-standards-extensible
+        label: Open Dict / CAT / BYOK Std
+        shortLabel: Open Standards
+        labelZh: 开放词典/翻译标准或BYOK
+        shortLabelZh: 开放标准
+        score: 3
+      - value: macos-system-interop
+        label: macOS Standard / Plain I/O
+        shortLabel: macOS / Plain
+        labelZh: 系统标准词库或无损纯文本
+        shortLabelZh: 系统标准
+        score: 2
+      - value: closed-ecosystem
+        label: Closed SaaS / Fixed Lexicon
+        shortLabel: Closed API
+        labelZh: 封闭云端服务或固定词库
+        shortLabelZh: 封闭服务
+        score: 1
+      - value: no-domain-interop
+        label: No Translation Interop
+        shortLabel: None
+        labelZh: 无词典或翻译格式兼容
+        shortLabelZh: 无相关生态
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: On-device execution without internet, absence of embedded telemetry SDKs, and zero mandatory cloud login.
+    descriptionZh: 无网纯本地运行能力、二进制零遥测 SDK 洁净度，以及免强制登录账号的数据自主权。
+    options:
+      - value: offline-clean
+        label: 100% Offline & Zero Telemetry
+        shortLabel: Offline Clean
+        labelZh: 纯本地离线且零遥测SDK
+        shortLabelZh: 纯本地洁净
+        score: 3
+      - value: offline-hybrid-tel
+        label: Offline Core + Cloud / Tel.
+        shortLabel: Local + Tel.
+        labelZh: 支持离线但含遥测或混合云
+        shortLabelZh: 离线含遥测
+        score: 2
+      - value: cloud-dependent
+        label: Cloud-Only Text Processing
+        shortLabel: Cloud Only
+        labelZh: 纯云端处理无离线核心
+        shortLabelZh: 纯云端依赖
+        score: 1
+      - value: cloud-account-walled
+        label: Account Wall + Cloud Upload
+        shortLabel: Cloud Walled
+        labelZh: 强制登录且文本全程上云
+        shortLabelZh: 强登全上云
+        score: 0

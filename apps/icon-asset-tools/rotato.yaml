@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 129.5 MB native Metal/SceneKit 3D device mockup studio with 4K video and Figma interop; proprietary
+    rigs plus Mixpanel and Sentry SDKs.
+  summaryZh: 129.5 MB 原生 Metal 3D 设备样机动画工坊，支持 4K 视频与 Figma 联动，但工程闭源且含 Mixpanel 与 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: native-graphics-pipeline
+    output-fidelity: pro-vector-3d
+    asset-workflow: pro-batch-pipeline
+    format-interop: open-multi-format
+    offline-privacy: local-with-telemetry

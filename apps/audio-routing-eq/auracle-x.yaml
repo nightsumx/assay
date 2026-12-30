@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: 506 MB Chromium-CEF hardware routing utility with Sentry telemetry, usable strictly with
+    iConnectivity X-Series MIDI/audio gear.
+  summaryZh: 506 MB CEF 硬件路由配置器，内含 Sentry 遥测，仅限 iConnectivity 专属硬件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: heavy-or-unrelated
+    audio-interop: vendor-hw-or-offdomain
+    offline-privacy: account-or-hw-auth

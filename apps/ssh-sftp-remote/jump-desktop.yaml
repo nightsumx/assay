@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 96.2 MB Catalyst client uniting 60fps+ Fluid streaming with native RDP and VNC, SSH tunnels, and
+    optional cloud; closed binary.
+  summaryZh: 96.2 MB 原生多协议远程端，兼顾 60fps Fluid 串流与标准 RDP/VNC，支持直连或云穿透。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: high-throughput-low-lat
+    ops-workflow: pro-remote-control
+    protocol-standards: multi-open-standards
+    autonomy-privacy: direct-opt-cloud-or-sdk

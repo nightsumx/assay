@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 58.6 MB native Right-Command single-key app switcher with instant window cycling; narrow scope and
+    includes Sentry SDK.
+  summaryZh: 58.6MB原生右Command单键切应用工具，响应瞬时但功能单一且含Sentry遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: keyboard-fixed-actions
+    interop-standards: narrow-standalone
+    local-autonomy: local-with-telemetry

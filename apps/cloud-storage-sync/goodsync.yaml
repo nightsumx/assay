@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Industrial block-delta sync across S3, SFTP, WebDAV, and clouds with gsync CLI and AES-256, marred by
+    account licensing and AppCenter.
+  summaryZh: 工业级多协议块级差分同步，支持 gsync CLI 与加密，但需账号授权且带 AppCenter。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: block-delta
+    scale-throughput: line-rate-scale
+    power-controls: cli-rules-pro
+    protocol-interop: open-multi-proto
+    privacy-sovereignty: e2ee-or-byo-cloud

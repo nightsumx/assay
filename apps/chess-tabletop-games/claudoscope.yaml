@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: Miscategorized 77.7 MB MIT-licensed native Swift monitor for Claude Code sessions—not a game, though
+    sandboxed and telemetry-free.
+  summaryZh: 误入分类的 77.7 MB 开源原生 Swift Claude 会话监控工具，零遥测但并非游戏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: foss-zero-tel

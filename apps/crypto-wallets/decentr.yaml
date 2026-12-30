@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: Closed-source 348 MB Chromium Web3 browser bundling an account-tied Cosmos PDV rewards wallet rather
+    than true self-custody.
+  summaryZh: 348 MB 闭源 Chromium 浏览器套壳，内置绑账号的 Cosmos 积分钱包，非严肃自托管工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    node-engine: non-wallet-utility
+    tx-privacy-control: no-tx-control
+    power-workflow: narrow-utility
+    hw-standards: no-hw-interop
+    privacy-autonomy: opaque-closed-wall

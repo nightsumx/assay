@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: JetBrains commercial Go IDE (4.18 GB JVM); completely miscategorized under network analyzers with no
+    packet or Wi-Fi tooling.
+  summaryZh: JetBrains 商业 Go IDE（4.18 GB JVM），完全误归入网络工具分类，不含任何抓包或射频诊断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: telemetry-or-license

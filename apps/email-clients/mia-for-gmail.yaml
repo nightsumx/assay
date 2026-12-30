@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 11 MB native Cocoa menu-bar client talking directly to Gmail API with zero telemetry; Gmail-only and
+    built for quick checks.
+  summaryZh: 11 MB 超轻原生菜单栏客户端，直连 Gmail API 零遥测，仅限 Gmail 且偏重轻量提醒与快读。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: online-or-bloated
+    triage-workflow: basic-or-single-use
+    protocol-interop: single-provider-locked
+    privacy-ownership: direct-or-e2ee-caveat

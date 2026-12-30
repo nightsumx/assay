@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: 294 MB Electron market-news and watchlist viewer covering A-shares, HK, and US quotes, lacking broker
+    execution or ledger exports.
+  summaryZh: 294MB Electron 财经资讯与行情浏览端，覆盖A/港/美股报价，但缺乏实盘下单与账本导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    market-engine: quote-viewer
+    analytics-scale: basic-snapshot
+    pro-workflow: gui-click
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: cloud-clean

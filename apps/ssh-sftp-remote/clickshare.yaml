@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 33.4 MB native wireless presentation client strictly tied to Barco ClickShare meeting-room hardware;
+    embeds Amplitude analytics.
+  summaryZh: 33.4 MB 原生会议投屏端，仅限 Barco ClickShare 硬件主机使用并内置 Amplitude 埋点。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    protocol-engine: cloud-or-wrapper
+    throughput-latency: throttled-or-heavy
+    ops-workflow: basic-single-session
+    protocol-standards: hardware-or-off-domain
+    autonomy-privacy: direct-opt-cloud-or-sdk

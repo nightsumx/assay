@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Classic 10.5 MB DOS emulator now showing age on modern macOS with legacy SDL rendering and manual
+    config, superseded by Staging.
+  summaryZh: 经典 10.5 MB DOS 模拟器，老旧 SDL 渲染与纯手动配置在现代 macOS 上略显过时，已被 Staging 全面超越。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: legacy-wrapper-emu
+    perf-gpu-fidelity: legacy-or-stream
+    lifecycle-workflow: minimal-manual
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

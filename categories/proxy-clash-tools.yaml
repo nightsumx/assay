@@ -1,6 +1,7 @@
 id: proxy-clash-tools
 name: Proxy & Clash Clients
 domain: Security & Network
+deepBenchmarked: true
 tagline: Rule-based proxy clients, Clash/Mihomo, sing-box, and V2Ray GUIs.
 capabilities:
   - id: tun_mode
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory with 50k routing rules loaded
+expertDimensions:
+  - id: proxy-kernel
+    label: Proxy Engine & TUN
+    shortLabel: Proxy Engine
+    labelZh: 代理内核
+    description: Underlying proxy forwarding core and system-wide TUN or Network Extension interception.
+    descriptionZh: 底层代理转发内核与系统级 TUN / Network Extension 透明接管架构。
+    options:
+      - value: full-tun-kernel
+        label: Modern Core + System TUN
+        shortLabel: Core + TUN
+        labelZh: 现代多协议内核与系统TUN
+        shortLabelZh: 内核+TUN
+        score: 3
+      - value: ne-socket-forwarder
+        label: Network Ext Socket Forwarder
+        shortLabel: NE Forwarder
+        labelZh: 系统网络扩展套接字转发
+        shortLabelZh: NE进程转发
+        score: 2
+      - value: sysproxy-pac-only
+        label: System Proxy & PAC Only
+        shortLabel: SysProxy/PAC
+        labelZh: 仅系统代理与PAC分流
+        shortLabelZh: 仅系统代理
+        score: 1
+      - value: no-proxy-engine
+        label: No Proxy Forwarding Engine
+        shortLabel: Non-Proxy
+        labelZh: 无代理转发内核(非本类)
+        shortLabelZh: 非代理工具
+        score: 0
+  - id: routing-ceiling
+    label: Routing & Inspection
+    shortLabel: Routing Depth
+    labelZh: 分流与抓包
+    description: Rule-matching scale, L7 HTTPS MITM debugging depth, and traffic handling overhead.
+    descriptionZh: 大规模规则集匹配能力、L7 HTTPS MITM 抓包重写深度与转发开销。
+    options:
+      - value: l7-mitm-rules
+        label: Native Rules + Full L7 MITM
+        shortLabel: Rules + MITM
+        labelZh: 原生高速分流与L7解密调试
+        shortLabelZh: 分流+抓包
+        score: 3
+      - value: ruleset-engine
+        label: Rule-Sets, Fake-IP & Sniffing
+        shortLabel: Rule-Sets+DNS
+        labelZh: 规则集分流与FakeIP嗅探
+        shortLabelZh: 规则集分流
+        score: 2
+      - value: basic-app-or-pac
+        label: Per-App Host or PAC Rules
+        shortLabel: App/PAC Rules
+        labelZh: 基础进程目标或PAC规则匹配
+        shortLabelZh: 基础规则
+        score: 1
+      - value: no-traffic-routing
+        label: No Network Traffic Routing
+        shortLabel: None
+        labelZh: 无网络流量分流与审计能力
+        shortLabelZh: 无分流能力
+        score: 0
+  - id: automation-craft
+    label: Scripting & Automation
+    shortLabel: Automation
+    labelZh: 脚本自动化
+    description: JS/merge scripting, CLI or REST API control, hotkeys, and power-user profile automation.
+    descriptionZh: JS/配置合并脚本、CLI 或 REST API 控制与快捷键等高效工作流。
+    options:
+      - value: script-cli-api
+        label: JS Scripting, CLI & REST API
+        shortLabel: Script+CLI+API
+        labelZh: 脚本钩子与API全控
+        shortLabelZh: 脚本+API
+        score: 3
+      - value: gui-rules-chains
+        label: Visual Rules, Chains & API
+        shortLabel: GUI Rules/API
+        labelZh: 可视化分流与链式面板控制
+        shortLabelZh: 面板与链式
+        score: 2
+      - value: menubar-basic
+        label: Basic Menu-Bar Switcher
+        shortLabel: Menu-Bar Only
+        labelZh: 轻量菜单栏切换与手工PAC
+        shortLabelZh: 仅菜单栏
+        score: 1
+      - value: no-proxy-workflow
+        label: No Proxy Workflow Controls
+        shortLabel: N/A
+        labelZh: 无代理节点与分流操控界面
+        shortLabelZh: 无代理操控
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Configs
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Support for modern tunnel protocols (VLESS, Hysteria2, WG) and open portable config formats.
+    descriptionZh: 现代加密隧道协议矩阵覆盖度与开源通用配置/订阅格式互通性。
+    options:
+      - value: open-multi-proto
+        label: Open Core + Full Modern Suite
+        shortLabel: Open Full-Spec
+        labelZh: 开源全协议矩阵与通用配置
+        shortLabelZh: 开源全协议
+        score: 3
+      - value: broad-prop-config
+        label: Broad Protocols, Custom Format
+        shortLabel: Broad / Custom
+        labelZh: 多协议支持但用专属配置格式
+        shortLabelZh: 专属多协议
+        score: 2
+      - value: legacy-single-proto
+        label: Legacy SOCKS/HTTP or Single
+        shortLabel: Legacy/Single
+        labelZh: 仅传统标准或单一代理协议
+        shortLabelZh: 传统单协议
+        score: 1
+      - value: no-proxy-protocols
+        label: No Proxy Protocol Support
+        shortLabel: None
+        labelZh: 不支持任何代理或隧道协议
+        shortLabelZh: 无协议支持
+        score: 0
+  - id: privacy-auditability
+    label: Privacy & Auditability
+    shortLabel: Privacy
+    labelZh: 隐私与可审计
+    description: Source-code auditability, measured third-party telemetry SDKs, and local offline config ownership.
+    descriptionZh: 源码可审计性、实测第三方遥测 SDK 残留与纯本地离线配置所有权。
+    options:
+      - value: oss-zero-telemetry
+        label: Open Source, Zero Telemetry
+        shortLabel: OSS Zero-Tel
+        labelZh: 开源可审计且零遥测纯本地
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-zero-telemetry
+        label: Closed Binary, Zero Telemetry
+        shortLabel: Closed No-Tel
+        labelZh: 闭源二进制但零遥测本地化
+        shortLabelZh: 闭源零遥测
+        score: 2
+      - value: single-telemetry-sdk
+        label: Local-First w/ Telemetry SDK
+        shortLabel: 1 Telemetry
+        labelZh: 本地优先但含单一遥测SDK
+        shortLabelZh: 含单一遥测
+        score: 1
+      - value: multi-tel-or-cloud-wall
+        label: Multi-SDK Tracking or Cloud
+        shortLabel: Track / Cloud
+        labelZh: 多遥测SDK追踪或强绑定云端
+        shortLabelZh: 多遥测或云锁
+        score: 0

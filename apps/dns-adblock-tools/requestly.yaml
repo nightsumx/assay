@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 385.5 MB Electron HTTP/HTTPS MITM proxy for blocking, redirecting, and mocking dev traffic; overkill
+    and heavy for simple ad blocking.
+  summaryZh: 385.5MB Electron本地HTTP/HTTPS抓包改写代理，适合研发调试与拦截，作日常去广告过于笨重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: system-dns-proxy
+    filtering-scale: heavy-or-adjacent
+    power-workflow: profiles-and-live-rules
+    standards-interop: platform-or-proxy-std
+    privacy-autonomy: local-zero-tel

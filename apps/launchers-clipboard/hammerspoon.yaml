@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: true
+expert:
+  summary: 39.5 MB MIT Lua-to-Cocoa automation bridge powering custom launchers and clipboard tools; demands
+    coding and ships Sentry.
+  summaryZh: 39.5 MB 开源 Lua 系统桥接神器，可编排一切启动与剪贴板流；需手写配置且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: keyboard-composable
+    extensibility: rich-open-ecosystem
+    privacy-autonomy: local-closed-or-crash

@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: false
   extensions: true
+expert:
+  summary: 686 MB community Electron continuation of Atom with telemetry stripped, held back by sluggish launch
+    and no built-in LSP.
+  summaryZh: 686 MB Atom 社区延续版，已剥离遥测且开源，但启动与大文件偏慢且缺少原生 LSP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: electron-dom
+    scale-latency: sluggish-ceiling
+    keyboard-craft: gui-centric
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 21.5 MB native macOS grid window manager bundling Firebase Analytics and Sentry; off-domain with no
+    image features.
+  summaryZh: 原生网格窗口管理工具，内含 Firebase 统计与 Sentry 遥测，完全不具备图片压缩转换功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-analytics-sdk

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Docker-based local WordPress stack with Adminer and MailHog; clean 251 MB Electron shell, but needs
+    Docker and favors Kinsta sync.
+  summaryZh: 基于 Docker 的本地 WordPress 环境，内置 Adminer/MailHog 且无遥测，但强依赖 Docker。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: visual-plus-code
+    standards-interop: partial-open-export
+    data-ownership: local-proprietary-proj

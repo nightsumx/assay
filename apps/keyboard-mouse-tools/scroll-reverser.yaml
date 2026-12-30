@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 3.7 MB battle-tested CGEventTap utility decoupling mouse, trackpad, and tablet scroll directions;
+    zero telemetry, no smoothing or remaps.
+  summaryZh: 3.7MB老牌轻量开源工具，独立反转鼠标、触控板与数位板滚轮方向，零遥测但无平滑滚动或改键。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: single-purpose-utility
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

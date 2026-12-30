@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Flagship native NetworkExtension firewall (189 MB) with CLI, profiles, encrypted DNS, and traffic
+    maps; closed-source paid.
+  summaryZh: 189 MB 原生 NE 防火墙标杆，具备 CLI、情景模式、加密 DNS 与流量地图，纯本地但闭源付费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: ne-or-pf
+    enforcement-depth: active-granular
+    ops-workflow: cli-profiles
+    open-standards: open-protocols
+    local-autonomy: local-closed

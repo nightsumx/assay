@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: 713 MB GPL Python/Qt + FFmpeg editor with open JSON projects; beginner-friendly and offline, but
+    sluggish CPU preview on 4K.
+  summaryZh: 713 MB GPL 开源 PyQt+FFmpeg 剪辑器，工程开放且离线零遥测，但 4K 预览吃 CPU 易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: template-or-basic-cut
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

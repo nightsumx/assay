@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Tiny 0.6 MB sandboxed Noise-encrypted plugin pairing macOS iTerm2 with iTerm2 Buddy on iOS for
+    terminal control, not file transfer.
+  summaryZh: 0.6 MB 沙盒化 Noise 加密插件，仅用于将 macOS iTerm2 终端实时桥接到 iOS，不提供文件传输。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: local-zero-telemetry

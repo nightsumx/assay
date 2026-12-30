@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Multi-format sing-box client with NE TUN and broad subscription import, weighed down by 315.9 MB
+    Flutter and Sentry SDK.
+  summaryZh: 基于 sing-box 的多格式订阅客户端，支持 NE TUN，但 315.9 MB Flutter 臃肿且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: full-tun-kernel
+    routing-ceiling: ruleset-engine
+    automation-craft: gui-rules-chains
+    protocol-interop: open-multi-proto
+    privacy-auditability: single-telemetry-sdk

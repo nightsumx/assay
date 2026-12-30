@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: Gold-standard 106 MB GPL-3.0 Qt Minecraft launcher with multi-source modpacks, isolated ARM64 JVMs,
+    offline play, and zero telemetry.
+  summaryZh: 106MB 开源 Qt 标杆启动器，聚合全源模组库、隔离 ARM64 运行时、支持离线且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: lean-clean-exit
+    power-workflow: full-instance-control
+    ecosystem-interop: multi-store-open-std
+    offline-ownership: local-offline-clean

@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: Off-domain 2 MB sandboxed Obj-C webcam QR code scanner and history logger; misclassified by its name,
+    not a personal diary app.
+  summaryZh: 错配分类的 2 MB 沙盒原生二维码扫描与记录工具，仅因名称含 Journal 误入日记分类。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: local-offline-clean

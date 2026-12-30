@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: GPL keyboard-driven player with C Phazor engine, FLAC/APE/WV/CUE, Subsonic/Jellyfin/Plex bridges, and
+    zero telemetry, offset by 483 MB Python bundle.
+  summaryZh: GPL 键盘流神器，C 引擎通吃无损/CUE 与多自托管协议且零遥测，代价是 Python 打包体积达 483MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: solid-eq-lossless
+    library-workflow: power-curator
+    formats-protocols: audiophile-universal
+    offline-autonomy: pure-local-clean

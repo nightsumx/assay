@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: Ultra-lean 7.6 MB GPL-3.0 native sandboxed EventKit menu-bar frontend with NLP quick-add and zero
+    telemetry, capped by Apple Reminders' model.
+  summaryZh: 仅 7.6 MB 开源原生沙盒菜单栏前端，直连系统 EventKit 且零遥测，能力上限受限于 Apple Reminders。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: flat-or-capture-list
+    scale-footprint: instant-scalable
+    keyboard-workflow: solid-quick-capture
+    interoperability: os-or-calendar-sync
+    ownership-privacy: local-zero-telemetry

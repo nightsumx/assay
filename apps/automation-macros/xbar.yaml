@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: 24 MB MIT-licensed BitBar successor turning any CLI script into a macOS menu-bar widget, with a large
+    open plugin library.
+  summaryZh: 24MB MIT开源BitBar继任者，任意脚本直出菜单栏组件，开放插件库丰富且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

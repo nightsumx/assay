@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 244 MB GPL-2.0 JVM node-based procedural graphics and data-viz generator with SVG/MP4 export;
+    deterministic only, no neural AI engine.
+  summaryZh: 244 MB GPL 开源 JVM 节点式参数化图形工具，纯离线可导出矢量与视频，但无神经网络 AI 能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: visual-adjacent
+    batch-workflow: gui-batch-presets
+    model-ecosystem: fixed-vendor-models
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 604 MB Electron bot-free meeting notepad capturing system audio locally before cloud transcription;
+    no offline mode or dictation.
+  summaryZh: 604 MB Electron 无 Bot 会议笔记本，本地拾音后上传云端转写摘要，不支持离线及全局听写。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: hybrid-cloud-capture
+    capture-scale: heavy-or-basic-dictation
+    workflow-craft: simple-ptt-or-notes
+    open-interop: hybrid-saas-integrations
+    privacy-autonomy: account-hybrid-cloud

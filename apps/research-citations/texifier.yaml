@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 65.9 MB native LaTeX IDE pairing its instant TexpadTeX engine with full MacTeX, SyncTeX, and plain
+    .tex files; commercial.
+  summaryZh: 65.9 MB 原生 LaTeX IDE，自研实时排版引擎兼完整 MacTeX 与 SyncTeX，纯文本无锁但付费闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: open-standards-hub
+    local-ownership: plain-offline-zero-tel

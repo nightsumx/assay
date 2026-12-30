@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 504 MB Electron AI email client for Gmail misclassified into Podcasts & Radio by name collision; zero
+    audio, RSS, or radio capability.
+  summaryZh: 504 MB Electron Gmail AI 邮件客户端，因同名被误归入播客电台类，完全无音频与订阅功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: non-audio-client
+    audio-fidelity: no-audio-capability
+    workflow-ergonomics: off-domain-workflow
+    open-standards: incompatible-domain
+    offline-privacy: cloud-drm-lockin

@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: false
+expert:
+  summary: 52 MB Qt QML novelty terminal simulating glowing CRT monitors, sacrificing splits, modern VT
+    standards, and efficiency for aesthetics.
+  summaryZh: 52 MB Qt 复古 CRT 滤镜终端，视觉怀旧但无分屏、缺现代 VT 且着色器开销高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: heavy-sluggish
+    workflow-power: novelty-bare
+    protocol-standards: legacy-vt
+    local-autonomy: plain-zero-tel

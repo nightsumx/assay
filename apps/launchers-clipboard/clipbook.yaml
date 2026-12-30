@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: Lean 12.4 MB zero-telemetry native clipboard history supporting rich formats, but closed storage with
+    no scripting or bulk export.
+  summaryZh: 12.4 MB 轻量零遥测原生剪贴板，支持富格式检索，但闭源库且无脚本扩展与批量导出。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: fast-keyboard-utility
+    extensibility: closed-zero-ext
+    privacy-autonomy: local-closed-or-crash

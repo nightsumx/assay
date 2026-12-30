@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: Apache-2.0 multi-drive OS flasher with read-back checksum verify and system-drive locks, burdened by
+    a 519.6 MB Electron shell and promo ads.
+  summaryZh: 开源多盘刷写器，支持回读校验与系统盘防误刷，但519.6MB Electron体积臃肿且带远程推广广告。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: verified-guarded
+    power-workflow: clean-gui-workflow
+    format-fs-breadth: multi-fs-open-images
+    privacy-autonomy: network-ads-or-cloud

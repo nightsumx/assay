@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Entry-tier 6 GB DAW capped at 16 tracks with AU/VST3 hosting, but no system-wide audio tap and
+    requires Ableton account auth.
+  summaryZh: 入门版 6 GB 宿主，限 16 轨且支持 AU/VST3，但不具备系统音频捕获且需账号激活。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: menubar-presets
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: account-or-hw-auth

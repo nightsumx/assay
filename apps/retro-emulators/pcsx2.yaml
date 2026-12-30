@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Flagship PS2 emulator (109.3 MB Qt) with Metal/Vulkan, 99%+ compat, CHD, and RetroAchievements;
+    requires user PS2 BIOS.
+  summaryZh: 旗舰PS2开源模拟器（109.3MB Qt），支持Metal、CHD与成就且兼容超99%，需自备BIOS。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: reference-fidelity
+    power-workflow: pro-workbench
+    standards-ecosystem: full-open-ecosystem
+    offline-sovereignty: pure-oss-offline

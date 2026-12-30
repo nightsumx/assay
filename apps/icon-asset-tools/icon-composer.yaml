@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: Apple's official offline multi-layer Liquid Glass .icon studio for Xcode; Apple-only target formats
+    and static binary unmeasured.
+  summaryZh: 苹果官方离线多层 Liquid Glass .icon 制作工具，直连 Xcode，仅限苹果生态且体积未实测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    asset-engine: native-graphics-pipeline
+    output-fidelity: pro-vector-3d
+    asset-workflow: pro-batch-pipeline
+    format-interop: apple-or-cloud-std
+    offline-privacy: pure-offline-zero-tel

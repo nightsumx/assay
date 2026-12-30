@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Enterprise UCaaS suite for VoIP, SMS, and meetings, weighed down by a bloated 737 MB Electron bundle
+    and cloud lock-in.
+  summaryZh: 集成VoIP与会议的企业UCaaS客户端，737 MB Electron体量臃肿且强绑定8x8云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: severe-bloat
+    meeting-workflow: standard-ui
+    protocol-interop: enterprise-bridges
+    privacy-autonomy: cloud-account

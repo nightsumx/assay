@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: 697 MB Electron timeline DJ mix editor with harmonic matching and stem export; lacks AU/VST hosting
+    and requires account login.
+  summaryZh: 697 MB Electron 时间线 DJ 混音工具，支持调性匹配与分轨导出，但不支持 AU/VST 且需登录账号。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: specialized-playback
+    session-scale: capped-or-heavy
+    workflow-automation: guided-single-purpose
+    plugins-standards: format-only-no-plugins
+    ownership-autonomy: account-or-telemetry

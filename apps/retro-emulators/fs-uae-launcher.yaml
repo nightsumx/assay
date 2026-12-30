@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: 102.5 MB Qt/SQLite library and WHDLoad config frontend for FS-UAE; cannot emulate Amiga hardware
+    standalone.
+  summaryZh: FS-UAE配套Qt/SQLite游戏库与WHDLoad配置前端（102.5MB），本身不含模拟核心。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: hle-or-legacy-port
+    fidelity-latency: partial-or-frontend
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

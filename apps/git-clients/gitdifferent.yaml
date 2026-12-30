@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Compact 24 MB Tauri client with aligned 3-pane merge, stacked PRs, worktree hooks, and zero
+    telemetry; young solo-dev tool.
+  summaryZh: 24 MB Tauri 独立客户端，主打三栏对齐合并、堆叠 PR 与 Worktree 钩子，零遥测但生态尚小。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: focused-git-workflow
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

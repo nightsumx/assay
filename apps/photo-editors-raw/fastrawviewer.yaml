@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 117 MB Qt LibRaw-powered RAW culler with true sensor histograms and standard XMP sidecars; pairs with
+    external editors.
+  summaryZh: 117MB Qt极速RAW选片利器，提供真实传感器直方图与标准XMP协同，专注筛片不含精修。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: solid-16bit-raw
+    workflow-batch: fast-focused-flow
+    standards-interop: open-pro-standards
+    local-autonomy: local-zero-telemetry

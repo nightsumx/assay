@@ -1,6 +1,7 @@
 id: music-production-dj
 name: Notation, MIDI & DJ
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Sheet music editors, guitar tabs, MIDI tools, and DJ mixing decks.
 capabilities:
   - id: midi_io
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Clock timing jitter under load
+expertDimensions:
+  - id: audio-midi-engine
+    label: Audio & MIDI Engine
+    shortLabel: Core Engine
+    labelZh: 音控内核
+    description: Underlying real-time DSP, CoreMIDI/OSC routing, engraving, or playback architecture.
+    descriptionZh: 底层实时音频DSP、CoreMIDI/OSC路由、制谱或回放引擎架构。
+    options:
+      - value: rt-dsp-pro
+        label: Real-Time DSP / Score Engine
+        shortLabel: RT DSP/Score
+        labelZh: 实时DSP与专业制谱内核
+        shortLabelZh: 实时DSP
+        score: 3
+      - value: native-midi-osc
+        label: Native CoreMIDI / OSC Engine
+        shortLabel: CoreMIDI/OSC
+        labelZh: 原生MIDI与OSC引擎
+        shortLabelZh: 原生音控
+        score: 2
+      - value: basic-utility
+        label: Basic Player / Input Remapper
+        shortLabel: Basic Utility
+        labelZh: 基础回放或键鼠输入映射
+        shortLabelZh: 基础映射
+        score: 1
+      - value: legacy-or-drm
+        label: Legacy JVM or DRM Viewer
+        shortLabel: Legacy / DRM
+        labelZh: 陈旧JVM或DRM乐谱阅读器
+        shortLabelZh: 陈旧DRM
+        score: 0
+  - id: timing-scale
+    label: Stage Timing & Scale
+    shortLabel: Timing/Scale
+    labelZh: 时序与规模
+    description: Timing accuracy, DSP/MIDI throughput ceiling, and stability on large live sets or scores.
+    descriptionZh: 实时时序精度、音频与MIDI高吞吐上限及大型演出/总谱稳定性。
+    options:
+      - value: stage-grade
+        label: Sample-Accurate / Multi-Track
+        shortLabel: Stage Grade
+        labelZh: 采样级精度与大型总谱多轨
+        shortLabelZh: 演出级
+        score: 3
+      - value: studio-solid
+        label: Low-Jitter Studio Utility
+        shortLabel: Studio Solid
+        labelZh: 低抖动工作室级稳定吞吐
+        shortLabelZh: 工作室级
+        score: 2
+      - value: casual-ceiling
+        label: Practice / Basic Throughput
+        shortLabel: Basic Ceiling
+        labelZh: 练习级或单通道基础吞吐
+        shortLabelZh: 基础级
+        score: 1
+      - value: heavy-or-dated
+        label: Bloated Reader or Legacy JVM
+        shortLabel: Heavy / Laggy
+        labelZh: 臃肿封装或老旧JVM受限
+        shortLabelZh: 臃肿受限
+        score: 0
+  - id: power-workflow
+    label: Programmable Workflow
+    shortLabel: Workflow
+    labelZh: 高阶操控
+    description: Keyboard speed, scripting/live-coding, custom controller mapping, and live automation depth.
+    descriptionZh: 键盘效率、脚本/现场编程、自定义控制器映射与演出自动化深度。
+    options:
+      - value: scriptable-pro
+        label: Scriptable / Live-Code / Auto
+        shortLabel: Scriptable
+        labelZh: 可编程脚本、现场编码或自动化
+        shortLabelZh: 可编程
+        score: 3
+      - value: pro-ergonomic
+        label: Deep Mapping / Pro Inspector
+        shortLabel: Pro Tooling
+        labelZh: 深度映射、快捷键或专业诊断
+        shortLabelZh: 专业操控
+        score: 2
+      - value: fixed-utility
+        label: Single-Purpose / Guided UI
+        shortLabel: Single-Task
+        labelZh: 单功能界面或引导式练习操作
+        shortLabelZh: 单功能
+        score: 1
+      - value: rigid-legacy
+        label: Dated Editor or Locked Reader
+        shortLabel: Rigid / Dated
+        labelZh: 老旧受限编辑器或封闭阅读器
+        shortLabelZh: 受限老旧
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Ecosystem
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Breadth of open musical protocols (MIDI, OSC, Link, DMX, MusicXML, VST/AU) and hardware support.
+    descriptionZh: 对MIDI、OSC、Link、DMX、MusicXML、插件及硬件生态的开放兼容度。
+    options:
+      - value: multi-protocol
+        label: Multi-Protocol / Plugin Eco
+        shortLabel: Multi-Proto
+        labelZh: 多协议与开放插件硬件生态
+        shortLabelZh: 多协议生态
+        score: 3
+      - value: open-midi-std
+        label: Standard CoreMIDI / File I/O
+        shortLabel: Std MIDI/File
+        labelZh: 标准MIDI或通用文件互通
+        shortLabelZh: 标准MIDI
+        score: 2
+      - value: narrow-midi
+        label: Basic CoreMIDI / Single-Target
+        shortLabel: Narrow Scope
+        labelZh: 单向MIDI或单一目标绑定
+        shortLabelZh: 窄范围
+        score: 1
+      - value: walled-or-legacy
+        label: DRM Silo or Deprecated Format
+        shortLabel: DRM / Legacy
+        labelZh: DRM封闭库或已淘汰旧格式
+        shortLabelZh: 封闭旧格式
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Telemetry
+    shortLabel: Privacy/Local
+    labelZh: 离线与隐私
+    description: Stage-safe offline autonomy, open local file ownership, and absence of telemetry SDKs or DRM.
+    descriptionZh: 演出无网离线自治能力、开放本地文件掌控力与零遥测/无DRM程度。
+    options:
+      - value: open-zero-tel
+        label: Open Local Files, Zero Tel
+        shortLabel: Open / 0 Tel
+        labelZh: 开放本地文件、离线且零遥测
+        shortLabelZh: 开放零遥测
+        score: 3
+      - value: closed-zero-tel
+        label: Offline Local, 0 Tel (Closed)
+        shortLabel: Local / 0 Tel
+        labelZh: 闭源本地离线且零遥测
+        shortLabelZh: 本地零遥测
+        score: 2
+      - value: offline-with-tel
+        label: Offline Local, Telemetry SDK
+        shortLabel: Has Telemetry
+        labelZh: 可本地离线但内置遥测SDK
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: cloud-drm-tel
+        label: Account, Cloud DRM & Telemetry
+        shortLabel: DRM + Tel
+        labelZh: 强账号云端DRM订阅且含遥测
+        shortLabelZh: 云DRM遥测
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Fast 15 MB native sunburst disk analyzer with admin APFS hidden-space scanning and Collector staging;
+    paid license required to delete.
+  summaryZh: 15MB原生旭日图磁盘分析器，支持提权扫APFS隐藏空间与暂存箱批删；付费版才可删除。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: apfs-system
+    accuracy-safety: exact-transparent
+    power-workflow: pro-drilldown
+    ecosystem-scope: broad-volumes-export
+    privacy-autonomy: zero-tel-proprietary

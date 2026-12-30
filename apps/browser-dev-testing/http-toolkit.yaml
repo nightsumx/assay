@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 454 MB AGPL-3.0 Electron/mockttp proxy with one-click browser, Docker, and terminal TLS interception;
+    fully local offline.
+  summaryZh: 454MB 开源 HTTP/TLS 拦截调试利器，一键劫持浏览器/终端/Docker，纯本地离线无锁定。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: purpose-built-inspection-engine
+    scale-and-fidelity: high-scale-high-fidelity
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: open-standards-and-extensible
+    local-autonomy: local-offline-no-account

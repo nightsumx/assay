@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Nimble 10.9 MB native menu-bar mounter for SMB/NFS/AFP/SSHFS/WebDAV shares with WOL and ping checks;
+    utility rather than analyzer.
+  summaryZh: 10.9 MB 原生菜单栏局域网挂载工具，支持 SMB/NFS/SSHFS 与 WOL 唤醒，零遥测但不做深层诊断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: probe-utility
+    diagnostic-depth: basic-status
+    pro-workflow: solid-gui-automation
+    standards-interop: standard-exports-mounts
+    offline-privacy: offline-zero-telemetry

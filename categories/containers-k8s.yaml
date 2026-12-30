@@ -1,6 +1,7 @@
 id: containers-k8s
 name: Docker & Kubernetes
 domain: Dev & Code
+deepBenchmarked: true
 tagline: Container runtimes, Docker Desktop alternatives, and Kubernetes IDEs.
 capabilities:
   - id: apple_virt
@@ -21,3 +22,161 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Host memory with daemon idle
+expertDimensions:
+  - id: core-engine
+    label: Runtime & API Core
+    shortLabel: Engine Core
+    labelZh: 引擎架构
+    description: Underlying container virtualization engine or Kubernetes API client architecture.
+    descriptionZh: 底层容器虚拟化引擎或 Kubernetes API 客户端架构。
+    options:
+      - value: native-vz-or-compiled
+        label: Native VZ / Compiled OCI-K8s
+        shortLabel: Native/VZ Core
+        labelZh: 原生虚拟化或编译型内核
+        shortLabelZh: 原生编译核
+        score: 3
+      - value: managed-vm-or-js-core
+        label: Managed VM / JS K8s Shell
+        shortLabel: VM / JS Core
+        labelZh: 托管虚拟机或标准JS内核
+        shortLabelZh: 托管或JS核
+        score: 2
+      - value: narrow-k8s-utility
+        label: Single-Task K8s Helper Only
+        shortLabel: Single-Task
+        labelZh: 单一功能K8s辅助工具
+        shortLabelZh: 单项辅助
+        score: 1
+      - value: non-container-vm
+        label: Desktop VM Only (No OCI/K8s)
+        shortLabel: No OCI/K8s
+        labelZh: 纯桌面虚拟机无容器引擎
+        shortLabelZh: 无容器引擎
+        score: 0
+  - id: resource-scale
+    label: Footprint & Scale
+    shortLabel: Perf & Scale
+    labelZh: 性能与规模
+    description: Memory discipline, idle overhead, and responsiveness under large clusters or many containers.
+    descriptionZh: 空载资源开销、内存回收纪律与大规模集群或高并发容器承载力。
+    options:
+      - value: lean-high-scale
+        label: Lean Footprint & High Scale
+        shortLabel: Lean & Fast
+        labelZh: 轻量低空载且扛多集群规模
+        shortLabelZh: 轻量高承载
+        score: 3
+      - value: solid-medium-load
+        label: Balanced Load & Moderate RAM
+        shortLabel: Moderate RAM
+        labelZh: 常规负载稳定但内存占用中等
+        shortLabelZh: 常规中等
+        score: 2
+      - value: heavy-footprint
+        label: Heavy Electron or VM Bloat
+        shortLabel: Heavy Bloat
+        labelZh: 重度Electron或虚拟机开销
+        shortLabelZh: 体积偏重
+        score: 1
+      - value: full-vm-overhead
+        label: Full Guest OS VM Overhead
+        shortLabel: Full VM Tax
+        labelZh: 完整客户机系统高内存开销
+        shortLabelZh: 整机高开销
+        score: 0
+  - id: operator-workflow
+    label: Operator Workflow
+    shortLabel: Workflow
+    labelZh: 运维工作流
+    description: "Depth of day-2 DevOps craft: CLI parity, exec shells, logs, Helm/YAML workflows, and
+      multi-cluster ergonomics."
+    descriptionZh: 日常开发运维深度：CLI 对齐、终端直连、日志流、Helm/YAML 工作流与多集群效率。
+    options:
+      - value: full-pro-workflow
+        label: Full Day-2 Ops & CLI Parity
+        shortLabel: Full Day-2
+        labelZh: 完整运维闭环与CLI深度协同
+        shortLabelZh: 全能运维
+        score: 3
+      - value: solid-focused-workflow
+        label: Solid Core Ops (Focused Scope)
+        shortLabel: Solid Core
+        labelZh: 核心场景顺手但工作流较聚焦
+        shortLabelZh: 核心顺手
+        score: 2
+      - value: minimal-single-flow
+        label: Single-Task or Basic Browser
+        shortLabel: Single-Task
+        labelZh: 单一任务或基础资源只读浏览
+        shortLabelZh: 单项基础
+        score: 1
+      - value: no-container-workflow
+        label: No Container or K8s Workflow
+        shortLabel: No DevOps
+        labelZh: 无容器或K8s开发运维工作流
+        shortLabelZh: 无容器流
+        score: 0
+  - id: standards-ecosystem
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Adherence to open OCI, Docker API, CNCF kubeconfig standards, and plugin/provider ecosystem breadth.
+    descriptionZh: 对 OCI、Docker API、标准 kubeconfig 等开放标准的遵循度及插件/生态扩展能力。
+    options:
+      - value: open-standards-extensible
+        label: Open OCI/CNCF + Plugin Ecosystem
+        shortLabel: Open+Plugins
+        labelZh: 开放标准且具完整插件生态
+        shortLabelZh: 开放加插件
+        score: 3
+      - value: standard-interop
+        label: Standard OCI/Kubeconfig Interop
+        shortLabel: Standard API
+        labelZh: 兼容标准OCI或kubeconfig
+        shortLabelZh: 标准兼容
+        score: 2
+      - value: partial-or-vendor-scoped
+        label: Partial Spec / Single-Cloud
+        shortLabel: Single-Cloud
+        labelZh: 部分标准兼容或绑定单一云厂
+        shortLabelZh: 部分或单云
+        score: 1
+      - value: non-oci-isolated
+        label: Non-OCI / No K8s Ecosystem
+        shortLabel: Non-OCI
+        labelZh: 非OCI标准且无K8s生态对接
+        shortLabelZh: 非容器生态
+        score: 0
+  - id: autonomy-privacy
+    label: Autonomy & Privacy
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Offline local execution, absence of mandatory cloud accounts, telemetry hygiene, and open-source
+      exit freedom.
+    descriptionZh: 纯本地离线运行能力、是否强制登录账号、遥测洁净度与开源无锁死程度。
+    options:
+      - value: oss-local-clean
+        label: OSS, Offline-First & Clean
+        shortLabel: OSS & Clean
+        labelZh: 开源纯本地且零遥测SDK
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-proprietary-or-tel
+        label: Local-First (Closed or Tel)
+        shortLabel: Local/Closed
+        labelZh: 本地运行但闭源或含错误上报
+        shortLabelZh: 本地但闭源
+        score: 2
+      - value: cloud-or-analytics
+        label: Cloud-Tied or Analytics SDKs
+        shortLabel: Cloud/Tel
+        labelZh: 强绑定云端或内置分析遥测
+        shortLabelZh: 云绑定遥测
+        score: 1
+      - value: mandatory-account-wall
+        label: Mandatory Vendor Account Wall
+        shortLabel: Account Wall
+        labelZh: 强制登录厂商账号与商业锁定
+        shortLabelZh: 强制账号墙
+        score: 0

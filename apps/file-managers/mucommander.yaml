@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: true
   keyboard_nav: true
+expert:
+  summary: Open-source cross-platform dual-pane commander covering SFTP/S3/SMB/archives natively, weighed down
+    by a 205 MB JVM Swing UI.
+  summaryZh: 开源跨平台双栏管理器，协议与压缩包覆盖极全，但 205 MB JVM Swing 界面偏重迟缓。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    fs-engine: hybrid-crossplat
+    scale-ceiling: light-or-sluggish
+    power-workflow: shortcuts-or-batch
+    interop-vfs: full-remote-vfs
+    privacy-ownership: oss-plain-zero-tel

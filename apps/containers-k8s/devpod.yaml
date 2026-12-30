@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Client-only Go/Tauri DevContainer runner across Docker, K8s, and SSH with zero daemon bloat; focused
+    on dev workspaces, not ops.
+  summaryZh: 纯客户端 Go/Tauri 开发容器工具，跨 Docker/K8s/SSH 且零后台开销，仅聚焦开发环境。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: lean-high-scale
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

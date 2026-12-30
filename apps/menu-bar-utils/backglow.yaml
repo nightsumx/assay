@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: 11.7 MB controller for backlit MacBook Pro Apple logos with Pro agent/music pulses, limited to
+    specific hardware and bundles PostHog.
+  summaryZh: 11.7 MB 发光苹果标控制工具，付费版支持音乐与 Agent 状态灯效，但限定特定硬件且内嵌 PostHog。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: lean-native
+    workflow-control: mouse-configurable
+    ecosystem-interop: vendor-hw-lock
+    privacy-autonomy: analytics-bundled

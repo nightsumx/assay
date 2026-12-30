@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: true
   lossless_meta: true
+expert:
+  summary: 73 MB GPL-2.0 FFmpeg-backed Finder QuickLook thumbnail and preview plugin for MKV/WebM/AVI; useful
+    previewer, not a media tagger.
+  summaryZh: 73 MB 开源 FFmpeg 访达视频缩略图与快速预览插件，解决 MKV/WebM 预览很好用，但并非媒体标签或改名工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tag-engine: no-tag-write
+    batch-scale: single-or-offdomain
+    automation-craft: manual-or-passive
+    format-standards: non-metadata-standard
+    local-autonomy: free-offline-clean

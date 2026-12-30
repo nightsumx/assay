@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: 615MB QtWebEngine+mpv Plex desktop app with offline downloads, dragged down by mandatory cloud login,
+    FAST clutter, and Plex lock-in.
+  summaryZh: 615MB QtWebEngine+mpv桌面端，支持离线缓存但强绑云账号、夹带广告流且完全锁定Plex生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: solid-hd-4k
+    theater-workflow: capable-daily-ui
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: mandatory-cloud-auth

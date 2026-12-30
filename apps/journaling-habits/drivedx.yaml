@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: Off-domain 66.8 MB Qt S.M.A.R.T. drive diagnostics utility for SSD/HDD health monitoring; unrelated
+    to personal journaling or habits.
+  summaryZh: 错配分类的 66.8 MB Qt 硬盘 SMART 健康诊断工具，与个人日记和习惯追踪无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: local-offline-clean

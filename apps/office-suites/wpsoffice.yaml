@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 2.69 GB CEF + C++ suite with top OOXML/CJK fidelity and fast sheets, marred by AppCenter telemetry
+    and aggressive VIP upsells.
+  summaryZh: 2.69GB 巨型套件，OOXML 与中文排版兼容性极佳，但内置 AppCenter 遥测且云会员弹窗烦人。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    document-engine: hybrid-web-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: rich-gui-pro
+    format-interop: multi-std-suite
+    offline-privacy: local-heavy-telemetry

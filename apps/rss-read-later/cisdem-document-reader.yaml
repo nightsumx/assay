@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 101.7 MB Qt commercial viewer for WPD/WPS/XPS/Visio files with Sentry telemetry; not an RSS or
+    read-later app.
+  summaryZh: 101.7 MB Qt 商业多格式文档查看器，含 Sentry 遥测，属分类误入且无订阅功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

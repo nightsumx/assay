@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Native Swift IMAP email client with optional Ollama summaries and inbox MCP—privacy-solid for mail,
+    off-domain as an LLM runner.
+  summaryZh: 原生 Swift 邮件客户端，仅可选调用 Ollama 做摘要并提供收件箱 MCP，并非真正本地大模型运行器。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: basic-local-or-quick
+    protocol-ecosystem: partial-local-interop
+    offline-privacy: local-minor-caveat

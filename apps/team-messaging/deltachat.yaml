@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Rust-core Autocrypt E2EE chat over standard IMAP/SMTP email with local SQLite backups, weighed down
+    by a 326 MB Electron shell.
+  summaryZh: 基于标准邮件协议与 Rust 内核的端到端加密聊天，本地 SQLite 零锁定，代价是 326MB Electron 壳。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: standard-e2ee
+    client-scale: balanced-scale
+    workflow-craft: functional-chat
+    open-protocol: open-federated
+    data-autonomy: local-sovereign

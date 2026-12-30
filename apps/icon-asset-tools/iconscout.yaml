@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: 192 MB Electron client for IconScout's cloud SVG, 3D, and Lottie marketplace; broad assets, gated by
+    cloud account and Sentry SDK.
+  summaryZh: 192 MB Electron 云端 SVG/3D/Lottie 素材客户端，资产丰富但强依赖账号订阅且含 Sentry 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asset-engine: vector-catalog-engine
+    output-fidelity: fast-svg-multi-res
+    asset-workflow: fast-drag-auto
+    format-interop: apple-or-cloud-std
+    offline-privacy: cloud-account-walled

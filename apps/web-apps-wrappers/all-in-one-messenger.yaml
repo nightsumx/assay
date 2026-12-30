@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Compact 181 MB Electron chat aggregator with isolated sessions, but limited to a fixed messenger list
+    and ships Sentry telemetry.
+  summaryZh: 181 MB 轻量多聊天 Electron 聚合器，支持会话隔离，但仅限预设聊天服务且含 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: electron-multi-app
+    resource-discipline: heavy-isolated
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: local-with-telemetry

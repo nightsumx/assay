@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Tiny 24MB native DTCP-IP viewer for Japanese Pixela broadcast tuners with zero telemetry, strictly
+    locked to Pixela DRM hardware.
+  summaryZh: 24MB轻量原生日本Pixela DTCP-IP电视调谐器客户端，零遥测但完全锁定专用DRM硬件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    media-engine: webview-or-receiver
+    playback-fidelity: basic-stream-mirror
+    theater-workflow: single-purpose-basic
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: local-commercial-or-sdk

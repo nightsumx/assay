@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 23 MB app and website blocker with Hardcore Mode and AppleScript/shell hooks; bundles
+    Amplitude and Firebase analytics.
+  summaryZh: 23MB原生强力屏蔽器，支持硬核锁定与脚本钩子，但捆绑Amplitude和Firebase分析SDK。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rules-and-scripting
+    interoperability: limited-interop
+    data-sovereignty: local-with-sdk

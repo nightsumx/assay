@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Polished 88.5 MB duplicate and similar-photo finder with Smart Select; embeds Sentry telemetry and
+    relies on commercial subscription.
+  summaryZh: 88.5MB精致重复与相似照片查重器，支持智能精选与照片库；内嵌Sentry遥测且需商业订阅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: verifiable-preview
+    power-workflow: structured-batch
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: telemetry-suite

@@ -15,3 +15,18 @@ capabilities:
   audio-play: false
   transcode-cut: true
   offline-local: true
+expert:
+  summary: 547 MB GPL-3.0 Qt/MLT editor with broad FFmpeg support and open MLT XML timelines, though macOS UI
+    and Metal polish feel utilitarian.
+  summaryZh: 547 MB开源Qt/MLT剪辑软件，FFmpeg格式通吃且工程开放，但macOS界面与GPU调优偏粗糙。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: xplat-pro-core
+    fidelity-ceiling: solid-hd-multitrack
+    power-workflow: pro-gui-controls
+    format-interop: universal-open
+    offline-autonomy: pure-local-zero-tel

@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: true
+expert:
+  summary: 27.4 MB native CoreAudio music player with bit-perfect lossless output and ReplayGain, though Mac
+    lacks Windows' rich plugin ecosystem.
+  summaryZh: 27.4 MB原生CoreAudio无损播放器，支持回放增益与极速检索，但Mac版插件生态远弱于Win版。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: native-hw-core
+    fidelity-ceiling: pro-hdr-lossless
+    power-workflow: pro-gui-controls
+    format-interop: broad-domain-std
+    offline-autonomy: pure-local-zero-tel

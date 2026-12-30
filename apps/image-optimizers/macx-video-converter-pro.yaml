@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 95.7 MB native commercial video transcoder with zero telemetry; off-domain here with no still-image
+    optimization engine.
+  summaryZh: 商业原生视频转码工具，零遥测离线运行，但本品类错配，缺乏静态图片批量压缩优化能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-zero-telemetry

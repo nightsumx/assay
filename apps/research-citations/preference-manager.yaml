@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 14.2 MB native macOS utility for backing up video-editor .plist files; misclassified outlier with
+    zero research features.
+  summaryZh: 14.2 MB 视频剪辑软件 .plist 偏好备份工具，属于错归本分类软件，无任何学术文献或排版功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: unrelated-domain-app
+    scale-fidelity: no-research-workload
+    academic-workflow: non-research-flow
+    standards-interop: no-academic-standards
+    local-ownership: plain-offline-zero-tel

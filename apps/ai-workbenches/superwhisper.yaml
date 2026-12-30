@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: 85 MB native Swift global-hotkey voice dictation app pairing local Whisper with BYOK post-processing;
+    narrow scope with Sentry SDK.
+  summaryZh: 85 MB 原生 Swift 全局热键听写工具，支持本地转写加 BYOK 润色，定位单一且含 Sentry 上报。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: single-modality-local
+    scale-ceiling: linear-single
+    power-workflow: power-gui
+    protocol-interop: partial-interop
+    privacy-autonomy: offline-crash-sdk

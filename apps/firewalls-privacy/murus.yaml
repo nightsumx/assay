@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Native 27 MB GUI over macOS kernel BSD PF outputting portable /etc/pf.conf rules; L3/L4 packet
+    control without per-app rules.
+  summaryZh: 27 MB 原生 BSD PF 内核防火墙前端，直接读写标准 /etc/pf.conf，强于封包控制但无单应用规则。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: ne-or-pf
+    enforcement-depth: active-granular
+    ops-workflow: cli-profiles
+    open-standards: open-protocols
+    local-autonomy: local-closed

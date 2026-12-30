@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Minimal 1.6 MB background watcher polling macOS logs every 30 minutes to email Time Machine failures;
+    alert utility only.
+  summaryZh: 1.6 MB 极简后台日志监控器，每 30 分钟轮询 Time Machine 报错并邮件告警，仅作提醒。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: scheduled-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

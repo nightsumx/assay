@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: GPL-3.0 radial-menu and chord-driven window manager with stashing and URL automation; zero telemetry
+    at a 28.8 MB footprint.
+  summaryZh: GPL 开源轮盘与组合键窗口管理器，支持窗口收纳与 URL 自动化，零遥测但 28.8 MB 略偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: moderate-capable
+    power-ergonomics: scriptable-pro
+    config-interop: standard-plist-export
+    privacy-auditability: oss-zero-telemetry

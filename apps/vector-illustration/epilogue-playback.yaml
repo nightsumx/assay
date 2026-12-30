@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Off-domain 267 MB Qt companion and emulator for Epilogue GB Operator cartridge hardware; clean
+    offline build, zero drawing tools.
+  summaryZh: 错分品类的267MB Qt掌机卡带读写与模拟伴侣，纯本地零遥测，但与矢量插画创作毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-zero-telemetry

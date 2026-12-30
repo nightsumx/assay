@@ -1,6 +1,7 @@
 id: automation-macros
 name: Automation & Snippets
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Workflow automation, macro runners, and text expanders.
 capabilities:
   - id: triggers
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Delay from hotkey to action
+expertDimensions:
+  - id: trigger-engine
+    label: Automation Engine
+    shortLabel: Engine
+    labelZh: 触发引擎
+    description: Underlying macOS event hooks, background daemon, and automation runtime.
+    descriptionZh: 底层 macOS 事件钩子、常驻守护进程与自动化执行架构。
+    options:
+      - value: native-daemon-hooks
+        label: Native OS Event & AX Engine
+        shortLabel: Native Hooks
+        labelZh: 原生系统钩子与常驻引擎
+        shortLabelZh: 原生钩子
+        score: 3
+      - value: native-scoped-hook
+        label: Native Scoped / Sandboxed
+        shortLabel: Scoped Native
+        labelZh: 原生专项或沙盒受限引擎
+        shortLabelZh: 专项原生
+        score: 2
+      - value: heavy-runtime-engine
+        label: Electron / JVM / Browser Core
+        shortLabel: Heavy Runtime
+        labelZh: 重型跨平台运行时驱动
+        shortLabelZh: 重型运行时
+        score: 1
+      - value: static-no-runner
+        label: Manual Snippet / Diagram App
+        shortLabel: No OS Runner
+        labelZh: 静态片段库或离线建模器
+        shortLabelZh: 无系统触发
+        score: 0
+  - id: trigger-depth
+    label: Trigger Scope & Speed
+    shortLabel: Triggers
+    labelZh: 触发深度
+    description: Breadth of event triggers, sub-50ms responsiveness, and unattended reliability.
+    descriptionZh: 事件触发维度、毫秒级响应速度与后台无人值守可靠性。
+    options:
+      - value: multi-event-instant
+        label: Multi-Event & Instant Daemon
+        shortLabel: Multi-Event
+        labelZh: 多事件低延迟后台常驻触发
+        shortLabelZh: 多事件常驻
+        score: 3
+      - value: focused-low-latency
+        label: Focused Low-Latency Triggers
+        shortLabel: Focused Fast
+        labelZh: 单一领域极速低延迟触发
+        shortLabelZh: 单项极速
+        score: 2
+      - value: manual-or-heavy-lag
+        label: Manual / Higher-Latency Hooks
+        shortLabel: Limited/Slow
+        labelZh: 手动触发或高开销延迟响应
+        shortLabelZh: 受限或偏慢
+        score: 1
+      - value: no-live-triggers
+        label: No Local System Automation
+        shortLabel: Manual Only
+        labelZh: 无本地系统级自动触发能力
+        shortLabelZh: 仅手动管理
+        score: 0
+  - id: scripting-power
+    label: Scripting & Workflow
+    shortLabel: Scripting
+    labelZh: 脚本编排
+    description: Support for Shell/Lua/AppleScript, variables, branching, and CLI control.
+    descriptionZh: 对 Shell/Lua/AppleScript、变量分支与命令行编排的支持深度。
+    options:
+      - value: full-code-and-flow
+        label: Full Scripting + Branching/CLI
+        shortLabel: Full Script
+        labelZh: 完整脚本引擎与条件分支控制
+        shortLabelZh: 全能脚本
+        score: 3
+      - value: visual-or-macro-vars
+        label: Visual Flow / Dynamic Macros
+        shortLabel: Visual/Macro
+        labelZh: 可视化编排或动态宏占位符
+        shortLabelZh: 可视动态宏
+        score: 2
+      - value: keyboard-fixed-actions
+        label: Keyboard-First Fixed Actions
+        shortLabel: Fixed Keys
+        labelZh: 纯键盘极速操作但不可编程
+        shortLabelZh: 固定快捷
+        score: 1
+      - value: static-authoring
+        label: Static Snippets / Modeling
+        shortLabel: Static Only
+        labelZh: 静态文本存储或流程画图
+        shortLabelZh: 静态编辑
+        score: 0
+  - id: interop-standards
+    label: Formats & Ecosystem
+    shortLabel: Ecosystem
+    labelZh: 标准生态
+    description: Open file formats, URL/CLI/MCP hooks, and community plugin or hardware reach.
+    descriptionZh: 开放格式规范、CLI/MCP/URL 集成及社区插件与硬件生态。
+    options:
+      - value: open-plain-ecosystem
+        label: Open Standards & Rich Plugins
+        shortLabel: Open Eco
+        labelZh: 开放纯文本规范与丰富生态
+        shortLabelZh: 开放生态
+        score: 3
+      - value: exportable-integrations
+        label: Broad Integrations / Export
+        shortLabel: Good Interop
+        labelZh: 广泛系统集成与标准导入导出
+        shortLabelZh: 集成良好
+        score: 2
+      - value: narrow-standalone
+        label: Standalone Utility / Minimal
+        shortLabel: Standalone
+        labelZh: 独立小工具与极简外部接口
+        shortLabelZh: 独立工具
+        score: 1
+      - value: walled-cloud-format
+        label: Cloud-Tied Proprietary Store
+        shortLabel: Cloud Walled
+        labelZh: 绑定云端账户的封闭存储体系
+        shortLabelZh: 云端封闭
+        score: 0
+  - id: local-autonomy
+    label: Local & Privacy
+    shortLabel: Local/Priv
+    labelZh: 离线隐私
+    description: Offline execution, plain/local rule storage, zero account gate, and clean telemetry.
+    descriptionZh: 离线本地运行、规则归属权、免账号门槛及遥测纯净度。
+    options:
+      - value: pure-local-clean
+        label: 100% Local, No Account/Tel
+        shortLabel: Pure Local
+        labelZh: 纯本地免登录且零遥测SDK
+        shortLabelZh: 纯净本地
+        score: 3
+      - value: local-with-telemetry
+        label: Local Offline w/ Telemetry
+        shortLabel: Local + Tel
+        labelZh: 本地离线可用但含遥测SDK
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: platform-tied-hybrid
+        label: OS/Platform-Tied or Hybrid
+        shortLabel: Platform Tied
+        labelZh: 绑定系统生态或混合云特性
+        shortLabelZh: 生态绑定
+        score: 1
+      - value: cloud-account-wall
+        label: Mandatory Account / Cloud
+        shortLabel: Cloud Gated
+        labelZh: 强制注册登录且核心依赖云端
+        shortLabelZh: 强制云端
+        score: 0

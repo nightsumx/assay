@@ -1,6 +1,7 @@
 id: ebook-comic-readers
 name: E-Books & Comics
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: EPUB/Kindle readers, e-book library managers, and CBZ/CBR comic viewers.
 capabilities:
   - id: multi_format
@@ -21,3 +22,163 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: EPUB reflow and turn latency
+expertDimensions:
+  - id: render-engine
+    label: Book & Comic Engine
+    shortLabel: Render Engine
+    labelZh: 渲染内核
+    description: Underlying EPUB reflow, fixed-layout, or comic image decoding and rendering pipeline.
+    descriptionZh: 底层 EPUB 排版引擎、固定版式支持或漫画图像解码与渲染管线。
+    options:
+      - value: native-standards-engine
+        label: Standards EPUB3 / Native Engine
+        shortLabel: EPUB3 / Native
+        labelZh: 标准EPUB3或原生引擎
+        shortLabelZh: 标准原生内核
+        score: 3
+      - value: web-or-studio-canvas
+        label: Web Wrapper or Authoring Canvas
+        shortLabel: Web / Studio
+        labelZh: Web套壳阅读或专业编辑画布
+        shortLabelZh: 网页/编辑核
+        score: 2
+      - value: storefront-drm-viewer
+        label: Proprietary Storefront Viewer
+        shortLabel: Storefront DRM
+        labelZh: 书城专有DRM客户端渲染
+        shortLabelZh: 书城DRM壳
+        score: 1
+      - value: no-reading-engine
+        label: Not an E-Book or Comic Engine
+        shortLabel: Off-Domain
+        labelZh: 非电子书或漫画阅读内核
+        shortLabelZh: 非阅读内核
+        score: 0
+  - id: scale-fidelity
+    label: Fidelity & Large Scale
+    shortLabel: Scale/Quality
+    labelZh: 大库与保真
+    description: Handling of massive libraries, high-DPI CBZ/PDF scans, CJK/fixed-layout typography, and memory
+      efficiency.
+    descriptionZh: 对超大书库、高清漫画扫描件、中日韩竖排与固定版式保真度及内存占用的承受上限。
+    options:
+      - value: high-scale-accurate
+        label: Large Libraries & High Fidelity
+        shortLabel: Pro Scale
+        labelZh: 万册大库与高保真排版图像
+        shortLabelZh: 大库高保真
+        score: 3
+      - value: solid-everyday-scale
+        label: Solid Everyday Scale & Display
+        shortLabel: Everyday Scale
+        labelZh: 日常流畅但重载或体积受限
+        shortLabelZh: 日常流畅
+        score: 2
+      - value: heavy-or-basic-ceiling
+        label: Heavy Footprint or Basic Layout
+        shortLabel: Basic / Heavy
+        labelZh: 体积偏重或排版与大库受限
+        shortLabelZh: 基础或重壳
+        score: 1
+      - value: unsuitable-off-domain
+        label: No Book or Comic Workload
+        shortLabel: Off-Domain
+        labelZh: 不承载电子书或漫画负载
+        shortLabelZh: 非阅读负载
+        score: 0
+  - id: power-workflow
+    label: Power Workflow & Tools
+    shortLabel: Power Tools
+    labelZh: 进阶效率工具
+    description: Library metadata, batch or CLI automation, annotation export, keyboard craft, and specialized
+      reading/authoring tools.
+    descriptionZh: 书库元数据管理、批量或 CLI 自动化、批注导出、键盘操控及专业阅读/制作工作流。
+    options:
+      - value: pro-library-automation
+        label: Batch, Metadata, CLI or Studio
+        shortLabel: Pro / Batch
+        labelZh: 元数据批处理或专业创作流
+        shortLabelZh: 专业工作流
+        score: 3
+      - value: focused-reading-craft
+        label: Focused Reading & Accessibility
+        shortLabel: Focused Craft
+        labelZh: 专注阅读操控或深度无障碍
+        shortLabelZh: 专注阅读
+        score: 2
+      - value: basic-or-paywalled
+        label: Basic Reading or Gated Export
+        shortLabel: Basic / Gated
+        labelZh: 基础阅读或批注导出受限
+        shortLabelZh: 基础/受限
+        score: 1
+      - value: non-reading-workflow
+        label: Unrelated Non-Reading Workflow
+        shortLabel: Off-Domain
+        labelZh: 与阅读或漫画无关的功能流
+        shortLabelZh: 无关功能
+        score: 0
+  - id: format-interop
+    label: Formats & Open Interop
+    shortLabel: Formats/OPDS
+    labelZh: 格式与互通
+    description: Breadth of DRM-free e-book/comic standards, OPDS/network library protocols, device sync, and
+      plugin ecosystems.
+    descriptionZh: 无 DRM 电子书与漫画格式广度、OPDS/局域网协议、电纸书设备互通及插件生态。
+    options:
+      - value: broad-open-ecosystem
+        label: Multi-Format + OPDS / Plugins
+        shortLabel: Multi + OPDS
+        labelZh: 多格式全覆盖加协议或插件
+        shortLabelZh: 全格式+协议
+        score: 3
+      - value: open-standard-subset
+        label: DRM-Free Standard Subset
+        shortLabel: Open Subset
+        labelZh: 主流开放格式但协议较窄
+        shortLabelZh: 主流开放格式
+        score: 2
+      - value: walled-drm-ecosystem
+        label: Storefront DRM Walled Garden
+        shortLabel: Walled DRM
+        labelZh: 绑定书城与专有DRM生态
+        shortLabelZh: 封闭DRM
+        score: 1
+      - value: no-book-formats
+        label: No E-Book or Comic Formats
+        shortLabel: No Book Fmts
+        labelZh: 不处理电子书或漫画格式
+        shortLabelZh: 无书漫格式
+        score: 0
+  - id: data-ownership
+    label: Ownership & Privacy
+    shortLabel: Ownership
+    labelZh: 离线与主权
+    description: Local-first file ownership, zero mandatory account, clean export portability, and absence of
+      telemetry SDKs.
+    descriptionZh: 本地文件主权、免账号离线运行、无损迁移能力及静态遥测 SDK 洁净度。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Local, No Account/Telemetry
+        shortLabel: Local & Clean
+        labelZh: 纯本地免账号且无遥测导出
+        shortLabelZh: 纯本地无遥测
+        score: 3
+      - value: local-with-friction
+        label: Local Read, Sync/SDK Friction
+        shortLabel: Local + Caveat
+        labelZh: 可离线但含遥测或限导出
+        shortLabelZh: 本地含限制
+        score: 2
+      - value: account-cloud-gated
+        label: Account-Gated Cloud or Telemetry
+        shortLabel: Cloud / Acct
+        labelZh: 强绑定云端账号或含遥测
+        shortLabelZh: 账号云端化
+        score: 1
+      - value: drm-cloud-locked
+        label: Mandatory Account & DRM Lock-In
+        shortLabel: DRM Locked
+        labelZh: 强制账号且专有DRM锁死
+        shortLabelZh: 账号+DRM锁
+        score: 0

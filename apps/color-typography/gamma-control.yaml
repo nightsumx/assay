@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 2.2 MB sandboxed native utility adjusting per-display CoreGraphics gamma LUT curves offline; niche
+    scope without ICC profiling.
+  summaryZh: 2.2MB 沙盒原生显示器 Gamma 曲线调校工具，零遥测纯离线，仅调 LUT 不做色彩空间转换。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: pro-studio-grade
+    workflow-automation: streamlined-gui
+    format-interop: narrow-format
+    local-privacy: pure-local-zero-tel

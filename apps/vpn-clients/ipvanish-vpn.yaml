@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 220 MB commercial native VPN with WireGuard and OpenVPN, but closed-source with Sentry, mandatory
+    subscription, and basic UI.
+  summaryZh: 220 MB 商业原生 VPN，支持 WireGuard 与 OpenVPN，但闭源含 Sentry 且仅限自家节点。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    tunnel-engine: standard-wg-multi
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: consumer-toggles
+    open-standards: vendor-walled-vpn
+    privacy-autonomy: closed-account-tel

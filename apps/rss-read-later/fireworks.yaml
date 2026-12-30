@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 12.6 MB sandboxed native Swift particle effects editor for macOS/iOS developers; off-domain with no
+    feed features.
+  summaryZh: 12.6 MB 原生沙盒 Swift 粒子特效编辑器，面向苹果开发者，不含 RSS 或稍后读功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

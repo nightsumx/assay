@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: Sandboxed 110MB Mac Catalyst Emby client with zero telemetry and LAN login, but Emby-locked and
+    paywalls full playback.
+  summaryZh: 110MB沙盒Mac Catalyst Emby客户端，零遥测支持局域网直连，但单生态绑定且完整播放需付费订阅。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: managed-av-pipeline
+    playback-fidelity: solid-hd-4k
+    theater-workflow: capable-daily-ui
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: local-commercial-or-sdk

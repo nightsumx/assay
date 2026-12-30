@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: false
   ssh-manager: false
+expert:
+  summary: 229 MB Electron xterm.js terminal built around JS/CSS plugins, hamstrung by sluggish input latency
+    and stalled maintenance.
+  summaryZh: 229 MB Electron 插件化终端，配置开放零遥测，但输入延迟明显且项目长期停滞。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: electron-xterm
+    perf-ceiling: heavy-sluggish
+    workflow-power: minimal-single-pane
+    protocol-standards: basic-vt
+    local-autonomy: plain-zero-tel

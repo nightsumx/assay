@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Sandboxed 36 MB native Swift disk-image creator for BlueSCSI, ZuluSCSI, and MiSTer
+    (.hda/.img/.vhd/.chd); niche retro scope, no USB flasher.
+  summaryZh: 36MB沙盒原生复古磁盘镜像工具，专攻BlueSCSI/MiSTer镜像生成转换；非现代USB刷写器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: reliable-scoped
+    power-workflow: clean-gui-workflow
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: closed-local-clean

@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: Supertag node graph with unmatched keyboard command-line power, undermined by a 706 MB Electron
+    shell, weak offline mode, and proprietary lock-in.
+  summaryZh: Supertag 节点图谱与键盘命令流极具威力，但 706 MB 体积庞大、强依赖联网云端且私有结构极难迁出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-locked-telemetry

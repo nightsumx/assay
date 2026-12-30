@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 183.9 MB native open-source port of the 2002 3D Mac sequel with arm64 and controller support,
+    offering a fixed single-player campaign.
+  summaryZh: 183.9 MB 原生开源重制 2002 经典 3D 续作，支持 arm64 与手柄，仅含固定单机关卡。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: heavy-or-classic
+    controls-craft: solid-controls
+    mod-standards: closed-or-fixed
+    offline-ownership: foss-zero-tel

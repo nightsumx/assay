@@ -1,5 +1,7 @@
 id: ai-workbenches
 name: AI Desktop Clients
+domain: AI & Data
+deepBenchmarked: true
 tagline: Local AI chat, LLM runners, and multi-agent desktop workbenches.
 capabilities:
   - id: byok
@@ -20,4 +22,152 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Background RAM with one open chat.
-domain: AI & Data
+expertDimensions:
+  - id: inference-arch
+    label: Model Architecture
+    shortLabel: Architecture
+    labelZh: 推理架构
+    description: Whether the client embeds a local Metal/MLX/GGUF inference engine, routes multi-provider BYOK
+      APIs, runs one modality, or wraps one vendor cloud.
+    descriptionZh: 区分内置本地 Metal/MLX/GGUF 推理引擎、多模型 BYOK 路由、单模态工具与单一厂商云套壳。
+    options:
+      - value: embedded-llm-engine
+        label: Embedded Metal/MLX/GGUF engine
+        shortLabel: Embedded LLM
+        labelZh: 内置MLX/GGUF引擎
+        shortLabelZh: 内置推理引擎
+        score: 3
+      - value: multi-provider-router
+        label: Multi-provider BYOK client
+        shortLabel: BYOK Router
+        labelZh: 多模型BYOK路由客户端
+        shortLabelZh: BYOK路由
+        score: 2
+      - value: single-modality-local
+        label: Single-modality local runner
+        shortLabel: Single-Modal
+        labelZh: 单模态本地语音或生图引擎
+        shortLabelZh: 单模态本地
+        score: 1
+      - value: vendor-cloud-wrapper
+        label: Single-vendor cloud shell
+        shortLabel: Cloud Locked
+        labelZh: 单一厂商云端套壳客户端
+        shortLabelZh: 单厂云套壳
+        score: 0
+  - id: scale-ceiling
+    label: Workload & Scale
+    shortLabel: Scale
+    labelZh: 负载上限
+    description: Real workload ceiling across Apple Silicon quantization/KV tuning, local vector RAG,
+      codebase-scale agents, batch jobs, or plain linear chat.
+    descriptionZh: 衡量底层量化与 KV 调优、本地向量 RAG、代码库级代理、批量处理与普通线性聊天的负载上限。
+    options:
+      - value: deep-engine-rag
+        label: Tunable engine, RAG, or repo
+        shortLabel: Engine / RAG
+        labelZh: 底层调优/本地RAG/代码库
+        shortLabelZh: 调优与RAG
+        score: 3
+      - value: multi-doc-session
+        label: Local docs, batch, or projects
+        shortLabel: Docs & Batch
+        labelZh: 多文档知识库或批量处理
+        shortLabelZh: 文档与批处理
+        score: 2
+      - value: linear-single
+        label: Linear chat or single-pass job
+        shortLabel: Linear / Basic
+        labelZh: 线性对话或单次任务流水线
+        shortLabelZh: 线性基础
+        score: 1
+  - id: power-workflow
+    label: Power Workflow
+    shortLabel: Workflow
+    labelZh: 极客效率
+    description: Daily power-user ergonomics from first-class CLI, local daemon servers, and macOS system
+      automation down to window-bound basic GUIs.
+    descriptionZh: 评估 CLI、本地守护服务与系统级自动化、全局热键工作流到基础窗口界面的操控效率。
+    options:
+      - value: cli-automation
+        label: CLI, local server, or OS hooks
+        shortLabel: CLI / Hooks
+        labelZh: CLI/服务与系统级编排
+        shortLabelZh: CLI与自动化
+        score: 3
+      - value: power-gui
+        label: Rich GUI, hotkeys & quick bar
+        shortLabel: Power GUI
+        labelZh: 全局快捷键与高效桌面工作流
+        shortLabelZh: 热键工作流
+        score: 2
+      - value: basic-window
+        label: Window-bound basic desktop UI
+        shortLabel: Basic GUI
+        labelZh: 常规窗口界面且自动化偏弱
+        shortLabelZh: 基础窗口
+        score: 1
+  - id: protocol-interop
+    label: Standards & Interop
+    shortLabel: Interop
+    labelZh: 协议生态
+    description: Adherence to open OpenAI/Anthropic APIs, GGUF/MLX weight standards, and Model Context Protocol
+      (MCP) tool interoperability.
+    descriptionZh: 评估对开放 OpenAI/Anthropic 接口、GGUF/MLX 权重标准及 MCP 工具生态的互通程度。
+    options:
+      - value: open-api-mcp
+        label: Open API/weights + MCP tools
+        shortLabel: Open API + MCP
+        labelZh: 开放API与MCP生态
+        shortLabelZh: 开放+MCP
+        score: 3
+      - value: open-api-no-mcp
+        label: Open API or weights, no MCP
+        shortLabel: Open API Only
+        labelZh: 开放API或权重无MCP
+        shortLabelZh: 仅开放API
+        score: 2
+      - value: partial-interop
+        label: MCP or BYOK, narrow scope
+        shortLabel: Scoped Interop
+        labelZh: 受限MCP连接器或单模态接口
+        shortLabelZh: 受限生态
+        score: 1
+      - value: siloed-minimal
+        label: Isolated GUI, no API or MCP
+        shortLabel: Siloed
+        labelZh: 封闭界面无API服务与MCP
+        shortLabelZh: 孤岛封闭
+        score: 0
+  - id: privacy-autonomy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线隐私
+    description: Local offline autonomy, account-free operation, and absence of bundled analytics or crash
+      telemetry SDKs verified in app bundles.
+    descriptionZh: 基于实测包内遥测 SDK、本地离线自治能力与是否强制登录账号评估隐私主权。
+    options:
+      - value: offline-zero-sdk
+        label: Offline local, zero telemetry
+        shortLabel: Offline Clean
+        labelZh: 纯本地离线且零遥测SDK
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: offline-crash-sdk
+        label: Offline local, crash SDK only
+        shortLabel: Crash SDK
+        labelZh: 本地离线含崩溃或轻度遥测
+        shortLabelZh: 含崩溃SDK
+        score: 2
+      - value: offline-analytics-sdk
+        label: Local data, analytics bundled
+        shortLabel: Analytics SDK
+        labelZh: 本地存储但内置行为分析SDK
+        shortLabelZh: 含分析SDK
+        score: 1
+      - value: cloud-account-locked
+        label: Account required & cloud data
+        shortLabel: Cloud Account
+        labelZh: 强制登录且对话托管在云端
+        shortLabelZh: 强制云账号
+        score: 0

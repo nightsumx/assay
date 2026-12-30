@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: 285 MB native Swift local Whisper/Parakeet batch transcriber with clean subtitle exports, limited to
+    audio STT with TelemetryDeck.
+  summaryZh: 285 MB 原生 Swift 本地语音转写工具，批量导出字幕顺手，但仅限音频转写且含 TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: single-modality-local
+    scale-ceiling: multi-doc-session
+    power-workflow: power-gui
+    protocol-interop: partial-interop
+    privacy-autonomy: offline-crash-sdk

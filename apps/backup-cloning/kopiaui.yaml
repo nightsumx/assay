@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: Apache-2.0 Go dedup/E2EE snapshot engine covering local, NAS, S3/B2, and rclone with full CLI; heavy
+    368 MB Electron UI.
+  summaryZh: Apache-2.0 去重加密快照引擎，通吃本地/NAS/S3 且带完整 CLI，代价是 368 MB Electron 壳。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: dedup-or-apfs
+    integrity-recovery: crypto-verified
+    automation-cli: full-auto-cli
+    destinations-format: multi-cloud-open
+    ownership-privacy: local-e2ee-clean

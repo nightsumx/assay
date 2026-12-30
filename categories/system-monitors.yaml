@@ -1,6 +1,7 @@
 id: system-monitors
 name: System & Battery Monitors
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: CPU/GPU/RAM sensors, battery charge limiters, and fan controllers.
 capabilities:
   - id: apple_silicon
@@ -21,3 +22,163 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU used by monitor itself
+expertDimensions:
+  - id: sensor-engine
+    label: Hardware Sensor Engine
+    shortLabel: Sensor Engine
+    labelZh: 底层传感引擎
+    description: Depth of hardware telemetry interfaces (SMC, IOReport, IOKit, Mach) and privileged actuator
+      control for fans or battery charging.
+    descriptionZh: 底层硬件传感接口（SMC/IOReport/IOKit/Mach）深度，以及风扇调速或电池限充的写入控制能力。
+    options:
+      - value: deep-hw-control
+        label: Deep SMC/IOReport + Control
+        shortLabel: SMC + Control
+        labelZh: 底层传感与SMC写入控制
+        shortLabelZh: 底层读写控制
+        score: 3
+      - value: deep-hw-readonly
+        label: Deep IOReport/IOKit Read-Only
+        shortLabel: Deep Read-Only
+        labelZh: 深度内核与传感器只读
+        shortLabelZh: 深度只读
+        score: 2
+      - value: basic-or-wrapper
+        label: Basic IOKit or CLI Wrapper
+        shortLabel: Basic/Wrapper
+        labelZh: 基础IOKit或单功能封装
+        shortLabelZh: 基础封装
+        score: 1
+      - value: non-system-tool
+        label: Off-Domain / Non-Monitor Engine
+        shortLabel: Off-Domain
+        labelZh: 非系统监控架构（跨品类）
+        shortLabelZh: 非监控类
+        score: 0
+  - id: sampling-efficiency
+    label: Overhead & Fidelity
+    shortLabel: Overhead/Fid
+    labelZh: 开销与保真
+    description: Observer polling efficiency, bundle leanness, and Apple Silicon per-core/wattage/thermal fidelity
+      without distorting workloads.
+    descriptionZh: 常驻采样开销、安装包轻量化程度，以及 Apple Silicon 大小核频率、功耗与温度保真度。
+    options:
+      - value: ultra-lean-pro
+        label: Ultra-Lean Native High Fidelity
+        shortLabel: Lean High-Fid
+        labelZh: 极轻原生高保真采样
+        shortLabelZh: 极轻高保真
+        score: 3
+      - value: balanced-native
+        label: Solid Native, Moderate Overhead
+        shortLabel: Balanced
+        labelZh: 原生可靠且开销可控
+        shortLabelZh: 均衡可控
+        score: 2
+      - value: narrow-or-heavy
+        label: Narrow Scope or Heavy Suite
+        shortLabel: Narrow/Heavy
+        labelZh: 指标受限或套件偏重
+        shortLabelZh: 受限偏重
+        score: 1
+      - value: bloated-or-offdomain
+        label: Electron Bloat or Non-Monitor
+        shortLabel: Bloat/Off-Dom
+        labelZh: Electron重壳或错类
+        shortLabelZh: 重壳或错类
+        score: 0
+  - id: workflow-control
+    label: Control & Workflow
+    shortLabel: Control/Flow
+    labelZh: 控制与工作流
+    description: "Daily ergonomics for power users: custom fan curves, charge/discharge rules, live menu bar HUDs,
+      and CLI or Shortcuts control."
+    descriptionZh: 重度用户日常操控：自定义风扇曲线、充放电规则、实时状态栏图表与 CLI/快捷指令自动化。
+    options:
+      - value: programmable-rules
+        label: Custom Curves, Rules & Scripts
+        shortLabel: Rules & CLI
+        labelZh: 自定义曲线规则与脚本
+        shortLabelZh: 规则自动化
+        score: 3
+      - value: rich-live-hud
+        label: Live Menu Bar / Diagnostics HUD
+        shortLabel: Live HUD
+        labelZh: 实时状态栏或深度诊断
+        shortLabelZh: 实时面板
+        score: 2
+      - value: passive-viewer
+        label: Passive Readout or Basic Alerts
+        shortLabel: Passive View
+        labelZh: 被动查看或基础阈值提醒
+        shortLabelZh: 被动查看
+        score: 1
+      - value: novelty-or-unrelated
+        label: Single-Sensor Novelty / Off-Dom
+        shortLabel: Novelty/Other
+        labelZh: 单点趣味读数或跨品类
+        shortLabelZh: 趣味或错类
+        score: 0
+  - id: interoperability
+    label: Export & Ecosystem
+    shortLabel: Export/Eco
+    labelZh: 导出与生态
+    description: Support for open CSV/diagnostic exports, CLI/Raycast/Shortcuts hooks, and multi-device hardware coverage.
+    descriptionZh: 标准 CSV/诊断报告导出、CLI/Raycast/快捷指令联动及多设备硬件覆盖能力。
+    options:
+      - value: open-export-ecosystem
+        label: Standard Export & Ecosystem
+        shortLabel: Export + Eco
+        labelZh: 标准导出与多端生态联动
+        shortLabelZh: 导出与生态
+        score: 3
+      - value: csv-or-cli-interchange
+        label: CSV Logging or CLI/Shortcuts
+        shortLabel: CSV / CLI
+        labelZh: 支持CSV日志或脚本接口
+        shortLabelZh: CSV/脚本
+        score: 2
+      - value: display-only-silo
+        label: UI Display Only, No Data Export
+        shortLabel: Display Only
+        labelZh: 仅界面展示无数据导出
+        shortLabelZh: 仅界面展示
+        score: 1
+      - value: vendor-locked-ecosystem
+        label: Proprietary External Device SDK
+        shortLabel: Vendor SDK
+        labelZh: 厂商封闭外设开发生态
+        shortLabelZh: 封闭外设
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与离线
+    description: Local-first offline autonomy, open-source transparency, absence of embedded telemetry SDKs, and
+      zero mandatory vendor accounts.
+    descriptionZh: 本地纯离线运行、开源透明度、是否零遥测 SDK，以及是否免账号登录。
+    options:
+      - value: oss-zero-telemetry
+        label: Open-Source & Zero Telemetry
+        shortLabel: OSS Zero-Tel
+        labelZh: 开源且零遥测纯本地
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-zero-telemetry
+        label: Offline Local & Zero Telemetry
+        shortLabel: Zero-Tel Local
+        labelZh: 纯本地闭源且零遥测
+        shortLabelZh: 闭源零遥测
+        score: 2
+      - value: crash-telemetry
+        label: Offline Core + Crash Reporting
+        shortLabel: Crash SDK
+        labelZh: 离线运行含崩溃上报SDK
+        shortLabelZh: 含崩溃上报
+        score: 1
+      - value: analytics-or-account
+        label: Analytics SDKs or Account Wall
+        shortLabel: Analytics/Acct
+        labelZh: 含行为分析SDK或账号墙
+        shortLabelZh: 分析或账号
+        score: 0

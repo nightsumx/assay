@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Chromium with capable vertical tabs, workspaces, and Sleeping Tabs, weighed down by a 956 MB binary,
+    Copilot bloat, and telemetry.
+  summaryZh: 侧栏标签与休眠标签体验扎实，但956MB重包体叠加Copilot冗余与重度微软遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: extreme-bloat
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: heavy-tel-or-gated

@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Full ODP/PPTX suite with offline local editing, Nextcloud sync, and zero telemetry, burdened by a
+    massive 1,460.2 MB CEF bundle.
+  summaryZh: 支持 ODP/PPTX 离线编辑与 Nextcloud 同步且零遥测，但 1,460.2 MB CEF 体积极其庞大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: canvas-web-suite
+    stage-fidelity: heavy-or-basic-output
+    workflow-craft: mouse-template-heavy
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-zero-telemetry

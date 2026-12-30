@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 82 MB Catalyst P2P proxy app notorious for routing third-party traffic over free peers; unsuitable as
+    a security or privacy VPN.
+  summaryZh: 82 MB Catalyst P2P 代理应用，免费层将用户带宽作为他人出口，不适合作为隐私安全 VPN。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tunnel-engine: p2p-proxy-or-admin
+    perf-footprint: bloated-or-proxy-lag
+    power-workflow: minimal-or-nonclient
+    open-standards: p2p-proxy-network
+    privacy-autonomy: proxy-peer-risk

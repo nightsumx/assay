@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 58 MB native menu bar telemetry flagship with deep SMC/IOReport sensors, fan rules, and zero
+    telemetry, though closed-source paid.
+  summaryZh: 58 MB 原生状态栏监控旗舰，全栈 SMC/IOReport 传感加风扇规则且零遥测，但闭源付费且体积偏大。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: programmable-rules
+    interoperability: open-export-ecosystem
+    privacy-autonomy: local-zero-telemetry

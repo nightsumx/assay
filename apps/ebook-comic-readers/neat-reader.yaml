@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Commercial 198.3 MB Electron EPUB reader with basic local viewing, but cloud sync and full highlight
+    export sit behind a paywall.
+  summaryZh: 198.3 MB Electron 商业 EPUB 阅读器，支持本地免费打开，但云同步与完整批注导出均需付费会员。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: web-or-studio-canvas
+    scale-fidelity: heavy-or-basic-ceiling
+    power-workflow: basic-or-paywalled
+    format-interop: open-standard-subset
+    data-ownership: local-with-friction

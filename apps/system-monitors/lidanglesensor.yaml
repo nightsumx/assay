@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 1.6 MB Apache-2.0 novelty utility reading the MacBook Hall-effect lid angle sensor via IOHID with
+    zero telemetry; not a system monitor.
+  summaryZh: 1.6 MB Apache-2.0 开源趣味工具，仅读取 MacBook 屏幕开合角传感器并配音效，非通用系统监控。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: basic-or-wrapper
+    sampling-efficiency: narrow-or-heavy
+    workflow-control: novelty-or-unrelated
+    interoperability: display-only-silo
+    privacy-autonomy: oss-zero-telemetry

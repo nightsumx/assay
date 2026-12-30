@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: Lightweight 32 MB Blender Foundation runner for benchmarking Apple Silicon Metal/Cycles GPU speed;
+    not an interactive 3D modeling or CAD editor.
+  summaryZh: 32 MB 官方 Cycles 跑分器，仅用于测试 Metal/CPU 渲染性能，不含交互式三维建模功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: non-modeling-tool
+    modeling-scale: no-3d-workload
+    parametric-scripting: not-cad-workflow
+    cad-interop: no-cad-interop
+    offline-sovereignty: local-with-caveats

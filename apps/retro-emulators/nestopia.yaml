@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: 4.6 MB legacy Cocoa port of Nestopia NES core; solid accuracy, but closed wrapper gates gamepad
+    features behind paid Enhancer.
+  summaryZh: 4.6MB旧版Cocoa Nestopia移植，NES精度尚可，但手柄等体验受限于付费插件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    emulation-engine: hle-or-legacy-port
+    fidelity-latency: high-compat
+    power-workflow: minimal-or-gated
+    standards-ecosystem: legacy-plugin-ecosystem
+    offline-sovereignty: closed-upsell-wrapper

@@ -15,3 +15,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: Closed-source 496 MB Electron workspace wrapper hosting 100+ web apps; handy profiles, but heavy
+    multi-tab RAM and no unified index.
+  summaryZh: 496MB闭源Electron网页聚合器，支持工作区与专注模式，但多标签极耗内存且无本地索引。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: webview-wrapper
+    scale-speed: no-local-index
+    power-workflow: basic-workflow
+    protocol-interop: bridged-api
+    privacy-ownership: cloud-exportable

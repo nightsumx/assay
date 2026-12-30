@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 33.2 MB sandboxed native archive browser/compressor with Quick Look, AES-256, and 20+ formats;
+    closed-source, no CLI.
+  summaryZh: 33.2 MB 沙盒原生归档管理器，免解压预览流畅、支持 20+ 格式与 AES-256，闭源且缺 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-multi-codec
+    scale-throughput: solid-streaming
+    workflow-ergonomics: cli-or-browse
+    format-standards: full-modern-rw
+    offline-privacy: closed-zero-telemetry

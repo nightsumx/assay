@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 101 MB Qt local audio-file deduplicator with zero telemetry or account wall, unrelated to
+    invoicing, accounting, or CRM.
+  summaryZh: 误归类的 101 MB Qt 本地音频去重工具，零遥测免账号，与开票、账务或 CRM 业务无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: local-open-clean

@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: Tiny 1 MB offline native utility solely for imposing PDF pages into printable booklets; zero
+    telemetry, no viewer or batch CLI.
+  summaryZh: 仅 1 MB 零遥测离线原生小工具，专注小册子拼版重排，不带阅读批注且仅支持单文件手动操作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: narrow-shim
+    fidelity-depth: minimal-util
+    batch-automation: gui-manual
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

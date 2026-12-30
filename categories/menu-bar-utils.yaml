@@ -1,6 +1,7 @@
 id: menu-bar-utils
 name: Menu Bar & Notch
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Menu bar organizers, notch shelves, and status utilities.
 capabilities:
   - id: hide_icons
@@ -21,3 +22,163 @@ metrics:
     unit: /s
     direction: lower-is-better
     description: Background timer wakeups while idle
+expertDimensions:
+  - id: os-architecture
+    label: OS Architecture
+    shortLabel: OS Arch
+    labelZh: 系统集成架构
+    description: How cleanly the app integrates with macOS frameworks versus relying on Accessibility hooks,
+      private APIs, or web runtimes.
+    descriptionZh: 评估应用是直调原生系统框架，还是依赖辅助权限钩子、私有接口或网页桌面引擎。
+    options:
+      - value: native-direct-api
+        label: Direct Native OS APIs
+        shortLabel: Direct Native
+        labelZh: 纯原生直调系统接口
+        shortLabelZh: 原生直调
+        score: 3
+      - value: native-hook-webview
+        label: Native + AX/Private/WebView
+        shortLabel: Native+Hook
+        labelZh: 原生依赖辅助权限或网页视图
+        shortLabelZh: 原生钩子
+        score: 2
+      - value: tauri-webview
+        label: WebView Hybrid Wrapper
+        shortLabel: WebView Hybrid
+        labelZh: 系统网页混合框架外壳
+        shortLabelZh: 混合网页
+        score: 1
+      - value: electron-runtime
+        label: Bundled Chromium / Electron
+        shortLabel: Electron
+        labelZh: 内置完整浏览器桌面引擎
+        shortLabelZh: 浏览器核
+        score: 0
+  - id: resident-footprint
+    label: Resident Footprint
+    shortLabel: Footprint
+    labelZh: 常驻轻量度
+    description: Always-on binary weight and memory discipline for a resident utility running alongside a dozen
+      other menu bar agents.
+    descriptionZh: 衡量全天候常驻菜单栏时的包体轻量度与内存控制纪律，避免拖累续航与内存。
+    options:
+      - value: micro-agent
+        label: Micro Native Agent (<10 MB)
+        shortLabel: Micro <10 MB
+        labelZh: 超轻原生微常驻进程
+        shortLabelZh: 超轻常驻
+        score: 3
+      - value: lean-native
+        label: Lean Native Agent (10–30 MB)
+        shortLabel: Lean 10–30 MB
+        labelZh: 轻量原生常驻面板
+        shortLabelZh: 轻量原生
+        score: 2
+      - value: heavy-resident
+        label: Heavy Bundle or Live WebView
+        shortLabel: Heavy/WebView
+        labelZh: 重型包体或常驻网页内核
+        shortLabelZh: 重型常驻
+        score: 1
+      - value: bloated-runtime
+        label: Bloated Runtime (>150 MB)
+        shortLabel: Bloated >150M
+        labelZh: 百兆以上臃肿常驻进程
+        shortLabelZh: 重度臃肿
+        score: 0
+  - id: workflow-control
+    label: Workflow & Automation
+    shortLabel: Automation
+    labelZh: 快捷自动化
+    description: Depth of keyboard-first ergonomics, global hotkeys, and scriptable automation via IPC, URL
+      schemes, or AppleScript.
+    descriptionZh: 考察全局热键、键盘检索以及通过脚本、URL 协议或本地通信实现自动化的深度。
+    options:
+      - value: scriptable-cli
+        label: Programmable / Script & IPC
+        shortLabel: Script & IPC
+        labelZh: 支持脚本协议与自动化编排
+        shortLabelZh: 可编程联动
+        score: 3
+      - value: keyboard-rich
+        label: Global Hotkeys & Keyboard Nav
+        shortLabel: Keyboard-First
+        labelZh: 全局热键与键盘快速检索
+        shortLabelZh: 键盘优先
+        score: 2
+      - value: mouse-configurable
+        label: Click / Hover & Rule Presets
+        shortLabel: Click/Presets
+        labelZh: 点击悬停与预设规则控制
+        shortLabelZh: 点击预设
+        score: 1
+      - value: single-click-only
+        label: Basic Single-Click or Passive
+        shortLabel: Basic Toggle
+        labelZh: 极简单击开关或纯状态展示
+        shortLabelZh: 极简单击
+        score: 0
+  - id: ecosystem-interop
+    label: Ecosystem & Interop
+    shortLabel: Interop
+    labelZh: 生态与兼容
+    description: Breadth of open protocols, standard macOS data stores, and multi-display compatibility versus
+      narrow or hardware-locked scope.
+    descriptionZh: 评估开放协议、标准系统数据互通及多屏刘海适配能力，区分通用工具与强绑定软件。
+    options:
+      - value: open-interop
+        label: Open Protocols & OS Stores
+        shortLabel: Open Interop
+        labelZh: 开放协议与标准系统数据互通
+        shortLabelZh: 开放互通
+        score: 3
+      - value: broad-mac-utility
+        label: Broad Multi-Display macOS
+        shortLabel: Broad macOS
+        labelZh: 通用多屏与全系统软件兼容
+        shortLabelZh: 通用兼容
+        score: 2
+      - value: narrow-scope
+        label: Narrow Scope or Notch Limits
+        shortLabel: Narrow Scope
+        labelZh: 单一功能或刘海兼容受限
+        shortLabelZh: 场景受限
+        score: 1
+      - value: vendor-hw-lock
+        label: Single-Vendor or Hardware Lock
+        shortLabel: Vendor/HW Lock
+        labelZh: 强绑定单一云商或特定硬件
+        shortLabelZh: 生态绑定
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与自治
+    description: Source auditability, offline local execution, and absence of bundled analytics or crash telemetry SDKs.
+    descriptionZh: 审视代码可审计性、纯本地离线运行能力以及是否静态内置分析或崩溃上报 SDK。
+    options:
+      - value: oss-zero-telemetry
+        label: Auditable OSS & Zero Telemetry
+        shortLabel: OSS Zero-Tel
+        labelZh: 开源可审计且零遥测追踪
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-zero-telemetry
+        label: Closed Local & Zero Telemetry
+        shortLabel: Local Zero-Tel
+        labelZh: 闭源纯本地且零遥测追踪
+        shortLabelZh: 本地零遥测
+        score: 2
+      - value: crash-or-cloud-tied
+        label: Crash SDK or Cloud Account
+        shortLabel: Crash/Cloud
+        labelZh: 含崩溃上报或依赖云账号
+        shortLabelZh: 上报/云依赖
+        score: 1
+      - value: analytics-bundled
+        label: Closed Source + Analytics SDK
+        shortLabel: Analytics SDK
+        labelZh: 闭源且内置行为分析追踪
+        shortLabelZh: 内嵌分析
+        score: 0

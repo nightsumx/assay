@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Massive 1.27 GB Electron messenger aggregator with recipe plugins and badges, weighed down by extreme
+    bloat, Sentry, and mandatory Franz login.
+  summaryZh: 高达 1.27 GB 的巨型 Electron 聊天聚合器，含 Sentry 且强绑 Franz 账号，臃肿且免费版频繁弹窗。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: electron-multi-app
+    resource-discipline: bloated-or-basic
+    workspace-workflow: solid-workspace
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: wrapper-account-wall

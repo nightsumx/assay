@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: 30 MB open-source voxel game engine (formerly Minetest) with Lua modding and SQLite worlds; pure
+    local OSS but miscategorized outside 3D CAD modeling.
+  summaryZh: 30 MB 开源体素游戏引擎（原 Minetest），纯本地开源但属跨类误入，并非三维建模工具。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: non-modeling-tool
+    modeling-scale: no-3d-workload
+    parametric-scripting: not-cad-workflow
+    cad-interop: no-cad-interop
+    offline-sovereignty: pure-local-oss

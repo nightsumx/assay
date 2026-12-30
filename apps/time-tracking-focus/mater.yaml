@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: true
+expert:
+  summary: Ultra-lean 1.5 MB MIT menu-bar Pomodoro timer with zero telemetry; strictly a countdown utility with
+    no history or export.
+  summaryZh: 仅1.5MB的MIT开源零遥测菜单栏番茄钟，极致轻巧但无任务记录、无历史统计也无导出。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tracking-engine: manual-timer
+    precision-efficiency: mid-overhead-or-scope
+    workflow-automation: basic-controls
+    interoperability: isolated-silo
+    data-sovereignty: local-zero-telemetry

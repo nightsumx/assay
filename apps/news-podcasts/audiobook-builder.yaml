@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: Lean 28 MB native Cocoa utility that joins local audio files into chaptered M4B audiobooks offline,
+    strictly a builder not a player.
+  summaryZh: 28 MB 原生离线有声书打包器，可将音频合成为带章节的 M4B，仅限制作不含播放订阅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-audio-dsp
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-first-zero-acct

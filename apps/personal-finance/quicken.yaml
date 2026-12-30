@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 244.3 MB native macOS wealth & tax suite with broad US bank feeds; enforces annual Quicken ID
+    subscription and ships Bugsnag telemetry.
+  summaryZh: 244 MB 原生老牌理财投资套件，北美银行直连强；强制年费账号墙、专有库且含 Bugsnag。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: full-ledger
+    financial-depth: multi-asset-pro
+    workflow-automation: rules-guided
+    interoperability: standard-io
+    data-sovereignty: gated-or-telemetry

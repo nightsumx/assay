@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Opinionated async project hub with Card Tables and Hill Charts, but its 588 MB Electron wrapper omits
+    Gantt/CPM and bundles Sentry.
+  summaryZh: 主打异步沟通与山丘图的极简协作工具，但 588 MB Electron 客户端无甘特排期且含 Sentry SDK。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: task-kanban-basic
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: basic-shortcuts
+    interoperability: limited-connectors
+    data-ownership: cloud-tracked-lockin

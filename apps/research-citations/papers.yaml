@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 521.3 MB Electron ReadCube reference manager with SmartCite and enhanced PDFs; mandatory account and
+    cloud-first lock-in.
+  summaryZh: 521.3 MB Electron 文献管理器，增强 PDF 与 SmartCite 体验尚可，但强制账号且云端锁死。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    core-architecture: cloud-electron-shell
+    scale-fidelity: medium-project-scale
+    academic-workflow: focused-daily-flow
+    standards-interop: walled-or-partial-interop
+    local-ownership: cloud-account-lock

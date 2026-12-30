@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Clean 65.7 MB native Finder volume mounter for Android MTP/ADB over USB or Wi-Fi with zero telemetry,
+    gating writes to paid Pro.
+  summaryZh: 65.7 MB 零遥测原生安卓访达挂载工具，支持 USB/Wi-Fi 直传 MTP/ADB，但免费版仅只读且无 iOS 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: device-ssh-direct
+    throughput-scale: solid-lan-usb
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: standard-partial-os
+    offline-privacy: local-zero-telemetry

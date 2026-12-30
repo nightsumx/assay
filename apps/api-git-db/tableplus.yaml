@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: true
   offline-local: true
+expert:
+  summary: Fast native multi-DB browser using C drivers with inline editing and SQL safe mode, gating multi-tab
+    use to $99; bundles Sentry.
+  summaryZh: 原生 C 驱动的多数据库浏览器，启动快且内联编辑顺滑，免费限两标签页，含 Sentry SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: high-throughput-lean
+    power-workflow: strong-gui-craft
+    protocol-interop: broad-open-standards
+    local-autonomy: local-telemetry-sub

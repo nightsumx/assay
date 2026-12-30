@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Offline-first Git-native API client storing plain .bru/YAML files with a strong bru CLI and zero
+    telemetry, held back by 539 MB Electron.
+  summaryZh: 纯文本 .bru 托管进 Git 的离线 API 客户端，CLI 与脚本成熟零遥测，唯独 539 MB Electron 偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: solid-managed-scale
+    debug-workflow: full-pro-automation
+    protocol-interop: multi-proto-open-std
+    local-autonomy: git-plain-zero-tel

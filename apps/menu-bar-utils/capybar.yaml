@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 1.4 MB zero-dependency MIT Swift menu bar hider with keyboard item search and VPN indicator; relies
+    on Accessibility permissions.
+  summaryZh: 1.4 MB 零依赖开源 Swift 菜单栏收纳工具，支持热键搜索隐藏项与零遥测，需授予辅助功能权限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: micro-agent
+    workflow-control: keyboard-rich
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: oss-zero-telemetry

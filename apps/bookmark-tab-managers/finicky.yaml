@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: MIT native link router using JS/TS rules for zero-click browser/profile dispatch and URL rewriting;
+    requires writing config code.
+  summaryZh: MIT 开源原生链接路由，用 JS/TS 规则实现多浏览器与配置无感分发，需手写配置。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: system-url-hook-engine
+    routing-scale: pro-rules-high-scale
+    workflow-automation: scriptable-system-workflow
+    browser-interop: multi-browser-open-std
+    ownership-privacy: local-clean-portable

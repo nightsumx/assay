@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Single-vendor 337 MB Electron desktop wrapper solely for Buildin.AI's cloud docs workspace; requires
+    vendor account and lacks SSB scope.
+  summaryZh: 337 MB Electron 单一服务套壳，强绑定 Buildin.AI 云端文档账号，不具备通用网页封装能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    wrapper-engine: single-site-wrapper
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: cloud-locked-service

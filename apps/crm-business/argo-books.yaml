@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Offline .NET bookkeeping and invoicing with AES-256 local files and 55 currencies, offset by a 301 MB
+    footprint and free-tier caps.
+  summaryZh: 离线 .NET 记账开票工具，支持本地加密与多币种及加美税表，但 301 MB 体积且免费版限额。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: smb-multi-currency
+    workflow-automation: structured-business-flow
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: local-first-caveat

@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: Cloud relational tables in 546 MB Electron with Sentry; strong views and APIs, but mandatory login
+    and no offline mode.
+  summaryZh: 546MB Electron 云端多维表格含 Sentry，视图强但强制登录且无法离线编辑。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    document-engine: basic-wrapper
+    scale-fidelity: medium-scale-solid
+    power-workflow: rich-gui-pro
+    format-interop: partial-or-proprietary
+    offline-privacy: cloud-account-wall

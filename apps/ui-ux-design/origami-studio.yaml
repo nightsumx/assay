@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Meta's free native CoreAnimation patch-based prototyper with deep physics and sensor logic, offline
+    zero-telemetry but weak handoff.
+  summaryZh: Meta 免费原生节点式交互原型器，物理动效与传感器极强且零遥测离线，但工程交付弱。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: solid-gui-shortcuts
+    format-interop: basic-export-silo
+    data-autonomy: local-clean-offline

@@ -1,7 +1,8 @@
 id: terminals
 name: Terminals
-tagline: macOS terminal emulators compared on GPU rendering, binary weight, and
-  idle footprint.
+domain: Dev & Code
+deepBenchmarked: true
+tagline: macOS terminal emulators compared on GPU rendering, binary weight, and idle footprint.
 capabilities:
   - id: gpu-accel
     label: GPU Rendered
@@ -24,4 +25,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to flush 100,000 lines of UTF-8 text.
-domain: Dev & Code
+expertDimensions:
+  - id: render-engine
+    label: Render Engine
+    shortLabel: Render Engine
+    labelZh: 渲染引擎
+    description: Underlying macOS glyph rendering and VT execution pipeline.
+    descriptionZh: 底层 macOS 字符栅格渲染与 VT 终端执行架构。
+    options:
+      - value: metal-wgpu
+        label: Native Metal / wgpu GPU
+        shortLabel: Metal / wgpu
+        labelZh: 原生 Metal/wgpu 渲染
+        shortLabelZh: 原生Metal
+        score: 3
+      - value: opengl-gpu
+        label: Native OpenGL GPU Grid
+        shortLabel: OpenGL GPU
+        labelZh: 原生 OpenGL GPU 渲染
+        shortLabelZh: OpenGL
+        score: 2
+      - value: cpu-toolkit
+        label: CPU / Qt / JVM / .NET
+        shortLabel: CPU / Toolkit
+        labelZh: CPU 或传统框架渲染
+        shortLabelZh: CPU/传统
+        score: 1
+      - value: electron-xterm
+        label: Electron + xterm.js Web
+        shortLabel: Electron Web
+        labelZh: Electron 网页套壳渲染
+        shortLabelZh: 网页套壳
+        score: 0
+  - id: perf-ceiling
+    label: Throughput & Latency
+    shortLabel: Throughput
+    labelZh: 吞吐与延迟
+    description: Real-world input latency, log-flood throughput, and memory discipline.
+    descriptionZh: 高频按键延迟、海量日志刷屏吞吐与内存占用控制。
+    options:
+      - value: low-latency-fast
+        label: Low-Latency High-Throughput
+        shortLabel: Ultra-Fast
+        labelZh: 极低延迟与高吞吐
+        shortLabelZh: 极速高吞吐
+        score: 3
+      - value: fast-with-overhead
+        label: Fast GPU / Heavier Stack
+        shortLabel: Fast + Heavy
+        labelZh: 流畅但框架或内存较重
+        shortLabelZh: 流畅略重
+        score: 2
+      - value: cpu-modest
+        label: CPU-Bound / Modest Scale
+        shortLabel: CPU Modest
+        labelZh: CPU 渲染大输出受限
+        shortLabelZh: CPU受限
+        score: 1
+      - value: heavy-sluggish
+        label: Heavy RAM / Input Lag
+        shortLabel: Heavy / Lag
+        labelZh: 高内存或明显输入延迟
+        shortLabelZh: 高占/延迟
+        score: 0
+  - id: workflow-power
+    label: Power Workflow
+    shortLabel: Workflow
+    labelZh: 工作流效率
+    description: Multiplexing, keyboard ergonomics, scripting APIs, and remote session ops.
+    descriptionZh: 分屏复用、键盘效率、脚本自动化 API 与远程会话管理能力。
+    options:
+      - value: programmable-power
+        label: Programmable / Deep Automation
+        shortLabel: Programmable
+        labelZh: 深度可编程与自动化工作流
+        shortLabelZh: 深度可编程
+        score: 3
+      - value: rich-multiplex-ops
+        label: Native Splits + SSH/Workspaces
+        shortLabel: Splits / Ops
+        labelZh: 原生分屏或完整 SSH 管理
+        shortLabelZh: 分屏/SSH
+        score: 2
+      - value: minimal-single-pane
+        label: Minimal / Relies on tmux
+        shortLabel: Minimal/tmux
+        labelZh: 精简轻量需配合 tmux
+        shortLabelZh: 需配tmux
+        score: 1
+      - value: novelty-bare
+        label: Novelty / Bare Single Window
+        shortLabel: Bare Novelty
+        labelZh: 娱乐向无分屏多标签
+        shortLabelZh: 无分屏标签
+        score: 0
+  - id: protocol-standards
+    label: VT & Protocols
+    shortLabel: Protocols
+    labelZh: 协议与标准
+    description: Support for TrueColor, ligatures, inline graphics, modern VT, and remote protocols.
+    descriptionZh: 真彩色、连字、终端内联图像协议、现代 VT 与远程协议兼容性。
+    options:
+      - value: full-modern-vt
+        label: Full VT + Inline Graphics
+        shortLabel: Full VT+Img
+        labelZh: 完整现代 VT 与内联图像
+        shortLabelZh: 满血VT+图
+        score: 3
+      - value: modern-vt-or-ext
+        label: Modern VT or Rich Remote Ops
+        shortLabel: VT / Remote
+        labelZh: 现代连字或丰富远程扩展
+        shortLabelZh: 连字/扩展
+        score: 2
+      - value: basic-vt
+        label: TrueColor Only / Partial VT
+        shortLabel: Basic VT
+        labelZh: 基础真彩缺连字或图像
+        shortLabelZh: 基础VT
+        score: 1
+      - value: legacy-vt
+        label: Legacy VT / Missing TrueColor
+        shortLabel: Legacy VT
+        labelZh: 老旧 VT 缺真彩或现代标准
+        shortLabelZh: 老旧VT
+        score: 0
+  - id: local-autonomy
+    label: Local & Privacy
+    shortLabel: Privacy/Own
+    labelZh: 本地与隐私
+    description: Plain-text config portability, telemetry hygiene, and zero cloud/account walls.
+    descriptionZh: 纯文本配置可迁移性、遥测 SDK 洁净度及无账号云端锁死。
+    options:
+      - value: plain-zero-tel
+        label: Plain Config / Zero Telemetry
+        shortLabel: Clean Local
+        labelZh: 纯文本配置且零遥测
+        shortLabelZh: 纯净本地
+        score: 3
+      - value: local-minor-caveat
+        label: Local-First / Minor Caveat
+        shortLabel: Local+Caveat
+        labelZh: 本地为主但含少量限制
+        shortLabelZh: 本地微瑕
+        score: 2
+      - value: telemetry-or-closed
+        label: Analytics SDK or Closed Store
+        shortLabel: Tel / Closed
+        labelZh: 含埋点遥测或闭源格式
+        shortLabelZh: 遥测/闭源
+        score: 1
+      - value: cloud-walled
+        label: Cloud-Tied / Account Friction
+        shortLabel: Cloud-Tied
+        labelZh: 云端绑定与账号付费墙
+        shortLabelZh: 云端强绑
+        score: 0

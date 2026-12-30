@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: Open-source 9.6 MB native menu bar monitor and trigger wrapping macOS tmutil; no independent backup
+    engine or verification.
+  summaryZh: 9.6 MB 开源原生 Time Machine 状态栏监控与启停外壳，完全依赖系统内置引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

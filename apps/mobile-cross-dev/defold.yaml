@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 284 MB JVM editor targeting a tiny zero-GC C++ mobile/HTML5 runtime with Wi-Fi hot-reload and CLI CI;
+    smaller ecosystem than Godot.
+  summaryZh: 284 MB JVM 编辑器配极轻量 C++ 移动端运行时，支持真机热更与 CLI 构建；插件生态小于 Godot。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: full-native-pipeline
+    debug-perf-ceiling: pro-grade-fidelity
+    dev-workflow: cli-automation-first
+    standards-interop: domain-standard
+    offline-autonomy: clean-local-oss

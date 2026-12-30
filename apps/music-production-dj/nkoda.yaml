@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Subscription DRM sheet-music viewer (342.6 MB) with AppCenter telemetry; requires login and locks
+    publisher scores.
+  summaryZh: 342.6 MB订阅制DRM乐谱阅读器，强绑账号且含AppCenter遥测，出版社乐谱不可导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-midi-engine: legacy-or-drm
+    timing-scale: heavy-or-dated
+    power-workflow: rigid-legacy
+    protocol-interop: walled-or-legacy
+    offline-autonomy: cloud-drm-tel

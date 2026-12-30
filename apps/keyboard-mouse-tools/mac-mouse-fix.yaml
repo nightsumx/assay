@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 14.9 MB native CGEventTap mouse utility bringing trackpad-grade click-and-drag gestures and smooth
+    scroll to any mouse; auditable source.
+  summaryZh: 14.9MB原生鼠标增强工具，将普通多键鼠标映射出触控板级拖拽手势与顺滑滚动，源码公开零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: per-app-or-layers
+    hardware-standards: universal-hid-or-std
+    privacy-config-ownership: zero-tel-auditable

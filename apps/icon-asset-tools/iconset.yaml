@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: 188.7 MB zero-telemetry offline SVG icon organizer with fast search and Figma/VS Code drag-drop;
+    trade-off is Electron memory weight.
+  summaryZh: 188.7 MB 零遥测离线 SVG 图标管理器，快搜且支持拖入 Figma/VS Code，代价是 Electron 体积偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: vector-catalog-engine
+    output-fidelity: fast-svg-multi-res
+    asset-workflow: pro-batch-pipeline
+    format-interop: open-multi-format
+    offline-privacy: pure-offline-zero-tel

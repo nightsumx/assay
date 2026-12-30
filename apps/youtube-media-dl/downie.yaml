@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: Sandboxed native Swift downloader pairing custom extractors, yt-dlp, and browser stream capture;
+    commercial license, no telemetry.
+  summaryZh: 原生沙盒下载器，结合自研解析、yt-dlp与浏览器抓流；付费闭源但零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: ytdlp-hybrid
+    media-fidelity: lossless-4k-subs
+    batch-workflow: full-batch-auto
+    site-codec-breadth: thousand-sites-open
+    local-autonomy: plain-sandbox-or-oss

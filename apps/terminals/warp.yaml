@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: false
   ssh-manager: false
+expert:
+  summary: 876 MB Rust Metal terminal adding command blocks and AI workflows, offset by huge disk/RAM weight,
+    Sentry, and closed cloud ties.
+  summaryZh: 876 MB Rust Metal 终端，主打命令块与 AI 工作流，但体积庞大、闭源且强绑云端与 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: fast-with-overhead
+    workflow-power: rich-multiplex-ops
+    protocol-standards: basic-vt
+    local-autonomy: cloud-walled

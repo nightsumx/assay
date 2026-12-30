@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: Off-domain 143.3 MB Flutter Buttplug.io hardware controller with Sentry SDK miscategorized here; zero
+    archive features.
+  summaryZh: 被误归入本类的 143.3 MB Flutter 硬件控制中心，内置 Sentry，不具备任何归档压缩能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: non-archiver
+    scale-throughput: no-archive-scale
+    workflow-ergonomics: no-archive-workflow
+    format-standards: no-archive-formats
+    offline-privacy: telemetry-sdk

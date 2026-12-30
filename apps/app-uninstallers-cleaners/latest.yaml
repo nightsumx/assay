@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Lean 6.9 MB free app update checker unifying Sparkle, App Store, and Homebrew release notes;
+    off-scope for disk or leftover cleaning.
+  summaryZh: 6.9MB轻量免费应用更新聚合器，统一检测Sparkle、商店与Brew更新；不具备磁盘或残留清理功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: vendor-or-adj
+    accuracy-safety: risky-or-noclean
+    power-workflow: structured-batch
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: zero-tel-free

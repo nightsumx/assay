@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: Lean 6.9 MB native CoreGraphics dimmer shading inactive windows across monitors with hotkeys and
+    AppleScript; no hardware DDC.
+  summaryZh: 6.9MB原生CoreGraphics多屏焦点压暗工具，支持快捷键与AppleScript且零遥测，无DDC。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: gpu-video-overlay
+    display-footprint: lean-native-daemon
+    workflow-automation: cli-presets-rules
+    hardware-standards: macos-media-apis
+    offline-privacy: closed-zero-telemetry

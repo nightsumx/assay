@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: Ultra-lean 0.9 MB native OSS utility extracting .xcodeproj build settings into clean .xcconfig files;
+    GUI-only.
+  summaryZh: 仅0.9MB的原生开源小工具，将Xcode工程构建项无损拆分为标准.xcconfig，仅支持GUI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: gui-single-task
+    format-ecosystem: standard-formats-interop
+    offline-privacy: airgap-open-local

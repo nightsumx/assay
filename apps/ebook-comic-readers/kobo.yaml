@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Aging 102.7 MB Qt storefront client for syncing Rakuten Kobo DRM purchases; mandates a Kobo account
+    with minimal desktop reading craft.
+  summaryZh: 102.7 MB 乐天 Kobo 官方 Qt 书城客户端，强制账号同步与专有 DRM 锁死，桌面阅读体验简陋。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    render-engine: storefront-drm-viewer
+    scale-fidelity: heavy-or-basic-ceiling
+    power-workflow: basic-or-paywalled
+    format-interop: walled-drm-ecosystem
+    data-ownership: drm-cloud-locked

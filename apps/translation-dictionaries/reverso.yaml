@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 79.5 MB sandboxed zero-telemetry native translator strong on real-world idiom context via Cmd+C+C,
+    but strictly cloud-dependent.
+  summaryZh: 79.5 MB 沙盒原生翻译器，零静态遥测且语境例句丰富，但全程依赖云端服务无离线核心。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: closed-ecosystem
+    offline-privacy: cloud-dependent

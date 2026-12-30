@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Commercial native VPN client with Sentry telemetry; misclassified here via name match and offers zero
+    web or blog publishing.
+  summaryZh: 商业原生 VPN 客户端（含 Sentry 遥测），因名称误归入建站类，无任何建站或博客功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    authoring-engine: not-site-engine
+    output-fidelity: no-web-output
+    power-workflow: no-publishing-flow
+    standards-interop: hosted-lockin-or-na
+    data-ownership: cloud-locked-or-na

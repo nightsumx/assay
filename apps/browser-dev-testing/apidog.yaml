@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 700 MB Electron all-in-one API design, mock, and CI testing suite; rich OpenAPI/gRPC coverage traded
+    for cloud login lock.
+  summaryZh: 700MB 全栈接口设计、Mock 与 CI 测试套件，协议覆盖全，但强绑云端账号且包体庞大。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: standard-import-export
+    local-autonomy: cloud-account-gated

@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: true
   offline_local: true
+expert:
+  summary: MIT-licensed Kubo IPFS node with live peer map and bandwidth charts, weighed down by a 738 MB
+    Electron shell for P2P networking.
+  summaryZh: MIT 开源 IPFS 本地节点与实时流量/节点图谱面板，协议开放但 738 MB Electron 壳开销极大。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: netext-protocol-node
+    diagnostic-depth: realtime-metering
+    pro-workflow: basic-or-heavy
+    standards-interop: open-pcap-protocols
+    offline-privacy: local-external-probes

@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 312 MB Electron responsive dev browser with synced viewports and deep WCAG/SEO audits; bundles Sentry
+    and requires login.
+  summaryZh: 312MB 旗舰响应式开发浏览器，多视口同步与 WCAG/SEO 审计极深，含 Sentry 遥测且需订阅登录。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: purpose-built-inspection-engine
+    scale-and-fidelity: high-scale-high-fidelity
+    automation-workflow: interactive-power-workflow
+    standards-interop: open-standards-and-extensible
+    local-autonomy: local-with-license-or-telemetry

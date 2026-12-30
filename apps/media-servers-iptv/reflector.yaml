@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Sandboxed 104MB native AirPlay, Cast, and Miracast receiver with multi-device recording and zero
+    telemetry, limited to mirroring.
+  summaryZh: 104MB沙盒原生多设备无线投屏接收与录制器，支持AirPlay/Cast/Miracast且零遥测，无片库功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: webview-or-receiver
+    playback-fidelity: basic-stream-mirror
+    theater-workflow: single-purpose-basic
+    protocol-interop: standard-iptv-cast
+    local-sovereignty: local-commercial-or-sdk

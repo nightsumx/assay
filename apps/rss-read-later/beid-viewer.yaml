@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 8.3 MB native Swift/Obj-C Belgian national eID smartcard viewer; off-domain utility with no RSS or
+    web reading.
+  summaryZh: 8.3 MB 原生比利时电子身份证读卡器，属跨界工具，无任何信息流或网页稍后读功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

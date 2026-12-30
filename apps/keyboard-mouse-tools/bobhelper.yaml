@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 27.6 MB single-app workaround solely for Bob Translate's macOS 15.0–15.1 Option-key bug; obsolete on
+    15.2+ and ships Firebase Analytics.
+  summaryZh: 27.6MB仅用于修复Bob在macOS 15.0–15.1快捷键故障的辅助包，15.2+已淘汰且内嵌Firebase分析。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: overlay-or-bridge
+    latency-footprint: heavy-native-suite
+    workflow-control: narrow-workaround
+    hardware-standards: single-vendor-locked
+    privacy-config-ownership: analytics-tracker-sdk

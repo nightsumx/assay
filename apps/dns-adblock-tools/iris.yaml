@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: false
   low_overhead: false
+expert:
+  summary: 82.9 MB Qt blue-light and display eye-care utility with zero telemetry; off-domain here with no DNS,
+    hosts, or ad-block capability.
+  summaryZh: 82.9MB Qt蓝光过滤与护眼调色软件，零遥测；属屏幕护眼工具，无DNS或广告拦截能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: local-zero-tel

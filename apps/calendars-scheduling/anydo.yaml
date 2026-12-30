@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 420 MB Electron to-do manager with a basic calendar tab bolted on; mouse-driven workflow, no open
+    CalDAV, and cloud-first lock-in.
+  summaryZh: 420MB Electron待办应用附带基础日历视图，鼠标操作偏重、不支持CalDAV且数据锁在云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: compact-menubar-or-basic
+    power-workflow: mouse-heavy-limited
+    protocol-interop: major-cloud-limited
+    data-privacy: cloud-account-clean

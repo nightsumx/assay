@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Enterprise contact-center softphone in a 622 MB Chromium CEF shell; miscategorized here and locked to
+    Genesys Cloud tenants.
+  summaryZh: 622 MB CEF 企业级云客服软电话客户端，误归入此类，强锁企业云租户且无网络分析功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: cloud-account-wall

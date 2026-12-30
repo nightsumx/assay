@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 29.5 MB native ad-hoc IT support console using link-based invites; locked behind a mandatory vendor
+    account and cloud relay.
+  summaryZh: 29.5 MB 原生临时技术支持控制台，链接邀请上手快但强制厂商账号与全程云中继。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: cloud-or-wrapper
+    throughput-latency: throttled-or-heavy
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: cloud-account-wall

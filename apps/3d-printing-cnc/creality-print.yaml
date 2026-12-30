@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: AGPL OrcaSlicer fork (410.3 MB) adding Creality K1/K2 LAN control and CFS presets; trails upstream
+    Orca and nudges Creality Cloud.
+  summaryZh: 创想三维基于 Orca 的 AGPL 分支（410.3 MB），适配 K1/K2 局域网直连，迭代滞后上游且强推云端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: downstream-cpp-fork
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: capable-gui
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: offline-cloud-nudge

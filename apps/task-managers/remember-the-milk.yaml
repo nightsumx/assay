@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Veteran cloud GTD with strong Smart List boolean search, iCal feeds, and zero static telemetry SDKs
+    inside a 260.5 MB Electron wrapper.
+  summaryZh: 老牌云端 GTD，布尔智能清单与重复语法成熟且无遥测 SDK，但 260.5 MB Electron 封装且强制云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: solid-quick-capture
+    interoperability: os-or-calendar-sync
+    ownership-privacy: cloud-or-telemetry

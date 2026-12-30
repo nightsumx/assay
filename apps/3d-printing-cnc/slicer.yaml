@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: "Off-domain miscategorization: Kitware VTK/ITK/Qt medical DICOM imaging suite (1,589 MB), not a 3D
+    printer slicer or CNC CAM app."
+  summaryZh: 错配条目：Kitware 医学影像 DICOM 平台（1.59 GB），并非 3D 打印切片或 CNC 刀路软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    slicing-engine: non-fabrication-tool
+    toolpath-fidelity: no-toolpath-gen
+    pro-workflow: non-fab-workflow
+    hardware-ecosystem: walled-or-non-fab
+    offline-autonomy: pure-local-clean

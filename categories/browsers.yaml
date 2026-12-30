@@ -1,7 +1,8 @@
 id: browsers
 name: Browsers
-tagline: Desktop web browsers evaluated on engine bloat, telemetry SDKs, and
-  idle RAM tax.
+domain: Browsers & Web
+deepBenchmarked: true
+tagline: Desktop web browsers evaluated on engine bloat, telemetry SDKs, and idle RAM tax.
 capabilities:
   - id: extensions
     label: Extensions
@@ -24,4 +25,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Total multi-process footprint with 20 standard tabs.
-domain: Browsers & Web
+expertDimensions:
+  - id: render-engine
+    label: Engine Architecture
+    shortLabel: Engine Arch
+    labelZh: 渲染引擎
+    description: Underlying rendering engine, process isolation, and native macOS UI integration.
+    descriptionZh: 底层渲染内核、多进程隔离机制与 macOS 原生界面架构。
+    options:
+      - value: native-webkit
+        label: Native WebKit + AppKit
+        shortLabel: Native WebKit
+        labelZh: 原生 WebKit 引擎
+        shortLabelZh: WebKit
+        score: 3
+      - value: independent-gecko
+        label: Independent Gecko Engine
+        shortLabel: Gecko
+        labelZh: 独立 Gecko 渲染内核
+        shortLabelZh: Gecko
+        score: 2
+      - value: chromium-blink
+        label: Full Chromium / Blink Engine
+        shortLabel: Blink/Chromium
+        labelZh: Blink 渲染内核
+        shortLabelZh: Blink
+        score: 2
+      - value: wrapped-shell
+        label: Restricted WKWebView / Electron
+        shortLabel: Wrapped Shell
+        labelZh: 受限 WebView/壳层
+        shortLabelZh: 受限壳层
+        score: 1
+  - id: resource-discipline
+    label: Resource Discipline
+    shortLabel: Efficiency
+    labelZh: 内存与续航
+    description: macOS memory footprint, Apple Silicon battery drain, and binary/updater bloat.
+    descriptionZh: macOS 内存占用、Apple Silicon 续航表现与后台体积冗余。
+    options:
+      - value: lean-efficient
+        label: Ultra-Lean & Battery Efficient
+        shortLabel: Lean & Cool
+        labelZh: 极致轻量且高续航
+        shortLabelZh: 轻量省电
+        score: 3
+      - value: balanced-footprint
+        label: Balanced Engine Footprint
+        shortLabel: Balanced
+        labelZh: 标准引擎均衡占用
+        shortLabelZh: 均衡可控
+        score: 2
+      - value: heavy-overhead
+        label: Heavy UI or Feature Suite Tax
+        shortLabel: Heavy Tax
+        labelZh: 重度界面或套件开销
+        shortLabelZh: 偏重耗电
+        score: 1
+      - value: extreme-bloat
+        label: ~1GB+ Bloat & Updater Tax
+        shortLabel: Heavy Bloat
+        labelZh: 超重体积与后台常驻
+        shortLabelZh: 极重冗余
+        score: 0
+  - id: tab-workspace-ux
+    label: Tab & Workspace UX
+    shortLabel: Workflow UX
+    labelZh: 标签工作流
+    description: Multi-workspace, vertical tabs, split view, command palette, and DevTools craft.
+    descriptionZh: 多工作区、侧栏标签、分屏、命令面板与开发者工具操控效率。
+    options:
+      - value: power-workspace
+        label: Command Palette + Workspaces
+        shortLabel: Power Suite
+        labelZh: 命令面板与多工作区
+        shortLabelZh: 重度工作流
+        score: 3
+      - value: pro-tabs-profiles
+        label: Vertical Tabs + Profiles + Dev
+        shortLabel: Vertical + Pro
+        labelZh: 侧栏标签与多配置文件
+        shortLabelZh: 进阶标签
+        score: 2
+      - value: classic-tab-strip
+        label: Classic Tabs + Profiles + Dev
+        shortLabel: Classic Tabs
+        labelZh: 传统标签与开发工具
+        shortLabelZh: 传统标签
+        score: 1
+      - value: minimal-restricted
+        label: Minimal or Stateless UX
+        shortLabel: Minimal UX
+        labelZh: 极简或无状态受限交互
+        shortLabelZh: 精简受限
+        score: 0
+  - id: web-ext-ecosystem
+    label: Web Compat & Ext
+    shortLabel: Web & Ext
+    labelZh: 兼容与扩展
+    description: Web standards fidelity, extension store breadth, and Manifest V2 adblock freedom.
+    descriptionZh: 网页标准兼容性、扩展商店广度与 Manifest V2 拦截自由度。
+    options:
+      - value: full-mv2-ecosystem
+        label: Full WebExtensions + MV2
+        shortLabel: Full + MV2
+        labelZh: 全量扩展且支持MV2
+        shortLabelZh: 全生态MV2
+        score: 3
+      - value: blink-mv3-store
+        label: Chrome Store (MV3-Constrained)
+        shortLabel: Blink MV3
+        labelZh: Chrome生态MV3受限
+        shortLabelZh: MV3受限
+        score: 2
+      - value: limited-ext-shim
+        label: Sparse or Shimmed Extensions
+        shortLabel: Limited Ext
+        labelZh: 扩展稀缺或兼容层受限
+        shortLabelZh: 扩展受限
+        score: 1
+      - value: no-extensions
+        label: No Extension Ecosystem
+        shortLabel: No Extensions
+        labelZh: 无第三方扩展生态支持
+        shortLabelZh: 无扩展
+        score: 0
+  - id: privacy-telemetry
+    label: Privacy & Telemetry
+    shortLabel: Privacy
+    labelZh: 隐私零遥测
+    description: Default telemetry discipline, anti-fingerprinting, and absence of account walls.
+    descriptionZh: 默认遥测克制度、防指纹保护及是否免账号本地自治。
+    options:
+      - value: hardened-zero-tel
+        label: Hardened OSS, Zero Telemetry
+        shortLabel: Zero Telemetry
+        labelZh: 开源加固且零遥测外联
+        shortLabelZh: 硬核零遥测
+        score: 3
+      - value: privacy-first
+        label: Local-First, Low/No Telemetry
+        shortLabel: Low Telemetry
+        labelZh: 本地优先且极低遥测
+        shortLabelZh: 低遥测
+        score: 2
+      - value: opt-out-telemetry
+        label: Default Telemetry / Embedded SDK
+        shortLabel: Opt-Out Tel
+        labelZh: 含默认遥测或埋点SDK
+        shortLabelZh: 含默认遥测
+        score: 1
+      - value: heavy-tel-or-gated
+        label: Heavy Ad-Tech or Account Wall
+        shortLabel: Tracked/Gated
+        labelZh: 重度遥测或强制账号墙
+        shortLabelZh: 遥测/账号墙
+        score: 0

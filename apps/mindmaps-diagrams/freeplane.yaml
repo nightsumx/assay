@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Keyboard-centric JVM mind mapper with open .mm XML, Groovy scripting, LaTeX, and 1k+ node scale,
+    despite dated Swing UI.
+  summaryZh: 极客向 JVM 导图神器，原生开放 .mm XML、Groovy 脚本与千节点流畅度，仅 Swing 界面复古。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: structured-tree-grid
+    scale-fluidity: high-density-fluid
+    power-workflow: keyboard-cli-script
+    format-interop: open-standards-rich
+    offline-ownership: local-first-open

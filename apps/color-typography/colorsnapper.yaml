@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 9.7 MB native macOS loupe picker supporting Display P3 and 30+ code formats; lacks built-in WCAG
+    checks and ships Bugsnag.
+  summaryZh: 9.7MB 原生放大镜拾色器，支持 P3 与 30 余种代码格式，缺 WCAG 检测且含 Bugsnag。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: pro-studio-grade
+    workflow-automation: scripted-auto-pro
+    format-interop: open-standards-rich
+    local-privacy: local-minor-compromise

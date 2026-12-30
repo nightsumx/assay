@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: 206 MB GPL-3.0 Swift flagship with Parakeet/Whisper/Nemotron, local Fluid-1 polish, FluidMeet
+    diarization, and Raycast local API.
+  summaryZh: 206 MB GPL-3.0 原生全能旗舰，多引擎离线识别配本地 Fluid-1 润色、会议分轨及本地 API。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: dictation-meetings-diarize
+    workflow-craft: programmable-power
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

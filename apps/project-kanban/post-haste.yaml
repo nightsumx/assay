@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Featherweight 8.4 MB native utility for stamping out media project folder templates on disk; fully
+    local, but not a Kanban or PM tracker.
+  summaryZh: 8.4 MB 原生本地目录模板生成器，零账号零追踪，但仅用于建文件夹而非任务看板或排期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: non-scheduler
+    scale-responsiveness: no-project-scale
+    power-workflow: template-only
+    interoperability: isolated-utility
+    data-ownership: local-first-autonomous

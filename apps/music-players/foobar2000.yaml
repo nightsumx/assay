@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Razor-light 27.4 MB native C++ engine with CoreAudio Exclusive output, ReplayGain, CUE/FLAC/APE/WV,
+    and zero telemetry, though fewer macOS plugins.
+  summaryZh: 27.4MB 极致轻量原生引擎，支持独占输出、CUE/全无损、DSP 与零遥测，但 macOS 插件生态弱于 Win 版。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: pro-dsp-scale
+    library-workflow: power-curator
+    formats-protocols: audiophile-universal
+    offline-autonomy: pure-local-clean

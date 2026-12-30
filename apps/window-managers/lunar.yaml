@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Adaptive DDC/CI and XDR display controller with sensor curves, BlackOut, and a full CLI; closed $23
+    Pro app shipping Sentry SDK.
+  summaryZh: 自适应 DDC/CI 与 XDR 亮度引擎，支持光线曲线、熄屏与完整 CLI；闭源 $23 且含 Sentry SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: deep-subsystem-api
+    daemon-efficiency: moderate-capable
+    power-ergonomics: scriptable-pro
+    config-interop: portable-open-eco
+    privacy-auditability: telemetry-sdk-present

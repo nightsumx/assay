@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Capable multi-protocol API and OpenAPI suite weighed down by a bloated 1.16 GB Electron bundle,
+    Sentry SDK, and Kong Cloud account push.
+  summaryZh: 多协议与 OpenAPI 功能齐备，但 1.16 GB 极度臃肿的 Electron 包体、Sentry 遥测及 Kong 云端强推劝退极客。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: extreme-bloat
+    debug-workflow: solid-script-workflow
+    protocol-interop: multi-proto-open-std
+    local-autonomy: cloud-nudged-lockin

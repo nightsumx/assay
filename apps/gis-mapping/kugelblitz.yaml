@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 194.3 MB native Apple Silicon 3D globe for Earth, Moon, and Mars using open tiles and SpaceMouse;
+    read-only atlas viewer.
+  summaryZh: 194.3 MB 原生三维行星地球仪，支持开源瓦片、本地相册定位与 SpaceMouse 漫游，仅限只读浏览。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: dedicated-geo-viewer
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: basic-gui-viewer
+    open-standards: focused-open-formats
+    offline-autonomy: local-online-tiles

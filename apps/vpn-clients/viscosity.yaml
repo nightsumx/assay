@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 85.3 MB zero-telemetry commercial OpenVPN client with split DNS, AppleScript hooks, and BYO configs;
+    paid, no WireGuard.
+  summaryZh: 85.3 MB 零遥测 OpenVPN 客户端，配分流 DNS 与脚本钩子，付费买断但不支持 WireGuard。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: legacy-ssl-ovpn
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: pro-routing-scripts
+    open-standards: byo-open-configs
+    privacy-autonomy: audited-or-clean

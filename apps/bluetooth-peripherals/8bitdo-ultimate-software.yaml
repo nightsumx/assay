@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Lighter 24.8 MB V1 native mapper for legacy 8BitDo controllers with onboard macros and curves, split
+    from newer V2 hardware.
+  summaryZh: 24.8MB旧款8BitDo手柄配置器，比V2轻巧四倍，但仅兼容旧型号且仅限图形手动设置。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: rich-hardware-cfg
+    automation-ergonomics: gui-click-manual
+    hardware-breadth: single-vendor-line
+    local-privacy: local-vendor-offline

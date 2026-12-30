@@ -14,3 +14,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: Built-in 7.8 MB macOS disk engine with APFS, RAID, fsck, DMG verify, and diskutil CLI; lacks raw
+    Linux/Pi image flashing and NTFS write.
+  summaryZh: 系统内置7.8MB原生磁盘引擎，APFS/RAID/fsck/DMG与diskutil完备；缺NTFS写与树莓派刷镜像。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    disk-io-engine: native-raw-block
+    write-integrity: verified-guarded
+    power-workflow: pro-scriptable-fast
+    format-fs-breadth: multi-fs-open-images
+    privacy-autonomy: oss-or-builtin-clean

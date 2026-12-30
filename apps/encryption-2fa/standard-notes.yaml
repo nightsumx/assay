@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Audited AGPL-3.0 E2EE notes vault with XChaCha20, offline mode, and lossless backups, held back by a
+    453 MB Electron shell.
+  summaryZh: 经审计的开源端到端加密笔记，支持离线、自建与无损导出，但 453 MB Electron 体积偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: heavy-runtime
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: documented-open-spec
+    privacy-autonomy: opt-cloud-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: macOS NURBS/SubD gold standard (1.94 GB .NET/Metal, 0 tel SDKs) with Grasshopper, Python, 40+
+    formats, and open .3dm perpetual licensing; heavy footprint.
+  summaryZh: macOS 工业级 NURBS 标杆，含 Grasshopper/Python 与 40+ 格式互通，永久买断零遥测但包体达 1.94 GB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: heavy-production
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: full-open-interop
+    offline-sovereignty: local-with-caveats

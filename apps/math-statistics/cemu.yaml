@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 27 MB open-source TI-84 Plus CE eZ80 emulator with built-in debugger, but requires a user-dumped
+    proprietary TI ROM to boot.
+  summaryZh: 27 MB 开源 TI-84 Plus CE 硬件仿真器，带调试器且零遥测，但必须自备专有 ROM 才能运行。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: standard-float-handheld
+    power-workflow: gui-interactive
+    standards-interop: legacy-calc-formats
+    offline-autonomy: offline-minor-caveat

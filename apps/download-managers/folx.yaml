@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 57.1 MB native macOS HTTP/FTP and BitTorrent client with zero telemetry, but smart throttling,
+    scheduling, and search sit behind Pro.
+  summaryZh: 57.1 MB 原生 macOS 多线程与 BT 下载器，零遥测但智能限速、定时任务与搜种需付费 Pro。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: solid-multi-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: multi-protocol-open
+    privacy-autonomy: closed-local-clean

@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: true
   multi_session: true
+expert:
+  summary: MIT open-source LAN remote strictly for Apple TV media control; 275.2 MB Electron footprint with zero
+    SSH, SFTP, or desktop ops.
+  summaryZh: MIT 开源 Apple TV 局域网遥控器，275.2 MB Electron 偏重且无 SSH/桌面控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-engine: cloud-or-wrapper
+    throughput-latency: throttled-or-heavy
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: direct-zero-telemetry

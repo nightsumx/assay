@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: MIT local-first developer GTD with time tracking, WebDAV sync, and deep two-way Jira/GitHub/CalDAV
+    integration; zero telemetry in 366.5 MB Electron.
+  summaryZh: MIT 开源本地优先开发者 GTD，深度双向同步 Jira/GitHub/CalDAV 且零遥测，仅 Electron 占 366.5 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: keyboard-nlp-pro
+    interoperability: open-standards-hub
+    ownership-privacy: local-zero-telemetry

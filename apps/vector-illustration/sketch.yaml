@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Flagship 187 MB AppKit/Metal macOS vector studio with open JSON .sketch files and rich plugins; ships
+    Bugsnag and subscription pricing.
+  summaryZh: 187MB原生AppKit/Metal矢量旗舰，开放JSON格式且插件极强，代价是订阅制并内嵌Bugsnag遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: gpu-native-vector
+    precision-scale: pro-artboard-scale
+    pro-workflow: deep-pro-ergonomics
+    format-interop: open-std-ecosystem
+    local-autonomy: local-with-nags-tel

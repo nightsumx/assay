@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 53.4 MB Qt SMC fan controller with direct RPM override and sensor curves across Macs; zero telemetry,
+    Pro gates presets.
+  summaryZh: 53.4 MB Qt 跨平台 SMC 风扇控制工具，支持直调转速与传感器曲线且零遥测，自定义预设需 Pro。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: balanced-native
+    workflow-control: programmable-rules
+    interoperability: csv-or-cli-interchange
+    privacy-autonomy: local-zero-telemetry

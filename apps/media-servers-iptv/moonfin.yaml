@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: GPL-3.0 Flutter multi-server client for Jellyfin/Emby/Plex with Seerr and Watch Parties, but bloated
+    at 418MB with Firebase GA.
+  summaryZh: GPL开源Flutter多服务端客户端，支持Seerr与同看但体积达418MB，且内嵌Firebase分析SDK。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: managed-av-pipeline
+    playback-fidelity: solid-hd-4k
+    theater-workflow: capable-daily-ui
+    protocol-interop: open-multi-protocol
+    local-sovereignty: telemetry-or-soft-cloud

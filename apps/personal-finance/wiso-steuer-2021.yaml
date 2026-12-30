@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 1.08 GB Qt legacy German ELSTER tax app for the 2021 tax year; massive single-year binary locked to
+    Buhl's proprietary file format.
+  summaryZh: 1.08 GB Qt 德国 2021 财年旧版 ELSTER 报税包，单年庞大专有格式且绑定 Buhl。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

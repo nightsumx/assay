@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: Lean 16.9 MB Swift SMC charge limiter with discharge rules, MagSafe LED, and Shortcuts, though
+    commercial and ships Sentry.
+  summaryZh: 16.9 MB 原生 SMC 充电限制器，支持放电规则、灯控与快捷指令，闭源且内置 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: programmable-rules
+    interoperability: csv-or-cli-interchange
+    privacy-autonomy: crash-telemetry

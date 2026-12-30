@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 202 MB native Swift MIT IPFS/ENS site publisher and reader with local Kubo storage; an off-domain
+    Web3 tool, not a crypto wallet.
+  summaryZh: 202 MB 原生 Swift IPFS/ENS 去中心化博客与订阅器，纯本地零遥测，但并非资产钱包。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: non-wallet-utility
+    tx-privacy-control: no-tx-control
+    power-workflow: narrow-utility
+    hw-standards: no-hw-interop
+    privacy-autonomy: open-sdk-or-notor

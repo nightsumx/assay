@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: Lightweight 32.8 MB RustDesk-derived remote desktop free for commercial use, but leans on vendor
+    relays with thinner tooling.
+  summaryZh: 32.8 MB 轻量 RustDesk 衍生远程桌面，免费可商用但默认依赖厂商中继且生态较薄。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: vendor-relay-no-acct

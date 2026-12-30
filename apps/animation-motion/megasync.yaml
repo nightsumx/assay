@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Misclassified 217 MB Qt cloud-storage sync client requiring a MEGA account; unrelated to animation or
+    motion graphics.
+  summaryZh: 被误归类的 217 MB Qt 网盘同步客户端，强绑定 MEGA 云端账号，与动画制作无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: account-or-cloud-gated

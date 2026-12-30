@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 25.2 MB native thermal engineering tool with full SMC/Apple Silicon sensors, Auto Boost curves, CSV
+    logs, and Shortcuts; ships Sentry.
+  summaryZh: 25.2 MB 原生温控工程利器，全传感器监测加多规则风扇曲线、CSV 与快捷指令，闭源且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: programmable-rules
+    interoperability: open-export-ecosystem
+    privacy-autonomy: crash-telemetry

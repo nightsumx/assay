@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Compact 45 MB C++/FLTK ham-radio digital modem DSP with XML-RPC macros and ADIF logs; dated UI and
+    unrelated to PCBs.
+  summaryZh: 45MB C++/FLTK业余无线电数字调制解调器，带XML-RPC宏与ADIF日志，界面老旧且非PCB工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: web-eda-or-dsp
+    design-signal-depth: deep-hw-capture
+    automation-workflow: rpc-macro-control
+    standards-interop: open-eda-hw-std
+    offline-sovereignty: airgapped-plain-clean

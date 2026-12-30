@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: true
+expert:
+  summary: 11.3 MB zero-telemetry selection action bar with 200+ plain YAML/JS extensions; mouse-selection
+    trigger limits pure-keyboard flow.
+  summaryZh: 11.3 MB 零遥测划词动作条，200+ 开放脚本扩展极强，但偏鼠标划词交互。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: pointer-or-menu
+    extensibility: rich-open-ecosystem
+    privacy-autonomy: zero-tel-open-local

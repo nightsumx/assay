@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: Native 10 MB daemon that strips .DS_Store and AppleDouble junk from external disks, not an audio or
+    photo media tagger.
+  summaryZh: 10 MB 原生外置盘 .DS_Store 与 AppleDouble 垃圾清理工具，并非音视频或照片标签编辑器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: no-tag-write
+    batch-scale: single-or-offdomain
+    automation-craft: manual-or-passive
+    format-standards: non-metadata-standard
+    local-autonomy: paid-offline-clean

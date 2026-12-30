@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Posit's Code-OSS polyglot IDE (2.1 GB Electron) uniting native Python/R kernels, big-table Data
+    Explorer, Quarto, and VS Code plugins.
+  summaryZh: Posit 打造的新一代双语数据科学 IDE（2.1 GB Electron），兼具 Python/R 内核、大表浏览器与 VS Code 生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    compute-engine: code-olap-engine
+    data-scale: multi-million-columnar
+    repro-automation: code-cli-repro
+    standards-interop: open-polyglot-ecosystem
+    local-sovereignty: offline-plain-files

@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: MIT-licensed Nostr client in Compose Multiplatform with local keys, multi-relay feeds, and zero
+    telemetry, at a heavy 425 MB JVM cost.
+  summaryZh: MIT 开源 Nostr 客户端，支持本地密钥与多中继流且零遥测，但 JVM 运行时体积高达 425 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: cross-platform-api
+    feed-throughput: smooth-multi-feed
+    power-workflow: shortcuts-multi-acct
+    protocol-openness: open-federated-multi
+    data-sovereignty: sovereign-zero-tel

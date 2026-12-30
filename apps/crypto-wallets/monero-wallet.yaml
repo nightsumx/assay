@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: 90 MB official BSD-3 Qt Monero GUI bundling a full/pruned monerod node, Tor/I2P, P2Pool, and
+    Ledger/Trezor support with zero telemetry.
+  summaryZh: 90 MB 官方开源 Qt 门罗钱包，内置全节点与 P2Pool、支持 Tor/I2P 及硬件签名，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: full-node-or-cbf
+    tx-privacy-control: protocol-privacy-lab
+    power-workflow: multisig-desktop
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: foss-tor-zero-tel

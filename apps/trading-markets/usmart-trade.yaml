@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Heavy 650 MB Electron retail broker desktop for HK/US/SG smart orders, offering limited workspace
+    power inside a single-broker silo.
+  summaryZh: 650MB Electron 港美新零售券商端，仅提供基础智能单，体积偏重且封闭于单一券商体系。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: basic-snapshot
+    pro-workflow: gui-click
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: cloud-clean

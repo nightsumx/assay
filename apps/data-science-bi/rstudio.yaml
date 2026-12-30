@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Battle-tested R data science IDE (1.91 GB Electron) with Quarto, Shiny, and CRAN depth; heavy bundle
+    and less Python-native than Positron.
+  summaryZh: 久经考验的 R 数据科学主力 IDE（1.91 GB Electron），Quarto/Shiny/CRAN 深度无敌，多语言弱于 Positron。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    compute-engine: code-olap-engine
+    data-scale: multi-million-columnar
+    repro-automation: code-cli-repro
+    standards-interop: open-polyglot-ecosystem
+    local-sovereignty: offline-plain-files

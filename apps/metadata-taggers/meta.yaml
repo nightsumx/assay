@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 22 MB native TagLib audio tagger with crisp macOS spreadsheet UX, regex transforms, and
+    MusicBrainz/Discogs; less scriptable than Yate.
+  summaryZh: 22 MB 原生 TagLib 音频标签器，界面精致、支持正则与在线刮削，但复杂动作链深度略逊于 Mp3tag 和 Yate。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: library-grade
+    automation-craft: template-batch
+    format-standards: broad-open-standards
+    local-autonomy: paid-offline-clean

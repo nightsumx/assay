@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 308 MB Electron AI mail-and-todo client for Gmail, Outlook, and IMAP; turns threads into tasks via
+    vendor cloud AI.
+  summaryZh: 308 MB Electron AI 邮件与待办客户端，支持主流邮箱与 IMAP，摘要与任务提取依赖云端 AI。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: online-or-bloated
+    triage-workflow: solid-desktop-flow
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

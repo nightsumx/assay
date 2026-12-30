@@ -1,6 +1,7 @@
 id: trading-markets
 name: Trading & Portfolios
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Charting platforms, stock/crypto terminals, and portfolio trackers.
 capabilities:
   - id: realtime_charts
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Smoothness across 4 live charts
+expertDimensions:
+  - id: market-engine
+    label: Market & Ledger Engine
+    shortLabel: Core Engine
+    labelZh: 交易账本内核
+    description: Underlying charting, order-routing, or double-entry portfolio ledger engine.
+    descriptionZh: 底层行情图表、撮合下单或复式投资组合账本引擎。
+    options:
+      - value: pro-engine
+        label: Pro Chart / Options / Ledger
+        shortLabel: Pro Engine
+        labelZh: 专业图表/期权/复式账本
+        shortLabelZh: 专业内核
+        score: 3
+      - value: broker-terminal
+        label: Single-Broker Trading Client
+        shortLabel: Broker Client
+        labelZh: 单一券商或交易所交易端
+        shortLabelZh: 券商终端
+        score: 2
+      - value: quote-viewer
+        label: Quote Ticker / News Viewer
+        shortLabel: Quote Viewer
+        labelZh: 轻量行情盯盘或资讯聚合
+        shortLabelZh: 轻量盯盘
+        score: 1
+      - value: non-market
+        label: No Market Engine / Off-Topic
+        shortLabel: Off-Topic
+        labelZh: 非金融交易或组合分析类
+        shortLabelZh: 非金融类
+        score: 0
+  - id: analytics-scale
+    label: Analytics & Depth
+    shortLabel: Depth & Math
+    labelZh: 分析深度上限
+    description: Fidelity of tax-lot XIRR math, options Greeks, Level 2 DOM, and multi-timeframe scale.
+    descriptionZh: 税批收益率计算、期权希腊值、逐笔盘口与多周期图表深度。
+    options:
+      - value: institutional-math
+        label: Exact XIRR / Greeks / Full DOM
+        shortLabel: Full Depth
+        labelZh: 精确税批/期权链/逐笔盘口
+        shortLabelZh: 全深度精度
+        score: 3
+      - value: active-retail
+        label: Multi-Market Charts & Core KPI
+        shortLabel: Active Retail
+        labelZh: 多周期K线与常规持仓收益
+        shortLabelZh: 常规零售级
+        score: 2
+      - value: basic-snapshot
+        label: Basic Quotes / Simple Retail
+        shortLabel: Basic Quotes
+        labelZh: 基础行情报价或简易下单端
+        shortLabelZh: 基础报价
+        score: 1
+      - value: no-analytics
+        label: No Financial Analytics
+        shortLabel: None
+        labelZh: 无行情图表或组合收益分析
+        shortLabelZh: 无金融分析
+        score: 0
+  - id: pro-workflow
+    label: Workflow & Automation
+    shortLabel: Pro Workflow
+    labelZh: 效率与自动化
+    description: Strategy scripting, hotkey execution, multi-monitor workspaces, and batch imports.
+    descriptionZh: 策略脚本、快捷键下单、多屏联动与批量账单自动导入。
+    options:
+      - value: script-multi
+        label: Scripting / API / Multi-Screen
+        shortLabel: Script + Multi
+        labelZh: 策略脚本/多屏联动或自动同步
+        shortLabelZh: 脚本+多屏
+        score: 3
+      - value: custom-workspace
+        label: Custom Layouts & Hotkeys
+        shortLabel: Custom UI
+        labelZh: 可定制布局与快捷下单导入
+        shortLabelZh: 定制工作区
+        score: 2
+      - value: gui-click
+        label: Fixed GUI / Passive Glance
+        shortLabel: Fixed GUI
+        labelZh: 固定界面点选或被动盯盘浏览
+        shortLabelZh: 固定点选
+        score: 1
+      - value: off-workflow
+        label: No Trading / Portfolio Flow
+        shortLabel: None
+        labelZh: 无交易执行或持仓管理流程
+        shortLabelZh: 无相关流程
+        score: 0
+  - id: ecosystem-interop
+    label: Broker & Data Interop
+    shortLabel: Interop
+    labelZh: 跨券商与生态
+    description: Multi-broker or multi-exchange connectivity, open data feeds, and standard formats.
+    descriptionZh: 跨券商与多交易所聚合、开放数据源、插件生态与标准格式。
+    options:
+      - value: broker-agnostic
+        label: Broker-Agnostic / Multi-Venue
+        shortLabel: Multi-Venue
+        labelZh: 跨券商/多所聚合与开放数据
+        shortLabelZh: 跨平台开放
+        score: 3
+      - value: multi-broker-api
+        label: Regional Hub / Official API
+        shortLabel: Hub / API
+        labelZh: 区域多券商接入或官方API
+        shortLabelZh: 多接入/API
+        score: 2
+      - value: single-venue-silo
+        label: Single-Broker / Read-Only
+        shortLabel: Single Silo
+        labelZh: 绑定单一券商或只读行情端
+        shortLabelZh: 单一封闭
+        score: 1
+      - value: no-interop
+        label: No Market Interoperability
+        shortLabel: No Interop
+        labelZh: 非金融生态且无市场数据互通
+        shortLabelZh: 无市场互通
+        score: 0
+  - id: data-sovereignty
+    label: Local Data & Privacy
+    shortLabel: Local Privacy
+    labelZh: 本地与隐私
+    description: Local-first ledger ownership, offline access, telemetry SDKs, and clean exit export.
+    descriptionZh: 本地优先存储、离线可用性、遥测SDK与无损导出主权。
+    options:
+      - value: local-first-clean
+        label: Local-First / No Account / Clean
+        shortLabel: Local-First
+        labelZh: 纯本地账本、免账号且零遥测
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-workspace
+        label: Local Config / Zero Tel SDK
+        shortLabel: Local Clean
+        labelZh: 本地策略或配置且无遥测SDK
+        shortLabelZh: 本地无追踪
+        score: 2
+      - value: cloud-clean
+        label: Cloud Account / Zero Tel SDK
+        shortLabel: Cloud Clean
+        labelZh: 依赖云端账户但未检出遥测SDK
+        shortLabelZh: 云端无SDK
+        score: 1
+      - value: tracked-locked
+        label: Cloud + Telemetry / Locked
+        shortLabel: Tracked/Locked
+        labelZh: 云端锁死或含第三方遥测SDK
+        shortLabelZh: 遥测或锁死
+        score: 0

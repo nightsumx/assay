@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: true
   menubar_agent: true
+expert:
+  summary: 26.2 MB MIT-licensed sandboxed Apple Vision screenshot OCR with zero telemetry and CLI/Shortcuts
+    hooks; text extraction only, no MT.
+  summaryZh: 26.2 MB MIT 开源沙盒菜单栏 OCR，原生调用 Apple Vision 零遥测且支持自动化，但仅提字不翻译。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: instant-system-wide
+    format-interop: macos-system-interop
+    offline-privacy: offline-clean

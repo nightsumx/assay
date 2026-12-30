@@ -14,3 +14,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: Built-in 5.7 MB Swift Intents runner with CLI access, but sandboxed and missing native macOS
+    background event triggers.
+  summaryZh: 系统内置5.7MB原生指令引擎支持CLI，但受沙盒限制且缺后台事件自动触发。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: manual-or-heavy-lag
+    scripting-power: visual-or-macro-vars
+    interop-standards: exportable-integrations
+    local-autonomy: platform-tied-hybrid

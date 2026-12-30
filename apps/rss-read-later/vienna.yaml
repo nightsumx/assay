@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: false
   keyboard_nav: false
+expert:
+  summary: 23.1 MB native Cocoa/SQLite RSS/Atom/JSON Feed reader with Smart Folders, OPML, and Open Reader sync;
+    no Reader View.
+  summaryZh: 23.1 MB 原生老牌 SQLite 阅读器，智能分组与 Open Reader 同步扎实，缺内置全文提取。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: native-parser-sqlite
+    article-fidelity: summary-or-scoped
+    triage-workflow: keyboard-rules-smart
+    feed-standards: open-reader-opml
+    offline-autonomy: local-archive-zero-account

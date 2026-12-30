@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Auditable 48.2 MB GPL-3.0 native Shadowsocks menu-bar client with zero telemetry, capped by PAC-only
+    single-protocol routing.
+  summaryZh: 48.2 MB 开源原生 Shadowsocks 菜单栏工具，零遥测但仅支持单协议与传统 PAC 分流。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: sysproxy-pac-only
+    routing-ceiling: basic-app-or-pac
+    automation-craft: menubar-basic
+    protocol-interop: legacy-single-proto
+    privacy-auditability: oss-zero-telemetry

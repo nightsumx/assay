@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 132 MB sandboxed Swift Apple-ecosystem voice tool with basic offline ASR, but subscription-gated
+    cloud polish plus PostHog/Sentry.
+  summaryZh: 132 MB 苹果生态语音笔记与听写，核心润色绑定付费云端订阅，且内置 PostHog 与 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: hybrid-cloud-capture
+    capture-scale: fast-native-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: hybrid-saas-integrations
+    privacy-autonomy: account-hybrid-cloud

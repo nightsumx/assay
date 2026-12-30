@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: Off-domain 397.3 MB sandboxed AGPL-3.0 Arknights game automation tool using OCR/ADB; unrelated to
+    journaling or habits.
+  summaryZh: 错配分类的 397.3 MB 开源明日方舟游戏自动化助手，沙盒运行但与日记习惯毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: local-offline-clean

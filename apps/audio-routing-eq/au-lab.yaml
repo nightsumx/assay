@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Free 8.6 MB Apple CoreAudio mixer hosting arbitrary AU plugins cleanly, though dated UI needs a
+    virtual driver for system audio.
+  summaryZh: 苹果免费 8.6 MB 原生 AU 宿主混音台，零遥测低延迟，但需搭配虚拟声卡才能处理系统音频。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: manual-windowed
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: offline-open-clean

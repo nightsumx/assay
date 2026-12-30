@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: 162.5 MB native 64-bit DAW with AU/VST3/CLAP, ReaScript (Lua/Python), and plain-text .rpp projects;
+    austere UI demands setup.
+  summaryZh: 162.5 MB 原生 64 位专业 DAW，全插件支持加 ReaScript 脚本与纯文本工程，默认界面简陋需折腾。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: realtime-multitrack-dsp
+    session-scale: uncapped-pro-scale
+    workflow-automation: scriptable-pro-workflow
+    plugins-standards: open-pro-ecosystem
+    ownership-autonomy: local-plain-offline

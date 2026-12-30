@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: 584 MB Electron companion locked to Ledger hardware and cloud APIs, pairing closed firmware with
+    commercial swap upsells.
+  summaryZh: 584 MB Electron 伴侣端，仅限 Ledger 闭源固件硬件并重度依赖厂商云接口与商业导流。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    node-engine: vendor-cloud-api
+    tx-privacy-control: basic-auto-tx
+    power-workflow: consumer-companion
+    hw-standards: single-vendor-hw
+    privacy-autonomy: closed-vendor-stack

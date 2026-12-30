@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Sandboxed 36 MB native GUI managing FIDO2.1/CTAP2 hardware security keys locally; standard-compliant
+    but zero network defense.
+  summaryZh: 36 MB 沙盒原生 FIDO2.1/CTAP2 硬件密钥管理工具，纯本地遵循开放标准，但不涉及网络防护。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: app-scope-tool
+    enforcement-depth: narrow-surface
+    ops-workflow: lean-native-gui
+    open-standards: open-protocols
+    local-autonomy: local-closed

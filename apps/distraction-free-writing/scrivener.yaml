@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Flagship 220 MB native macOS book studio with binder, snapshots, and multi-format compiler, zero
+    telemetry, stored in proprietary .scriv bundles.
+  summaryZh: 220 MB 原生长文书稿标杆，零遥测离线且大纲快照与多格式编译完备，唯一妥协是专有 .scriv 项目包。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: native-manuscript
+    manuscript-scale: book-length-pro
+    writing-workflow: full-studio
+    publishing-interop: press-ready-multi
+    local-ownership: local-pkg-offline

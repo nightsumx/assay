@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Misclassified Flutter remote clipboard sync utility (61 MB, sandboxed); completely unrelated to
+    animation or motion design.
+  summaryZh: 被误归类的远程剪贴板同步工具，61 MB Flutter 沙盒包，与动画及动态设计毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: closed-local-offline

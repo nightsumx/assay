@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: true
+expert:
+  summary: GPL-3.0 desktop Gantt and PERT scheduler storing plain .gan XML files with MS Project import/export,
+    held back by a dated Java UI.
+  summaryZh: GPL-3.0 开源离线甘特与 PERT 排期工具，纯本地 XML 且兼容 MS Project，唯 Java 界面偏旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    scheduling-engine: cpm-resource
+    scale-responsiveness: local-heavy-or-small
+    power-workflow: basic-shortcuts
+    interoperability: open-pm-standards
+    data-ownership: local-first-autonomous

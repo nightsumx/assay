@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Local-first associative Plex graph scaling to tens of thousands of thoughts offline, paired with a
+    579 MB Electron shell and proprietary link topology.
+  summaryZh: 可离线承载数万节点的联想式网状图谱老牌工具，但 579 MB 运行时偏重且私有网状拓扑导出会丢失。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: fast-large-vault
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: local-db-or-e2ee

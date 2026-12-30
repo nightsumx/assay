@@ -1,6 +1,7 @@
 id: cloud-storage-sync
 name: Cloud Drives & Sync
 domain: Security & Network
+deepBenchmarked: true
 tagline: Cloud storage clients, P2P folder sync, and WebDAV/S3 mounters.
 capabilities:
   - id: file_provider
@@ -21,3 +22,160 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Resident memory watching 50k files
+expertDimensions:
+  - id: sync-engine
+    label: Sync & FS Engine
+    shortLabel: Sync Engine
+    labelZh: 同步架构
+    description: Underlying file sync engine, block-delta transfer, and macOS File Provider virtual drive integration.
+    descriptionZh: 底层文件同步引擎、块级差分传输与 macOS File Provider 虚拟盘集成能力。
+    options:
+      - value: block-delta
+        label: Block-Delta Sync Engine
+        shortLabel: Block-Delta
+        labelZh: 块级差分同步引擎
+        shortLabelZh: 块级差分
+        score: 3
+      - value: native-fp-sync
+        label: File Provider / API Sync
+        shortLabel: FP / API Sync
+        labelZh: 虚拟盘或整文件同步
+        shortLabelZh: 虚拟盘/同步
+        score: 2
+      - value: basic-wrapper
+        label: Basic Transfer / Helper
+        shortLabel: Basic / Helper
+        labelZh: 基础传输或辅助工具
+        shortLabelZh: 基础/辅助
+        score: 1
+      - value: no-sync-engine
+        label: No File Sync Engine
+        shortLabel: No Sync
+        labelZh: 无文件同步引擎
+        shortLabelZh: 无同步引擎
+        score: 0
+  - id: scale-throughput
+    label: Scale & Throughput
+    shortLabel: Throughput
+    labelZh: 大文件吞吐
+    description: Throughput on huge folders and multi-GB files, LAN speed, and memory or throttling discipline.
+    descriptionZh: 大目录与大文件同步吞吐、局域网满速能力及内存与限速克制度。
+    options:
+      - value: line-rate-scale
+        label: Line-Rate & Huge-Tree Scale
+        shortLabel: Line-Rate
+        labelZh: 大目录满速低占用
+        shortLabelZh: 满速大目录
+        score: 3
+      - value: steady-mainstream
+        label: Solid Mainstream Throughput
+        shortLabel: Mainstream
+        labelZh: 主流稳定传输吞吐
+        shortLabelZh: 主流吞吐
+        score: 2
+      - value: constrained-overhead
+        label: Heavy Overhead / Slow Sync
+        shortLabel: Slow / Heavy
+        labelZh: 高内存占用或同步偏慢
+        shortLabelZh: 偏慢/重占用
+        score: 1
+      - value: throttled-or-na
+        label: Paywall-Throttled / Off-Domain
+        shortLabel: Throttled/N/A
+        labelZh: 强限速或非传输类应用
+        shortLabelZh: 强限速/无关
+        score: 0
+  - id: power-controls
+    label: Rules & Automation
+    shortLabel: Power Rules
+    labelZh: 规则自动化
+    description: Granular ignore patterns, conflict policies, multi-direction sync jobs, CLI, and scripting hooks.
+    descriptionZh: 忽略规则、冲突策略、单双向同步任务及 CLI/脚本自动化操控深度。
+    options:
+      - value: cli-rules-pro
+        label: CLI, Filters & Sync Modes
+        shortLabel: CLI + Rules
+        labelZh: 支持CLI与精细同步规则
+        shortLabelZh: CLI+细规则
+        score: 3
+      - value: selective-gui
+        label: Selective Sync & Versioning
+        shortLabel: Selective GUI
+        labelZh: 图形选择同步与版本管理
+        shortLabelZh: 选择同步
+        score: 2
+      - value: basic-gui
+        label: Basic Mount / Minimal Controls
+        shortLabel: Basic GUI
+        labelZh: 基础挂载或极简操控
+        shortLabelZh: 基础操控
+        score: 1
+      - value: no-sync-controls
+        label: No File Sync Controls
+        shortLabel: No Controls
+        labelZh: 无文件同步控制能力
+        shortLabelZh: 无同步控制
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Interop
+    shortLabel: Protocols
+    labelZh: 协议互通
+    description: Support for open protocols like S3, SFTP, WebDAV, or open P2P versus closed single-vendor gardens.
+    descriptionZh: 对 S3/SFTP/WebDAV/开放 P2P 等标准协议与多后端的互通能力。
+    options:
+      - value: open-multi-proto
+        label: Open Protocols / Multi-Backend
+        shortLabel: Open Multi
+        labelZh: 开放协议与多后端互通
+        shortLabelZh: 开放多协议
+        score: 3
+      - value: multi-or-selfhost
+        label: Multi-Cloud / Self-Hostable
+        shortLabel: Multi/SelfHost
+        labelZh: 多云聚合或支持自托管
+        shortLabelZh: 多云/自托管
+        score: 2
+      - value: vendor-api-eco
+        label: Single Vendor w/ Open API
+        shortLabel: Vendor + API
+        labelZh: 单一厂商但开放API生态
+        shortLabelZh: 单厂商+API
+        score: 1
+      - value: walled-garden
+        label: Closed Single-Vendor Garden
+        shortLabel: Walled Garden
+        labelZh: 封闭单一厂商围墙生态
+        shortLabelZh: 封闭围墙
+        score: 0
+  - id: privacy-sovereignty
+    label: Privacy & Ownership
+    shortLabel: Ownership
+    labelZh: 数据主权
+    description: Zero-cloud self-hosting, true client-side zero-knowledge E2EE, offline autonomy, and telemetry
+      discipline.
+    descriptionZh: 无云端依赖的本地/自托管、客户端零知识加密、离线自主与遥测克制度。
+    options:
+      - value: local-p2p-zero-cloud
+        label: Zero-Cloud P2P / Local / BYO
+        shortLabel: Zero-Cloud
+        labelZh: 无云端本地或自托管零遥测
+        shortLabelZh: 无云/自托管
+        score: 3
+      - value: e2ee-or-byo-cloud
+        label: Zero-Knowledge E2EE / Hybrid
+        shortLabel: E2EE / Hybrid
+        labelZh: 零知识加密或混合自主
+        shortLabelZh: 零知识/混合
+        score: 2
+      - value: standard-cloud
+        label: Vendor Cloud (Non-E2EE)
+        shortLabel: Vendor Cloud
+        labelZh: 常规商业云且非零知识
+        shortLabelZh: 常规商业云
+        score: 1
+      - value: scanned-walled-cloud
+        label: Content-Scanned / High Lock-in
+        shortLabel: Scanned Cloud
+        labelZh: 服务端审查与强账号绑定
+        shortLabelZh: 审查云风险
+        score: 0

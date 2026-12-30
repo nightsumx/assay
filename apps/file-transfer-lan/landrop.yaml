@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: Lean 25.5 MB BSD-3-Clause Qt AirDrop alternative with zero-telemetry encrypted LAN transfer across
+    all 5 OSes, though minimal UX.
+  summaryZh: 25.5 MB 轻量 BSD 开源 Qt 跨平台局域网加密快传，全端覆盖零遥测，但无网页接收与高级批处理功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: lan-e2e-direct
+    throughput-scale: solid-lan-usb
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: open-all-os
+    offline-privacy: oss-offline-clean

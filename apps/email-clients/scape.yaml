@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 641 MB sandboxed Electron AI client pairing Gmail/Outlook triage with meeting context; bundles Sentry
+    and lacks generic IMAP.
+  summaryZh: 641 MB Electron AI 邮件端，结合会议上下文起草并含 Sentry，无通用 IMAP。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: online-or-bloated
+    triage-workflow: keyboard-power-triage
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

@@ -1,6 +1,7 @@
 id: app-uninstallers-cleaners
 name: Cleaners & Disk Space
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: App uninstallers, leftover cleaners, and disk space visualizers.
 capabilities:
   - id: deep_uninstall
@@ -21,3 +22,159 @@ metrics:
     unit: s
     direction: lower-is-better
     description: Time to index 500 GB APFS volume
+expertDimensions:
+  - id: cleanup-engine
+    label: Scan & Cleanup Engine
+    shortLabel: Scan Engine
+    labelZh: 扫描清理引擎
+    description: Depth of filesystem, APFS snapshot, and macOS subsystem inspection.
+    descriptionZh: 底层文件系统、APFS 快照与 macOS 系统级探测深度。
+    options:
+      - value: apfs-system
+        label: APFS & System-Level Scan
+        shortLabel: APFS System
+        labelZh: APFS与系统级深度扫描
+        shortLabelZh: APFS深度
+        score: 3
+      - value: full-user-hash
+        label: Full Disk, Library or Hash
+        shortLabel: Full / Hash
+        labelZh: 全盘库残留或哈希引擎
+        shortLabelZh: 全盘或哈希
+        score: 2
+      - value: scoped-pkg-cache
+        label: Scoped Cache or Pkg Wrapper
+        shortLabel: Scoped / Pkg
+        labelZh: 定向缓存或包管理封装
+        shortLabelZh: 定向或包管
+        score: 1
+      - value: vendor-or-adj
+        label: Single-Vendor or Non-Cleaner
+        shortLabel: Narrow / Adj
+        labelZh: 单一厂商或非清理定位
+        shortLabelZh: 单厂商周边
+        score: 0
+  - id: accuracy-safety
+    label: Fidelity & Safety
+    shortLabel: Safety & Acc
+    labelZh: 精准与安全
+    description: Multi-TB size accuracy (physical/APFS) and transparent pre-delete verification.
+    descriptionZh: 多 TB 容量精准度（物理/APFS）与删前透明路径核验。
+    options:
+      - value: exact-transparent
+        label: Exact Paths & High Fidelity
+        shortLabel: Exact & Safe
+        labelZh: 精确路径与高保真统计
+        shortLabelZh: 高精可控删
+        score: 3
+      - value: verifiable-preview
+        label: Inspectable List & Confirm
+        shortLabel: Preview List
+        labelZh: 可检视清单与删前确认
+        shortLabelZh: 清单可复核
+        score: 2
+      - value: preset-blackbox
+        label: One-Click Presets / Coarse
+        shortLabel: Smart Preset
+        labelZh: 一键预设或粗粒度扫描
+        shortLabelZh: 黑盒一键清
+        score: 1
+      - value: risky-or-noclean
+        label: Force-Nuke or No Cleanup
+        shortLabel: Force / None
+        labelZh: 强力销毁或无清理功能
+        shortLabelZh: 强拆或无清
+        score: 0
+  - id: power-workflow
+    label: Power-User Workflow
+    shortLabel: Workflow
+    labelZh: 高效操控流
+    description: Interactive drill-down, filtering, batch queuing, Quick Look, and automation.
+    descriptionZh: 交互下钻、条件筛选、批量队列、快速预览与自动化效率。
+    options:
+      - value: pro-drilldown
+        label: Interactive Map, Filter & Batch
+        shortLabel: Map & Batch
+        labelZh: 交互视图筛选与批量处理
+        shortLabelZh: 下钻加批删
+        score: 3
+      - value: structured-batch
+        label: Structured Tree or Batch Queue
+        shortLabel: Tree / Queue
+        labelZh: 结构化树状或批量队列
+        shortLabelZh: 树状批队列
+        score: 2
+      - value: wizard-checklist
+        label: Guided Wizard or Checklist
+        shortLabel: Wizard / List
+        labelZh: 向导式扫描或简单勾选
+        shortLabelZh: 向导勾选
+        score: 1
+      - value: minimal-utility
+        label: Single-Purpose Utility Flow
+        shortLabel: Minimal Flow
+        labelZh: 单一固定流程操作
+        shortLabelZh: 单一工具流
+        score: 0
+  - id: ecosystem-scope
+    label: Volume & Eco Support
+    shortLabel: Ecosystem
+    labelZh: 卷与生态兼容
+    description: Support for external/cloud volumes, scan exports, Homebrew, or deep macOS APIs.
+    descriptionZh: 对外接/云卷、扫描导出、Homebrew 或深度系统机制的支持。
+    options:
+      - value: broad-volumes-export
+        label: Multi-Volume, Export or Deep OS
+        shortLabel: Multi-Vol/OS
+        labelZh: 多卷快照导出或深度系统
+        shortLabelZh: 多卷深系统
+        score: 3
+      - value: standard-mac-eco
+        label: Standard Volumes or Brew Eco
+        shortLabel: Mac/Brew Eco
+        labelZh: 标准卷宗或Brew生态
+        shortLabelZh: 标准或Brew
+        score: 2
+      - value: local-presets-only
+        label: Local Preset Paths Only
+        shortLabel: Local Paths
+        labelZh: 仅限本机预设路径清理
+        shortLabelZh: 仅本机预设
+        score: 1
+      - value: single-stack-silo
+        label: Single-Vendor or Siloed Scope
+        shortLabel: Vendor Silo
+        labelZh: 单一厂商或孤立生态
+        shortLabelZh: 单一厂商域
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Lean Build
+    shortLabel: Privacy/Lean
+    labelZh: 隐私与轻量化
+    description: Zero-telemetry offline execution, no background bloat, and clean licensing.
+    descriptionZh: 零遥测纯离线运行、无后台常驻臃肿与干净授权模式。
+    options:
+      - value: zero-tel-free
+        label: Zero-Tel, Lean & Freeware/OSS
+        shortLabel: Lean Free
+        labelZh: 零遥测轻量免费或开源
+        shortLabelZh: 零遥测免费
+        score: 3
+      - value: zero-tel-proprietary
+        label: Zero-Tel Local Proprietary
+        shortLabel: Zero-Tel Paid
+        labelZh: 零遥测纯本地闭源付费
+        shortLabelZh: 零遥测闭源
+        score: 2
+      - value: heavy-or-upsell
+        label: Heavy Bundle or Suite Upsell
+        shortLabel: Heavy/Upsell
+        labelZh: 包体偏重或套件促购多
+        shortLabelZh: 偏重促购多
+        score: 1
+      - value: telemetry-suite
+        label: Telemetry SDKs & Heavy Suite
+        shortLabel: Telemetry
+        labelZh: 内嵌遥测SDK与重型套件
+        shortLabelZh: 含遥测追踪
+        score: 0

@@ -1,6 +1,7 @@
 id: git-clients
 name: Git & Diff Clients
 domain: Dev & Code
+deepBenchmarked: true
 tagline: Dedicated Git GUIs, visual merge tools, and code diff viewers.
 capabilities:
   - id: interactive_rebase
@@ -21,3 +22,164 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Refresh time on 50k-file repo
+expertDimensions:
+  - id: vcs-engine
+    label: VCS & Diff Engine
+    shortLabel: VCS Engine
+    labelZh: 底层引擎
+    description: "Underlying Git/diff execution engine: native compiled cores vs cross-platform runtimes, Electron
+      shells, or non-Git VCS."
+    descriptionZh: 底层版本控制与对比引擎：原生编译内核、跨平台运行时、Electron 套壳或非 Git 体系。
+    options:
+      - value: native-git-core
+        label: Native Compiled Git/Diff Core
+        shortLabel: Native Core
+        labelZh: 原生编译 Git/对比内核
+        shortLabelZh: 原生内核
+        score: 3
+      - value: cross-platform-core
+        label: Qt / JVM / Tauri / GTK Runtime
+        shortLabel: Cross-Platform
+        labelZh: 跨平台运行时底层引擎
+        shortLabelZh: 跨平台核
+        score: 2
+      - value: electron-wrapper
+        label: Electron Shell Over Git
+        shortLabel: Electron Git
+        labelZh: Electron 套壳引擎
+        shortLabelZh: 套壳引擎
+        score: 1
+      - value: non-git-vcs
+        label: Non-Git / Proprietary VCS
+        shortLabel: Non-Git VCS
+        labelZh: 非Git集中式或专有VCS
+        shortLabelZh: 非Git体系
+        score: 0
+  - id: scale-and-diff
+    label: Scale & Diff Fidelity
+    shortLabel: Scale & Diff
+    labelZh: 大仓与对比
+    description: Throughput on 100k+ commit repos or massive directory trees, plus multi-format diff and 3-way
+      merge precision.
+    descriptionZh: 十万级提交大仓或海量文件树的吞吐上限，以及多格式对比与三方合并精度。
+    options:
+      - value: monorepo-pro-diff
+        label: Monorepo / Massive Tree Ready
+        shortLabel: Monorepo Pro
+        labelZh: 大仓与海量文件树丝滑处理
+        shortLabelZh: 大仓级稳健
+        score: 3
+      - value: mid-repo-accurate
+        label: Solid Mid-Repo & 3-Way Diff
+        shortLabel: Mid-Repo Solid
+        labelZh: 中型仓库与精细对比稳健
+        shortLabelZh: 中仓稳健
+        score: 2
+      - value: small-repo-basic
+        label: Small/Medium Repos Only
+        shortLabel: Small/Med Only
+        labelZh: 仅适合中小仓库常规对比
+        shortLabelZh: 中小仓够用
+        score: 1
+      - value: legacy-limited
+        label: Aging / Struggles at Scale
+        shortLabel: Aging / Laggy
+        labelZh: 老旧架构大文件易卡顿
+        shortLabelZh: 易卡顿受限
+        score: 0
+  - id: git-workflow
+    label: Git Workflow Depth
+    shortLabel: Workflow
+    labelZh: 工作流深度
+    description: "Depth of daily Git craft: interactive rebase, hunk/line staging, worktrees, stacked branches,
+      and conflict resolution."
+    descriptionZh: 日常核心工作流深度：交互式变基、逐行暂存、Worktree、堆叠分支与冲突解决能力。
+    options:
+      - value: full-power-git
+        label: Full Rebase, Hunks & Merge
+        shortLabel: Full Git Pro
+        labelZh: 变基逐行暂存与合并全能
+        shortLabelZh: 全能工作流
+        score: 3
+      - value: focused-git-workflow
+        label: Strong Niche / Core Git Flow
+        shortLabel: Focused Flow
+        labelZh: 核心或特色工作流扎实
+        shortLabelZh: 特色流扎实
+        score: 2
+      - value: diff-merge-specialist
+        label: Diff/Merge Tool or Basic GUI
+        shortLabel: Diff / Basic
+        labelZh: 专职对比合并或轻量提交
+        shortLabelZh: 对比或轻量
+        score: 1
+      - value: non-git-workflow
+        label: Non-Git VCS Workflow Only
+        shortLabel: Non-Git Flow
+        labelZh: 仅限非 Git 专有工作流
+        shortLabelZh: 非Git流程
+        score: 0
+  - id: interop-standards
+    label: Git & CLI Interop
+    shortLabel: Interop
+    labelZh: 标准与生态
+    description: Compatibility with standard Git CLI hooks/SSH/GPG/LFS, difftool/mergetool CLI invocation, and
+      multi-forge ecosystems.
+    descriptionZh: 对标准 Git 钩子/SSH/GPG/LFS、外部 difftool/mergetool CLI 及多托管平台的兼容度。
+    options:
+      - value: full-git-cli-interop
+        label: Full Git CLI, Hooks & Tooling
+        shortLabel: Full CLI/Tools
+        labelZh: 完整兼容钩子与外部工具
+        shortLabelZh: 全标准兼容
+        score: 3
+      - value: standard-git-interop
+        label: Standard Git / CLI Tooling
+        shortLabel: Std Interop
+        labelZh: 标准Git或通用CLI调用
+        shortLabelZh: 标准兼容
+        score: 2
+      - value: constrained-interop
+        label: Sandboxed / Custom Git Layer
+        shortLabel: Constrained
+        labelZh: 沙盒限制或自定义工作区层
+        shortLabelZh: 兼容性受限
+        score: 1
+      - value: proprietary-silo
+        label: Non-Git / Vendor VCS Silo
+        shortLabel: Vendor Silo
+        labelZh: 非Git或厂商封闭生态
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: local-autonomy
+    label: Offline & Telemetry
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Pure local-first execution over standard files with zero telemetry SDKs and no mandatory central
+      server or cloud wall.
+    descriptionZh: 纯本地文件操作、零遥测 SDK、无需集中服务器或云账号即可离线运行的自主程度。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Local, Zero Telemetry
+        shortLabel: Local Zero-Tel
+        labelZh: 纯本地离线且零遥测SDK
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-with-telemetry
+        label: Local Files, Telemetry / Sync
+        shortLabel: Local + Tel
+        labelZh: 本地文件但含遥测或云服务
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: central-server-bound
+        label: Central Server Dependent
+        shortLabel: Server Bound
+        labelZh: 强依赖集中式自建服务器
+        shortLabelZh: 依赖服务器
+        score: 1
+      - value: cloud-mandatory-lockin
+        label: Vendor Cloud & Account Wall
+        shortLabel: Cloud Wall
+        labelZh: 强制厂商云存储与账号登录
+        shortLabelZh: 强云端锁死
+        score: 0

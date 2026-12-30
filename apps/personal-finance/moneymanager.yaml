@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: Bloated 716.3 MB Electron companion for Realbyte's mobile expense app; bundles Sentry telemetry and
+    lacks OFX or investment analytics.
+  summaryZh: Realbyte 手机记账的 716 MB 臃肿 Electron 桌面端，含 Sentry 遥测且缺 OFX 与投资深度。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: focused-ledger
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: Tiny 1.9 MB MIT zero-telemetry plain-text clipboard ring; ultra-light footprint, but no fuzzy search,
+    images, or scripting.
+  summaryZh: 仅 1.9 MB 的开源零遥测纯文本剪贴板环，极致轻量但无模糊搜索、图片与扩展。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: legacy-or-minimal
+    scale-fidelity: plain-or-shallow
+    power-ergonomics: pointer-or-menu
+    extensibility: closed-zero-ext
+    privacy-autonomy: zero-tel-open-local

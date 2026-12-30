@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: Legacy 355.8 MB Qt edition supporting 4K/8K, playlists, and subtitles; lacks Plus in-app browser and
+    enforces daily free quotas.
+  summaryZh: 旧版355.8MB Qt下载器，支持4K与字幕，无Plus内置浏览器且存在免费配额限制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: lossless-4k-subs
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

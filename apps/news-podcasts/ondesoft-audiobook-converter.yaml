@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 118 MB commercial native macOS Audible AAX-to-MP3/M4B converter with plain local output, outclassed
+    by free OSS Libation's CLI depth.
+  summaryZh: 118 MB 商业原生 Audible 转码器，可输出本地 MP3/M4B，但批量能力与性价比远逊开源 Libation。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: lossy-basic-playback
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-files-auth

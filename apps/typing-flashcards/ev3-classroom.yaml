@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: 431 MB Electron Scratch-based robotics IDE for legacy LEGO Mindstorms EV3 bricks, bundling Sentry
+    telemetry and closed .lmsp files.
+  summaryZh: 乐高 431 MB Electron 积木编程环境，面向已停产的 EV3 机器人，内置 Sentry 遥测且项目格式私有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-sdk-or-gated

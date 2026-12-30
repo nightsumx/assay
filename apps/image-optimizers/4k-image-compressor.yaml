@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Offline Qt batch compressor for JPEG/PNG/WebP/HEIC with target-size mode; lacks CLI, bundles Sentry,
+    caps free tier.
+  summaryZh: 基于 Qt 的本地图片批量压缩工具，支持目标体积模式，但无命令行、含 Sentry 且免费版限额。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: standard-encoder-gui
+    fidelity-and-scale: solid-batch-basic-meta
+    automation-workflow: manual-drag-drop-only
+    codec-breadth: core-web-and-heic
+    offline-privacy: local-crash-telemetry

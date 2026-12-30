@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: Audited zero-knowledge vault with passkeys, hide-my-email aliases, and clean JSON export, tied to
+    Proton cloud in a 615 MB Electron app.
+  summaryZh: 集成邮箱别名与通行密钥的零知识密码库，导出开放，但强制 Proton 云账号且 615 MB Electron 较重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: audited-closed-e2ee
+    autofill-auth-fidelity: full-native-passkeys
+    dev-power-workflow: quick-access-cli
+    standards-interop: custom-broad-interop
+    vault-sovereignty: vendor-cloud-clean

@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: true
+expert:
+  summary: Polished native AppKit Git GUI with undoable operations and drag-drop rebase, taxed by $69/yr billing
+    plus Mixpanel and Sentry.
+  summaryZh: 交互打磨精致的原生 Git 客户端，支持撤销与拖拽变基，但 $69/年订阅偏贵且含 Mixpanel/Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: solid-daily-scale
+    power-workflow: strong-gui-craft
+    protocol-interop: standard-core-interop
+    local-autonomy: local-telemetry-sub

@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 205.3 MB native Clash proxy and MitM client bundling Firebase/GA + Segment; routes
+    network traffic, not browser links."
+  summaryZh: 非本领域：205.3 MB 原生 Clash 代理与抓包客户端，含 Firebase 与 Segment，非书签路由。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: telemetry-or-cloud-tied

@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 7.6 MB native HP-42S RPN programmable calculator using 34-digit IEEE-754 decimal128 math for exact
+    base-10 precision offline.
+  summaryZh: 7.6 MB 原生 HP-42S RPN 可编程计算器十进制版，采用 34 位 decimal128 浮点避免舍入误差。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: extended-prec-matrix
+    power-workflow: keyboard-rpn-automation
+    standards-interop: legacy-calc-formats
+    offline-autonomy: pure-offline-clean

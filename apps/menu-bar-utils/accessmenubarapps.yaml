@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: 14.2 MB native helper that frees crowded or notched menu bars via hotkeys and app-switching
+    workarounds, with zero telemetry.
+  summaryZh: 14.2 MB 原生工具，借热键与切应用机制腾出被刘海遮挡的菜单栏，零遥测但属绕行方案。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: lean-native
+    workflow-control: keyboard-rich
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: local-zero-telemetry

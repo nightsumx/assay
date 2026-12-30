@@ -13,3 +13,17 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Multi-level IL (LLIL/MLIL/HLIL) decompiler in a 1.19 GB Qt bundle; Free edition strips headless Python API.
+  summaryZh: 搭载多层IL反编译内核的逆向利器，但安装包达1.19GB且免费版砍掉了Python脚本API。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: large-binary-fast
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: standard-formats-interop
+    offline-privacy: offline-closed-db

@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Open-source Tauri dashboard dedicated to real-time multi-pod K8s log streaming and filtering; narrow
+    scope with no cluster ops.
+  summaryZh: 开源 Tauri 多 Pod 实时日志流工具，轻量且兼容标准 kubeconfig，但仅限日志查看。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: narrow-k8s-utility
+    resource-scale: solid-medium-load
+    operator-workflow: minimal-single-flow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: oss-local-clean

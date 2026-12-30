@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 189 MB MIT .NET Bitcoin privacy wallet using BIP157/158 block filters, Tor-by-default, WabiSabi
+    CoinJoin, and USB HWI signers.
+  summaryZh: 189 MB 开源 .NET 比特币隐私钱包，采用客户端区块过滤、默认 Tor 与 WabiSabi 混币。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    node-engine: full-node-or-cbf
+    tx-privacy-control: protocol-privacy-lab
+    power-workflow: multisig-desktop
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: foss-tor-zero-tel

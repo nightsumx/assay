@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 1.41 GB Qt legacy German ELSTER tax suite for 2022 returns; heavy annual binary with proprietary
+    storage and no ongoing budgeting.
+  summaryZh: 1.41 GB Qt 德国 2022 财年旧版报税套件，单年专有文件且缺乏日常预算与长期账本能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

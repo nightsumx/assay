@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: "Off-domain outlier: 20.4 MB native macOS Markdown editor misfiled under personal finance with zero
+    ledger, budgeting, or tax features."
+  summaryZh: 错归类的 20.4 MB 原生 Markdown 编辑器，不含任何记账、预算或财务管理功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: non-finance
+    financial-depth: no-finance-math
+    workflow-automation: no-fin-workflow
+    interoperability: closed-or-none
+    data-sovereignty: cloud-locked-or-na

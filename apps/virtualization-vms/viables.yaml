@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Hardened 1.2 MB sandboxed variant of Viable that strips folder and clipboard sharing for isolated
+    macOS security testing on Apple Silicon.
+  summaryZh: Viable 的 1.2 MB 沙盒隔离版，刻意禁用共享文件夹与剪贴板，专为 Apple 芯片上安全测试不可信环境设计。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: minimal-manual
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

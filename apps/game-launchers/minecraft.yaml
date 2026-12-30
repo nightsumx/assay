@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Official Microsoft bootstrapper (9 MB stub fetching CEF runtime) for vanilla Minecraft, lacking
+    modpack or loader automation.
+  summaryZh: 微软官方启动器（9MB 引导包联网拉取 CEF），适合原版游玩，但缺乏模组加载与实例隔离。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: moderate-electron
+    power-workflow: basic-launch-only
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: drm-vendor-wall

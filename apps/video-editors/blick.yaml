@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: 47.8 MB handmade Odin NLE with custom GPU rendering and instant scrubbing; reopening saved projects
+    requires a paid license.
+  summaryZh: 仅 47.8 MB 的 Odin 自研 GPU 剪辑器，拖动极快且零遥测，但重新打开工程需付费授权。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: mid-timeline-hw
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: local-paid-or-light-tel

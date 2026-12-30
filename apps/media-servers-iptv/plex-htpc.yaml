@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: 610MB Qt+libmpv 10-foot Plex client with strong 4K HDR/passthrough playback, but strictly Plex-locked
+    with mandatory cloud auth.
+  summaryZh: 610MB Qt+mpv客厅版Plex客户端，4K HDR与直通解码扎实，但单生态绑定且强依赖厂商云账号登录。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: pro-theater-admin
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: mandatory-cloud-auth

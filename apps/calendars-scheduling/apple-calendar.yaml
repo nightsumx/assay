@@ -14,3 +14,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 13 MB built-in macOS Catalyst app with rock-solid CalDAV/Exchange/EventKit sync and zero telemetry,
+    held back by clunky keyboard flow.
+  summaryZh: 13MB系统内置日历，原生EventKit与CalDAV协议稳健且零遥测，短板是键盘流和快捷入会偏弱。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    cal-engine: direct-native-protocol
+    scheduling-depth: full-pro-scheduler
+    power-workflow: standard-gui-shortcuts
+    protocol-interop: open-caldav-multi
+    data-privacy: local-zero-telemetry

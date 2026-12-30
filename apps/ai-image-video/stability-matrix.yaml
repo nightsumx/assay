@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 284 MB AGPL-3.0 .NET manager orchestrating ComfyUI, A1111, and Forge with shared Safetensors/LoRA
+    storage; relies on Python MPS backends.
+  summaryZh: 284 MB AGPL 开源多后端管理器，统一调度 ComfyUI/Forge 并共享权重，零遥测但依赖 Python MPS 后端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: cross-gpu-runtime
+    fidelity-scale: pro-multi-modal
+    batch-workflow: pipeline-cli-batch
+    model-ecosystem: open-weights-multi
+    offline-privacy: pure-offline-zero-tel

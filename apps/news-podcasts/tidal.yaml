@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 340 MB Electron Hi-Res FLAC music streamer with CoreAudio exclusive mode and Sentry SDK, lacking
+    podcast RSS or DRM-free export.
+  summaryZh: 340 MB Electron 无损音乐客户端，支持独占输出但含 Sentry 遥测，封闭曲库无播客 RSS 支持。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: pro-dsp-or-hires
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: closed-streaming-silo
+    offline-privacy: cloud-drm-lockin

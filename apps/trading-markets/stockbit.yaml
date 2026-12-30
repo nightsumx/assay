@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Lean 60 MB Tauri desktop client for Indonesian IDX charting and execution with zero telemetry SDKs,
+    locked to a single regional broker.
+  summaryZh: 60MB 轻量 Tauri 印尼股市看盘下单端，零遥测体积克制，但局限于单一区域券商生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: cloud-clean

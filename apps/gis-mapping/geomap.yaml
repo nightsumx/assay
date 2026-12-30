@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 230.4 MB Java earth-science viewer for GMRT bathymetry and NetCDF/GeoTIFF grids; dated Swing UI
+    relies on online LDEO feeds.
+  summaryZh: 230.4 MB Java 地学浏览器，支持 GMRT 测深与 GeoTIFF/NetCDF，Swing 界面陈旧且依赖在线源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: dedicated-geo-viewer
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: rich-interactive-tools
+    open-standards: focused-open-formats
+    offline-autonomy: local-online-tiles

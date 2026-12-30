@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 57 MB native Apple Photos library manager and deduplicator with Sentry SDK; has zero
+    accounting, billing, or CRM features.
+  summaryZh: 误归类的 57 MB 原生 Apple Photos 图库管理去重工具，含 Sentry，与开票、记账或 CRM 业务无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: local-first-caveat

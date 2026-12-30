@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 217.4 MB native macOS corpus engine built for 100k+ PDFs, OCR, and Smart Rules; lacks native
+    BibTeX/CSL citation formatting.
+  summaryZh: 217.4 MB 原生资料库，十万级 PDF 检索与 OCR 强悍，但不自带 BibTeX/CSL 引用。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: good-format-interop
+    local-ownership: local-proprietary-db

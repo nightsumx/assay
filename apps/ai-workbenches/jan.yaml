@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: 283 MB AGPL Tauri workbench bundling llama.cpp, plain-file local storage, BYOK, and MCP with zero
+    telemetry; lighter RAG than peers.
+  summaryZh: 283 MB AGPL 开源 Tauri 客户端，内置推理引擎、纯文件存储、BYOK 与 MCP，零遥测但 RAG 偏弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: multi-doc-session
+    power-workflow: power-gui
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-zero-sdk

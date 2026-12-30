@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: 786 MB sandboxed Electron wrapper for ByteDance's algorithmic short-video walled garden with cloud
+    lock-in and zero export path.
+  summaryZh: 字节跳动 786 MB Electron 抖音桌面壳，算法推荐驱动、云端强绑定且无开放协议与导出路径。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    client-engine: web-wrapper-scraper
+    feed-throughput: single-stream-basic
+    power-workflow: basic-manual-utility
+    protocol-openness: proprietary-silo
+    data-sovereignty: locked-or-off-domain

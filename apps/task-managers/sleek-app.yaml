@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: MIT-licensed pure todo.txt client with lossless plain-text portability, zero account, and zero
+    telemetry, burdened by a 332.8 MB Electron shell.
+  summaryZh: MIT 开源纯 todo.txt 客户端，纯文本无损互通且免账号零遥测，主要短板是 332.8 MB Electron 体积。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: native-list-model
+    scale-footprint: responsive-heavy
+    keyboard-workflow: solid-quick-capture
+    interoperability: open-standards-hub
+    ownership-privacy: local-zero-telemetry

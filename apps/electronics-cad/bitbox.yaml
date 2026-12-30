@@ -13,3 +13,17 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: Open-source 682 MB Qt companion for BitBox02 crypto hardware wallets; completely outside electronics CAD.
+  summaryZh: 682MB开源Qt硬件钱包客户端，专为BitBox02加密设备配套，与电子PCB设计毫无关系。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: gui-only-workflow
+    standards-interop: non-eda-open-fmt
+    offline-sovereignty: offline-proprietary-or-tel

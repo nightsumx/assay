@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Ultra-lean 3.6 MB native NWPathMonitor/fping monitor drawing an ambient top-edge status line; zero UI
+    clutter but no log export.
+  summaryZh: 极简 3.6 MB 原生联网监控，用屏幕顶部细线提示通断与高延迟，零打扰但无历史日志导出。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: probe-utility
+    diagnostic-depth: basic-status
+    pro-workflow: solid-gui-automation
+    standards-interop: minimal-interop
+    offline-privacy: local-external-probes

@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 572 MB MIT-licensed VS Code build with Microsoft telemetry stripped, trading official marketplace
+    access for OpenVSX.
+  summaryZh: 572 MB 开源去遥测版 VS Code，纯本地干净，但改用 OpenVSX 无法安装微软专有插件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: electron-dom
+    scale-latency: fast-daily
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-zero-telemetry

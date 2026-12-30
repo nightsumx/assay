@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 238.5 MB Qt dashcam video and GPS telemetry player supporting 150+ cameras with clean GPX/KML/CSV
+    export; niche trip scope.
+  summaryZh: 238.5 MB Qt 行车记录仪视频与 GPS 同步分析工具，支持百余机型并无损导出 GPX/CSV，用途较垂直。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: light-track-chart
+    scale-fidelity: single-track-basic
+    pro-workflow: basic-gui-viewer
+    open-standards: focused-open-formats
+    offline-autonomy: local-online-tiles

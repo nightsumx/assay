@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: Mature 332 MB Qt 2D CAD drafter using native DXF files, JS scripting, and CLI batch tools with zero
+    telemetry; strictly 2D and gates DWG behind QCAD Pro.
+  summaryZh: 332 MB Qt 成熟 2D 工程制图软件，原生 DXF 与 JS 脚本完备且零遥测，但仅限 2D 且 DWG 需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: mid-production
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

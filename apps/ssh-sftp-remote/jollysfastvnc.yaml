@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 22.2 MB native macOS VNC client with fast delta rendering, built-in SSH tunneling, and zero cloud or
+    telemetry; VNC-only scope.
+  summaryZh: 22.2 MB 极简原生 VNC 客户端，支持快速差分渲染与内置 SSH 隧道，零云端零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: high-throughput-low-lat
+    ops-workflow: pro-remote-control
+    protocol-standards: single-open-standard
+    autonomy-privacy: direct-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 64.5 MB native menu bar translator with phrasebook sync, but depends on closed cloud APIs, embeds
+    PostHog, and lacks offline dicts.
+  summaryZh: 64.5 MB 原生菜单栏翻译器，带跨端生词本，但纯依赖封闭云端接口、含 PostHog 且无离线词库。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: thin-cloud-wrapper
+    linguistic-fidelity: narrow-basic
+    capture-workflow: hotkey-focused
+    format-interop: closed-ecosystem
+    offline-privacy: cloud-dependent

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Fast Qt C++ web and uni-app IDE with strong Markdown/HTML editing and zero telemetry SDKs, but 768 MB
+    heavy and DCloud-centric.
+  summaryZh: 高速 Qt 前端与 uni-app IDE，编辑流畅无遥测，但重达 768 MB 且深绑 DCloud 生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: code-auto-deploy
+    standards-interop: partial-open-export
+    data-ownership: local-proprietary-proj

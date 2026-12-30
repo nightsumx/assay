@@ -1,6 +1,7 @@
 id: pkm-outliners
 name: PKM & Outliners
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Bidirectional-link PKM tools, outliners, and local-first second brains.
 capabilities:
   - id: local_md
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Startup time on 10,000-note vault
+expertDimensions:
+  - id: knowledge-model
+    label: Knowledge & Outline
+    shortLabel: Data Model
+    labelZh: 知识模型
+    description: Structural depth of bidirectional links, block transclusion, typed schemas, and outline hierarchy.
+    descriptionZh: 双向链接、块级引用、类型化属性与层级大纲的数据模型深度。
+    options:
+      - value: typed-block-graph
+        label: Block Graph & Typed Schema
+        shortLabel: Graph+Schema
+        labelZh: 块级图谱或类型对象模型
+        shortLabelZh: 块图谱模型
+        score: 3
+      - value: doc-graph-rich-outline
+        label: Doc Graph / Rich Outliner
+        shortLabel: Doc/Rich Tree
+        labelZh: 文档双链或富结构大纲
+        shortLabelZh: 双链/富大纲
+        score: 2
+      - value: basic-tree-notes
+        label: Basic Folder / Tree Notes
+        shortLabel: Basic Tree
+        labelZh: 基础目录树或轻量大纲
+        shortLabelZh: 基础目录树
+        score: 1
+      - value: external-aggregator
+        label: External Indexer (No Editor)
+        shortLabel: Index Only
+        labelZh: 外部知识索引器非原生大纲
+        shortLabelZh: 外部索引器
+        score: 0
+  - id: scale-performance
+    label: Scale & Speed
+    shortLabel: Scale/Speed
+    labelZh: 大库性能
+    description: Typing responsiveness, search speed, memory discipline, and cold startup on 10k+ notes or huge outlines.
+    descriptionZh: 万级笔记或超大纲下的输入延迟、全文检索速度、内存控制与冷启动表现。
+    options:
+      - value: native-100k-scale
+        label: Native / Rust High-Scale Core
+        shortLabel: Native High
+        labelZh: 原生引擎万级节点无卡顿
+        shortLabelZh: 万级零卡顿
+        score: 3
+      - value: fast-large-vault
+        label: Fast 10k+ Vault (Heavy Shell)
+        shortLabel: Fast Vault
+        labelZh: 大库流畅但运行时偏重
+        shortLabelZh: 大库流畅
+        score: 2
+      - value: heavy-graph-drag
+        label: Sluggish Large Graph / Bloat
+        shortLabel: Graph Lag
+        labelZh: 大图谱卡顿或包体内存臃肿
+        shortLabelZh: 大图谱卡顿
+        score: 1
+      - value: cloud-choke-lag
+        label: Cloud-Bound Lag / Heavy Stall
+        shortLabel: Cloud Lag
+        labelZh: 重度依赖云端且大库易卡顿
+        shortLabelZh: 云端卡顿
+        score: 0
+  - id: power-workflow
+    label: Keyboard & Scripting
+    shortLabel: Workflow
+    labelZh: 键盘与脚本
+    description: Keyboard-first editing speed, hoisting/palette ergonomics, and scriptable automation depth.
+    descriptionZh: 纯键盘高频操控、聚焦折叠效率以及脚本和自动化扩展深度。
+    options:
+      - value: scriptable-kbd-master
+        label: Keyboard-First + Deep Scripting
+        shortLabel: Kbd+Script
+        labelZh: 纯键盘操控且支持深度脚本
+        shortLabelZh: 键盘+脚本
+        score: 3
+      - value: fast-kbd-outliner
+        label: Fast Keyboard / Light Auto
+        shortLabel: Fast Kbd
+        labelZh: 高频键盘流畅与轻量快捷流
+        shortLabelZh: 高效键盘流
+        score: 2
+      - value: gui-centric-basic
+        label: GUI-Centric / Basic Shortcuts
+        shortLabel: GUI-Centric
+        labelZh: 偏鼠标点选与基础快捷键
+        shortLabelZh: 基础快捷键
+        score: 1
+      - value: passive-minimal-ui
+        label: No Native Authoring Workflow
+        shortLabel: No Authoring
+        labelZh: 非原生写作流仅作检索聚合
+        shortLabelZh: 无写作流
+        score: 0
+  - id: standards-ecosystem
+    label: Formats & Ecosystem
+    shortLabel: InterOp/Eco
+    labelZh: 格式与生态
+    description: Lossless open standards (Markdown, Org, OPML) and plugin or automation ecosystem breadth.
+    descriptionZh: 对 Markdown/Org/OPML 等开放标准的无损兼容度与插件扩展生态。
+    options:
+      - value: open-std-rich-eco
+        label: Open Standards + Rich Ecosystem
+        shortLabel: Open+Plugins
+        labelZh: 开放标准格式与繁荣插件生态
+        shortLabelZh: 标准+生态
+        score: 3
+      - value: open-fmt-modest-eco
+        label: Standard Formats / Thin Eco
+        shortLabel: Open Formats
+        labelZh: 兼容标准格式但生态较轻量
+        shortLabelZh: 标准格式
+        score: 2
+      - value: proprietary-partial-export
+        label: Proprietary / Partial Export
+        shortLabel: Partial Exp
+        labelZh: 私有模型导出时丢失结构语义
+        shortLabelZh: 导出损结构
+        score: 1
+      - value: walled-garden
+        label: Walled Garden / Locked Doc
+        shortLabel: Walled Garden
+        labelZh: 封闭私有格式且迁移困难
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: data-ownership
+    label: Local Ownership
+    shortLabel: Ownership
+    labelZh: 数据主权
+    description: Local-first storage sovereignty, zero mandatory cloud account, offline autonomy, and telemetry hygiene.
+    descriptionZh: 本地文件主权、免账号离线自治能力以及无遥测隐私自律。
+    options:
+      - value: local-plain-sovereign
+        label: Local Plain Files / No Account
+        shortLabel: Plain Local
+        labelZh: 纯本地明文文件零账号离线
+        shortLabelZh: 纯本地明文
+        score: 3
+      - value: local-db-or-e2ee
+        label: Local DB / P2P or E2EE Offline
+        shortLabel: Local DB
+        labelZh: 本地数据库或端到端加密离线
+        shortLabelZh: 本地库离线
+        score: 2
+      - value: cloud-cached-account
+        label: Cloud-First + Account (Cached)
+        shortLabel: Cloud+Cache
+        labelZh: 云端优先强制账号有离线缓存
+        shortLabelZh: 云端+缓存
+        score: 1
+      - value: cloud-locked-telemetry
+        label: Cloud-Locked / Telemetry Risk
+        shortLabel: Cloud Locked
+        labelZh: 强绑定云端或高权限遥测依赖
+        shortLabelZh: 强云端锁死
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Huge multi-game modpack catalog for Minecraft and WoW, weighed down by a 644 MB ad-supported Overwolf
+    Electron shell.
+  summaryZh: 覆盖 MC/魔兽的庞大模组库，但 644MB Overwolf Electron 壳体臃肿且带广告。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: ad-bloated-or-unfit
+    power-workflow: guided-presets
+    ecosystem-interop: broad-single-open
+    offline-ownership: drm-vendor-wall

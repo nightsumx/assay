@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: 58.7 MB MIT Tauri GIS with MapLibre/deck.gl, DuckDB-WASM SQL, and cloud-native GeoParquet/COG; WASM
+    RAM caps huge rasters.
+  summaryZh: 58.7 MB 开源云原生 GIS，集 MapLibre 与 DuckDB-WASM，极轻快但超大栅格受限于 WASM 内存。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: full-gis-ephemeris
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: rich-interactive-tools
+    open-standards: broad-open-ecosystem
+    offline-autonomy: full-offline-local

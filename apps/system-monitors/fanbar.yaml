@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 36.8 MB GPL-3.0 native thermal monitor and fan controller with curves, CLI, Raycast, CSV logs, and
+    zero telemetry.
+  summaryZh: 36.8 MB GPL-3.0 开源原生温控风扇工具，支持曲线、CLI、Raycast 与 CSV 导出且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: balanced-native
+    workflow-control: programmable-rules
+    interoperability: open-export-ecosystem
+    privacy-autonomy: oss-zero-telemetry

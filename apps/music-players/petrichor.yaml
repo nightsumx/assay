@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Modern 44.8 MB MIT native Swift/CrescendoKit offline player with 40+ formats, EQ, ReplayGain, AirPlay
+    2, and zero telemetry; lacks Hog Mode.
+  summaryZh: 44.8MB 现代 MIT 原生 Swift 播放器，零遥测纯离线，支持 40+ 格式、EQ 与 AirPlay 2，暂缺独占模式。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: solid-eq-lossless
+    library-workflow: polished-daily
+    formats-protocols: open-lossless-standard
+    offline-autonomy: pure-local-clean

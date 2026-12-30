@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: 6.7 MB native Swift menu-bar script runner compatible with BitBar/xbar plugins in any language, with
+    zero telemetry.
+  summaryZh: 6.7MB原生Swift菜单栏脚本引擎，兼容任何语言与BitBar插件，纯本地零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: focused-low-latency
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

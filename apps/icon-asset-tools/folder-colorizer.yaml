@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 37.1 MB native sandboxed Finder folder color and decal customizer; simple single-folder scope, ships
+    Segment telemetry SDK.
+  summaryZh: 37.1 MB 原生沙盒 Finder 文件夹换色与贴纸工具，仅限文件夹美化且内置 Segment 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: os-icon-wrapper
+    output-fidelity: bitmap-slot-basic
+    asset-workflow: manual-single-step
+    format-interop: macos-icon-only
+    offline-privacy: local-with-telemetry

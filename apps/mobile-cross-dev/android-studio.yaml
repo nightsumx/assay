@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: Official 3.3 GB IntelliJ-based Android IDE with full ADB, Gradle, Emulator, and Compose tooling;
+    massive disk and JVM RAM bloat.
+  summaryZh: 谷歌官方 3.3 GB 全功能 Android IDE，ADB、模拟器与 Gradle 链路完整，但体积与内存开销惊人。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    target-architecture: full-native-pipeline
+    debug-perf-ceiling: heavy-capable
+    dev-workflow: cli-automation-first
+    standards-interop: open-multi-target
+    offline-autonomy: offline-with-caveats

@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Responsive 30.1 MB multi-protocol monitor for OSC, MIDI, Gamepad, and DMX; ships Aptabase telemetry
+    SDK in bundle.
+  summaryZh: 30.1 MB多协议实时监视器，通吃OSC、MIDI、手柄与DMX，但安装包内置Aptabase遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: native-midi-osc
+    timing-scale: studio-solid
+    power-workflow: pro-ergonomic
+    protocol-interop: multi-protocol
+    offline-autonomy: offline-with-tel

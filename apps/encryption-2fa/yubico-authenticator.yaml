@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Official 76.5 MB sandboxed YubiKey manager for hardware-bound TOTP, FIDO2, and PIV with zero
+    telemetry; requires YubiKey hardware.
+  summaryZh: 官方 76.5 MB 沙盒硬件验证器，将 TOTP/FIDO2/PIV 密钥锁在 YubiKey 芯片内，零遥测离线运行。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: lean-high-scale
+    power-workflow: system-cli-pro
+    crypto-standards: open-rfc-interop
+    privacy-autonomy: airgap-zero-tel

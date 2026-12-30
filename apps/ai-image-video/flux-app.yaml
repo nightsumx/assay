@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 5 MB native circadian display color-temperature utility; offline and zero-telemetry, but completely
+    unrelated to Flux AI image models.
+  summaryZh: 5 MB 原生护眼色温调节工具，仅因名称撞车 Flux 模型而入列，无任何 AI 图像处理能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: pure-offline-zero-tel

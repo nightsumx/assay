@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Crisp 133 MB sandboxed native macOS broker app for US/HK/SG markets with OpenAPI support, penalized
+    by bundled SensorsData tracking.
+  summaryZh: 133MB 原生沙盒港美新股券商端，原生流畅度好且带 OpenAPI，但内置神策遥测 SDK。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: tracked-locked

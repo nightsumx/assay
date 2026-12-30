@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: 504 MB Electron enterprise SaaS search client requiring corporate cloud SSO; zero local inference or
+    offline LLM capability.
+  summaryZh: 504 MB 企业云端搜索 Electron 客户端，强依赖企业云 SSO 账号，无本地推理与离线大模型能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: basic-local-or-quick
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

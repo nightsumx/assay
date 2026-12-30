@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 895 MB white-label German photo-book ordering client locked to vendor print checkout; bloated and
+    unsuitable for RAW editing.
+  summaryZh: 895MB德国冲印相册下单客户端，工程完全锁死于厂商印刷渠道，臃肿且非RAW修图软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: 8bit-basic-scale
+    workflow-batch: minimal-or-offdomain
+    standards-interop: walled-garden-only
+    local-autonomy: cloud-locked-or-tracked

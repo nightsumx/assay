@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Ultra-lean 5.5 MB BSD-3-Clause native macOS client for local files and Subsonic/Navidrome servers
+    with zero telemetry, though minimal UI and no EQ/DSP.
+  summaryZh: 5.5MB 极轻 BSD 开源原生客户端，兼顾本地与 Subsonic 且零遥测，但界面简陋且无均衡器/DSP。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: basic-no-dsp
+    library-workflow: minimal-playlist
+    formats-protocols: open-lossless-standard
+    offline-autonomy: pure-local-clean

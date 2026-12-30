@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Offline perceptual multi-codec optimizer (MozJPEG/PNG/WebP/AVIF/SVG) with CLI and ICC safety; paid
+    Pro, binary unprobed.
+  summaryZh: 感知质量多引擎本地压缩工具，支持 AVIF/WebP、ICC 保护与 CLI，免费版限额且安装包未实测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: icc-exif-pro-batch
+    automation-workflow: cli-watch-system-hooks
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-crash-telemetry

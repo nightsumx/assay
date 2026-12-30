@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 403 MB Electron code-snippet library synced with GitHub Gists; requires an account and offers no
+    system-wide macro engine.
+  summaryZh: 403MB Electron代码片段库支持Gist同步，但强制登录且无系统级触发能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: static-no-runner
+    trigger-depth: no-live-triggers
+    scripting-power: static-authoring
+    interop-standards: exportable-integrations
+    local-autonomy: cloud-account-wall

@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 57 MB auto-tracker with visual rule-based billing and local storage; fewer PM integrations,
+    ships AppCenter and Sentry.
+  summaryZh: 57MB原生自动追踪与计费工具，可视化规则好用且本地存储，但含AppCenter与Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rules-and-scripting
+    interoperability: pm-and-csv-interop
+    data-sovereignty: local-with-sdk

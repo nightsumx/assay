@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Open-source 128 MB GTK/Python visual 2/3-way diff and merge port with zero telemetry; clean UX, but
+    chokes on large files and trees.
+  summaryZh: 开源 GTK/Python 三方对比合并工具的 128 MB Mac 移植版，直观零遥测，但大文件与大目录性能偏弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: small-repo-basic
+    git-workflow: diff-merge-specialist
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

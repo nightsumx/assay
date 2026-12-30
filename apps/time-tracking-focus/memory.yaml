@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Lean 32 MB native background daemon capturing apps and URLs into Timely's AI timesheets;
+    cloud-mandatory account plus Sentry.
+  summaryZh: 32MB原生后台采集守护进程，对接Timely云端AI填报工时，但强制上传活动至厂商云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rich-workflow
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-account-saas

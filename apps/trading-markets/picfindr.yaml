@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Misclassified 28 MB native stock-photo search app bundling Segment analytics; offers zero financial
+    charting or ledger tools.
+  summaryZh: 误归类的原生免费图库搜索工具，内置 Segment 遥测，完全不含任何金融交易或账本功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    market-engine: non-market
+    analytics-scale: no-analytics
+    pro-workflow: off-workflow
+    ecosystem-interop: no-interop
+    data-sovereignty: tracked-locked

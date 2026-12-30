@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: Spatial whiteboard and card-based synthesis PKM in 485 MB Electron; excels at visual sensemaking but
+    ties layouts to a paid cloud.
+  summaryZh: 卡片加无限白板适合深度视觉化整理，但 485 MB Electron 重负载且强制付费云端、导出丢失白板布局。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

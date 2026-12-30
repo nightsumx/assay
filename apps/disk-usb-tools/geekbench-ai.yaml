@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Off-domain 501 MB CPU/GPU/NPU AI inference benchmark that uploads free-tier scores to Geekbench
+    Browser; does not test or manage disks.
+  summaryZh: 非存储类工具：501MB AI算力跑分软件，免费版默认上传成绩至云端，不涉及磁盘测速或管理。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: network-ads-or-cloud

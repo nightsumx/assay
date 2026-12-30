@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: true
   offline_local: true
+expert:
+  summary: Off-domain Electron wrapper (519 MB) for Channel.io cloud CRM and team chat; zero local data science
+    kernel or offline autonomy.
+  summaryZh: 跨界收录的 Channel.io 云端客服与协作 Electron 壳（519 MB），无本地分析引擎且强依赖云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: off-domain-workflow
+    standards-interop: no-ds-interop
+    local-sovereignty: cloud-account-locked

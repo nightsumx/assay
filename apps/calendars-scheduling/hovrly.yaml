@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 343 MB MIT Electron timezone converter with offline math and zero telemetry, severely oversized for a
+    clock utility with no calendar sync.
+  summaryZh: 343MB开源Electron时区换算工具，离线零遥测但体积严重膨胀，且无任何日历协议同步能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: wrapper-or-offdomain
+    scheduling-depth: clock-or-tracker-only
+    power-workflow: mouse-heavy-limited
+    protocol-interop: no-cal-protocol
+    data-privacy: local-zero-telemetry

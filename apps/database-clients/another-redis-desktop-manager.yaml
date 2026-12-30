@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: true
   export_csv: true
+expert:
+  summary: MIT Electron Redis GUI (199 MB) with SCAN paging, SSH/Cluster, and custom formatters; lacks deep
+    memory profiling.
+  summaryZh: MIT 开源 Electron Redis 客户端（199 MB），支持 SCAN 分页、集群与自定义解码，缺深度内存分析。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: single-specialist
+    local-autonomy: pure-local

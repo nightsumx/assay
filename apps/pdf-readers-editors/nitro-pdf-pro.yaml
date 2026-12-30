@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: Sandboxed native PDFpenPro successor with zero telemetry, AppleScript batching, OCR, and true
+    redaction, but a hefty 654.1 MB footprint.
+  summaryZh: 沙盒原生且零遥测的 PDFpenPro 继任者，支持 AppleScript 批处理、真涂黑与 OCR，但安装包高达 654.1 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    pdf-engine: apple-pdfkit
+    fidelity-depth: full-pro-edit
+    batch-automation: scriptable-batch
+    standards-interop: iso-full-spec
+    privacy-autonomy: airgap-clean

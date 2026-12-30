@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: Open-source Clojure/JVM trigger engine for Pioneer DJ Link, MIDI, and OSC; niche live-show focus
+    inside a 230 MB JVM bundle.
+  summaryZh: 开源Clojure/JVM演出触发引擎，专精DJ与MIDI/OSC联动，包体230MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    trigger-engine: heavy-runtime-engine
+    trigger-depth: focused-low-latency
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

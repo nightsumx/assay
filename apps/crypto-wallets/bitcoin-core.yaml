@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: Tiny 33 MB reference Bitcoin full node with local consensus validation, SQLite descriptor wallets,
+    CLI/RPC, and zero telemetry.
+  summaryZh: 仅 33 MB 的比特币参考全节点，本地验证共识与 SQLite 描述符钱包，零遥测强 CLI。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: full-node-or-cbf
+    tx-privacy-control: manual-coin-control
+    power-workflow: cli-psbt-pro
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: foss-tor-zero-tel

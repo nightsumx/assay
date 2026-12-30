@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: true
   export_csv: true
+expert:
+  summary: GPL-3.0 multi-engine SQL/NoSQL IDE with schema diff, ERD, and streaming exports, held back by a
+    massive 740 MB Electron bundle.
+  summaryZh: GPL-3.0 开源全栈多库客户端，带结构对比与 ER 图，但 740 MB Electron 体积庞大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: polyglot-pro
+    local-autonomy: pure-local

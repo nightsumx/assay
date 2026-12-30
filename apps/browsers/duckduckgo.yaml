@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: false
   devtools: false
+expert:
+  summary: Minimal WKWebView browser with tracker blocking and Fire Button, yet lacks extensions or DevTools and
+    embeds Firebase/Mixpanel SDKs.
+  summaryZh: 轻量WKWebView壳层，无扩展与开发者工具，且静态扫描检出Firebase与Mixpanel。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: wrapped-shell
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: minimal-restricted
+    web-ext-ecosystem: no-extensions
+    privacy-telemetry: opt-out-telemetry

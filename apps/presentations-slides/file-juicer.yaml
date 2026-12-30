@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 7.1 MB native extractor that pulls embedded images and text from PPTX/PDF files offline; a file
+    utility, not a presentation app.
+  summaryZh: 7.1 MB 零遥测原生解包工具，可离线提取 PPTX/PDF 内嵌图片与文本，但并非演示创作软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: non-deck-utility
+    stage-fidelity: no-stage-output
+    workflow-craft: unrelated-workflow
+    format-interop: partial-export-walled
+    offline-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Cloud AI workspace for meeting transcription and memory, shipping a 398 MB Electron shell with Sentry
+    and cloud lock-in.
+  summaryZh: 面向会议转写与记忆的云端AI工作台，398 MB Electron封装，含Sentry遥测且强依赖云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: standard-ui
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-telemetry

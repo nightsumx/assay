@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 406.3 MB Electron multi-cursor window-sharing tool for dev pairs; requires cloud account and relay,
+    no SSH or unattended access.
+  summaryZh: 406.3 MB Electron 协作共享端，支持多光标结对但强制云账号中继，无 SSH 或无人值守。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    protocol-engine: cloud-or-wrapper
+    throughput-latency: throttled-or-heavy
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: cloud-account-wall

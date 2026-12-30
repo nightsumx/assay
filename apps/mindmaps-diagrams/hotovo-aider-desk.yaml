@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: true
+expert:
+  summary: Misclassified 1.09 GB Electron desktop GUI for the Aider AI coding agent; not a diagramming,
+    whiteboard, or mind-map tool.
+  summaryZh: 分类错配：实为 1.09 GB 的 Aider AI 编程桌面客户端，不提供任何思维导图或图表绘制能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: non-diagram-host
+    scale-fluidity: not-applicable-canvas
+    power-workflow: no-diagram-workflow
+    format-interop: no-diagram-interop
+    offline-ownership: offline-closed-nudge

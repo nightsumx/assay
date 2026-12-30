@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized AGPL-3.0 Tauri Astro/Markdown content editor (38.5 MB, zero telemetry); not a proxy or
+    Clash tool.
+  summaryZh: 被误归类的 AGPL-3.0 Tauri 静态站点内容编辑器（38.5 MB，零遥测），并非代理工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

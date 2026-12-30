@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 28 MB sandboxed Swift keyboard-layout fixer bundling basic zero-telemetry local Whisper typing; not a
+    full transcription suite.
+  summaryZh: 28 MB 沙盒原生键盘布局纠错小工具，附带零遥测本地 Whisper 听写，定位非专业转写套件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asr-engine: local-whisper-cpp
+    capture-scale: bot-or-side-feature
+    workflow-craft: rigid-workflow
+    open-interop: open-models-basic-io
+    privacy-autonomy: airgapped-zero-telemetry

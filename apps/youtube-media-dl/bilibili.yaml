@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 434.1 MB official Electron Bilibili client with app-locked offline cache; gates 4K behind login/VIP
+    and exports no plain files.
+  summaryZh: 434.1MB官方Electron客户端，离线缓存加密锁定应用内且4K需会员，并非通用下载器。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: walled-platform
+    local-autonomy: tel-or-platform-lock

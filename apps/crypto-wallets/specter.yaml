@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 484 MB MIT Electron Bitcoin Core multisig coordinator supporting USB/QR/SD hardware signers over Tor,
+    but heavier than Sparrow.
+  summaryZh: 484 MB 开源 Bitcoin Core 多签协同端，支持全硬件气隙 PSBT 与 Tor，但体积偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: full-node-or-cbf
+    tx-privacy-control: manual-coin-control
+    power-workflow: multisig-desktop
+    hw-standards: agnostic-airgap
+    privacy-autonomy: foss-tor-zero-tel

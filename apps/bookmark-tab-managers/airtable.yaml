@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 545.9 MB cloud-first Electron database with mandatory login and Sentry; no browser
+    integration, tabs, or URL routing."
+  summaryZh: 非本领域：545.9 MB 云端数据库 Electron 壳，强制登录且含 Sentry，无浏览器书签路由能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: cloud-locked-telemetry

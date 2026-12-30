@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: "29 MB native macOS rewrite of the benchmark audio tagger: blazing 10k+ track engine, Action Groups,
+    format scripting, zero telemetry."
+  summaryZh: 29 MB 原生标杆级音频标签工具，万级曲库极速无损直写、动作组与脚本极强且零遥测，但 macOS 版需付费买断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: library-grade
+    automation-craft: programmable-pipeline
+    format-standards: broad-open-standards
+    local-autonomy: paid-offline-clean

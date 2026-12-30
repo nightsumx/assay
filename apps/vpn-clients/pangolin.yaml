@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: true
   no_logs: true
+expert:
+  summary: Lean 34.7 MB zero-telemetry native WireGuard client for self-hosted Pangolin zero-trust tunnels;
+    young ecosystem with simpler UI.
+  summaryZh: 34.7 MB 零遥测原生开源 WireGuard 客户端，对接自建 Pangolin 零信任隧道，生态较新。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: modern-wg-mesh
+    perf-footprint: lean-high-speed
+    power-workflow: managed-profiles
+    open-standards: byo-open-configs
+    privacy-autonomy: oss-zero-telemetry

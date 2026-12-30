@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 98.2 MB native second-display and remote tool over USB/Wi-Fi, undermined by closed protocol, account
+    wall, and 3 tracking SDKs.
+  summaryZh: 98.2 MB 原生副屏与远程端，USB/Wi-Fi 显示顺滑但协议封闭、需账号且含 3 个遥测 SDK。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: basic-single-session
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: cloud-account-wall

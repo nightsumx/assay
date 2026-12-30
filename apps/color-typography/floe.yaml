@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: Miscategorized 316.8 MB open-source macOS app launcher with Raycast extension support; provides no
+    color or font tools.
+  summaryZh: 错归类的 316.8MB 开源 macOS 应用启动器（兼容 Raycast 扩展），不含色彩或字体功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    color-type-engine: off-domain-engine
+    precision-scale: no-domain-capability
+    workflow-automation: misaligned-workflow
+    format-interop: no-domain-standards
+    local-privacy: pure-local-zero-tel

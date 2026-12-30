@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Sandboxed 782 MB official Google Gemini cloud wrapper; requires Google account and supports zero
+    local GGUF/MLX weights or APIs.
+  summaryZh: 782 MB 沙盒化官方 Gemini 云端壳，强制谷歌账号且不支持任何本地权重、离线推理或本地 API。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-account-exportable

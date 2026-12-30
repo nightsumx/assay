@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: 411 MB Electron demo recorder with auto-zoom, teleprompter, and AI voiceovers; ships PostHog and
+    Sentry telemetry.
+  summaryZh: 411 MB Electron 演示录屏剪辑器，内置提词器与 AI 配音，但体积偏重且含 PostHog 与 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: template-or-basic-cut
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: account-or-hybrid-cloud

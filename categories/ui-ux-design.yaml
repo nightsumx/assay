@@ -1,6 +1,7 @@
 id: ui-ux-design
 name: UI/UX & Prototyping
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Interface design systems, wireframing, and interactive prototyping apps.
 capabilities:
   - id: components
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory with 100 artboards loaded
+expertDimensions:
+  - id: canvas-engine
+    label: Canvas & Render Core
+    shortLabel: Canvas Core
+    labelZh: 渲染内核
+    description: Underlying vector/UI rendering pipeline and layout compute architecture.
+    descriptionZh: 底层矢量与界面渲染管线及布局计算架构。
+    options:
+      - value: gpu-vector-engine
+        label: GPU-Accelerated Vector Core
+        shortLabel: GPU Vector
+        labelZh: GPU 加速矢量场景内核
+        shortLabelZh: GPU矢量
+        score: 3
+      - value: web-dom-live-canvas
+        label: Live Web DOM / React Canvas
+        shortLabel: Web/DOM Core
+        labelZh: 实时 Web DOM 代码画布
+        shortLabelZh: Web实时
+        score: 2
+      - value: basic-2d-wireframe
+        label: Lightweight 2D / Utility UI
+        shortLabel: Basic 2D/UI
+        labelZh: 轻量 2D 线框或专用面板
+        shortLabelZh: 轻量2D
+        score: 1
+      - value: off-domain-engine
+        label: Off-Domain Sketch / Code IDE
+        shortLabel: Off-Domain
+        labelZh: 非 UI 专用手绘或编程引擎
+        shortLabelZh: 非UI专用
+        score: 0
+  - id: design-system-scale
+    label: Systems & Proto Depth
+    shortLabel: System Depth
+    labelZh: 系统原型深度
+    description: Scalability across design tokens, nested components, auto-layout, and interactive states.
+    descriptionZh: 设计变量、嵌套组件、自动布局与高保真交互原型的承载上限。
+    options:
+      - value: full-system-proto
+        label: Full Tokens, Layout & States
+        shortLabel: Full System
+        labelZh: 完整变量组件与交互系统
+        shortLabelZh: 全能系统
+        score: 3
+      - value: pro-proto-or-emerging
+        label: High-Fidelity Proto / New UI
+        shortLabel: Pro Proto/UI
+        labelZh: 高保真交互动效或新兴全栈
+        shortLabelZh: 专项高保真
+        score: 2
+      - value: wireframe-or-narrow
+        label: Wireframe / Token / Spec Only
+        shortLabel: Wireframe/Spec
+        labelZh: 低保真线框变量或交付工具
+        shortLabelZh: 线框/单一
+        score: 1
+      - value: no-ui-model
+        label: No UI Component / Proto Model
+        shortLabel: No UI Model
+        labelZh: 无界面组件与交互原型模型
+        shortLabelZh: 无UI模型
+        score: 0
+  - id: workflow-automation
+    label: Workflow & Automation
+    shortLabel: Workflow/CLI
+    labelZh: 效率与自动化
+    description: Keyboard ergonomics, command palettes, CLI/MCP programmability, and dev handoff speed.
+    descriptionZh: 快捷键效率、命令面板、CLI/MCP 自动化能力与研发交付闭环。
+    options:
+      - value: cli-mcp-programmable
+        label: CLI / MCP / Scriptable Native
+        shortLabel: CLI/MCP/API
+        labelZh: 支持 CLI/MCP 与深度脚本化
+        shortLabelZh: CLI脚本
+        score: 3
+      - value: solid-gui-shortcuts
+        label: Fast GUI / Partial Automation
+        shortLabel: GUI + Plugins
+        labelZh: 高效界面操作或局部自动化
+        shortLabelZh: 高效GUI
+        score: 2
+      - value: manual-gui-only
+        label: Manual GUI / No Scripting
+        shortLabel: Manual GUI
+        labelZh: 纯手动点选交互无自动化
+        shortLabelZh: 纯手动
+        score: 1
+      - value: non-ui-workflow
+        label: Code-Only / Stylus Workflow
+        shortLabel: Non-UI Flow
+        labelZh: 纯编码或手写笔非 UI 流程
+        shortLabelZh: 非UI流程
+        score: 0
+  - id: format-interop
+    label: Formats & Ecosystem
+    shortLabel: Interop/Std
+    labelZh: 格式与生态
+    description: Open file specs, lossless SVG/code/token portability, and third-party format/plugin ecosystem.
+    descriptionZh: 开放文件规范、矢量/代码/设计变量互通性与插件生态成熟度。
+    options:
+      - value: open-standard-multi
+        label: Open Spec + Multi-Format IO
+        shortLabel: Open + Multi
+        labelZh: 开放规范且支持多格式读写
+        shortLabelZh: 开放互通
+        score: 3
+      - value: rich-ecosystem-prop
+        label: Strong Ecosystem / Prop. Core
+        shortLabel: Ecosystem/Prop
+        labelZh: 生态强但核心格式偏私有
+        shortLabelZh: 生态偏私有
+        score: 2
+      - value: basic-export-silo
+        label: Proprietary File / Basic Export
+        shortLabel: Basic Export
+        labelZh: 私有格式仅支持基础导出
+        shortLabelZh: 仅基础导出
+        score: 1
+      - value: closed-cloud-silo
+        label: Closed Cloud / Minimal Export
+        shortLabel: Cloud Silo
+        labelZh: 封闭云端且导出能力薄弱
+        shortLabelZh: 封闭云端
+        score: 0
+  - id: data-autonomy
+    label: Local & Privacy
+    shortLabel: Local/Privacy
+    labelZh: 本地与隐私
+    description: Offline-first local file ownership, zero mandatory login wall, and static telemetry hygiene.
+    descriptionZh: 纯离线本地文件掌控、免账号可用性与静态遥测纯净度。
+    options:
+      - value: local-clean-offline
+        label: Offline Local Files, Zero Tel.
+        shortLabel: Local / Clean
+        labelZh: 纯本地离线且零遥测免登录
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-tel-or-auth
+        label: Local Files w/ Telemetry / Auth
+        shortLabel: Local w/ Tel
+        labelZh: 本地文件但含遥测或账号校验
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: cloud-first-export
+        label: Cloud-First + Export / Login
+        shortLabel: Cloud + Export
+        labelZh: 云端主导需登录但可导出备份
+        shortLabelZh: 云端可导出
+        score: 1
+      - value: cloud-locked-tracked
+        label: Cloud-Locked / Heavy Telemetry
+        shortLabel: Cloud Locked
+        labelZh: 强云端绑定或含行为追踪
+        shortLabelZh: 云锁/追踪
+        score: 0

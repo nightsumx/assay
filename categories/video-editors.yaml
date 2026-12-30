@@ -1,6 +1,7 @@
 id: video-editors
 name: Video Editors
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Non-linear video editors, lossless clip cutters, and screen compositors.
 capabilities:
   - id: hw_encode
@@ -21,3 +22,159 @@ metrics:
     unit: s
     direction: lower-is-better
     description: Hardware H.264 export duration
+expertDimensions:
+  - id: render-pipeline
+    label: Render & Media Engine
+    shortLabel: Render Engine
+    labelZh: 渲染管线
+    description: Underlying decode, GPU compositing, and timeline engine architecture.
+    descriptionZh: 底层的解码、GPU 合成与时间线渲染引擎架构。
+    options:
+      - value: native-gpu-nle
+        label: Native Metal/GPU NLE Pipeline
+        shortLabel: Native GPU NLE
+        labelZh: 原生 Metal/GPU 剪辑引擎
+        shortLabelZh: 原生GPU
+        score: 3
+      - value: native-screen-pipeline
+        label: Native AVFoundation Screen Pipe
+        shortLabel: Native Screen
+        labelZh: 原生录屏与合成管线
+        shortLabelZh: 原生录屏管线
+        score: 2
+      - value: managed-web-wrapper
+        label: Web/Managed Runtime + FFmpeg
+        shortLabel: Web / Managed
+        labelZh: Web/托管运行时内核
+        shortLabelZh: 托管/Web
+        score: 1
+      - value: non-video-pipeline
+        label: Still-Image / Non-Video Engine
+        shortLabel: Non-Video
+        labelZh: 静态图像而非视频引擎
+        shortLabelZh: 非视频引擎
+        score: 0
+  - id: timeline-scale
+    label: Timeline & Codec Scale
+    shortLabel: Codec & Scale
+    labelZh: 规格与性能上限
+    description: Maximum practical project complexity, color/codec fidelity, and scrubbing headroom.
+    descriptionZh: 多轨剪辑吞吐、色彩与编码规格及高码率预览上限。
+    options:
+      - value: pro-multi-track-4k
+        label: Pro Multi-Track, 4K+ & ProRes
+        shortLabel: Pro 4K/ProRes
+        labelZh: 专业多轨与 4K/ProRes
+        shortLabelZh: 专业多轨4K
+        score: 3
+      - value: mid-timeline-hw
+        label: Solid 4K Multi-Track / Demo HW
+        shortLabel: 4K Multi-Track
+        labelZh: 流畅 4K 多轨或硬件编码
+        shortLabelZh: 流畅4K多轨
+        score: 2
+      - value: basic-demo-export
+        label: Basic Clips / Heavy CPU/Web Cap
+        shortLabel: Basic / Capped
+        labelZh: 轻量片段或预览性能受限
+        shortLabelZh: 轻量受限
+        score: 1
+      - value: no-video-timeline
+        label: No Video Timeline or Playback
+        shortLabel: No Timeline
+        labelZh: 无视频时间线与解码能力
+        shortLabelZh: 无视频能力
+        score: 0
+  - id: editing-craft
+    label: Editing & Automation
+    shortLabel: Workflow
+    labelZh: 剪辑与自动化
+    description: Keyboard-first timeline precision, keyframing, scripting, or agent/CLI automation.
+    descriptionZh: 键盘精剪、关键帧控制及脚本、CLI 或 Agent 自动化能力。
+    options:
+      - value: precision-and-scriptable
+        label: Precision Timeline + Script/API
+        shortLabel: Pro + Script
+        labelZh: 专业精剪且支持脚本或协议
+        shortLabelZh: 精剪+自动化
+        score: 3
+      - value: capable-timeline-or-mcp
+        label: Capable Timeline or Code/MCP
+        shortLabel: Timeline / MCP
+        labelZh: 完整时间线或代码/MCP 驱动
+        shortLabelZh: 多轨/自动化
+        score: 2
+      - value: template-or-basic-cut
+        label: Template, Text-Cut or Basic Trim
+        shortLabel: Basic / Guided
+        labelZh: 模板化、文稿剪辑或基础裁剪
+        shortLabelZh: 基础/模板剪
+        score: 1
+      - value: not-video-workflow
+        label: No Video Editing Workflow
+        shortLabel: Non-Video Flow
+        labelZh: 非视频剪辑工作流
+        shortLabelZh: 非视频流程
+        score: 0
+  - id: interchange-ecosystem
+    label: Formats & Ecosystem
+    shortLabel: Interchange
+    labelZh: 标准与生态互通
+    description: Support for open project interchange (EDL/XML/AAF/OTIO), standard codecs, and plugins.
+    descriptionZh: 对开放工程交换格式、标准编解码及插件生态的兼容程度。
+    options:
+      - value: open-interchange-plugins
+        label: Open Interchange & Rich Plugins
+        shortLabel: Open + Plugins
+        labelZh: 开放交换标准与成熟插件生态
+        shortLabelZh: 开放标准生态
+        score: 3
+      - value: open-files-std-codecs
+        label: Open Project & Standard Codecs
+        shortLabel: Open & Std
+        labelZh: 开放工程文件与标准编解码
+        shortLabelZh: 开放工程标准
+        score: 2
+      - value: proprietary-clean-export
+        label: Proprietary Proj / Clean Export
+        shortLabel: Prop Proj/Std
+        labelZh: 私有工程但支持标准成品导出
+        shortLabelZh: 私有工程导出
+        score: 1
+      - value: walled-or-gated-export
+        label: Walled Format or Gated Export
+        shortLabel: Walled / Gated
+        labelZh: 封闭工程或导出受限
+        shortLabelZh: 封闭/受限
+        score: 0
+  - id: offline-autonomy
+    label: Ownership & Privacy
+    shortLabel: Ownership
+    labelZh: 离线与数据主权
+    description: Fully offline local editing, zero telemetry/account wall, and unrestricted local project control.
+    descriptionZh: 纯本地离线运行、无强制账号与遥测、工程文件可自由归档。
+    options:
+      - value: oss-local-zero-tel
+        label: OSS, Offline & Zero Telemetry
+        shortLabel: OSS + Offline
+        labelZh: 开源纯本地离线且零遥测
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: local-paid-or-light-tel
+        label: Local Offline, Paid / Telemetry
+        shortLabel: Local / Paid
+        labelZh: 本地离线但商业闭源或含遥测
+        shortLabelZh: 本地闭源
+        score: 2
+      - value: account-or-hybrid-cloud
+        label: Account / Cloud AI / Multi-Tel
+        shortLabel: Acct / Hybrid
+        labelZh: 依赖账号、云端 AI 或多重遥测
+        shortLabelZh: 账号/混合云
+        score: 1
+      - value: cloud-locked-or-walled
+        label: Cloud-First or Walled Account
+        shortLabel: Cloud-Locked
+        labelZh: 云端绑定或强账号生态锁死
+        shortLabelZh: 云端锁死
+        score: 0

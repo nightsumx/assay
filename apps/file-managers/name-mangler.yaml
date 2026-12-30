@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Lean 13 MB native batch renamer pairing live GUI rule chains with a full Advanced scripting language,
+    scoped strictly to renaming.
+  summaryZh: 13 MB 轻巧原生批量重命名工具，支持多步规则与自研脚本语言，仅专注改名场景。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: high-scale-async
+    power-workflow: shortcuts-or-batch
+    interop-vfs: metadata-finder
+    privacy-ownership: closed-offline-zero-tel

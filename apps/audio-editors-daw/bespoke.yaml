@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: true
   offline_local: true
+expert:
+  summary: GPL-3.0 C++/JUCE modular synth DAW with Python scripting and AU/VST3 hosting; node patching favors
+    live jams over linear mixing.
+  summaryZh: GPL-3.0 开源模块化合成器 DAW，支持 Python 脚本与 AU/VST3 宿主，偏实时演出而非传统线性混音。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: realtime-multitrack-dsp
+    session-scale: fast-wave-or-modular
+    workflow-automation: scriptable-pro-workflow
+    plugins-standards: au-vst-hosting
+    ownership-autonomy: local-plain-offline

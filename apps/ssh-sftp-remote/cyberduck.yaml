@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: Sandboxed multi-protocol SFTP/S3/WebDAV client with Cryptomator and duck CLI, trading a heavy 281.3
+    MB bundled JVM for breadth.
+  summaryZh: 老牌多协议 SFTP/S3/WebDAV 客户端，支持 Cryptomator 与 CLI，但 281.3 MB JVM 偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: pro-ops-automation
+    protocol-standards: multi-open-standards
+    autonomy-privacy: direct-zero-telemetry

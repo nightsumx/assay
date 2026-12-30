@@ -15,3 +15,18 @@ capabilities:
   email: false
   e2ee: true
   native-notify: true
+expert:
+  summary: Native Swift GPL macOS client with fluid scrolling, folders, and bots; fast cloud sync, but default
+    chats are not E2EE.
+  summaryZh: 原生Swift开源客户端，滚动丝滑且机器人生态强，但默认云聊非端到端加密(私密聊除外)。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-protocol
+    scale-speed: fast-lean
+    power-workflow: good-shortcuts
+    protocol-interop: bridged-api
+    privacy-ownership: partial-privacy

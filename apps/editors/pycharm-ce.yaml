@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 2.5 GB JVM Python IDE with top-tier refactoring and debugger, burdened by heavy indexing and
+    deprecated standalone CE.
+  summaryZh: 2.5 GB JVM Python IDE，调试与重构扎实，但冷启索引沉重且独立社区版已停止维护。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    text-engine: jvm-psi-ide
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-with-telemetry

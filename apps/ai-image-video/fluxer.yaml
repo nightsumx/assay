@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 737 MB Electron Discord-alternative chat and VoIP client with self-hosting support; unrelated to AI
+    image generation or upscaling.
+  summaryZh: 737 MB Electron 社区聊天与语音客户端，支持自托管，因名称含 Flux 误入此分类，无视觉 AI 功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: byok-cloud-hybrid

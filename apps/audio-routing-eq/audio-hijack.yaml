@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Gold-standard 56 MB native ARK modular DSP canvas with per-app capture, AU plugin chains, lossless
+    recording, and JS scripting.
+  summaryZh: 标杆级 56 MB 原生 ARK 模块化音频图，支持进程捕获、AU 链、无损录音与 JS 自动化。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: user-space-per-app
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: instant-automatable
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: offline-open-clean

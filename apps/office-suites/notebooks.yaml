@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 35.9 MB native plain-file writer and organizer with Markdown/HTML/PDF export and zero telemetry; no
+    DOCX or sheets.
+  summaryZh: 35.9MB 原生纯文件写作整理器，支持 Markdown/PDF 且零遥测，不具备复杂排版与表格功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: basic-wrapper
+    scale-fidelity: light-doc-only
+    power-workflow: minimal-gui
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

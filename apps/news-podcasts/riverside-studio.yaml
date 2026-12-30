@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 116 MB Catalyst remote podcast studio capturing uncompressed local WAV/4K stems, but cloud-first with
+    LaunchDarkly/Segment/Sentry.
+  summaryZh: 116 MB Catalyst 远程播客录播棚，本地直录无损 WAV 分轨，但强云端绑定且内置三款遥测 SDK。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: pro-dsp-or-hires
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: hybrid-rss-or-drm-free
+    offline-privacy: cloud-drm-lockin

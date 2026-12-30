@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 508 MB Electron Theia IDE backed by arduino-cli with huge MCU board/library reach and serial plotter;
+    heavier than v1 or PlatformIO.
+  summaryZh: 508 MB Electron 版单片机 IDE，底层由 arduino-cli 驱动、板卡库生态极广，但启动与内存重于旧版。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    target-architecture: hybrid-bridge-wrapper
+    debug-perf-ceiling: heavy-capable
+    dev-workflow: cli-automation-first
+    standards-interop: open-multi-target
+    offline-autonomy: clean-local-oss

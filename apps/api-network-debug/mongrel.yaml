@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Tauri 2 multi-engine database workbench bundling a secondary HTTP/gRPC/GraphQL tab; handy for DB ops
+    but thin as a dedicated debugger.
+  summaryZh: 本质是 Tauri 2 数据库与运维工作台，内置基础多协议 API 发包页签，缺乏专业抓包与自动化测试深度。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: solid-managed-scale
+    debug-workflow: basic-manual-craft
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: local-db-or-light-tel

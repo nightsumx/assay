@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 92.2 MB sandboxed zero-telemetry native PDF compressor with CLI, Shortcuts, and folder actions,
+    scoped strictly to shrinking PDFs.
+  summaryZh: 92.2 MB 沙盒零遥测原生 PDF 压缩神器，支持 CLI、快捷指令与文件夹自动化，但仅负责无损/有损瘦身。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: apple-pdfkit
+    fidelity-depth: single-domain
+    batch-automation: scriptable-batch
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

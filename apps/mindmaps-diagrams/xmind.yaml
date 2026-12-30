@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Polished multi-structure mind mapper with top keyboard ergonomics and .xmind JSON, burdened by 689.3
+    MB Electron and upsells.
+  summaryZh: 排版与键盘手感一流的多结构思维导图，支持多格式导出，但 Electron 重达 689.3 MB 且订阅引导重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: structured-tree-grid
+    scale-fluidity: solid-mid-scale
+    power-workflow: fast-authoring-ui
+    format-interop: good-export-niche
+    offline-ownership: offline-closed-nudge

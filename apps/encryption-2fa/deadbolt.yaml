@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Dead-simple offline AES-256-GCM file encryptor with zero telemetry, but ships a 237 MB Electron shell
+    for single-file GUI use.
+  summaryZh: 极简离线单文件 AES-256-GCM 加密工具，零遥测但用 237 MB Electron 套壳且无批量能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: bloated-narrow
+    power-workflow: basic-gui-only
+    crypto-standards: custom-format-export
+    privacy-autonomy: airgap-zero-tel

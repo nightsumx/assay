@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Open-source Qt/C++ schematic & PCB CAD with plain S-expression files, Gerber/STEP export, and CLI;
+    lacks SPICE.
+  summaryZh: 开源Qt/C++原理图与PCB套件，纯文本S表达式存储、带无头CLI和Gerber/STEP导出，缺SPICE仿真。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: native-eda-cad
+    design-signal-depth: full-pcb-3d
+    automation-workflow: cli-sdk-scriptable
+    standards-interop: open-eda-hw-std
+    offline-sovereignty: airgapped-plain-clean

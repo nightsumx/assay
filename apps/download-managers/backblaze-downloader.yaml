@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 179.7 MB native companion for multi-thread resumable Backblaze restore ZIPs; zero telemetry but
+    strictly locked to Backblaze accounts.
+  summaryZh: 179.7 MB 原生客户端专攻 Backblaze 大体积备份多线程续传，零遥测但仅限自家账号使用。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    transfer-engine: vendor-stub-fetcher
+    throughput-scale: solid-multi-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: walled-vendor-portal
+    privacy-autonomy: account-gated-service

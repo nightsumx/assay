@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: GPL-3.0 firmware flasher with 10 layers and Superkeys stored on-board, penalized by 285.8 MB Electron
+    bloat and Dygma-only hardware lock.
+  summaryZh: GPL-3.0开源固件刷写器，支持10层键位与Superkeys硬件存储，但285.8MB Electron体积庞大且绑定Dygma键盘。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: hid-or-os-native
+    latency-footprint: electron-heavyweight
+    workflow-control: deep-programmable-rules
+    hardware-standards: single-vendor-locked
+    privacy-config-ownership: zero-tel-auditable

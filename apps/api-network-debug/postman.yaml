@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Deepest multi-protocol API scripting and CLI ecosystem, severely compromised by 470 MB Electron
+    bloat, paywalls, and forced cloud login.
+  summaryZh: 协议与脚本生态最全的行业老牌，但 470 MB Electron 卡顿、砍掉离线 Scratch Pad 与强制云登录锁死严重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: heavy-electron-lag
+    debug-workflow: full-pro-automation
+    protocol-interop: multi-proto-open-std
+    local-autonomy: cloud-mandatory-wall

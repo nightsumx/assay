@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: 93 MB JVM audio bridge streaming Mac sound to Android/PC over LAN or USB, requiring a third-party
+    virtual driver for capture.
+  summaryZh: 93 MB JVM 局域网音频中继，可将 Mac 声音传至手机/PC，但依赖第三方虚拟声卡捕获。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: basic-gain-control
+    workflow-ergonomics: manual-windowed
+    audio-interop: standard-device-eq
+    offline-privacy: local-telemetry-or-upsell

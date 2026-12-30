@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Modern OSS DOSBox fork with native Apple Silicon builds, CRT shaders, MT-32/FluidSynth audio, and
+    scriptable CLI configs.
+  summaryZh: 现代开源 DOSBox 分支，支持原生 Apple 芯片、CRT 着色器与 MT-32 音源，CLI 配置强大且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: modern-translation-emu
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: cli-snapshots-auto
+    guest-interop: multi-os-open-std
+    ownership-autonomy: oss-local-zero-tel

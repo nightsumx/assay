@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Native 185 MB C++/Qt Matrix client with Olm/Megolm E2EE and local LMDB cache, far leaner than
+    Electron peers despite occasional QML quirks.
+  summaryZh: 185MB 原生 C++/Qt Matrix 客户端，支持 Olm/Megolm 加密与开放联邦，比 Electron 客户端轻快得多。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: standard-e2ee
+    client-scale: native-lean
+    workflow-craft: functional-chat
+    open-protocol: open-federated
+    data-autonomy: self-host-anon

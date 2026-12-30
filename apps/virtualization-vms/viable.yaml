@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Lightweight 3.7 MB native Apple VF wrapper creating and running macOS ARM64 VMs from IPSW files with
+    zero telemetry, macOS guests only.
+  summaryZh: 仅 3.7 MB 的轻量原生 Apple VF 工具，从 IPSW 快速构建运行 macOS 虚拟机且零遥测，仅限 macOS 客户机。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

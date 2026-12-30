@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Bloated 800 MB Electron remote strictly for BluOS/Bluesound multi-room speakers; cannot route or EQ
+    local macOS app audio.
+  summaryZh: 臃肿的 800 MB Electron 遥控器，仅限 BluOS 硬件音箱控制，无法路由或调校本机音频。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: basic-gain-control
+    workflow-ergonomics: heavy-or-unrelated
+    audio-interop: vendor-hw-or-offdomain
+    offline-privacy: account-or-hw-auth

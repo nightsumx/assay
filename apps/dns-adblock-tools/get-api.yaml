@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: false
   low_overhead: false
+expert:
+  summary: 33.6 MB native commercial REST API client by TablePlus bundling Sentry; off-domain here with no DNS,
+    hosts, or ad-block engine.
+  summaryZh: TablePlus出品的33.6MB原生商业REST接口工具，内置Sentry；非DNS或广告拦截软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: bundled-telemetry-sdk

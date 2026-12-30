@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Polished native C++/FFmpeg media server with intro-skip and DVR, penalized by mandatory cloud auth,
+    Sentry, and HW transcode paywalls.
+  summaryZh: 原生C++/FFmpeg媒体服务器，片库削刮与DVR成熟，但强绑云账号、含Sentry且硬解转码需Plex Pass。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: pro-theater-admin
+    protocol-interop: standard-iptv-cast
+    local-sovereignty: mandatory-cloud-auth

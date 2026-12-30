@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Polished 38.2 MB BSD-licensed Apple VF GUI for macOS/Linux VMs featuring IPSW catalog, recovery boot,
+    Metal paravirt GPU, and guest tools.
+  summaryZh: 38.2 MB BSD 开源 Apple VF 精品工具，专注 macOS/Linux 虚拟机，内置 IPSW 目录、恢复模式与 Metal 加速。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: metal-3d-high-fps
+    lifecycle-workflow: cli-snapshots-auto
+    guest-interop: focused-os-solid
+    ownership-autonomy: oss-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 4.5 MB MIT global-hotkey app launcher for macOS; belongs in productivity launchers, not
+    animation software.
+  summaryZh: 被误归类的 4.5 MB 开源全局快捷键应用启动器，纯本地离线，与动画制作毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

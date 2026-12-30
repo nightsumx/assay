@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Cross-vendor pro live mixer controller with deep MIDI/OSC mapping and custom layouts, trading a 102.2
+    MB JVM runtime and paid licenses.
+  summaryZh: 跨品牌专业数字调音台控制器，支持MIDI/OSC深度映射与自定义布局，但基于102.2MB JVM且按品牌授权。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    hardware-bus: system-hal-bus
+    control-depth: pro-realtime-control
+    automation-ergonomics: cli-script-hotkeys
+    hardware-breadth: multi-vendor-pro
+    local-privacy: local-vendor-offline

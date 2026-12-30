@@ -1,6 +1,7 @@
 id: math-statistics
 name: Math & Calculators
 domain: AI & Data
+deepBenchmarked: true
 tagline: Smart calculators, CAS math suites, graphing tools, and unit converters.
 capabilities:
   - id: natural_lang
@@ -21,3 +22,164 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to first keystroke
+expertDimensions:
+  - id: compute-engine
+    label: Compute Engine
+    shortLabel: Engine
+    labelZh: 计算内核
+    description: "Underlying mathematical architecture: full CAS/numerical kernel, programmable scientific engine,
+      notepad parser, or non-compute utility."
+    descriptionZh: 底层数学架构：完整符号/数值计算内核、可编程科学计算引擎、文本解析器或非计算辅助工具。
+    options:
+      - value: cas-numerical-kernel
+        label: Full CAS / Numerical Kernel
+        shortLabel: CAS / Matrix
+        labelZh: 完整符号或数值矩阵内核
+        shortLabelZh: 符号/数值
+        score: 3
+      - value: scientific-rpn-emu
+        label: Scientific / RPN / Calc Emu
+        shortLabel: Sci / RPN Emu
+        labelZh: 科学高精度或硬件计算器内核
+        shortLabelZh: 科学/仿真
+        score: 2
+      - value: notepad-basic-parser
+        label: Notepad / Basic Calc Parser
+        shortLabel: Text / Basic
+        labelZh: 自然语言便签或基础算术引擎
+        shortLabelZh: 便签/基础
+        score: 1
+      - value: non-compute-utility
+        label: OCR / Companion / Off-Domain
+        shortLabel: No Math Engine
+        labelZh: OCR、传输伴侣或非数学工具
+        shortLabelZh: 无计算内核
+        score: 0
+  - id: precision-scale
+    label: Precision & Scale
+    shortLabel: Precision
+    labelZh: 精度与规模
+    description: "Numeric accuracy and workload ceiling: arbitrary-precision/exact symbolic math, extended
+      decimal/matrix scale, standard float64, or none."
+    descriptionZh: 数值精度与计算规模上限：任意精度/精确符号计算、扩展十进制或矩阵规模、标准浮点或无数学计算。
+    options:
+      - value: exact-arbitrary-scale
+        label: Exact Symbolic / Arbitrary Prec
+        shortLabel: Exact / Arb
+        labelZh: 精确符号或任意高精度计算
+        shortLabelZh: 任意高精度
+        score: 3
+      - value: extended-prec-matrix
+        label: High-Prec Decimal / Large Data
+        shortLabel: Hi-Prec / Bulk
+        labelZh: 扩展十进制精度或大矩阵统计
+        shortLabelZh: 高精度/大表
+        score: 2
+      - value: standard-float-handheld
+        label: Standard Float64 / Handheld
+        shortLabel: Float64 / Calc
+        labelZh: 标准双精度浮点或掌机级算力
+        shortLabelZh: 标准浮点
+        score: 1
+      - value: no-numeric-compute
+        label: No Native Numeric Execution
+        shortLabel: No Execution
+        labelZh: 无本地数值计算能力
+        shortLabelZh: 无数值计算
+        score: 0
+  - id: power-workflow
+    label: Scripting & Workflow
+    shortLabel: Workflow
+    labelZh: 脚本与操控
+    description: "Speed and automation depth for power users: full language/CLI/notebooks, programmable RPN or
+      CLI-enabled notepad, GUI-first, or minimal."
+    descriptionZh: 高阶用户操控与自动化深度：完整脚本/命令行/笔记本、可编程或命令行便签、图形界面为主或极简工具。
+    options:
+      - value: full-lang-cli-batch
+        label: Full Language / REPL / CLI
+        shortLabel: Lang / CLI
+        labelZh: 完整编程语言、REPL与命令行
+        shortLabelZh: 编程/CLI
+        score: 3
+      - value: keyboard-rpn-automation
+        label: Keyboard / RPN / CLI & Plugins
+        shortLabel: Kbd / Macros
+        labelZh: 键盘流、RPN编程或命令行联动
+        shortLabelZh: 键盘/宏脚本
+        score: 2
+      - value: gui-interactive
+        label: GUI-Driven / Basic Notepad
+        shortLabel: GUI / Basic
+        labelZh: 图形交互、基础便签或掌机模拟
+        shortLabelZh: 图形/基础
+        score: 1
+      - value: limited-or-offdomain
+        label: Device Sync / Off-Domain Tool
+        shortLabel: Non-Math Flow
+        labelZh: 硬件传输或非数学场景流程
+        shortLabelZh: 非数学流程
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open math/data formats, LaTeX/Jupyter/GIS standards, and extensible package or plugin
+      ecosystems.
+    descriptionZh: 对开放数学与数据标准（Jupyter/LaTeX/GIS/CSV）及包、插件生态的支持程度。
+    options:
+      - value: open-scientific-eco
+        label: Open Scientific / Data Std
+        shortLabel: Open Sci Std
+        labelZh: 开放科研生态与标准数据格式
+        shortLabelZh: 开放科研生态
+        score: 3
+      - value: portable-math-plugins
+        label: LaTeX / Plain Text / Plugins
+        shortLabel: LaTeX / Text
+        labelZh: 支持LaTeX、纯文本或插件扩展
+        shortLabelZh: 文本/插件
+        score: 2
+      - value: legacy-calc-formats
+        label: Calc-Specific / Basic Export
+        shortLabel: Calc Formats
+        labelZh: 专用计算器格式或基础导出
+        shortLabelZh: 专用/基础
+        score: 1
+      - value: vendor-locked-or-none
+        label: Vendor Hardware / Off-Domain
+        shortLabel: Locked / None
+        labelZh: 厂商硬件绑定或非数学格式
+        shortLabelZh: 硬件绑定/无
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Privacy
+    shortLabel: Offline
+    labelZh: 离线与隐私
+    description: Local-first execution, telemetry hygiene, and freedom from mandatory vendor accounts, cloud OCR
+      walls, or DRM/ROM gates.
+    descriptionZh: 纯本地离线运行能力、无遥测洁净度，以及是否摆脱强制账号、云端推理或 ROM/授权门禁。
+    options:
+      - value: pure-offline-clean
+        label: 100% Offline, No Account/Tel
+        shortLabel: Pure Offline
+        labelZh: 纯本地离线、无账号无遥测
+        shortLabelZh: 纯离线无遥测
+        score: 3
+      - value: offline-minor-caveat
+        label: Local Core, Telemetry or ROM
+        shortLabel: Local+Caveat
+        labelZh: 本地核心但含遥测或需ROM
+        shortLabelZh: 本地含限制
+        score: 2
+      - value: account-or-tether-gate
+        label: Account Activation / HW Tether
+        shortLabel: Acct / Tether
+        labelZh: 需账号激活或绑定专用硬件/端
+        shortLabelZh: 需账号/绑定
+        score: 1
+      - value: cloud-mandatory-tel
+        label: Cloud Required + Analytics
+        shortLabel: Cloud + Tel
+        labelZh: 强制云端账号并含分析遥测
+        shortLabelZh: 强制云+遥测
+        score: 0

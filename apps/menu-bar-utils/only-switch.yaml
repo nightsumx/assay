@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: MIT sandboxed toggle hub unifying system switches, Shortcuts, and custom AppleScripts with zero
+    telemetry, at a bulky 91 MB size.
+  summaryZh: MIT 开源沙盒快捷开关中枢，支持系统切换、捷径与自定义脚本且零遥测，但包体积偏大达 91 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: heavy-resident
+    workflow-control: scriptable-cli
+    ecosystem-interop: open-interop
+    privacy-autonomy: oss-zero-telemetry

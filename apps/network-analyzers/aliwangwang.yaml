@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Alibaba/Taobao e-commerce IM client (430 MB CEF); miscategorized here with zero network analysis
+    capability and mandatory cloud login.
+  summaryZh: 阿里旺旺电商聊天客户端（430 MB CEF），被误归入此类，无网络诊断能力且强绑定云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: cloud-account-wall

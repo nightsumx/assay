@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Lean 67 MB Tauri desktop wrapper for the self-hostable OSS API suite covering REST, GraphQL, WS, and
+    MQTT without plain Git files.
+  summaryZh: 67 MB 轻量 Tauri 壳开源多协议客户端，支持自托管与 CLI，但默认非纯文本 Git 目录且无 MITM 抓包。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: solid-managed-scale
+    debug-workflow: solid-script-workflow
+    protocol-interop: multi-proto-open-std
+    local-autonomy: local-db-or-light-tel

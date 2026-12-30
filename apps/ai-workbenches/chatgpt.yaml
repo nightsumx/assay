@@ -15,3 +15,18 @@ capabilities:
   local-llm: false
   mcp-tools: true
   offline-local: false
+expert:
+  summary: Official 1.57 GB sandboxed Electron client adding quick-bar and MCP connectors, locked to OpenAI
+    accounts, cloud storage, and Sentry.
+  summaryZh: 官方 1.57 GB Electron 客户端，带快捷栏与 MCP 连接器，但强绑云端账号且含 Sentry 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: vendor-cloud-wrapper
+    scale-ceiling: multi-doc-session
+    power-workflow: power-gui
+    protocol-interop: partial-interop
+    privacy-autonomy: cloud-account-locked

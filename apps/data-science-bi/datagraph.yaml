@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Native macOS scientific plotter (156 MB) handling millions of rows with vector output and CLI
+    batching, but no Python/R kernel.
+  summaryZh: 原生 macOS 科研绘图神器（156 MB），百万行流畅且支持 CLI 批处理，但不含通用代码内核。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: plotting-formula-only
+    data-scale: multi-million-columnar
+    repro-automation: hybrid-script-gui
+    standards-interop: proprietary-doc-export
+    local-sovereignty: offline-local-limited

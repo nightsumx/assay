@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: true
   offline-local: true
+expert:
+  summary: Deepest SQL IDE intelligence and JDBC dialect coverage on macOS, demanding a 2.58 GB install, heavy
+    JVM RAM, and $99/yr sub.
+  summaryZh: macOS 补全重构最强的 JDBC 数据库 IDE，但 2.58 GB 体积、高 JVM 内存与 $99/年订阅门槛高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    engine-architecture: jvm-protocol-runtime
+    scale-performance: solid-daily-scale
+    power-workflow: pro-keyboard-scriptable
+    protocol-interop: broad-open-standards
+    local-autonomy: local-telemetry-sub

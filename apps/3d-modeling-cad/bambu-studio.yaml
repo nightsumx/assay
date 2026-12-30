@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: AGPL-3.0 3D-print slicer (667 MB, 0 tel SDKs) supporting STEP/3MF and LAN-only mode, though geared
+    toward Bambu Cloud and printer CAM, not CAD authoring.
+  summaryZh: 667 MB 开源切片软件，支持 STEP/3MF 与局域网模式，但定位偏向 Bambu 生态打印而非建模。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: mid-production
+    parametric-scripting: parametric-or-batch
+    cad-interop: domain-standard-io
+    offline-sovereignty: local-with-caveats

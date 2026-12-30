@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: 161.8 MB native BASS-engine player supporting CoreAudio Hog Mode, DSD, FLAC, and CUE, undermined by
+    paywalled EQ, VOX Cloud upsells, and Firebase Analytics.
+  summaryZh: 161.8MB 原生 BASS 引擎支持独占直出与 DSD/CUE，但均衡器付费墙、云端推销与 Firebase 遥测拖累体验。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: solid-eq-lossless
+    library-workflow: minimal-playlist
+    formats-protocols: audiophile-universal
+    offline-autonomy: cloud-upsell-or-ecosystem

@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: 59.9 MB native macOS soft-subtitler and metadata tagger tailored to Apple MP4/M4V/MOV workflows, but
+    paid and Apple-container only.
+  summaryZh: 59.9MB原生软字幕与元数据工具，深耕苹果MP4/M4V/MOV生态，但商业收费且格式较窄。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: preset-pipeline
+    fidelity-throughput: solid-hd-4k
+    batch-automation: gui-batch-queue
+    format-breadth: narrow-format
+    offline-autonomy: offline-paid-license

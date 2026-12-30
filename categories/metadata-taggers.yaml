@@ -1,6 +1,7 @@
 id: metadata-taggers
 name: Media Taggers & Renamers
 domain: Media & Audio
+deepBenchmarked: true
 tagline: MP3/FLAC ID3 taggers, EXIF inspectors, and media library organizers.
 capabilities:
   - id: batch_tag
@@ -21,3 +22,163 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Batch write time for 1,000 tracks
+expertDimensions:
+  - id: tag-engine
+    label: Tagging Engine
+    shortLabel: Tag Engine
+    labelZh: 读写内核
+    description: "Underlying metadata parser/writer: direct in-place binary headers, ExifTool/FFmpeg/NFO bridges,
+      or read-only/partial tools."
+    descriptionZh: 底层元数据解析与写入架构：原生头帧无损直写、外部引擎/NFO 桥接，还是仅改名/剥离或只读。
+    options:
+      - value: in-place-parser
+        label: Direct in-place tag parser
+        shortLabel: In-Place Tag
+        labelZh: 原生头帧无损直写
+        shortLabelZh: 头帧直写
+        score: 3
+      - value: bridge-or-nfo
+        label: ExifTool/FFmpeg/NFO engine
+        shortLabel: Bridge/NFO
+        labelZh: 外部引擎或标准NFO侧车
+        shortLabelZh: 桥接/NFO
+        score: 2
+      - value: partial-or-strip
+        label: Rename, strip, xattr or sync
+        shortLabel: Rename/Strip
+        labelZh: 改名/剥离/扩展属性/库同步
+        shortLabelZh: 改名/剥离
+        score: 1
+      - value: no-tag-write
+        label: Read-only or non-tagger utility
+        shortLabel: No Tag Write
+        labelZh: 只读提取或非标签工具
+        shortLabelZh: 无写入
+        score: 0
+  - id: batch-scale
+    label: Batch Scale & Fidelity
+    shortLabel: Batch Scale
+    labelZh: 批量吞吐
+    description: Throughput, memory discipline, and lossless write safety when tagging or renaming 10k+ media files.
+    descriptionZh: 面对万级媒体文件批量写标签或重命名时的吞吐速度、内存控制与无损安全性。
+    options:
+      - value: library-grade
+        label: 10k+ files fast, lossless safe
+        shortLabel: 10k+ Lossless
+        labelZh: 万级文件高速无损批量
+        shortLabelZh: 万级无损
+        score: 3
+      - value: folder-batch
+        label: Solid folder batch, moderate cap
+        shortLabel: Folder Batch
+        labelZh: 千级目录批量但有开销
+        shortLabelZh: 目录批量
+        score: 2
+      - value: small-batch
+        label: Small batches or slow runtime
+        shortLabel: Small Batch
+        labelZh: 小批量处理或运行偏重
+        shortLabelZh: 小批偏慢
+        score: 1
+      - value: single-or-offdomain
+        label: Per-file utility or non-batch
+        shortLabel: Per-File/N/A
+        labelZh: 单文件微调或非批量场景
+        shortLabelZh: 单文件/无
+        score: 0
+  - id: automation-craft
+    label: Scripting & Automation
+    shortLabel: Automation
+    labelZh: 脚本与批量
+    description: "Depth of programmable batch rules: regex, format strings, action chains, CLI automation, and
+      online database matching."
+    descriptionZh: 批量规则与自动化深度：正则替换、格式模板、动作链、CLI 无头脚本及在线库自动匹配。
+    options:
+      - value: programmable-pipeline
+        label: Action chains, regex & scripts
+        shortLabel: Script/Action
+        labelZh: 动作链、正则与脚本/CLI
+        shortLabelZh: 脚本动作链
+        score: 3
+      - value: template-batch
+        label: Templates, presets & lookups
+        shortLabel: Templates
+        labelZh: 模板预设与在线库匹配
+        shortLabelZh: 模板预设
+        score: 2
+      - value: basic-bulk
+        label: Basic drag-drop or single-task
+        shortLabel: Basic Bulk
+        labelZh: 基础拖拽批量或单一功能
+        shortLabelZh: 基础批量
+        score: 1
+      - value: manual-or-passive
+        label: Manual per-file or passive tool
+        shortLabel: Manual/None
+        labelZh: 手动逐个操作或被动插件
+        shortLabelZh: 手动/无
+        score: 0
+  - id: format-standards
+    label: Format & Tag Standards
+    shortLabel: Formats
+    labelZh: 格式与标准
+    description: "Breadth of open metadata standards supported: ID3v2/Vorbis/MP4/FLAC/DSF, EXIF/IPTC/XMP,
+      Matroska, or Kodi NFO."
+    descriptionZh: 对开放元数据标准的覆盖广度：ID3v2/Vorbis/MP4/FLAC、EXIF/IPTC/XMP、MKV 或标准 NFO。
+    options:
+      - value: broad-open-standards
+        label: Multi-codec open tag standards
+        shortLabel: Multi-Codec
+        labelZh: 多编码全主流开放标签标准
+        shortLabelZh: 全格式标准
+        score: 3
+      - value: domain-standard
+        label: Solid single-domain standards
+        shortLabel: Single-Domain
+        labelZh: 单一媒介主流开放标准
+        shortLabelZh: 单域标准
+        score: 2
+      - value: narrow-container
+        label: Single container or ecosystem
+        shortLabel: Narrow Scope
+        labelZh: 单一容器或特定平台生态
+        shortLabelZh: 窄生态
+        score: 1
+      - value: non-metadata-standard
+        label: No media tag standard support
+        shortLabel: No Tag Std
+        labelZh: 不支持媒体标签读写标准
+        shortLabelZh: 无标签标准
+        score: 0
+  - id: local-autonomy
+    label: Offline & Privacy
+    shortLabel: Offline
+    labelZh: 离线与隐私
+    description: Local plain-file autonomy, zero telemetry or mandatory account wall, and clean exit without
+      vendor lock-in.
+    descriptionZh: 纯本地文件直写、零遥测零账号强制登录，以及完全无厂商锁定的退出自由度。
+    options:
+      - value: free-offline-clean
+        label: Free, 100% offline, zero tel
+        shortLabel: Free Offline
+        labelZh: 免费纯离线且零遥测无锁
+        shortLabelZh: 免费离线
+        score: 3
+      - value: paid-offline-clean
+        label: Offline plain files, paid key
+        shortLabel: Local Paid
+        labelZh: 买断纯本地直写且零遥测
+        shortLabelZh: 本地买断
+        score: 2
+      - value: online-tel-or-sub
+        label: Telemetry, online or annual sub
+        shortLabel: Tel/Sub/Web
+        labelZh: 含遥测、强联网或年费订阅
+        shortLabelZh: 遥测/订阅
+        score: 1
+      - value: account-catalog-lock
+        label: Account wall & closed catalog
+        shortLabel: Account Lock
+        labelZh: 强制账号登录与私有目录库
+        shortLabelZh: 账号闭库
+        score: 0

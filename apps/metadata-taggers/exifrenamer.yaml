@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: Featherweight 2.9 MB native batch renamer driven by EXIF/QuickTime timestamps; fast and offline, but
+    strictly read-only on tags.
+  summaryZh: 仅 2.9 MB 的原生 EXIF/视频拍摄日期批量重命名利器，极快且纯离线，但不支持修改内部元数据标签。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: partial-or-strip
+    batch-scale: folder-batch
+    automation-craft: template-batch
+    format-standards: domain-standard
+    local-autonomy: paid-offline-clean

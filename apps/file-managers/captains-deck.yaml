@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Native Swift/AppKit orthodox dual-pane manager with Vim/NC keys, OSC 7 terminal, Git, and SFTP/S3
+    VFS; sandboxed 105 MB build.
+  summaryZh: 原生 Swift 双栏管理器，集 Vim/NC 快捷键、内置终端、Git 与多协议远程，沙盒体积 105 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: solid-daily-scale
+    power-workflow: full-kbd-shell
+    interop-vfs: full-remote-vfs
+    privacy-ownership: closed-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: 55.2 MB native menu-bar focus hub syncing two-way with Jira, GitHub, Todoist, and Reminders locally,
+    marred by 3 bundled telemetry SDKs.
+  summaryZh: 55.2 MB 原生菜单栏专注中枢，双向聚合 Jira/Todoist/Reminders，但静态检出 3 家遥测 SDK。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: native-list-model
+    scale-footprint: instant-scalable
+    keyboard-workflow: solid-quick-capture
+    interoperability: open-standards-hub
+    ownership-privacy: cloud-or-telemetry

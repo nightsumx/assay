@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 232.1 MB Qt ID-card design and badge-printing suite misfiled here; offers zero SSH, SFTP, VNC, or
+    remote desktop functionality.
+  summaryZh: 232.1 MB Qt 证卡设计与打印软件，错归此分类，完全不具备 SSH、SFTP 或远程桌面能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: off-domain-engine
+    throughput-latency: no-remote-workload
+    ops-workflow: unrelated-workflow
+    protocol-standards: hardware-or-off-domain
+    autonomy-privacy: direct-zero-telemetry

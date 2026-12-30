@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized x86 PC hardware emulator (291.7 MB Qt, GPL-2.0) with zero telemetry; not a proxy or
+    Clash client.
+  summaryZh: 被误归类的开源 x86 硬件模拟器（291.7 MB Qt，零遥测），无任何代理或分流功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

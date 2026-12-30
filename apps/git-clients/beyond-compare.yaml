@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Native multi-format diff, 3-way merge, and folder sync powerhouse with bcomp CLI and zero telemetry;
+    no Git rebase or branch UI.
+  summaryZh: 老牌原生多格式对比、三方合并与目录同步神器，零遥测且 CLI 集成极强，但不含 Git 分支变基管理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: monorepo-pro-diff
+    git-workflow: diff-merge-specialist
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-zero-telemetry

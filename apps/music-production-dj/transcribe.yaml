@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Battle-tested 110.1 MB ear-training tool with pitch-safe slowdown, spectrum note hints, and pedal
+    control; dated UI.
+  summaryZh: 110.1 MB经典扒谱利器，支持变速不变调、频谱识音与踏板控制，零遥测但界面风格偏旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: rt-dsp-pro
+    timing-scale: studio-solid
+    power-workflow: pro-ergonomic
+    protocol-interop: open-midi-std
+    offline-autonomy: closed-zero-tel

@@ -1,6 +1,7 @@
 id: ai-image-video
 name: AI Image & Upscaling
 domain: AI & Data
+deepBenchmarked: true
 tagline: Local Stable Diffusion, Flux, AI upscalers, and background removers.
 capabilities:
   - id: local_metal
@@ -21,3 +22,159 @@ metrics:
     unit: s
     direction: lower-is-better
     description: Generation or 4x upscale latency
+expertDimensions:
+  - id: inference-engine
+    label: Inference Engine
+    shortLabel: Engine
+    labelZh: 推理引擎
+    description: Underlying Apple Silicon GPU/ANE acceleration stack for local visual AI inference.
+    descriptionZh: 本地视觉 AI 推理所采用的 Apple Silicon GPU/ANE 加速架构。
+    options:
+      - value: native-metal-ane
+        label: Native MLX / Core ML + Metal
+        shortLabel: MLX / CoreML
+        labelZh: 原生 MLX/ANE 加速
+        shortLabelZh: 金属+ANE
+        score: 3
+      - value: cross-gpu-runtime
+        label: PyTorch MPS / Vulkan NCNN
+        shortLabel: MPS / Vulkan
+        labelZh: MPS/Vulkan 推理
+        shortLabelZh: MPS/VK
+        score: 2
+      - value: cloud-api-only
+        label: Cloud API Inference Only
+        shortLabel: Cloud API
+        labelZh: 仅云端 API 远程推理
+        shortLabelZh: 云端推理
+        score: 1
+      - value: no-ai-engine
+        label: No Visual AI Engine
+        shortLabel: No AI Engine
+        labelZh: 无视觉 AI 推理引擎
+        shortLabelZh: 无AI引擎
+        score: 0
+  - id: fidelity-scale
+    label: Fidelity & Media Scale
+    shortLabel: Fidelity
+    labelZh: 画质与规模
+    description: Ceiling across high-res tiling, video frames, multi-stage pipelines, and fine control.
+    descriptionZh: 高分辨率分块放大、视频帧处理、多阶段管线与精细控制的能力上限。
+    options:
+      - value: pro-multi-modal
+        label: Video / Tiled 4K+ / Multi-Stage
+        shortLabel: 4K+ / Video
+        labelZh: 视频与高分多阶段管线
+        shortLabelZh: 视频/高分
+        score: 3
+      - value: focused-image-ai
+        label: Dedicated Still or Clip AI
+        shortLabel: Focused AI
+        labelZh: 专注静图或单模态合成
+        shortLabelZh: 单模态AI
+        score: 2
+      - value: visual-adjacent
+        label: Media Inspection / Non-AI Viz
+        shortLabel: Visual Utility
+        labelZh: 视觉浏览分析或非AI图形
+        shortLabelZh: 视觉辅助
+        score: 1
+      - value: unrelated-domain
+        label: No Visual Media Pipeline
+        shortLabel: No Media AI
+        labelZh: 无图像视频处理能力
+        shortLabelZh: 非图像类
+        score: 0
+  - id: batch-workflow
+    label: Batch & Pro Workflow
+    shortLabel: Workflow
+    labelZh: 批量与工作流
+    description: Queueing, folder batching, node graphs, CLI/API hooks, and repeatable asset pipelines.
+    descriptionZh: 队列批处理、节点编排、CLI/API 自动化与可复现素材工作流能力。
+    options:
+      - value: pipeline-cli-batch
+        label: Node Graph / CLI / Full Batch
+        shortLabel: Pipeline/Batch
+        labelZh: 节点编排、CLI与全量批处理
+        shortLabelZh: 管线批处理
+        score: 3
+      - value: gui-batch-presets
+        label: GUI Queue / Batch / Presets
+        shortLabel: GUI Batch
+        labelZh: 图形队列与文件夹批处理
+        shortLabelZh: 图形批处理
+        score: 2
+      - value: single-item-manual
+        label: Single-File / Manual Utility
+        shortLabel: Manual / Basic
+        labelZh: 单文件手动交互工具
+        shortLabelZh: 单文件交互
+        score: 1
+      - value: no-media-workflow
+        label: No Visual Workflow Support
+        shortLabel: None (Domain)
+        labelZh: 无视觉批量工作流
+        shortLabelZh: 无视觉流
+        score: 0
+  - id: model-ecosystem
+    label: Models & Open Formats
+    shortLabel: Models
+    labelZh: 模型与生态
+    description: Support for open weights (Safetensors, Core ML, ONNX, LoRA) and lossless media export.
+    descriptionZh: 对 Safetensors、Core ML、ONNX、LoRA 等开放权重与无损媒体格式的支持度。
+    options:
+      - value: open-weights-multi
+        label: Multi-Format Open Weights
+        shortLabel: Open Weights
+        labelZh: 多格式开放权重与 LoRA
+        shortLabelZh: 开放权重
+        score: 3
+      - value: single-format-custom
+        label: Custom Models (Single Runtime)
+        shortLabel: Custom Models
+        labelZh: 支持单生态自定义模型
+        shortLabelZh: 单生态扩展
+        score: 2
+      - value: fixed-vendor-models
+        label: Vendor Catalog / Standard I/O
+        shortLabel: Fixed Catalog
+        labelZh: 封闭模型库或仅标准文件
+        shortLabelZh: 封闭/仅I/O
+        score: 1
+      - value: no-model-interop
+        label: No AI Media Interop
+        shortLabel: No Interop
+        labelZh: 无 AI 媒体生态互通
+        shortLabelZh: 无生态互通
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: 100% on-device execution without mandatory accounts, credit walls, or bundled telemetry.
+    descriptionZh: 纯端侧离线运行、免账号积分墙且无内置遥测 SDK 的隐私自主度。
+    options:
+      - value: pure-offline-zero-tel
+        label: 100% Offline & Zero Telemetry
+        shortLabel: Pure Offline
+        labelZh: 纯离线运行且零遥测
+        shortLabelZh: 纯离线零遥测
+        score: 3
+      - value: offline-with-telemetry
+        label: Local + Telemetry / Cloud Opt
+        shortLabel: Local + Tel
+        labelZh: 本地运行含遥测或云选项
+        shortLabelZh: 含遥测/云
+        score: 2
+      - value: byok-cloud-hybrid
+        label: BYOK API / Hybrid Cloud
+        shortLabel: BYOK / Hybrid
+        labelZh: 需自带 API 或混合云
+        shortLabelZh: 混合云/API
+        score: 1
+      - value: cloud-account-walled
+        label: Cloud Account & Credit Wall
+        shortLabel: Cloud Walled
+        labelZh: 强绑定云账号与积分墙
+        shortLabelZh: 云端锁死
+        score: 0

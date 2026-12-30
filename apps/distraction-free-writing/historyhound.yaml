@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Native 30 MB browser history and bookmark full-text search indexer with Sentry SDK; a research lookup
+    utility rather than a writer.
+  summaryZh: 30 MB 原生浏览器历史与书签全文检索工具，含 Sentry 遥测，属资料检索工具而非写作编辑器。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: local-pkg-offline

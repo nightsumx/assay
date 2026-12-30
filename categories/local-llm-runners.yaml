@@ -1,6 +1,7 @@
 id: local-llm-runners
 name: Local LLM Runners
 domain: AI & Data
+deepBenchmarked: true
 tagline: Offline GGUF, MLX, and Apple Silicon local model runners.
 capabilities:
   - id: metal_mlx
@@ -21,3 +22,159 @@ metrics:
     unit: tok/s
     direction: higher-is-better
     description: Decode tokens/sec on M4 Max
+expertDimensions:
+  - id: inference-engine
+    label: Inference Engine
+    shortLabel: Engine
+    labelZh: 推理引擎
+    description: Whether the app runs local Apple Silicon Metal/MLX weights directly or relies on external/cloud backends.
+    descriptionZh: 应用是否内置 Apple Silicon Metal/MLX 本地推理引擎，还是依赖外部后端或纯云端。
+    options:
+      - value: native-metal-mlx
+        label: Built-in Metal / MLX Runtime
+        shortLabel: Metal / MLX
+        labelZh: 内置Metal/MLX推理
+        shortLabelZh: 原生推理
+        score: 3
+      - value: legacy-local-engine
+        label: Embedded Legacy Local Engine
+        shortLabel: Legacy Local
+        labelZh: 内置早期本地推理引擎
+        shortLabelZh: 早期引擎
+        score: 2
+      - value: external-local-client
+        label: Client for External Runners
+        shortLabel: BYO Backend
+        labelZh: 外接本地推理后端客户端
+        shortLabelZh: 外接后端
+        score: 1
+      - value: cloud-only-wrapper
+        label: Cloud-Only / No Local Engine
+        shortLabel: Cloud Only
+        labelZh: 纯云端或非本地推理应用
+        shortLabelZh: 无本地引擎
+        score: 0
+  - id: workload-scale
+    label: Scale & Efficiency
+    shortLabel: Scale & RAM
+    labelZh: 显存与规模
+    description: How well the app scales unified memory, large local workloads, and runtime footprint on Apple Silicon.
+    descriptionZh: 对苹果统一内存调度、大型本地负载及客户端常驻开销的控制能力。
+    options:
+      - value: elastic-or-sharded
+        label: Cluster Sharding / Auto-Unload
+        shortLabel: Shard/Elastic
+        labelZh: 分布式分片或按需卸载内存
+        shortLabelZh: 分片/弹性
+        score: 3
+      - value: pro-local-workloads
+        label: Multi-Model & Local RAG
+        shortLabel: Local RAG
+        labelZh: 多模型编排与本地知识库
+        shortLabelZh: 本地编排
+        score: 2
+      - value: basic-or-heavy-local
+        label: Legacy Local / Heavy Shell
+        shortLabel: Basic/Heavy
+        labelZh: 基础单模或重型桌面壳
+        shortLabelZh: 基础/重型
+        score: 1
+      - value: no-local-scaling
+        label: No Local Model Scaling
+        shortLabel: Remote Only
+        labelZh: 无本地模型与显存调度
+        shortLabelZh: 无本地算力
+        score: 0
+  - id: workflow-craft
+    label: Power Workflow
+    shortLabel: Workflow
+    labelZh: 效率工作流
+    description: "Daily craft for power users: menu-bar daemon ergonomics, MCP tools, workspaces, and model switching."
+    descriptionZh: 面向进阶用户的日常效率：后台守护、MCP 工具链、工作区编排与多模型控制。
+    options:
+      - value: daemon-or-mcp-suite
+        label: Daemon / Full MCP Workbench
+        shortLabel: Daemon / MCP
+        labelZh: 后台守护或完整MCP工作台
+        shortLabelZh: 服务/MCP
+        score: 3
+      - value: multi-model-mcp
+        label: Multi-Model & Tool Client
+        shortLabel: Multi-Model
+        labelZh: 多模型切换与工具路由
+        shortLabelZh: 多模型工具
+        score: 2
+      - value: basic-local-or-quick
+        label: Basic Chat / Quick Launcher
+        shortLabel: Basic Chat
+        labelZh: 基础本地对话或快捷浮窗
+        shortLabelZh: 基础对话
+        score: 1
+      - value: consumer-cloud-only
+        label: Fixed Cloud Assistant UI
+        shortLabel: Fixed Cloud
+        labelZh: 单一云端助手无模型控制
+        shortLabelZh: 固定云助手
+        score: 0
+  - id: protocol-ecosystem
+    label: Open Standards & API
+    shortLabel: API & Formats
+    labelZh: 协议与生态
+    description: Support for standard GGUF/MLX weights, localhost OpenAI/Ollama APIs, and open MCP tooling.
+    descriptionZh: 对 GGUF/MLX 标准权重、本地 OpenAI/Ollama API 与 MCP 开放协议的支持程度。
+    options:
+      - value: local-api-and-weights
+        label: Local API + GGUF / MLX Hub
+        shortLabel: API+GGUF/MLX
+        labelZh: 本地API与标准权重格式
+        shortLabelZh: API+权重
+        score: 3
+      - value: open-client-mcp
+        label: OpenAI / Ollama Client + MCP
+        shortLabel: OpenAPI+MCP
+        labelZh: OpenAI协议与MCP生态
+        shortLabelZh: 开放协议
+        score: 2
+      - value: partial-local-interop
+        label: Weights Only / Partial Interop
+        shortLabel: Partial Open
+        labelZh: 仅读本地权重或有限兼容
+        shortLabelZh: 有限兼容
+        score: 1
+      - value: vendor-walled-garden
+        label: Vendor-Locked Cloud Protocol
+        shortLabel: Walled Garden
+        labelZh: 封闭厂商云端协议无本地口
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Offline
+    labelZh: 离线与隐私
+    description: True air-gapped offline execution, zero mandatory cloud accounts, and absence of bundled telemetry SDKs.
+    descriptionZh: 是否支持断网离线运行、免厂商账号以及是否零内置遥测 SDK。
+    options:
+      - value: airgap-zero-telemetry
+        label: Air-Gap Offline, Zero SDKs
+        shortLabel: Air-Gap Clean
+        labelZh: 纯离线运行且零遥测SDK
+        shortLabelZh: 零遥测离线
+        score: 3
+      - value: local-minor-caveat
+        label: Local-First w/ Telemetry/Net
+        shortLabel: Local+Caveat
+        labelZh: 本地运行但含遥测或需联网
+        shortLabelZh: 本地含限制
+        score: 2
+      - value: cloud-account-exportable
+        label: Cloud Account, Exportable
+        shortLabel: Cloud+Export
+        labelZh: 强制云账号但支持数据导出
+        shortLabelZh: 云端可导出
+        score: 1
+      - value: cloud-locked-or-tracked
+        label: Cloud-Locked / Telemetry
+        shortLabel: Cloud Locked
+        labelZh: 强云锁死或内嵌追踪遥测
+        shortLabelZh: 云端锁死
+        score: 0

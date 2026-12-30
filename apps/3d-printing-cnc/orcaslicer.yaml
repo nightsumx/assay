@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: AGPL C++/wxWidgets FDM benchmark with Arachne, STEP import, calibration suite, and Klipper/LAN
+    control; 734.5 MB bundle.
+  summaryZh: AGPL 开源 C++ 切片标杆，集 Arachne、STEP、内置校准与局域网直连于一身，体积 734.5 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: pro-grade-fidelity
+    pro-workflow: power-automation
+    hardware-ecosystem: open-multi-vendor
+    offline-autonomy: pure-local-clean

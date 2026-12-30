@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Ultra-lean 6.4 MB treemap visualizer with physical/logical sizing, filter rules, and scan diff
+    exports; dated UI and sandboxed scope.
+  summaryZh: 仅6.4MB的矩形树图分析神器，支持物理/逻辑体积、筛选规则与扫描对比导出；界面复古且受沙盒限制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: apfs-system
+    accuracy-safety: exact-transparent
+    power-workflow: pro-drilldown
+    ecosystem-scope: broad-volumes-export
+    privacy-autonomy: zero-tel-free

@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: true
   no_logs: true
+expert:
+  summary: Battle-tested 63.5 MB open-source macOS OpenVPN GUI with plain .tblk bundles, script hooks, and zero
+    telemetry; lacks WireGuard.
+  summaryZh: 63.5 MB 经典开源零遥测 OpenVPN 客户端，纯文件配置与完善脚本钩子，不支持 WireGuard。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tunnel-engine: legacy-ssl-ovpn
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: pro-routing-scripts
+    open-standards: byo-open-configs
+    privacy-autonomy: oss-zero-telemetry

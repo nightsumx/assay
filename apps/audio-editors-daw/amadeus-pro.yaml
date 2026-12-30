@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Compact 40.5 MB native Cocoa multitrack wave editor with AU/VST, spectral repair, and batch tools;
+    lacks full MIDI DAW sequencing.
+  summaryZh: 40.5 MB 原生多轨波形编辑器，支持 AU/VST、频谱修复与批处理，但不具备完整 MIDI 编曲能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-wave-engine
+    session-scale: fast-wave-or-modular
+    workflow-automation: batch-and-precision-edit
+    plugins-standards: au-vst-hosting
+    ownership-autonomy: local-plain-offline

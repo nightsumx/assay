@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: true
   no_sub: true
+expert:
+  summary: Off-domain Flutter WebRTC P2P file transfer utility with zero photo editing or RAW capabilities;
+    bundles Sentry SDK.
+  summaryZh: 跨品类Flutter P2P传文件工具，无任何修图或RAW能力，且内置Sentry遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: no-imaging-scale
+    workflow-batch: minimal-or-offdomain
+    standards-interop: narrow-vendor-format
+    local-autonomy: local-with-caveat

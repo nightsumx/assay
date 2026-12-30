@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: Full-featured 28.2 MB EventKit menu bar calendar with natural-language entry and zero telemetry,
+    trading higher cost for rich views.
+  summaryZh: 28.2 MB 原生 EventKit 全功能日历与提醒工具，支持自然语言录入且零遥测，但闭源付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: lean-native
+    workflow-control: keyboard-rich
+    ecosystem-interop: open-interop
+    privacy-autonomy: local-zero-telemetry

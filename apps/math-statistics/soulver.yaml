@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 46.7 MB native Swift notepad calculator with 38-digit Decimal math, live rates, CLI, and Shortcuts,
+    though commercial with Sentry.
+  summaryZh: 46.7 MB 原生自然语言便签计算器，采用 38 位十进制精度并支持 CLI 与快捷指令，但闭源且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: notepad-basic-parser
+    precision-scale: extended-prec-matrix
+    power-workflow: keyboard-rpn-automation
+    standards-interop: portable-math-plugins
+    offline-autonomy: offline-minor-caveat

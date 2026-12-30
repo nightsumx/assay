@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Bloated 384 MB Qt video, AirPlay, and DLNA utility that plays local FLAC/APE files but lacks
+    bit-perfect DAC output and real music library tools.
+  summaryZh: 384MB 臃肿 Qt 影音与 AirPlay 杂烩播放器，可播本地无损但缺乏独占输出与专业曲库管理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: generic-media-engine
+    dsp-scale: basic-no-dsp
+    library-workflow: minimal-playlist
+    formats-protocols: open-lossless-standard
+    offline-autonomy: local-or-selfhosted-caveat

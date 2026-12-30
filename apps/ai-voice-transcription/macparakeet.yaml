@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: Open-source native Swift Parakeet/WhisperKit suite covering dictation, bot-free meetings, and files
+    offline, at a 422 MB footprint.
+  summaryZh: 开源原生 Swift 套件，基于 Parakeet/WhisperKit 全离线覆盖听写、会议与文件，包体 422 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: dictation-meetings-diarize
+    workflow-craft: context-modes-vocab
+    open-interop: open-models-basic-io
+    privacy-autonomy: airgapped-zero-telemetry

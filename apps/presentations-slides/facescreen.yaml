@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 8.5 MB sandboxed Swift webcam overlay with ring light and hotkeys for live demos; zero telemetry, but
+    not a slide deck tool.
+  summaryZh: 8.5 MB 沙盒原生摄像头悬浮窗，带补光灯与快捷键且零遥测，但仅作演示辅助而非幻灯片工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: fast-focused-controls
+    format-interop: standard-media-interop
+    offline-autonomy: local-zero-telemetry

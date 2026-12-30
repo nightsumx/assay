@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Flagship 7.9 GB DAW adding Max for Live scripting and deep multi-bus DSP, yet overkill and app-scoped
+    for macOS system routing.
+  summaryZh: 旗舰 7.9 GB 宿主，带 Max for Live 与深度总线 DSP，但无系统级音频捕获能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: instant-automatable
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: account-or-hw-auth

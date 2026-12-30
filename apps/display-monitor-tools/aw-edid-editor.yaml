@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: Offline 53 MB Qt engineering tool for raw VESA EDID 1.4 and CTA-861 binary authoring with zero
+    telemetry; GUI-only, no live DDC.
+  summaryZh: 53MB离线Qt工具，零遥测编辑标准EDID 1.4与CTA-861二进制文件，但无CLI且不实时控屏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: hardware-ddc-hidpi
+    display-footprint: moderate-native
+    workflow-automation: manual-gui-only
+    hardware-standards: open-display-standards
+    offline-privacy: closed-zero-telemetry

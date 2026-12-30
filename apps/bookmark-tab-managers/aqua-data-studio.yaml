@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 1009 MB JVM enterprise SQL database IDE from Idera; zero bookmark, tab management, or
+    macOS browser routing utility."
+  summaryZh: 非本领域：1009 MB JVM 企业级多数据库 SQL IDE，体量庞大且无任何书签或链接路由能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-clean-portable

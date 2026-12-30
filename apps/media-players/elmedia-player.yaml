@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: true
+expert:
+  summary: 274 MB closed player with AirPlay/DLNA casting, but audio sync, deinterlacing, and casting sit behind
+    a $20 Pro paywall.
+  summaryZh: 274 MB闭源播放器，支持AirPlay与DLNA投屏，但音画同步、去隔行与投屏须付费解锁。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: xplat-pro-core
+    fidelity-ceiling: basic-or-paywalled
+    power-workflow: casual-gui-only
+    format-interop: broad-domain-std
+    offline-autonomy: local-with-caveat

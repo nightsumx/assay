@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 98 MB cloud screen capture and file-sharing client with Sentry telemetry and mandatory
+    account; not an audio editor.
+  summaryZh: 误归类的 98 MB 云端录屏分享客户端，内含 Sentry 遥测且强绑定账号，不具备音频编辑或 DAW 能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: cloud-first-lockin

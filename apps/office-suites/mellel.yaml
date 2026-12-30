@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 241 MB native academic word processor excelling at RTL and 1,000-page books, but proprietary .mellel
+    format and Sentry.
+  summaryZh: 241MB 原生学术长文排版利器，千页大纲与 RTL 极稳，但采用私有格式且内置 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: native-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: rich-gui-pro
+    format-interop: partial-or-proprietary
+    offline-privacy: offline-with-caveat

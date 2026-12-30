@@ -1,6 +1,7 @@
 id: email-clients
 name: Email Clients
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Native IMAP/Gmail/Exchange desktop email clients.
 capabilities:
   - id: native_imap
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Search latency over 50k messages
+expertDimensions:
+  - id: sync-engine
+    label: Sync & Mail Engine
+    shortLabel: Sync Engine
+    labelZh: 同步引擎
+    description: Whether mail syncs directly via a native local engine, a web shell, or a third-party cloud proxy.
+    descriptionZh: 评估邮件是否通过原生本地引擎直连服务器，还是依赖跨端外壳或第三方云代理。
+    options:
+      - value: direct-local-engine
+        label: Direct Native Local Engine
+        shortLabel: Native Direct
+        labelZh: 直连原生本地引擎
+        shortLabelZh: 直连原生
+        score: 3
+      - value: direct-shell-client
+        label: Direct API / Web Shell
+        shortLabel: Direct Shell
+        labelZh: 直连接口或跨端外壳
+        shortLabelZh: 直连跨端
+        score: 2
+      - value: cloud-relay-proxy
+        label: Third-Party Cloud Proxy
+        shortLabel: Cloud Proxy
+        labelZh: 第三方云端代理同步
+        shortLabelZh: 云端代理
+        score: 1
+      - value: no-mail-engine
+        label: No Mail Sync Engine
+        shortLabel: None
+        labelZh: 无邮件同步能力
+        shortLabelZh: 非邮件
+        score: 0
+  - id: mailbox-scale
+    label: Large Mailbox & Scale
+    shortLabel: Mailbox Scale
+    labelZh: 大邮箱性能
+    description: Offline full-text search speed, HTML rendering fidelity, and footprint on large mail archives.
+    descriptionZh: 衡量海量邮件离线全文检索速度、HTML 渲染流畅度与磁盘内存开销。
+    options:
+      - value: fast-local-index
+        label: Fast Native Index & Search
+        shortLabel: Fast Local
+        labelZh: 高速本地索引与秒搜
+        shortLabelZh: 本地秒搜
+        score: 3
+      - value: cached-heavy-shell
+        label: Cached Search, Heavy Shell
+        shortLabel: Heavy Cached
+        labelZh: 带离线缓存但体积偏重
+        shortLabelZh: 缓存偏重
+        score: 2
+      - value: online-or-bloated
+        label: Online-Dependent / Bloated
+        shortLabel: Online/Bloat
+        labelZh: 依赖在线检索或体积臃肿
+        shortLabelZh: 弱离线/臃肿
+        score: 1
+      - value: not-applicable
+        label: Not a Mailbox Client
+        shortLabel: N/A
+        labelZh: 不支持邮箱检索与管理
+        shortLabelZh: 不适用
+        score: 0
+  - id: triage-workflow
+    label: Keyboard Triage & Flow
+    shortLabel: Triage Flow
+    labelZh: 键盘与分诊
+    description: Speed of daily inbox triage via keyboard shortcuts, command palettes, rules, and batch actions.
+    descriptionZh: 评估快捷键、命令面板、过滤规则与批量处理等高频收件箱分诊效率。
+    options:
+      - value: keyboard-power-triage
+        label: Keyboard-First Power Triage
+        shortLabel: Key-First
+        labelZh: 全键盘高速分诊与命令流
+        shortLabelZh: 全键盘高效
+        score: 3
+      - value: solid-desktop-flow
+        label: Solid Desktop / Rule Flow
+        shortLabel: Solid Flow
+        labelZh: 标准桌面工作流与规则
+        shortLabelZh: 标准桌面流
+        score: 2
+      - value: basic-or-single-use
+        label: Basic / Narrow Triage
+        shortLabel: Basic Flow
+        labelZh: 基础交互或单用途清理
+        shortLabelZh: 基础/单用途
+        score: 1
+      - value: no-triage-workflow
+        label: No Mail Workflow
+        shortLabel: None
+        labelZh: 无邮件收发与分诊流程
+        shortLabelZh: 无流程
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Standards
+    shortLabel: Protocols
+    labelZh: 协议与互通
+    description: Open mail protocol breadth (IMAP, SMTP, JMAP, PGP/S/MIME) versus single-vendor lock-in.
+    descriptionZh: 考察对 IMAP/SMTP/JMAP 与加密标准的通用支持，还是绑定单一服务商。
+    options:
+      - value: universal-open-std
+        label: Universal Open Protocols
+        shortLabel: Open Multi
+        labelZh: 通用开放协议与加密标准
+        shortLabelZh: 开放全协议
+        score: 3
+      - value: multi-provider-capped
+        label: Multi-Provider (Capped Std)
+        shortLabel: Multi-Prov
+        labelZh: 多服务商但标准扩展受限
+        shortLabelZh: 多商受限
+        score: 2
+      - value: single-provider-locked
+        label: Single-Provider Lock-In
+        shortLabel: Single Vendor
+        labelZh: 仅支持单一邮件服务商
+        shortLabelZh: 单一服务商
+        score: 1
+      - value: no-mail-protocols
+        label: No Email Protocols
+        shortLabel: None
+        labelZh: 不支持任何邮件通信协议
+        shortLabelZh: 无邮件协议
+        score: 0
+  - id: privacy-ownership
+    label: Privacy & Ownership
+    shortLabel: Privacy/Own
+    labelZh: 隐私与离线
+    description: Local data ownership, zero mandatory vendor account, and absence of cloud relays or telemetry.
+    descriptionZh: 评估本地数据自主权、免厂商账号离线可用性，以及是否含云中转或遥测追踪。
+    options:
+      - value: local-first-private
+        label: Local-First, Zero Telemetry
+        shortLabel: Local Private
+        labelZh: 纯本地直连且零遥测追踪
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: direct-or-e2ee-caveat
+        label: Direct / E2EE w/ Caveats
+        shortLabel: Direct/E2EE
+        labelZh: 直连或端到端加密有局限
+        shortLabelZh: 直连/加密
+        score: 2
+      - value: cloud-relay-or-tracked
+        label: Cloud Relay / Tracked
+        shortLabel: Cloud/Tracked
+        labelZh: 经由云端中转或含遥测SDK
+        shortLabelZh: 云端/遥测
+        score: 1
+      - value: off-domain-or-locked
+        label: Off-Domain / High Lock-In
+        shortLabel: Off-Domain
+        labelZh: 非邮件工具或严重受限
+        shortLabelZh: 非邮件/受限
+        score: 0

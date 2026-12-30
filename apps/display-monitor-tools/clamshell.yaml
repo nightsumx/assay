@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: 16 MB native Apple Silicon utility keeping MacBooks awake lid-closed without external displays via
+    thermal/battery guards; no DDC.
+  summaryZh: 16MB原生Apple Silicon防合盖休眠工具，带温控与电量保护且零遥测，但无外接屏缩放控光。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: system-toggle-hook
+    display-footprint: lean-native-daemon
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: vendor-or-narrow-hw
+    offline-privacy: closed-zero-telemetry

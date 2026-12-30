@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: Miscategorized 115 MB open-source Plex Home Theater HTPC media player fork; unrelated to social
+    networking or community feeds.
+  summaryZh: 归类错位：实为 115 MB 开源 Plex 家庭影院本地播放器分支，并非社交客户端。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: Compact 14.3 MB Tauri offline dev toolbox with tray hotkeys and zero telemetry; WebView DOM limits
+    huge payloads.
+  summaryZh: 仅14.3MB的Tauri开源离线工具箱，支持托盘热键且零遥测，但WebView处理超大载荷受限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: webview-managed-toolbox
+    scale-fidelity: mid-payload-ram-bound
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: standard-formats-interop
+    offline-privacy: airgap-open-local

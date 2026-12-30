@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: Premier offline GGUF + MLX runner with lms CLI, local OpenAI/Anthropic server, and MCP, trading off a
+    2.08 GB closed Electron build.
+  summaryZh: 顶级离线 GGUF+MLX 引擎，带 CLI、本地服务与 MCP 且零遥测，代价是 2.08 GB 闭源 Electron。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: deep-engine-rag
+    power-workflow: cli-automation
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-zero-sdk

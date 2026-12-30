@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: 82 MB LGPL Qt audio CUE/FLAC album splitter misplaced in video converters; solid for lossless audio,
+    zero video or sub support.
+  summaryZh: 82MB开源Qt无损音频CUE分轨工具，属跨品类误入，完全不支持任何视频转码或字幕。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: off-domain-engine
+    fidelity-throughput: basic-throughput
+    batch-automation: gui-batch-queue
+    format-breadth: audio-only-mismatch
+    offline-autonomy: pure-offline-local

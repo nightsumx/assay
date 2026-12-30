@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 2.4 MB MPL-2.0 utility disabling macOS Spaces transition animations; a desktop tweak,
+    not a motion editor.
+  summaryZh: 被误归类的 2.4 MB 开源桌面效率工具，用于关闭 macOS 虚拟桌面切换动画，并非动效工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

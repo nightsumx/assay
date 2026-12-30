@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Open-source unified Bitwarden and KDBX client with SSH/GPG agents, Watchtower, and browser passkeys,
+    packing a heavy 454 MB JVM runtime.
+  summaryZh: 同时通吃 Bitwarden 与本地 KDBX 的开源强客户端，自带 SSH/GPG 代理与安全审计，但 JVM 占 454 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: open-vault-standard
+    vault-sovereignty: local-first-zero-tel

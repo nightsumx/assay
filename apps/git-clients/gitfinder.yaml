@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Compact 21 MB native macOS Git client with Finder badges and zero telemetry; App Sandbox limits
+    custom Git hooks and large-repo speed.
+  summaryZh: 21 MB 原生客户端，深度集成访达角标与右键菜单且零遥测，但沙盒限制了自定义钩子与大仓性能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: small-repo-basic
+    git-workflow: focused-git-workflow
+    interop-standards: constrained-interop
+    local-autonomy: local-zero-telemetry

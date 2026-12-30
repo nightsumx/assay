@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: true
   offline_local: true
+expert:
+  summary: Native 67 MB open-source interactive fiction player with crisp Glk typography; built for
+    reading/playing stories, not authoring them.
+  summaryZh: 67 MB 原生开源互动小说运行器，Glk 排版出色且零遥测离线，但仅用于阅读游玩而非写作创作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: plain-local-clean

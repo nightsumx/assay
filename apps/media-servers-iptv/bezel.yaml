@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Native Swift USB/AirPlay mirror for Apple devices with crisp recording, but Apple-only and embeds
+    Mixpanel plus Sentry SDKs.
+  summaryZh: 原生Swift苹果设备USB/AirPlay投屏录制工具，画质流畅但限苹果生态并含Mixpanel与Sentry追踪。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: webview-or-receiver
+    playback-fidelity: solid-hd-4k
+    theater-workflow: single-purpose-basic
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: telemetry-or-soft-cloud

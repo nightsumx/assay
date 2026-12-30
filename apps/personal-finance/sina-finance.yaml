@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 294.3 MB Electron client for Chinese stock quotes and financial news; cloud-bound watchlists with
+    zero personal ledger or export.
+  summaryZh: 294 MB Electron 新浪财经行情资讯端，纯云端自选股且无本地账本或标准财务导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: closed-or-none
+    data-sovereignty: cloud-locked-or-na

@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Off-domain native sandboxed macOS document and note organizer (59.5 MB); great plain-file archival,
+    zero data science engine.
+  summaryZh: 跨界收录的原生沙盒文档笔记库（59.5 MB），本地归档扎实，但不具备任何数据计算或绘图能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: off-domain-workflow
+    standards-interop: no-ds-interop
+    local-sovereignty: offline-plain-files

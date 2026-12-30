@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Native Swift + Rust VMM running drop-in Docker, k3s, and sub-second microVM sandboxes; closed binary
+    bundles PostHog and Sentry.
+  summaryZh: 自研 Rust VMM 统一跑 Docker、k3s 与微沙箱，性能强但闭源且含 PostHog/Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: lean-high-scale
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: cloud-or-analytics

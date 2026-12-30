@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Ultra-thin 2.7 MB Apple VF double-click launcher for existing macOS VM bundles with minimal RAM
+    overhead, offering no VM creation UI.
+  summaryZh: 2.7 MB 极简 Apple VF 启动器，双击即可极低开销拉起现成 macOS 虚拟机包，不提供创建与编排界面。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: minimal-manual
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

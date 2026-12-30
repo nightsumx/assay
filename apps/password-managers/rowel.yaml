@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: GPL local-first SQLCipher vault (134 MB) built for developers and AI agents via native MCP secret
+    access, with a younger browser autofill stack.
+  summaryZh: 134 MB GPL 本地 SQLCipher 密码库，原生提供 MCP 供 AI 编程代理安全取密，网页填充生态尚在成长。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: custom-broad-interop
+    vault-sovereignty: local-first-zero-tel

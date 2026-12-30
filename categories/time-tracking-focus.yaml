@@ -1,6 +1,7 @@
 id: time-tracking-focus
 name: Time Trackers & Focus
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Automatic time trackers, Pomodoro timers, and website blockers.
 capabilities:
   - id: auto_track
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU usage while tracking silently
+expertDimensions:
+  - id: tracking-engine
+    label: Capture/Block Engine
+    shortLabel: Engine
+    labelZh: 采集与拦截
+    description: Depth of macOS activity capture (window/URL/document hooks) or OS-level blocking enforcement.
+    descriptionZh: macOS系统级活动采集深度（窗口/网址/文档路径）或内核级防绕过拦截能力。
+    options:
+      - value: os-deep-engine
+        label: Deep OS Capture or Hard Block
+        shortLabel: OS-Level Hook
+        labelZh: 系统级采集或内核硬拦截
+        shortLabelZh: 系统级内核
+        score: 3
+      - value: app-level-tracker
+        label: App/Session Track or Site Block
+        shortLabel: App/Site Scope
+        labelZh: 应用会话追踪或局部拦截
+        shortLabelZh: 应用级范围
+        score: 2
+      - value: manual-timer
+        label: Manual Task or Pomodoro Timer
+        shortLabel: Manual Timer
+        labelZh: 纯手动任务或番茄计时
+        shortLabelZh: 手动计时器
+        score: 1
+      - value: basic-countdown
+        label: Generic Clock Without Tracking
+        shortLabel: Basic Clock
+        labelZh: 基础倒计时无追踪拦截
+        shortLabelZh: 基础倒计时
+        score: 0
+  - id: precision-efficiency
+    label: Accuracy & Overhead
+    shortLabel: Precision
+    labelZh: 精度与开销
+    description: Always-on background daemon efficiency alongside idle, sleep, and blocking accuracy.
+    descriptionZh: 后台24小时常驻的内存与体积开销，以及闲置休眠检测和拦截精度。
+    options:
+      - value: high-precision-native
+        label: Native High Precision & Low RAM
+        shortLabel: Native Precise
+        labelZh: 原生低耗高精度检测拦截
+        shortLabelZh: 原生高精
+        score: 3
+      - value: mid-overhead-or-scope
+        label: Mid Overhead or Basic Precision
+        shortLabel: Mid Overhead
+        labelZh: 中等开销或检测维度受限
+        shortLabelZh: 中等开销
+        score: 2
+      - value: heavy-electron
+        label: Heavy Electron Daemon Overhead
+        shortLabel: Heavy Electron
+        labelZh: 重型网页套壳后台耗资源
+        shortLabelZh: 套壳高耗
+        score: 1
+      - value: bloated-or-stale
+        label: Extreme Bloat or Stale Build
+        shortLabel: Bloated/Stale
+        labelZh: 极度臃肿或长期失修包
+        shortLabelZh: 臃肿失修
+        score: 0
+  - id: workflow-automation
+    label: Rules & Automation
+    shortLabel: Workflow
+    labelZh: 规则与操控
+    description: Auto-categorization rules, scripting/CLI hooks, global shortcuts, and daily focus ergonomics.
+    descriptionZh: 自动归类规则、脚本与快捷键自动化能力，以及日常专注或计费工作流顺手度。
+    options:
+      - value: rules-and-scripting
+        label: Auto Rules & Script/API Hooks
+        shortLabel: Rules & Script
+        labelZh: 自动归类规则与脚本钩子
+        shortLabelZh: 规则脚本化
+        score: 3
+      - value: rich-workflow
+        label: Shortcuts, Schedules & Billing
+        shortLabel: Rich Workflow
+        labelZh: 快捷键排程与完整专注流
+        shortLabelZh: 高效工作流
+        score: 2
+      - value: basic-controls
+        label: Basic Toggle or Manual Lists
+        shortLabel: Basic Controls
+        labelZh: 基础开关与简单列表管理
+        shortLabelZh: 基础操控
+        score: 1
+      - value: no-workflow
+        label: No Focus or Project Workflow
+        shortLabel: No Workflow
+        labelZh: 无项目追踪与专注流支持
+        shortLabelZh: 无工作流
+        score: 0
+  - id: interoperability
+    label: Export & Integrations
+    shortLabel: Interop
+    labelZh: 导出与集成
+    description: Lossless CSV/JSON/SQLite export, open APIs, and calendar/issue-tracker ecosystem support.
+    descriptionZh: 无损CSV/JSON/SQLite数据导出、开放API以及日历与项目管理生态互通性。
+    options:
+      - value: open-api-and-export
+        label: Open API/DB & Lossless Export
+        shortLabel: Open API/DB
+        labelZh: 开放接口与无损全量导出
+        shortLabelZh: 开放全导出
+        score: 3
+      - value: pm-and-csv-interop
+        label: PM/Calendar Sync & CSV Export
+        shortLabel: PM/CSV Sync
+        labelZh: 项目管理集成与表格导出
+        shortLabelZh: 主流集成
+        score: 2
+      - value: limited-interop
+        label: List Sync or Hook Scripts Only
+        shortLabel: Narrow Interop
+        labelZh: 仅列表同步或有限脚本
+        shortLabelZh: 有限互通
+        score: 1
+      - value: isolated-silo
+        label: Isolated Utility With No Export
+        shortLabel: No Export/API
+        labelZh: 完全孤立无任何导出接口
+        shortLabelZh: 无导出孤岛
+        score: 0
+  - id: data-sovereignty
+    label: Privacy & Local Data
+    shortLabel: Privacy
+    labelZh: 隐私与本地
+    description: Local-first activity ownership and telemetry hygiene versus cloud accounts or workforce surveillance.
+    descriptionZh: 活动日志本地主权与遥测洁净度，对比强制云账号或雇主监工架构。
+    options:
+      - value: local-zero-telemetry
+        label: Local-Only & Zero Telemetry
+        shortLabel: Local Zero-Tel
+        labelZh: 纯本地存储且零第三方遥测
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: local-with-sdk
+        label: Local-First With Telemetry SDK
+        shortLabel: Local + SDK
+        labelZh: 本地优先但含遥测或崩溃包
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: cloud-account-saas
+        label: Cloud-First Account Required
+        shortLabel: Cloud Account
+        labelZh: 强制登录且日志存厂商云端
+        shortLabelZh: 强制云账号
+        score: 1
+      - value: cloud-surveillance
+        label: Cloud Workforce Surveillance
+        shortLabel: Surveillance
+        labelZh: 云端员工监工含截屏上报
+        shortLabelZh: 云端监工
+        score: 0

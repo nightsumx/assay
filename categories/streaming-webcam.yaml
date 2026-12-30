@@ -1,6 +1,7 @@
 id: streaming-webcam
 name: Streaming & Webcams
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Live streaming studios, virtual cameras, and webcam enhancers.
 capabilities:
   - id: virtual_cam
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU load while streaming 1080p60
+expertDimensions:
+  - id: av-pipeline
+    label: Capture & Render Core
+    shortLabel: AV Engine
+    labelZh: 音视频管线
+    description: Underlying macOS video/audio capture, GPU compositing, and virtual camera pipeline.
+    descriptionZh: 底层 macOS 音视频采集、GPU 合成与虚拟摄像头架构。
+    options:
+      - value: native-gpu-av
+        label: Native Metal/AVFoundation Core
+        shortLabel: Metal+AVF
+        labelZh: 原生 Metal 音视频管线
+        shortLabelZh: 原生GPU核
+        score: 3
+      - value: hybrid-or-single-media
+        label: Hybrid Shell or Single-Media
+        shortLabel: Hybrid/Single
+        labelZh: 混合架构或单一媒体管线
+        shortLabelZh: 混合/单媒体
+        score: 2
+      - value: companion-or-receiver
+        label: Companion, Receiver, or VOD
+        shortLabel: Companion/Rx
+        labelZh: 配套控制或流媒体接收端
+        shortLabelZh: 配套/接收
+        score: 1
+      - value: no-av-pipeline
+        label: No Streaming or Camera Engine
+        shortLabel: No AV Engine
+        labelZh: 无流媒体或摄像头管线
+        shortLabelZh: 无音视频核
+        score: 0
+  - id: stream-fidelity
+    label: Encoding & AV Ceiling
+    shortLabel: AV Ceiling
+    labelZh: 编码与画质
+    description: Hardware encoding ceiling, 4K60/multi-cam headroom, and manual optical or audio DSP control.
+    descriptionZh: 硬件编码上限、4K60 多机位承载力与手动光学或音频 DSP 精度。
+    options:
+      - value: pro-hw-4k-dsp
+        label: HW 4K60, Multi-Cam & Pro DSP
+        shortLabel: HW 4K60+DSP
+        labelZh: 硬件4K60与专业调校
+        shortLabelZh: 4K60专业
+        score: 3
+      - value: solid-hw-or-dsp
+        label: HW Encode or Dedicated AV DSP
+        shortLabel: HW / AV DSP
+        labelZh: 硬件编码或专项音画调校
+        shortLabelZh: 硬编/专项
+        score: 2
+      - value: basic-control-or-playback
+        label: Basic Device Tuning or Stream
+        shortLabel: Basic AV
+        labelZh: 基础硬件调参或流接收
+        shortLabelZh: 基础调参
+        score: 1
+      - value: no-av-capability
+        label: No Live Media Capability
+        shortLabel: None
+        labelZh: 无实时音视频处理能力
+        shortLabelZh: 无音画能力
+        score: 0
+  - id: studio-workflow
+    label: Studio & Scene Craft
+    shortLabel: Workflow
+    labelZh: 导播工作流
+    description: Multi-scene switching, overlay compositing, hotkeys, Stream Deck/CLI control, and live ergonomics.
+    descriptionZh: 多场景切换、图层叠加、快捷键、Stream Deck/脚本控制与直播操控效率。
+    options:
+      - value: full-live-director
+        label: Full Scenes, Overlays & Decks
+        shortLabel: Full Studio
+        labelZh: 全功能多场景导播与外设联动
+        shortLabelZh: 全能导播
+        score: 3
+      - value: presets-and-automation
+        label: Camera Presets or CLI Control
+        shortLabel: Presets/CLI
+        labelZh: 机位预设或命令行外设控制
+        shortLabelZh: 预设/脚本
+        score: 2
+      - value: single-panel-basic
+        label: Single-Purpose Manual Controls
+        shortLabel: Basic Panel
+        labelZh: 单一用途基础控制面板
+        shortLabelZh: 基础面板
+        score: 1
+      - value: no-studio-workflow
+        label: Not a Streaming Workflow Tool
+        shortLabel: Off-Domain
+        labelZh: 非直播或摄像头工作流工具
+        shortLabelZh: 非本领域
+        score: 0
+  - id: broadcast-interop
+    label: Protocols & Hardware
+    shortLabel: Interop
+    labelZh: 协议与生态
+    description: Open broadcast protocols (RTMP/SRT/NDI/Icecast), standard CoreMediaIO virtual cam, and camera openness.
+    descriptionZh: 开放直播协议（RTMP/SRT/NDI/Icecast）、标准虚拟摄像头与第三方硬件兼容性。
+    options:
+      - value: open-protocols-any-gear
+        label: Open RTMP/SRT/NDI & Any Gear
+        shortLabel: Open Proto
+        labelZh: 开放流媒体协议与全硬件兼容
+        shortLabelZh: 全协议开放
+        score: 3
+      - value: standard-vcam-or-lan
+        label: Open Virtual Cam or LAN Proto
+        shortLabel: Open VCam/LAN
+        labelZh: 通用虚拟摄像头或开放局域网
+        shortLabelZh: 通用兼容
+        score: 2
+      - value: vendor-hw-locked
+        label: Proprietary Hardware Locked
+        shortLabel: HW Locked
+        labelZh: 绑定自家硬件封闭生态
+        shortLabelZh: 硬件绑定
+        score: 1
+      - value: no-media-interop
+        label: No Broadcast or Camera Interop
+        shortLabel: None
+        labelZh: 无流媒体或摄像头互操作
+        shortLabelZh: 无媒体互通
+        score: 0
+  - id: local-privacy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 本地与隐私
+    description: Offline local execution, absence of mandatory cloud accounts, and zero bundled telemetry SDKs.
+    descriptionZh: 离线本地运行、无强制云账号门槛及零内置遥测追踪 SDK。
+    options:
+      - value: offline-zero-telemetry
+        label: Offline Local, Zero Telemetry
+        shortLabel: Pure Local
+        labelZh: 纯本地离线且零遥测追踪
+        shortLabelZh: 纯本地零埋点
+        score: 3
+      - value: local-telemetry-or-cloud
+        label: Local Core, Telemetry or Cloud
+        shortLabel: Local+Tel
+        labelZh: 本地运行但含遥测或云依赖
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: account-or-cloud-push
+        label: Account Gate or Cloud Upsell
+        shortLabel: Account/Push
+        labelZh: 账号门槛或强推云端订阅
+        shortLabelZh: 账号/云推销
+        score: 1
+      - value: cloud-walled-locked
+        label: Cloud-First Account Walled
+        shortLabel: Cloud Walled
+        labelZh: 云端优先且强绑定账号
+        shortLabelZh: 云端锁死
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: 72.2 MB OSS gold standard for ASS/SSA subtitle typesetting with libass, spectrum sync, and Lua
+    scripting; no video encoding.
+  summaryZh: 72.2MB开源ASS/SSA特效字幕标杆，支持频谱对轴与Lua脚本自动化，但不负责视频转码。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: domain-standard
+    offline-autonomy: pure-offline-local

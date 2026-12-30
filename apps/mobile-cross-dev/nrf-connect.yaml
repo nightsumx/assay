@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 503 MB Electron embedded suite for Nordic BLE, cellular, and Power Profiler hardware; strong RF tools
+    but tightly Nordic-scoped.
+  summaryZh: 503 MB Nordic 官方嵌入式套件，支持低功耗蓝牙、烧录与功耗分析仪，专业扎实但仅面向 nRF 芯片生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    target-architecture: hybrid-bridge-wrapper
+    debug-perf-ceiling: heavy-capable
+    dev-workflow: strong-gui-craft
+    standards-interop: vendor-ecosystem
+    offline-autonomy: offline-with-caveats

@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Lean 42.5 MB Rust+GPUI Apache-2.0 client for multi-repo workspaces, worktrees, rebase, and 3-way
+    merge with native Git CLI parity.
+  summaryZh: 仅 42.5 MB 的 Rust+GPUI 开源客户端，强在多仓协同、Worktree、变基与三方合并，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: full-power-git
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: MIT menu-bar API router exposing localhost OpenAI/Anthropic failover across cloud free tiers, but
+    runs zero local model weights.
+  summaryZh: MIT 开源本地 API 路由网关，聚合多家云端免费额度并自动故障转移，但本身不运行任何本地权重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: basic-or-heavy-local
+    workflow-craft: multi-model-mcp
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: local-minor-caveat

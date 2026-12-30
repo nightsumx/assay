@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: 3.9 MB native Swift replacement for the system battery icon with playful status faces and zero
+    telemetry, but strictly single-purpose.
+  summaryZh: 3.9 MB 原生表情化电池图标替代品，轻量且零遥测，但纯视觉装饰缺乏实用功能拓展。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: single-click-only
+    ecosystem-interop: narrow-scope
+    privacy-autonomy: local-zero-telemetry

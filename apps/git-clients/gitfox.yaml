@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Polished 144 MB native Swift/ObjC Git client with interactive rebase, hunk staging, and LFS; ships
+    Sentry and TelemetryDeck SDKs.
+  summaryZh: 144 MB 原生精品 Git 客户端，变基暂存与 LFS 齐全，但内嵌 Sentry 和 TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: full-power-git
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-with-telemetry

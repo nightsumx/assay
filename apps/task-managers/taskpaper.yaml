@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: 13.6 MB native AppKit plain-text outliner with boolean query DSL, JS scripting, and zero telemetry;
+    lacks native push alarms or recurring calendar engine.
+  summaryZh: 13.6 MB 原生纯文本大纲待办标杆，支持布尔查询与 JS 脚本且零遥测，但无内置提醒推送与重复日程引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: native-list-model
+    scale-footprint: instant-scalable
+    keyboard-workflow: keyboard-nlp-pro
+    interoperability: open-standards-hub
+    ownership-privacy: local-zero-telemetry

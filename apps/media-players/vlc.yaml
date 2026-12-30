@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: true
   offline-local: true
+expert:
+  summary: 144 MB GPL-2.0 Swiss-army player/transcoder decoding nearly any codec or network stream with CLI,
+    though macOS UI and HDR trail IINA.
+  summaryZh: 144 MB全能开源播放器与转码器，通吃几乎所有格式与网络流并支持CLI，但Mac界面与HDR逊于IINA。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: native-hw-core
+    fidelity-ceiling: solid-hd-multitrack
+    power-workflow: scriptable-power
+    format-interop: universal-open
+    offline-autonomy: pure-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: true
   offline_local: true
+expert:
+  summary: Tiny 6.8 MB AGPL-3.0 sandboxed SwiftUI Homebrew GUI for basic package installs and removals; fewer
+    power tools than Applite or Cork.
+  summaryZh: 6.8MB AGPL开源沙盒版Homebrew轻量界面，适合基础装卸管理；高级维护功能不及Applite与Cork。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: verifiable-preview
+    power-workflow: wizard-checklist
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: zero-tel-free

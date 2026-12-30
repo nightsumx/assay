@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: High-end cloud GPU streaming across opt-in PC libraries, but ships an 869 MB CEF client with zero
+    offline play and session limits.
+  summaryZh: 高配云端 GPU 串流客户端，但 869MB CEF 体积庞大、强依赖会员与联网，无法本地离线游玩。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    runtime-engine: remote-video-stream
+    memory-launch-perf: heavy-daemon-cef
+    power-workflow: basic-launch-only
+    ecosystem-interop: broad-single-open
+    offline-ownership: no-offline-play

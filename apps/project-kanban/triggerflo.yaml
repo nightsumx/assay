@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Sandboxed 218 MB Flutter Kanban board and floating focus timer for freelancers, penalized by cloud
+    sync lock-in and Firebase/GA analytics.
+  summaryZh: 面向自由职业者的 218 MB Flutter 看板与悬浮计时器，但强绑定云端同步且内置 Firebase 统计。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: task-kanban-basic
+    scale-responsiveness: local-heavy-or-small
+    power-workflow: basic-shortcuts
+    interoperability: limited-connectors
+    data-ownership: cloud-tracked-lockin

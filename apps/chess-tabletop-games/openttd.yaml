@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: Gold-standard 46.7 MB native C++ transport sim with massive maps, NewGRF/AI mod ecosystem, dedicated
+    servers, and zero telemetry.
+  summaryZh: 46.7 MB 标杆级开源原生 C++ 交通模拟引擎，支持超大地图、NewGRF 模组与独立联机服。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: deep-efficient
+    controls-craft: pro-controls
+    mod-standards: rich-open-eco
+    offline-ownership: foss-zero-tel

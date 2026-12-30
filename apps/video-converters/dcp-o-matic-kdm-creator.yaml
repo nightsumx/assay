@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Niche cinema utility generating encrypted KDM projector keys rather than transcoding media, yet still
+    bundles a 363 MB stack.
+  summaryZh: 专职生成院线放映机加密KDM密钥的小众工具，不处理视频或字幕，却仍占363MB体积。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: basic-throughput
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: Off-domain 79.3 MB native Swift eye-strain break reminder bundling Mixpanel; provides no task lists,
+    recurrence backlog, or GTD workflow.
+  summaryZh: 79.3 MB 原生护眼休息提醒软件，内嵌 Mixpanel，属跨品类工具而非待办或 GTD 任务管理器。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: non-gtd-utility
+    scale-footprint: no-task-backlog
+    keyboard-workflow: no-task-capture
+    interoperability: isolated-island
+    ownership-privacy: cloud-or-telemetry

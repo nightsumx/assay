@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Apple Silicon MLX runner with P2P multi-Mac sharding, Thunderbolt RDMA, and OpenAI/Claude/Ollama
+    APIs, though heavy at 915 MB.
+  summaryZh: 原生 MLX 分布式本地推理器，支持多 Mac 雷雳 RDMA 分片与多协议本地 API，零遥测但包体 915 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: native-metal-mlx
+    workload-scale: elastic-or-sharded
+    workflow-craft: daemon-or-mcp-suite
+    protocol-ecosystem: local-api-and-weights
+    offline-privacy: airgap-zero-telemetry

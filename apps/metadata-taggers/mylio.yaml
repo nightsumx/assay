@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 448 MB cross-device photo manager using a proprietary local catalog and mandatory Mylio account;
+    overkill and locked for pure tagging.
+  summaryZh: 448 MB 跨设备照片管理平台，依赖私有本地目录库且强制登录账号，若仅做元数据打标则过于臃肿且存在锁定。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tag-engine: partial-or-strip
+    batch-scale: folder-batch
+    automation-craft: basic-bulk
+    format-standards: domain-standard
+    local-autonomy: account-catalog-lock

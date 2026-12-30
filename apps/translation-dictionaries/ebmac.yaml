@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 26.4 MB zero-telemetry native reader for archival EPWING, StarDict, and PDIC offline lexicons; dated
+    UI with no modern popup OCR.
+  summaryZh: 26.4 MB 零遥测离线专业词典阅读器，通吃 EPWING/StarDict/PDIC，但界面陈旧且无划词 OCR。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: window-project-bound
+    format-interop: open-standards-extensible
+    offline-privacy: offline-clean

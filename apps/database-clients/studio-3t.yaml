@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Power-user 449 MB JVM MongoDB IDE with visual aggregation pipelines, SQL-to-Mongo, and schema diff;
+    commercial and heavy.
+  summaryZh: 449 MB JVM MongoDB 专业 IDE，支持可视化聚合管道、SQL 查库与结构对比，商业授权且较重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: jvm-jdbc
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: single-specialist
+    local-autonomy: local-commercial-gate

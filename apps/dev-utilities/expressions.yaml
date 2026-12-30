@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Clean 8.9 MB sandboxed native ICU regex tester with instant match highlighting; narrow single-engine
+    GUI scope.
+  summaryZh: 8.9MB原生沙盒正则调试器，实时高亮响应极快且零遥测，但仅限单ICU引擎和纯GUI交互。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: gui-single-task
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: airgap-open-local

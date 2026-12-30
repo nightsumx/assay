@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: 292 MB .NET UX wireframing suite with proprietary .rp lock-in and account activation; off-domain for
+    dev utilities.
+  summaryZh: 292MB .NET原型设计软件，采用封闭.rp格式并需账号激活，在开发工具箱中严重偏题。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: heavy-offdomain-shell
+    scale-fidelity: heavy-runtime-bloat
+    automation-workflow: manual-tray-walled
+    format-ecosystem: proprietary-silo
+    offline-privacy: account-cloud-locked

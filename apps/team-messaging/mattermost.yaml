@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Self-hostable enterprise Slack alternative with rich webhooks, threads, and bulk JSONL export, using
+    a 267 MB Electron shell without E2EE.
+  summaryZh: 可私有化部署的企业级团队协作端，话题串与 Webhook 生态完善，但 267MB Electron 壳且默认无 E2EE。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: balanced-scale
+    workflow-craft: keyboard-threaded
+    open-protocol: self-hostable-open
+    data-autonomy: self-host-anon

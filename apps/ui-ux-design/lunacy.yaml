@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Sandboxed Skia-powered UI editor with native .sketch read/write, .fig import, and zero telemetry
+    offline, trailing Figma in plugins.
+  summaryZh: 沙盒 Skia 原生矢量编辑器，直接读写 .sketch 且纯离线零遥测，插件与协作生态弱于 Figma。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: full-system-proto
+    workflow-automation: solid-gui-shortcuts
+    format-interop: rich-ecosystem-prop
+    data-autonomy: local-clean-offline

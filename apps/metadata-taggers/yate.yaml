@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 40 MB native audiophile audio tagger with programmable Actions, AcoustID/Discogs/MusicBrainz, and
+    deep custom mapping; steep learning curve.
+  summaryZh: 40 MB 原生硬核音频标签工作站，可编程动作流与全格式映射深不可测、零遥测，但界面密集学习门槛较高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: library-grade
+    automation-craft: programmable-pipeline
+    format-standards: broad-open-standards
+    local-autonomy: paid-offline-clean

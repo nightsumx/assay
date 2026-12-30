@@ -14,3 +14,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: Ultra-lean 31 MB Tauri BYOK desktop client with MCP, fast streaming, and zero telemetry SDKs, though
+    closed source without local RAG.
+  summaryZh: 仅 31 MB 的极轻 Tauri 客户端，支持 BYOK、MCP 且零遥测，但闭源且无内置本地向量库。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: multi-provider-router
+    scale-ceiling: multi-doc-session
+    power-workflow: power-gui
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-zero-sdk

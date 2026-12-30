@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Gold-standard 119 MB Qt local KDBX 4 vault with Argon2id, CLI, SSH agent, and browser passkeys,
+    trading off native macOS AutoFill.
+  summaryZh: 本地 KDBX 4 开源标杆，集齐 Argon2id、CLI、SSH 代理与浏览器通行密钥，仅缺系统级自动填充。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: open-vault-standard
+    vault-sovereignty: local-first-zero-tel

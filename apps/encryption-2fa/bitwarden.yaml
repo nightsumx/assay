@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Audited open-source password and TOTP vault with Touch ID and self-hosting, penalized by a massive
+    797 MB Electron bundle.
+  summaryZh: 经审计的开源密码与 TOTP 保险库，支持自建与 CLI，但 797 MB Electron 包体全场最重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: heavy-runtime
+    power-workflow: system-cli-pro
+    crypto-standards: open-rfc-interop
+    privacy-autonomy: opt-cloud-zero-tel

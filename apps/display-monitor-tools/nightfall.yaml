@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Minimal 3.3 MB MIT sandboxed Swift menu bar toggle for macOS Dark Mode with zero telemetry; no color
+    temp or monitor controls.
+  summaryZh: 3.3MB极简开源沙盒菜单栏深色模式一键开关，零遥测但无色温调节与外接屏控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: system-toggle-hook
+    display-footprint: lean-native-daemon
+    workflow-automation: manual-gui-only
+    hardware-standards: vendor-or-narrow-hw
+    offline-privacy: oss-zero-telemetry

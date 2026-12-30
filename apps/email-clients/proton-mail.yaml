@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 507 MB Electron desktop wrapper for Proton's zero-access E2EE mail with zero telemetry; locked to
+    Proton accounts only.
+  summaryZh: 507 MB Electron 封装的零访问端到端加密客户端，零遥测，但仅限 Proton 账号且导出需借助桥接工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: cached-heavy-shell
+    triage-workflow: solid-desktop-flow
+    protocol-interop: single-provider-locked
+    privacy-ownership: direct-or-e2ee-caveat

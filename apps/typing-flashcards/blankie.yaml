@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Sandboxed 142 MB GPL-3.0 native ambient noise mixer with custom audio import for study focus, zero
+    accounts or telemetry.
+  summaryZh: 142 MB 开源原生专注白噪音混音器，支持导入自定义音频且沙盒零遥测，属学习辅助而非闪卡。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: auxiliary-study-tool
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: pure-local-clean

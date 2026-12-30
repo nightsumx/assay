@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: true
+expert:
+  summary: Apache-2.0 structured e-invoice viewer/validator for ZUGFeRD, Factur-X, and XRechnung with zero
+    telemetry; read-only in a 509 MB JVM.
+  summaryZh: Apache-2.0 开源欧盟标准电子发票查看校验器，零遥测纯本地，但仅支持只读核验且 JVM 包达 509 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: narrow-biz-utility
+    financial-fidelity: smb-multi-currency
+    workflow-automation: manual-narrow-flow
+    accounting-interop: open-e-invoice-ledger-std
+    data-sovereignty: local-open-clean

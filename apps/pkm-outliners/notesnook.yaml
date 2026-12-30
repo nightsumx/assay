@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: GPL-3.0 zero-knowledge E2EE notes vault in a leaner 284 MB Electron build; strong privacy and clean
+    exports, but basic folder hierarchy.
+  summaryZh: GPL 开源端到端加密笔记且 284 MB 较克制，隐私和导出扎实，但仅有传统目录树、缺块级图谱能力。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: basic-tree-notes
+    scale-performance: fast-large-vault
+    power-workflow: gui-centric-basic
+    standards-ecosystem: open-fmt-modest-eco
+    data-ownership: local-db-or-e2ee

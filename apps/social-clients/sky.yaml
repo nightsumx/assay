@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: 4.8 MB sandboxed Swift WKWebView wrapper for Bluesky adding dock badges, dark mode, and Cmd-N/K keys;
+    single-window web UI underneath.
+  summaryZh: 4.8 MB 极轻沙盒 Swift 套壳 Bluesky 客户端，补齐角标与快捷键，底层仍为单窗口网页。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    client-engine: web-wrapper-scraper
+    feed-throughput: single-stream-basic
+    power-workflow: shortcuts-multi-acct
+    protocol-openness: multi-platform-bridge
+    data-sovereignty: clean-client-hosted

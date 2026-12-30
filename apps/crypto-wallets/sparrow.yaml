@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 118 MB Apache-2.0 JVM Bitcoin power wallet with direct Core RPC, Tor, air-gapped QR/SD PSBT, deep
+    UTXO inspection, and zero telemetry.
+  summaryZh: 118 MB 开源比特币专业标杆，支持直连全节点、Tor、全硬件气隙 PSBT 与精细币控，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: full-node-or-cbf
+    tx-privacy-control: protocol-privacy-lab
+    power-workflow: cli-psbt-pro
+    hw-standards: agnostic-airgap
+    privacy-autonomy: foss-tor-zero-tel

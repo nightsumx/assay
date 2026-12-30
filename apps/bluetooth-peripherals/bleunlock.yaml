@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: true
   low_overhead: true
+expert:
+  summary: Open-source 13.1 MB CoreBluetooth proximity locker working with any BLE device offline, though
+    focused strictly on auto-lock.
+  summaryZh: 开源13.1MB蓝牙RSSI近场自动锁屏解锁工具，兼容任意BLE设备且零遥测，功能单一。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: focused-single-task
+    automation-ergonomics: power-utility-ux
+    hardware-breadth: universal-open-std
+    local-privacy: local-zero-telemetry

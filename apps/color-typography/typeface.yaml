@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: Sandboxed 57.1 MB native font manager with live variable-axis preview and Adobe/Figma
+    auto-activation; bundles Sentry.
+  summaryZh: 57.1MB 沙盒原生字体管家，支持可变轴预览与设计软件自动激活，内置 Sentry 崩溃上报。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: pro-studio-grade
+    workflow-automation: scripted-auto-pro
+    format-interop: open-standards-rich
+    local-privacy: local-minor-compromise

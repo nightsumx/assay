@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Native macOS Markdown-to-slides engine (165.8 MB) pairing your own editor with sharp themes, offset
+    by Sentry and TelemetryDeck SDKs.
+  summaryZh: 165.8 MB 原生 Markdown 演示引擎，配合外部编辑器极速出稿，但含 Sentry 与 TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-with-telemetry-or-db

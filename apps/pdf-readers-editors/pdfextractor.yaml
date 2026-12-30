@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 186.8 MB zero-telemetry JVM drag-and-drop extractor for pulling embedded text, images, and pages out
+    of PDFs; no viewer or editor.
+  summaryZh: 186.8 MB 零遥测 JVM 提取工具，专做拖拽批量抽取内嵌文字、图片与页面，不提供阅读或编辑功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: jvm-qt-pipeline
+    fidelity-depth: single-domain
+    batch-automation: fast-gui-batch
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

@@ -1,6 +1,7 @@
 id: backup-cloning
 name: Backup & Cloning
 domain: Security & Network
+deepBenchmarked: true
 tagline: Incremental encrypted backup, APFS cloning, and Time Machine managers.
 capabilities:
   - id: dedup_enc
@@ -21,3 +22,159 @@ metrics:
     unit: s
     direction: lower-is-better
     description: Time to scan & upload 100 MB diff
+expertDimensions:
+  - id: backup-engine
+    label: Backup Engine
+    shortLabel: Engine
+    labelZh: 备份引擎
+    description: "Core backup architecture: content-addressed dedup, APFS cloning, imaging, or read-only utility."
+    descriptionZh: 核心备份架构：块级去重加密、APFS 克隆、设备镜像或只读监控辅助。
+    options:
+      - value: dedup-or-apfs
+        label: Dedup E2EE / APFS Clone Engine
+        shortLabel: Dedup / APFS
+        labelZh: 去重加密或APFS克隆引擎
+        shortLabelZh: 去重/克隆
+        score: 3
+      - value: device-raw-imager
+        label: Device / Raw Disk Backup Tool
+        shortLabel: Device / Raw
+        labelZh: 移动设备或原始磁盘镜像工具
+        shortLabelZh: 设备/镜像
+        score: 2
+      - value: inspector-restorer
+        label: Read-Only Viewer / TM Monitor
+        shortLabel: Viewer / Mon
+        labelZh: 只读恢复浏览器或日志监控工具
+        shortLabelZh: 查看/监控
+        score: 1
+      - value: cloud-or-nonbackup
+        label: Cloud Sync Only / Non-Backup
+        shortLabel: Sync / Other
+        labelZh: 消费级网盘同步或非备份应用
+        shortLabelZh: 网盘/无关
+        score: 0
+  - id: integrity-recovery
+    label: Integrity & Recovery
+    shortLabel: Integrity
+    labelZh: 校验与恢复
+    description: Data verification rigor, versioned snapshots, and disaster recovery fidelity at multi-TB scale.
+    descriptionZh: 数据完整性校验、多版本快照与大容量灾备恢复的可靠性。
+    options:
+      - value: crypto-verified
+        label: Checksum Verified + Snapshots
+        shortLabel: Verified Snap
+        labelZh: 完整性校验与多版本快照恢复
+        shortLabelZh: 校验快照
+        score: 3
+      - value: clone-or-restore
+        label: Volume Clone / Verified Restore
+        shortLabel: Clone/Restore
+        labelZh: 整卷克隆、镜像或校验恢复
+        shortLabelZh: 克隆/恢复
+        score: 2
+      - value: extract-or-audit
+        label: File Extract / Diagnostic Only
+        shortLabel: Extract/Audit
+        labelZh: 单向文件提取、媒体同步或诊断
+        shortLabelZh: 提取/诊断
+        score: 1
+      - value: unverified-or-none
+        label: No Backup Verification / None
+        shortLabel: None / Sync
+        labelZh: 无备份校验或无数据恢复能力
+        shortLabelZh: 无校验
+        score: 0
+  - id: automation-cli
+    label: Automation & CLI
+    shortLabel: Automation
+    labelZh: 定时与脚本
+    description: Unattended scheduling, event triggers, pre/post hooks, and CLI/script integration.
+    descriptionZh: 无人值守定时策略、挂载或网络触发、钩子脚本与命令行集成。
+    options:
+      - value: full-auto-cli
+        label: Schedules + Hooks + Full CLI
+        shortLabel: Auto + CLI
+        labelZh: 定时钩子与完整命令行
+        shortLabelZh: 定时+CLI
+        score: 3
+      - value: scheduled-gui
+        label: Scheduled Automation (GUI)
+        shortLabel: Scheduled GUI
+        labelZh: 图形界面定时或后台自动触发
+        shortLabelZh: 图形定时
+        score: 2
+      - value: manual-gui
+        label: Manual On-Demand GUI
+        shortLabel: Manual GUI
+        labelZh: 手动按需操作的图形界面工具
+        shortLabelZh: 手动图形
+        score: 1
+      - value: no-workflow
+        label: Consumer Sync / No Backup Flow
+        shortLabel: None / Sync
+        labelZh: 仅消费级同步或无备份工作流
+        shortLabelZh: 无工作流
+        score: 0
+  - id: destinations-format
+    label: Destinations & Format
+    shortLabel: Destinations
+    labelZh: 目标与格式
+    description: Storage target breadth (local, NAS, S3/B2/SFTP) and open or standard backup format interoperability.
+    descriptionZh: 备份目标覆盖度（本地、NAS、S3/B2/SFTP）及备份格式的开放互通性。
+    options:
+      - value: multi-cloud-open
+        label: Local + NAS + S3/B2 Open Repo
+        shortLabel: Local+S3 Open
+        labelZh: 本地/NAS/对象存储开放格式
+        shortLabelZh: 多云开放
+        score: 3
+      - value: local-nas-standard
+        label: Local + NAS/SSH Standard Format
+        shortLabel: Local+NAS Std
+        labelZh: 本地与NAS/SSH标准开放格式
+        shortLabelZh: 本地+NAS
+        score: 2
+      - value: single-target-std
+        label: Local / Single-Ecosystem Only
+        shortLabel: Single Target
+        labelZh: 仅限本地磁盘或单一苹果生态
+        shortLabelZh: 单一生态
+        score: 1
+      - value: proprietary-locked
+        label: Vendor-Proprietary / Off-Domain
+        shortLabel: Proprietary
+        labelZh: 厂商私有格式锁定或非备份
+        shortLabelZh: 私有锁定
+        score: 0
+  - id: ownership-privacy
+    label: Ownership & Privacy
+    shortLabel: Privacy
+    labelZh: 主权与隐私
+    description: Local-first offline autonomy, client-side zero-knowledge encryption, zero telemetry, and clean exit.
+    descriptionZh: 本地离线自治、客户端零知识加密、零遥测与无厂商锁定的退出自由。
+    options:
+      - value: local-e2ee-clean
+        label: Local / E2EE, Zero Tel, No Acct
+        shortLabel: Local ZeroTel
+        labelZh: 本地或零知识加密且零遥测
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-tel-or-paywall
+        label: Local w/ Telemetry or Paywall
+        shortLabel: Local + Tel
+        labelZh: 本地运行但含遥测或加密付费墙
+        shortLabelZh: 本地含限
+        score: 2
+      - value: vendor-vault-acct
+        label: Vendor Format / Account Gated
+        shortLabel: Vendor Gated
+        labelZh: 依赖厂商私有格式或账号登录
+        shortLabelZh: 厂商受限
+        score: 1
+      - value: cloud-locked-other
+        label: Cloud Lock-In (No E2EE) / N/A
+        shortLabel: Locked / N/A
+        labelZh: 无端到端加密云锁定或无关
+        shortLabelZh: 云锁死/无
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 133.1 MB native macOS downloader with Simple and Advanced page-resource sniffing, 4K, and subtitles;
+    free trial stops at two downloads.
+  summaryZh: 133.1MB原生下载器，含高级网页资源嗅探与4K字幕，但免费试用仅限2次下载。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: lossless-4k-subs
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

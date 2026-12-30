@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 288.2 MB Electron AI translator offering nuance notes, tone presets, and screenshot translation;
+    cloud-only with no BYOK or offline.
+  summaryZh: 288.2 MB Electron AI 翻译器，主打语境解释、语气切换与截图翻译，但纯依赖云端且不支持 BYOK。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: thin-cloud-wrapper
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: closed-ecosystem
+    offline-privacy: cloud-dependent

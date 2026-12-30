@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Sandboxed 207 MB Flutter K8s terminal and pod browser with zero telemetry; narrower workflow and
+    smaller community than top IDEs.
+  summaryZh: 沙盒化 207 MB Flutter K8s 终端客户端，零遥测且较轻，但运维深度与生态有限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: solid-medium-load
+    operator-workflow: minimal-single-flow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: oss-local-clean

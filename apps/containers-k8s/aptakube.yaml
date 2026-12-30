@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Ultra-lean 43 MB Rust/Tauri multi-cluster K8s client with zero telemetry and instant switching;
+    closed-source and lacks plugins.
+  summaryZh: 仅 43 MB 的 Rust/Tauri 多集群 K8s 客户端，极速且零遥测，但闭源收费且缺少插件生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: lean-high-scale
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: local-proprietary-or-tel

@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: GPL-3.0 Qt frontend to Rizin with Ghidra decompiler plugin, Python scripting, and CLI parity; zero
+    telemetry.
+  summaryZh: 基于Rizin的GPL开源逆向平台，集成Ghidra反编译、Python脚本与CLI，纯离线零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: large-binary-fast
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

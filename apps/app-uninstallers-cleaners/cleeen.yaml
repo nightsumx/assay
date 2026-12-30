@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Lightweight 10.4 MB zero-telemetry indie cleaner for routine local macOS caches; preset-only scope
+    with minimal track record.
+  summaryZh: 10.4MB轻量零遥测独立缓存清理工具，面向常规本机垃圾清理；仅预设路径且成熟度尚浅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: preset-blackbox
+    power-workflow: wizard-checklist
+    ecosystem-scope: local-presets-only
+    privacy-autonomy: zero-tel-proprietary

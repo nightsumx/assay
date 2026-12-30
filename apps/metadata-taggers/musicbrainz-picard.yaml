@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 134 MB Qt/Python official MusicBrainz tagger with AcoustID fingerprinting, plugins, and scripting; UI
+    lags on 10k+ single-pass loads.
+  summaryZh: 134 MB 开源 MusicBrainz 官方标签器，AcoustID 声纹识别与插件脚本一流，但单次加载上万轨时 UI 较吃力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: folder-batch
+    automation-craft: programmable-pipeline
+    format-standards: broad-open-standards
+    local-autonomy: free-offline-clean

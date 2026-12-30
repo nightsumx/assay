@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 14.1 MB MIT SwiftUI toolkit strictly for fetching, re-signing, and sideloading Apple App Store IPAs;
+    requires Apple ID authentication.
+  summaryZh: 14.1 MB 开源 SwiftUI 专攻苹果商店 IPA 下载、重签与侧载，需登录 Apple ID，非通用下载器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: js-or-single-target
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: niche-or-proprietary-net
+    privacy-autonomy: account-gated-service

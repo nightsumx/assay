@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Flagship 45 MB native dual-pane manager and SFTP/S3/WebDAV/cloud transfer client with sync and
+    multi-rename, closed-source.
+  summaryZh: 45 MB 原生双栏与远程传输旗舰，通吃 SFTP/S3/WebDAV/网盘与同步，闭源零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: high-scale-async
+    power-workflow: full-kbd-shell
+    interop-vfs: full-remote-vfs
+    privacy-ownership: closed-offline-zero-tel

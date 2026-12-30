@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: Local-first macOS receipt and e-invoice hub with built-in OCR, watched folders, and open libraries;
+    not a full investment ledger.
+  summaryZh: 本地优先 macOS 票据与电子发票库，内置 OCR 与目录自动归档；侧重凭证整理非完整投资账本。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: focused-ledger
+    financial-depth: core-finance
+    workflow-automation: scriptable-auto
+    interoperability: standard-io
+    data-sovereignty: local-open-offline

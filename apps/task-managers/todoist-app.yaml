@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Benchmark natural-language quick capture and 80+ API integrations by bootstrapped Doist, traded
+    against a 299.1 MB Electron shell, Sentry, and cloud wall.
+  summaryZh: 自然语言速记与 80+ 集成生态标杆，但 299.1 MB Electron 壳体含 Sentry 且核心体验强依赖云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: keyboard-nlp-pro
+    interoperability: open-standards-hub
+    ownership-privacy: cloud-or-telemetry

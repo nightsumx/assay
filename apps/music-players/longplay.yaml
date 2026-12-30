@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: 36.4 MB native Swift album-grid player with Shortcuts and MCP server, but tied mainly to Apple Music
+    without DSP and bundles Sentry plus TelemetryDeck.
+  summaryZh: 36.4MB 原生 Swift 专辑墙播放器，支持快捷指令与 MCP，但强绑 Apple Music、无 DSP 且含双遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: basic-no-dsp
+    library-workflow: polished-daily
+    formats-protocols: narrow-or-walled
+    offline-autonomy: cloud-upsell-or-ecosystem

@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: 4.4 MB zero-telemetry native camera and microphone activity monitor from Objective Development;
+    off-domain for LAN file sharing.
+  summaryZh: 4.4 MB 零遥测原生摄像头与麦克风硬件监听工具，专注隐私告警而非文件传输。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: local-zero-telemetry

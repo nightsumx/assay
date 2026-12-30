@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 162 MB Qt batch powerhouse supporting 500+ formats (AVIF/JXL/RAW), 80+ actions, and 0 telemetry;
+    non-native UI, separate CLI.
+  summaryZh: 支持 500+ 格式与 80+ 批处理动作的跨平台神器，零遥测含 AVIF/JXL，但 Qt 界面非原生。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: icc-exif-pro-batch
+    automation-workflow: presets-and-cli-or-actions
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-zero-telemetry

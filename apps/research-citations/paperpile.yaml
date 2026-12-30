@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 285.9 MB Electron desktop companion with smooth Google Docs/Word citations; mandatory cloud account
+    and Bugsnag telemetry.
+  summaryZh: 285.9 MB Electron 文献工具，Docs/Word 引用顺滑，但强制云登录且带 Bugsnag。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: cloud-electron-shell
+    scale-fidelity: medium-project-scale
+    academic-workflow: focused-daily-flow
+    standards-interop: good-format-interop
+    local-ownership: cloud-account-lock

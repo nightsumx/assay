@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 349 MB native Apple hardware specifications encyclopedia with a closed database; not
+    an audio editor or DAW.
+  summaryZh: 误归类的 349 MB 苹果硬件规格离线百科数据库，仅可试听开机音效，并非音频编辑或 DAW 软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: local-proprietary-or-auth

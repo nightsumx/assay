@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: true
   offline_local: true
+expert:
+  summary: Open-source native Rust/CraftUI PPTX editor with CLI and MCP automation and zero telemetry, traded
+    off against a hefty 648.7 MB bundle.
+  summaryZh: Apache-2.0 开源原生 PPTX 编辑器，内置 CLI/MCP 自动化且零遥测，代价是 648.7 MB 体积偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Off-domain 1.1 MB sandboxed Catalyst companion bridging Drafts to Apple Mail, completely unrelated to
+    streaming or cameras.
+  summaryZh: 跨类误入的 1.1 MB Catalyst 邮件辅助插件，仅用于 Drafts 发信，无音视频功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: offline-zero-telemetry

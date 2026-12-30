@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: true
+expert:
+  summary: Open-source 266 MB Electron SSH/SFTP/serial client with zero telemetry, trading native GPU speed and
+    ligatures for remote ops.
+  summaryZh: 零遥测开源 Electron SSH/SFTP/串口终端，远程管理全面但 266 MB 偏重且无连字。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: electron-xterm
+    perf-ceiling: heavy-sluggish
+    workflow-power: rich-multiplex-ops
+    protocol-standards: basic-vt
+    local-autonomy: local-minor-caveat

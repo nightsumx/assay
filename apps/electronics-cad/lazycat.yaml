@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: 689 MB Electron client locked to LazyCat MicroServer NAS hardware & vendor accounts; zero electronics
+    CAD scope.
+  summaryZh: 689MB Electron懒猫微服私有云NAS客户端，强绑定自家硬件与账号，与电子CAD无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: rigid-companion
+    standards-interop: proprietary-walled
+    offline-sovereignty: account-cloud-gated

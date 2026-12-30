@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 544 MB Electron team inbox with deep shared rules and chat; requires a Missive account and proxies
+    all mail via vendor servers.
+  summaryZh: 544 MB Electron 团队协作收件箱，共享规则与分派强大，但需注册账号且邮件全程经厂商云端中转。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: cached-heavy-shell
+    triage-workflow: keyboard-power-triage
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

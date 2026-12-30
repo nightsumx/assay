@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: MIT-licensed 96 MB Qt/C++ libgit2 client with fast indexed search, hunk staging, and zero telemetry;
+    upstream development is stalled.
+  summaryZh: 96 MB Qt/libgit2 开源客户端，历史检索快且零遥测，但上游开发停滞，社区已转向 Gittyup。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: focused-git-workflow
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

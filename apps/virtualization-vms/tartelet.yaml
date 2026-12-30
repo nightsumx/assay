@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Sandboxed 14.2 MB MIT-licensed menu bar orchestrator spinning up ephemeral GitHub Actions macOS VMs
+    via Tart and Apple VF.
+  summaryZh: 14.2 MB 沙盒 MIT 开源菜单栏工具，基于 Tart 与 Apple VF 自动拉起并销毁 GitHub Actions 临时 CI 虚拟机。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: cli-snapshots-auto
+    guest-interop: narrow-single-target
+    ownership-autonomy: oss-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Lean 81 MB native macOS conferencing client with reliable HD screen sharing, held back by dated UX
+    and proprietary cloud.
+  summaryZh: 仅81 MB原生macOS视频会议客户端，基础高清共享稳定，但交互陈旧且受限于私有云生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: solid-hd
+    meeting-workflow: dated-friction
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-account

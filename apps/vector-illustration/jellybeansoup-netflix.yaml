@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Off-domain 18 MB WebKit wrapper for streaming Netflix on macOS; requires a Netflix account and has
+    zero illustration capability.
+  summaryZh: 错分品类的18MB Netflix WebKit套壳客户端，依赖付费流媒体账号，与矢量绘图毫无关系。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: cloud-walled-locked

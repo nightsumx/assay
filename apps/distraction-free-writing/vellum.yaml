@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: 203 MB native indie book typesetter producing polished EPUB and print PDFs, but light on drafting
+    tools, gated on export, with PostHog/Sentry.
+  summaryZh: 203 MB 原生独立出版排版利器，EPUB 与印刷 PDF 成书极佳，但草稿流较弱、导出需付费且含 PostHog/Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: native-manuscript
+    manuscript-scale: chapter-or-formatted
+    writing-workflow: auxiliary-workflow
+    publishing-interop: press-ready-multi
+    local-ownership: analytics-or-cloud-api

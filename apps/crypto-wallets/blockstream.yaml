@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: Open-source 465 MB Qt wallet for Bitcoin and Liquid with 2FA multisig, coin control, and
+    Jade/Ledger/Trezor, but bundles Sentry.
+  summaryZh: 465 MB 开源 Qt 比特币/Liquid 钱包，支持多签、币控与多硬件，但内置 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: multisig-desktop
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: open-sdk-or-notor

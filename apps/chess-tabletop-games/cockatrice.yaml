@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 110.4 MB sandboxed Qt GPL-2.0 card-game tabletop with open XML card sets and self-hosted servers;
+    leaves rules enforcement manual.
+  summaryZh: 110.4 MB 沙盒化开源 Qt 集换式卡牌桌游端，支持 XML 卡库与自建服，规则需手动结算。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: managed-toolkit
+    sim-scale: deep-efficient
+    controls-craft: pro-controls
+    mod-standards: rich-open-eco
+    offline-ownership: foss-zero-tel

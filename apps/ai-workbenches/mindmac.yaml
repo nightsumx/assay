@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: Lean 62 MB native Swift BYOK chat client with $35 buyout, held back by missing MCP/RAG depth and
+    bundled Firebase Analytics SDK.
+  summaryZh: 62 MB 轻巧原生 Swift 买断制聊天客户端，但缺少 MCP 与本地知识库，且内置 Firebase 统计。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: multi-provider-router
+    scale-ceiling: linear-single
+    power-workflow: basic-window
+    protocol-interop: open-api-no-mcp
+    privacy-autonomy: offline-analytics-sdk

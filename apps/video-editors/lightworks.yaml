@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: Veteran cinema NLE with fast keyboard trimming and AAF/EDL/OpenFX in Pro; free tier forces LWKS login
+    and caps exports at 720p.
+  summaryZh: 老牌影视剪辑器，键盘精剪与 Pro 版 AAF/EDL 互通强，但免费版强制登录且锁死 720p 导出。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: pro-multi-track-4k
+    editing-craft: precision-and-scriptable
+    interchange-ecosystem: open-interchange-plugins
+    offline-autonomy: account-or-hybrid-cloud

@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 686.4 MB Qt+WebEngine downloader with in-app browser, 4K/8K subtitles, and Smart Mode; heavy
+    footprint with strict free daily caps.
+  summaryZh: 686.4MB重型Qt客户端，内置浏览器支持4K/8K与字幕批量，但免费版有每日配额限制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: lossless-4k-subs
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

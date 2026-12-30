@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Heavyweight 1.41 GB Qt/Python e-book suite with unmatched conversion, SQLite catalog, CLI, and
+    plugins, trading polish for sheer power.
+  summaryZh: 1.41 GB Qt/Python 电子书瑞士军刀，书库管理、格式转换、CLI 与插件生态无出其右，但体积庞大。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: high-scale-accurate
+    power-workflow: pro-library-automation
+    format-interop: broad-open-ecosystem
+    data-ownership: local-zero-telemetry

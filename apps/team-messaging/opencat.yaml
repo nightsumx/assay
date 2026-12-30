@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Off-domain native 116 MB Swift LLM API client lacking team chat or E2EE protocols while bundling
+    Firebase, Mixpanel, and Segment SDKs.
+  summaryZh: 错类入榜的 116MB 原生 AI 接口客户端，无团队通信与加密协议，且内置 Firebase/Mixpanel/Segment 三重遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: non-e2ee-opaque
+    client-scale: heavy-or-limited
+    workflow-craft: non-team-ux
+    open-protocol: walled-garden
+    data-autonomy: locked-or-tracked

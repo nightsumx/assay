@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Off-domain 288 MB Qt coffee-roaster logging and PID control app (AGPL-3.0); miscategorized here with
+    zero illustration tools.
+  summaryZh: 错分品类的288MB Qt咖啡烘焙曲线与PID温控软件（AGPL），纯本地零遥测但无任何绘图功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-zero-telemetry

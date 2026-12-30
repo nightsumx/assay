@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: 11.3 MB native Swift outliner with list, column-tree, and mind-map views plus lossless OPML;
+    ultra-lean offline utility lacking backlinks or scripting.
+  summaryZh: 11.3 MB 超轻量原生大纲支持列表/分栏树/脑图与无损 OPML，离线无锁死，但无双链图谱与脚本能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: basic-tree-notes
+    scale-performance: fast-large-vault
+    power-workflow: gui-centric-basic
+    standards-ecosystem: open-fmt-modest-eco
+    data-ownership: local-plain-sovereign

@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Daily focus timer and blocker synced with Linear, Jira, and Apple Calendar; 284 MB Electron bundle
+    requires cloud account.
+  summaryZh: 深度同步Linear/Jira/日历的专注工作台，但实测为284MB Electron应用且依赖云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: heavy-electron
+    workflow-automation: rich-workflow
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-account-saas

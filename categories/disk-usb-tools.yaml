@@ -1,6 +1,7 @@
 id: disk-usb-tools
 name: Disk & USB Flashers
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: SD/USB image flashers, NTFS drivers, SMART health, and disk utilities.
 capabilities:
   - id: verify_write
@@ -21,3 +22,159 @@ metrics:
     unit: MB/s
     direction: higher-is-better
     description: Sequential USB 3 write + verify
+expertDimensions:
+  - id: disk-io-engine
+    label: Block & Disk Engine
+    shortLabel: Disk Engine
+    labelZh: 底层磁盘引擎
+    description: Low-level storage interface used to access raw block devices, filesystems, or disk images.
+    descriptionZh: 访问原始块设备、文件系统或磁盘镜像所采用的底层存储引擎。
+    options:
+      - value: native-raw-block
+        label: Native Raw Block / DiskArb
+        shortLabel: Native Block
+        labelZh: 原生块设备与磁盘框架
+        shortLabelZh: 原生块引擎
+        score: 3
+      - value: mount-or-image-engine
+        label: Mount / Image / Heavy Block
+        shortLabel: Mount / Image
+        labelZh: 挂载镜像或重型块写入
+        shortLabelZh: 镜像与挂载
+        score: 2
+      - value: file-level-only
+        label: High-Level File Scan Only
+        shortLabel: File-Level
+        labelZh: 仅文件层扫描与清理
+        shortLabelZh: 仅文件层
+        score: 1
+      - value: non-storage-tool
+        label: Non-Storage Utility
+        shortLabel: Non-Storage
+        labelZh: 非磁盘存储类工具
+        shortLabelZh: 非存储类
+        score: 0
+  - id: write-integrity
+    label: Integrity & Scale
+    shortLabel: Integrity
+    labelZh: 校验与可靠性
+    description: Checksum verification, safe-drive guardrails, and reliability on large or failing drives.
+    descriptionZh: 写入后校验、系统盘防误刷保护以及应对大容量或故障盘的可靠性。
+    options:
+      - value: verified-guarded
+        label: Checksum Verified & Guarded
+        shortLabel: Verified+Safe
+        labelZh: 强校验与防误写保护
+        shortLabelZh: 校验防误刷
+        score: 3
+      - value: reliable-scoped
+        label: Verified Images / Safe Mount
+        shortLabel: Safe Scoped
+        labelZh: 镜像校验或安全挂载
+        shortLabelZh: 安全可控
+        score: 2
+      - value: unverified-or-risky
+        label: Skips Checks / FUSE Fragile
+        shortLabel: No Check/Risk
+        labelZh: 跳过校验或驱动脆弱
+        shortLabelZh: 无校验风险
+        score: 1
+      - value: no-storage-integrity
+        label: No Disk Integrity Role
+        shortLabel: N/A Storage
+        labelZh: 不涉及磁盘写入校验
+        shortLabelZh: 非磁盘读写
+        score: 0
+  - id: power-workflow
+    label: Power Workflow & Speed
+    shortLabel: Workflow
+    labelZh: 效率与自动化
+    description: Zero-friction daily speed, headless/batch options, CLI/scripting hooks, and paywall restraint.
+    descriptionZh: 日常操作流畅度、批量与无头预设、CLI/脚本自动化支持及付费墙克制程度。
+    options:
+      - value: pro-scriptable-fast
+        label: Headless / CLI / Instant Flow
+        shortLabel: Fast+Auto
+        labelZh: 无头预设或CLI极速流
+        shortLabelZh: 极速自动化
+        score: 3
+      - value: clean-gui-workflow
+        label: Clean Guided GUI Workflow
+        shortLabel: Clean GUI
+        labelZh: 清晰直观的图形流程
+        shortLabelZh: 流畅图形流
+        score: 2
+      - value: heavy-or-paywalled
+        label: Heavy UI / Paywall Friction
+        shortLabel: Paywall/Slow
+        labelZh: 重型界面或恢复付费墙
+        shortLabelZh: 重型付费墙
+        score: 1
+      - value: off-domain-workflow
+        label: Off-Domain Utility Workflow
+        shortLabel: Off-Domain
+        labelZh: 非磁盘存储工作流
+        shortLabelZh: 非本类工具
+        score: 0
+  - id: format-fs-breadth
+    label: Formats & Filesystems
+    shortLabel: FS & Formats
+    labelZh: 文件系统兼容
+    description: Breadth of open disk image formats, cross-platform filesystems, and standard interoperability.
+    descriptionZh: 对开放磁盘镜像格式、跨平台文件系统与标准硬件生态的兼容广度。
+    options:
+      - value: multi-fs-open-images
+        label: Multi-FS & Compressed Images
+        shortLabel: Multi-FS/Img
+        labelZh: 多文件系统与压缩镜像
+        shortLabelZh: 全格式兼容
+        score: 3
+      - value: focused-open-format
+        label: Focused Standard Format
+        shortLabel: Focused Std
+        labelZh: 专注单一标准磁盘格式
+        shortLabelZh: 专精标准格式
+        score: 2
+      - value: os-cleanup-only
+        label: macOS File Tree Only
+        shortLabel: macOS Tree
+        labelZh: 仅限系统文件树清理
+        shortLabelZh: 仅系统清理
+        score: 1
+      - value: hardware-or-offdomain
+        label: Vendor Hardware / Off-Domain
+        shortLabel: Vendor/Other
+        labelZh: 专属硬件或非磁盘生态
+        shortLabelZh: 非磁盘生态
+        score: 0
+  - id: privacy-autonomy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Zero-telemetry local execution, open-source auditability, and freedom from cloud or account walls.
+    descriptionZh: 无遥测纯本地执行、开源可审计性以及无强制账号与云端绑定。
+    options:
+      - value: oss-or-builtin-clean
+        label: OSS / Built-In, Zero Tel
+        shortLabel: OSS/Built-In
+        labelZh: 开源或系统内置无遥测
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-local-clean
+        label: Closed Binary, Zero Tel SDKs
+        shortLabel: Local Clean
+        labelZh: 闭源但无遥测纯本地
+        shortLabelZh: 闭源无遥测
+        score: 2
+      - value: network-ads-or-cloud
+        label: Promo Feed / Cloud-Coupled
+        shortLabel: Promo/Cloud
+        labelZh: 含远程推广或云端绑定
+        shortLabelZh: 推广或连云
+        score: 1
+      - value: bundled-telemetry
+        label: Bundled Telemetry SDKs
+        shortLabel: Telemetry SDK
+        labelZh: 内置第三方遥测SDK
+        shortLabelZh: 含遥测SDK
+        score: 0

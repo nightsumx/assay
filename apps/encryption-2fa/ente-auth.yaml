@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Audited AGPL-3.0 TOTP authenticator with offline mode and lossless exports, marred by 4 telemetry
+    SDKs in the 127 MB Flutter bundle.
+  summaryZh: 经审计的开源 TOTP 验证器，支持离线与标准导出，但 127 MB 安装包内置 4 个遥测 SDK。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: capable-midweight
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: open-rfc-interop
+    privacy-autonomy: telemetry-or-cloud-sync

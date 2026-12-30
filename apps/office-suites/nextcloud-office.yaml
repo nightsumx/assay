@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: Collabora/LibreOfficeKit suite inside a huge 1.46 GB Chromium-CEF client; full ODF/OOXML and zero
+    telemetry, heavy footprint.
+  summaryZh: 基于 LibreOfficeKit 的 1.46GB CEF 办公套件，全格式兼容且零遥测，但包体过于庞大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: hybrid-web-core
+    scale-fidelity: medium-scale-solid
+    power-workflow: rich-gui-pro
+    format-interop: multi-std-suite
+    offline-privacy: offline-with-caveat

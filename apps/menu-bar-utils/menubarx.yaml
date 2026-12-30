@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: Sandboxed WKWebView mini-browser for menu bar web apps, penalized by live tab RAM cost plus embedded
+    Mixpanel and Rollbar SDKs.
+  summaryZh: WKWebView 菜单栏迷你浏览器，支持热键与网页常驻，但内存偏高且内嵌 Mixpanel 与 Rollbar。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: heavy-resident
+    workflow-control: keyboard-rich
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: analytics-bundled

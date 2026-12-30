@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 24 MB native WKWebView wrapper around Google Calendar and Gmail web apps; avoids Boxy cloud storage
+    but is Google-only with AppCenter SDK.
+  summaryZh: 24MB原生WKWebView封装谷歌日历与Gmail网页，无独立云端存留但仅限谷歌且含AppCenter遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    cal-engine: wrapper-or-offdomain
+    scheduling-depth: compact-menubar-or-basic
+    power-workflow: mouse-heavy-limited
+    protocol-interop: major-cloud-limited
+    data-privacy: direct-local-telem

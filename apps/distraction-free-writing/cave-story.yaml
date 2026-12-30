@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Classic 6.8 MB native 2D indie platformer game misclassified into writing; offers zero text editing
+    or manuscript features.
+  summaryZh: 仅 6.8 MB 的原生 2D 独立平台跳跃游戏，属于跨类误归，完全不具备任何文字编辑或长文写作能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: local-pkg-offline

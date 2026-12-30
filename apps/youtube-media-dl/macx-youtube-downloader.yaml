@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 61.6 MB native multi-site 4K downloader that outputs plain files; limited subtitle/automation
+    controls and frequent Pro suite upsells.
+  summaryZh: 61.6MB原生4K多站下载器，输出本地文件但字幕与自动化弱，且频繁弹窗推销付费套件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: hd-4k-basic
+    batch-workflow: single-url-manual
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

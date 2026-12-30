@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 17 MB native lossless image compressor that strips GPS/camera EXIF cleanly offline; great privacy
+    scrubber, not a tag editor.
+  summaryZh: 17 MB 原生无损图片压缩与 EXIF 隐私剥离工具，纯离线免费好用，但只负责清空元数据而不做标签编辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tag-engine: partial-or-strip
+    batch-scale: folder-batch
+    automation-craft: basic-bulk
+    format-standards: narrow-container
+    local-autonomy: free-offline-clean

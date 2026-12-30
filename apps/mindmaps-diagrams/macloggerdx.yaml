@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Misclassified 66.7 MB native ham-radio DX logger and rig-control suite by Dog Park Software; not a
+    diagramming application.
+  summaryZh: 分类错配：实为 66.7 MB 原生业余无线电通联日志与电台控制软件，并非思维导图或图表工具。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: non-diagram-host
+    scale-fluidity: not-applicable-canvas
+    power-workflow: no-diagram-workflow
+    format-interop: no-diagram-interop
+    offline-ownership: offline-closed-nudge

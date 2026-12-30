@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: 136 MB Qt Bitcoin SPV and Lightning veteran with custom servers, Tor, multisig, PSBT, scriptable
+    CLI/RPC, and zero telemetry.
+  summaryZh: 136 MB 老牌 Qt 比特币/闪电轻钱包，支持自建节点、Tor、多签与 CLI 自动化，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: cli-psbt-pro
+    hw-standards: agnostic-airgap
+    privacy-autonomy: foss-tor-zero-tel

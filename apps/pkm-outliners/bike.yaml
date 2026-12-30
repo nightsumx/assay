@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: 26.8 MB native Swift outliner delivering 120Hz speed on huge trees with standard HTML/OPML files and
+    AppleScript, but no graph PKM.
+  summaryZh: 26.8 MB 原生大纲工具在十万行下依然丝滑，纯 HTML/OPML 本地文件且支持 AppleScript，但不做双链图谱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: native-100k-scale
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: open-fmt-modest-eco
+    data-ownership: local-plain-sovereign

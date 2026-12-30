@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Modern AGPL-3.0 NetworkExtension firewall (59 MB) with DoH/DoQ and tracker lists; requires macOS 15+
+    and paywalls Pro binaries.
+  summaryZh: 59 MB AGPL-3.0 原生 NE 防火墙，支持加密 DNS 与规则集；仅限 macOS 15+ 且部分功能付费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: ne-or-pf
+    enforcement-depth: active-granular
+    ops-workflow: lean-native-gui
+    open-standards: open-protocols
+    local-autonomy: oss-local-only

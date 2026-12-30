@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 8.3 MB MIT zero-telemetry Swift modal chord launcher using plain JSON config; instant dispatch, no
+    fuzzy search or clipboard.
+  summaryZh: 8.3 MB 零遥测原生模态快捷键启动器，纯 JSON 配置直达极快；不含模糊搜索与剪贴板。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: keyboard-composable
+    extensibility: scriptable-plugins
+    privacy-autonomy: zero-tel-open-local

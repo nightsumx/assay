@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Native macOS audiophile player with CoreAudio Hog Mode, auto sample-rate sync, DSD/CUE/VGM decoding,
+    but playlist-only UI and Sentry SDK.
+  summaryZh: 原生 CoreAudio 独占与自动切采样率，通吃 DSD/CUE/游戏音频，缺点是仅列表模式且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: solid-eq-lossless
+    library-workflow: minimal-playlist
+    formats-protocols: audiophile-universal
+    offline-autonomy: local-or-selfhosted-caveat

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Heavy 237 MB Electron companion locked to AnkerWork webcams and headsets for firmware and basic FOV
+    tuning, with no streaming engine.
+  summaryZh: 237 MB Electron 硬件配套工具，仅限 AnkerWork 摄像头调参与固件升级，无直播合成管线。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    av-pipeline: companion-or-receiver
+    stream-fidelity: basic-control-or-playback
+    studio-workflow: single-panel-basic
+    broadcast-interop: vendor-hw-locked
+    local-privacy: local-telemetry-or-cloud

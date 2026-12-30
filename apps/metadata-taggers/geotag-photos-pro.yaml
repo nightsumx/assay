@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: true
   lossless_meta: true
+expert:
+  summary: Bloated 374 MB Electron GPX geotagger with Sentry telemetry; writes standard GPS EXIF to JPEG/RAW but
+    heavy for one job.
+  summaryZh: 374 MB Electron 照片 GPX 地理打标客户端且内置 Sentry 遥测，能写标准 GPS EXIF 但体量过重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: bridge-or-nfo
+    batch-scale: small-batch
+    automation-craft: basic-bulk
+    format-standards: domain-standard
+    local-autonomy: online-tel-or-sub

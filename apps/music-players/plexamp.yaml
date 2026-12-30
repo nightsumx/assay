@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: Polished 55.9 MB Tauri player with TREBLE engine, 10-band parametric EQ, and Sonic Analysis, but
+    hard-locked to Plex account, Plex Server, and Bugsnag.
+  summaryZh: 55.9MB 精致播放器，带 10 段参量均衡与声学分析，但强绑 Plex 账号与私有服务端且含 Bugsnag。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: pro-dsp-scale
+    library-workflow: polished-daily
+    formats-protocols: narrow-or-walled
+    offline-autonomy: vendor-account-gated

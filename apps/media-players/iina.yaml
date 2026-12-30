@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: true
+expert:
+  summary: Swift/Metal frontend over libmpv with 4K HDR hardware decode, mpv.conf/GLSL shaders, CLI, and zero
+    telemetry; ideal macOS video player.
+  summaryZh: 基于libmpv与Metal的原生开源播放器，支持4K HDR硬解、mpv配置与CLI，零遥测的标杆。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: native-hw-core
+    fidelity-ceiling: pro-hdr-lossless
+    power-workflow: scriptable-power
+    format-interop: universal-open
+    offline-autonomy: pure-local-zero-tel

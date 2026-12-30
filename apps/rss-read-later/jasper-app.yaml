@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 308.3 MB MIT Electron GitHub issue/PR inbox with SQLite, j/k triage, and custom streams; no RSS/OPML,
+    GitHub-only.
+  summaryZh: 308.3 MB 开源 Electron GitHub 议题阅读器，支持本地库与流式筛选，但仅限 GitHub。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    feed-engine: cloud-wrapper-or-niche
+    article-fidelity: summary-or-scoped
+    triage-workflow: keyboard-rules-smart
+    feed-standards: proprietary-or-single-api
+    offline-autonomy: local-cache-account

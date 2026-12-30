@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Off-domain 125.7 MB MIT Electron GUI for running and watching local shell commands offline; unrelated
+    to display controls.
+  summaryZh: 非显示工具：125.7MB开源Electron本地命令行任务面板，纯离线零遥测但与显示器无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: non-display-scope
+    display-footprint: heavy-gpu-or-runtime
+    workflow-automation: manual-gui-only
+    hardware-standards: no-display-interop
+    offline-privacy: oss-zero-telemetry

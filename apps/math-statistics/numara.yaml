@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 264.6 MB MIT-licensed Electron notepad calculator powered by math.js; clean offline privacy, but
+    heavy runtime without CLI.
+  summaryZh: 264.6 MB MIT 开源 Electron 便签计算器，基于 math.js 且纯离线无遥测，但包体偏重且缺命令行。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: notepad-basic-parser
+    precision-scale: standard-float-handheld
+    power-workflow: gui-interactive
+    standards-interop: portable-math-plugins
+    offline-autonomy: pure-offline-clean

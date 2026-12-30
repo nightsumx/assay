@@ -13,3 +13,17 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 172.2 MB ISC Qt comic/manga converter for e-ink devices; solid batch utility but miscategorized under RSS.
+  summaryZh: 172.2 MB 开源 Qt 漫画转电纸书工具，批量转换实用但误入 RSS 稍后读分类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

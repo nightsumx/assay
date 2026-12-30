@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 4.2 MB native macOS GPX track editor with point-level editing and offline files; limited to GPX
+    without broader GIS layers.
+  summaryZh: 4.2 MB 原生 macOS GPX 轨迹编辑器，支持逐点拆分与离线保存，但仅限 GPX 格式不含完整 GIS 能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: light-track-chart
+    scale-fidelity: single-track-basic
+    pro-workflow: rich-interactive-tools
+    open-standards: focused-open-formats
+    offline-autonomy: full-offline-local

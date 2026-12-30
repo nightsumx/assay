@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 100 MB MIT Ethereum developer wallet with Foundry/Anvil auto-sync, live ABI decoding, custom RPCs,
+    Ledger support, and zero telemetry.
+  summaryZh: 100 MB 开源以太坊开发者钱包，原生联动 Anvil 与 ABI 调试、自定义 RPC，零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: cli-psbt-pro
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: open-sdk-or-notor

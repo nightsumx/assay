@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: MIT open-source Electron RAG workbench bundling LanceDB, local models, and MCP, weighed down by a 1.6
+    GB install and PostHog SDK.
+  summaryZh: MIT 开源本地 RAG 与 MCP 工作台，内置向量库，代价是 1.6 GB 体积与 PostHog 遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: deep-engine-rag
+    power-workflow: power-gui
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-analytics-sdk

@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: Sandboxed 34 MB open-source audio-rate XY Lissajous visualizer; built for sound synthesis, not bench
+    hardware DSO.
+  summaryZh: 34MB沙盒化开源音频级XY李萨如示波器，面向音频合成可视化，并非硬件台式示波器或EDA。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: basic-signal-util
+    design-signal-depth: narrow-monitor
+    automation-workflow: gui-only-workflow
+    standards-interop: non-eda-open-fmt
+    offline-sovereignty: airgapped-plain-clean

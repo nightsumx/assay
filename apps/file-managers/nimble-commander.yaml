@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: GPLv3 open-source 33 MB C++/ObjC++ POSIX VFS dual-pane commander handling 100k+ files, SFTP/archives,
+    and terminal overlay cleanly.
+  summaryZh: 33 MB GPLv3 开源 C++ 双栏标杆，十万级目录丝滑，内置 SFTP、压缩包与终端覆盖层。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: high-scale-async
+    power-workflow: full-kbd-shell
+    interop-vfs: full-remote-vfs
+    privacy-ownership: oss-plain-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: Off-domain 196.6 MB Electron animated SVG icon library miscategorized here; provides no archive
+    extraction or creation.
+  summaryZh: 被误归入本类的 196.6 MB Electron 动态 SVG 图标库与编辑器，不具备文件归档能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: non-archiver
+    scale-throughput: no-archive-scale
+    workflow-ergonomics: no-archive-workflow
+    format-standards: no-archive-formats
+    offline-privacy: oss-zero-telemetry

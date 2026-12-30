@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: 46 MB native CoreWLAN Wi-Fi analyzer and floorplan heatmap mapper; strong RF surveys but ships
+    Firebase/GA SDK and closed .nsp files.
+  summaryZh: 46 MB 原生 Wi-Fi 勘测与热力图工具，射频覆盖分析强，但内嵌 Firebase 遥测且工程格式私有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: bpf-corewlan-deep
+    diagnostic-depth: deep-telemetry
+    pro-workflow: solid-gui-automation
+    standards-interop: standard-exports-mounts
+    offline-privacy: telemetry-or-license

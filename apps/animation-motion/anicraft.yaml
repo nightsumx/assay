@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Rust-built open-source 2D vector animator with FLA/SVG import, Lottie export, and headless CLI; young
+    ecosystem born in 2026.
+  summaryZh: Rust 自研开源 2D 矢量动画工具，支持 FLA/SVG 与 Lottie 及 CLI，2026 新兴生态尚待沉淀。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: procedural-vector-gpu
+    render-fidelity: smooth-2d-production
+    timeline-workflow: procedural-script-cli
+    format-interop: broad-open-pipeline
+    local-autonomy: open-local-zero-tel

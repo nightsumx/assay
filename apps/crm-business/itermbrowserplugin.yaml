@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 2.8 MB sandboxed native browser companion plugin for iTerm2 with zero telemetry; has no
+    CRM, invoicing, or business function.
+  summaryZh: 误归类的 2.8 MB iTerm2 终端原生浏览器扩展，零遥测纯本地，不含任何开票或商业管理功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: local-open-clean

@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: true
+expert:
+  summary: Open-source double-entry accounting and AR/AP invoicing on XML/SQLite/SQL with OFX/MT940 and zero
+    telemetry; dated 446 MB GTK macOS UI.
+  summaryZh: 开源复式记账与应收应付标杆，支持开放 XML/SQLite 与零遥测，缺点是 446 MB GTK 界面陈旧。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: double-entry-ledger
+    financial-fidelity: audit-grade-compliance
+    workflow-automation: structured-business-flow
+    accounting-interop: open-e-invoice-ledger-std
+    data-sovereignty: local-open-clean

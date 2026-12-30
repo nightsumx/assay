@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Tiny 1.3 MB MIT native utility auto-syncing LG UltraFine and Apple USB-HID display brightness; lacks
+    generic DDC/CI support.
+  summaryZh: 仅1.3MB开源原生工具，自动同步LG UltraFine与Apple外屏亮度，但不支持通用DDC/CI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: gpu-video-overlay
+    display-footprint: lean-native-daemon
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: vendor-or-narrow-hw
+    offline-privacy: oss-zero-telemetry

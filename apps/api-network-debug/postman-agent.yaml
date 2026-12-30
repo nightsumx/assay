@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: 374 MB Electron menu-bar daemon solely bridging localhost requests for the Postman Web App; useless
+    without a Postman Cloud account.
+  summaryZh: 仅为 Postman 网页版绕过跨域访问本机的 374 MB Electron 驻留桥接进程，无独立界面且强绑定云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    network-engine: companion-bridge
+    traffic-scale: extreme-bloat
+    debug-workflow: no-standalone-ui
+    protocol-interop: vendor-protocol-only
+    local-autonomy: cloud-mandatory-wall

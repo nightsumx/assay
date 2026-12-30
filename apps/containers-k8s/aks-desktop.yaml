@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Microsoft's 813 MB Headlamp fork tailored for Azure AKS Projects; doubles upstream bundle weight and
+    adds TelemetryDeck.
+  summaryZh: 微软基于 Headlamp 定制的 AKS 桌面端，强绑定 Azure 且 813 MB 体积翻倍并含 TelemetryDeck。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: heavy-footprint
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: partial-or-vendor-scoped
+    autonomy-privacy: cloud-or-analytics

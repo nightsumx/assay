@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Lean 73 MB multi-account sync client for Google Drive, OneDrive, and Dropbox with rich ignore rules,
+    symlinks, and Docs conversion.
+  summaryZh: 73 MB 轻量多云客户端，支持 Google/OneDrive/Dropbox 细粒度忽略规则与软链。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: steady-mainstream
+    power-controls: cli-rules-pro
+    protocol-interop: multi-or-selfhost
+    privacy-sovereignty: standard-cloud

@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Compact 36.3 MB Qt forensic recovery tool with raw sector scanning, failing-drive byte cloning, and
+    RAID rebuild; gated by costly licensing.
+  summaryZh: 36.3MB轻巧Qt取证级恢复工具，支持扇区克隆与RAID重组且无遥测；界面陈旧、恢复收费高。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: native-raw-block
+    write-integrity: verified-guarded
+    power-workflow: heavy-or-paywalled
+    format-fs-breadth: multi-fs-open-images
+    privacy-autonomy: closed-local-clean

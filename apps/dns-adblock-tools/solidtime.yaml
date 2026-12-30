@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 457.9 MB Electron AGPL time-tracker client with Sentry SDK requiring a server account; off-domain for
+    DNS, hosts, or ad blocking.
+  summaryZh: 457.9MB Electron开源时间追踪客户端，含Sentry且需连接服务端账号；非DNS或拦截工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: bundled-telemetry-sdk

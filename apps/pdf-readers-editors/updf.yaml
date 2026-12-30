@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 540.4 MB polished commercial PDF editor and OCR suite undercut by Firebase/Segment tracking, login
+    gates for clean saves, and AI upsells.
+  summaryZh: 540.4 MB 界面精致的全能编辑与 OCR 套件，但含 Firebase/Segment 双遥测、强绑账号去水印且 AI 推销繁重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: full-pro-edit
+    batch-automation: upsell-friction
+    standards-interop: standard-pdf
+    privacy-autonomy: account-tracked

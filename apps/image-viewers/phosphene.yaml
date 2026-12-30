@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: 13.7 MB MIT-licensed live video wallpaper engine hooking private macOS WallpaperExtensionKit with
+    Steam Workshop import; not a photo viewer.
+  summaryZh: 13.7MB 开源动态视频壁纸引擎，借私有系统框架接入桌面壁纸，专注动态背景而非相册看图。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: webview-or-niche
+    color-and-scale: niche-visual-scope
+    culling-workflow: basic-single-task
+    format-interop: narrow-format-set
+    local-privacy: local-catalog-or-tel

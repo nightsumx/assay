@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Tiny 17.3 MB MIT Tauri offline player with zero telemetry and clean UI, limited to basic WebAudio
+    playback without EQ, DSD, or CUE support.
+  summaryZh: 17.3MB 极简 MIT Tauri 本地播放器，纯离线零遥测，但底层为 WebAudio，缺少均衡器与高阶无损格式。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: generic-media-engine
+    dsp-scale: basic-no-dsp
+    library-workflow: minimal-playlist
+    formats-protocols: narrow-or-walled
+    offline-autonomy: pure-local-clean

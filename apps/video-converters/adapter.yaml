@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Free 88 MB Tauri FFmpeg GUI for quick batch format presets, but lacks lossless remux passthrough and
+    deep HDR/codec tuning.
+  summaryZh: 88MB免费Tauri壳FFmpeg工具，拖放批量转格式方便，但不支持无损封装与深层HDR/编码调参。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: preset-pipeline
+    fidelity-throughput: basic-throughput
+    batch-automation: gui-batch-queue
+    format-breadth: domain-standard
+    offline-autonomy: offline-paid-license

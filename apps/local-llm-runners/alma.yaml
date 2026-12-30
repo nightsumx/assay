@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Native Swift local-first agent harness with MCP, workspaces, and local memory, but closed-source (600
+    MB) and lacks a bundled runner.
+  summaryZh: 原生 Swift 本地优先 Agent 工作台，支持 MCP 与本地记忆，闭源（600 MB）且需外接推理后端。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: pro-local-workloads
+    workflow-craft: daemon-or-mcp-suite
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

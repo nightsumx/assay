@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: GPL-3.0 Qt frontend for BorgBackup with verified E2EE dedup, schedules, and shell hooks; no native
+    S3/B2 without SSH/rclone.
+  summaryZh: GPL-3.0 BorgBackup 桌面端，具备校验去重加密、定时与脚本钩子，但原生仅限本地/SSH。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: dedup-or-apfs
+    integrity-recovery: crypto-verified
+    automation-cli: full-auto-cli
+    destinations-format: local-nas-standard
+    ownership-privacy: local-e2ee-clean

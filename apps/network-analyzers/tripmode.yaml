@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: 30.5 MB native NetworkExtension per-app firewall and metered bandwidth profiler with auto-profiles
+    and zero telemetry; no pcap export.
+  summaryZh: 30.5 MB 原生分应用流量防火墙与限流计费器，场景配置档顺手且纯本地零遥测，不支持原始抓包导出。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: netext-protocol-node
+    diagnostic-depth: realtime-metering
+    pro-workflow: filters-profiles-fast
+    standards-interop: minimal-interop
+    offline-privacy: offline-zero-telemetry

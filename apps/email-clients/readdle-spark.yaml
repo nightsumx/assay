@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 893 MB Electron client with polished Gatekeeper and keyboard triage, but bloated footprint and
+    cloud-proxied sync via Readdle.
+  summaryZh: 893 MB Electron 客户端，智能收件箱与快捷分诊成熟，但体量臃肿且核心同步经由 Readdle 云代理。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: cached-heavy-shell
+    triage-workflow: keyboard-power-triage
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

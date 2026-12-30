@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Ultra-compact 6.5 MB Tauri open-source vault with self-hosting support, limited by basic browser
+    autofill and no passkeys or CLI.
+  summaryZh: 仅 6.5 MB 的 Tauri 开源可自托管密码库，轻量干净但填充基础、缺通行密钥与 CLI 工具链。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: legacy-autofill
+    dev-power-workflow: gui-vault-only
+    standards-interop: open-vault-standard
+    vault-sovereignty: self-host-or-byo-cloud

@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 372 MB Electron wrapper for Fastmail's JMAP client with strong keyboard triage and offline search,
+    locked to Fastmail accounts.
+  summaryZh: 372 MB Electron 桌面端，JMAP 离线检索与键盘效率出色，但含 Sentry 且仅限 Fastmail 账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: cached-heavy-shell
+    triage-workflow: keyboard-power-triage
+    protocol-interop: single-provider-locked
+    privacy-ownership: direct-or-e2ee-caveat

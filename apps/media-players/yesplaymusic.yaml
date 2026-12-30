@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: false
+expert:
+  summary: 293 MB open-source Electron wrapper stripping NetEase Music's ad bloat into a clean UI, yet still
+    bound to fragile unofficial web APIs.
+  summaryZh: 293 MB开源Electron网易云第三方客户端，界面极简无广告，但仍重度依赖易失效的网页流API。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: chromium-stream-shell
+    fidelity-ceiling: lossy-web-capped
+    power-workflow: casual-gui-only
+    format-interop: drm-walled-garden
+    offline-autonomy: online-dependent

@@ -14,3 +14,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: Built-in 10.8 MB CoreText font validator and activator with zero telemetry; lacks design-app
+    auto-activation and pro tagging.
+  summaryZh: 系统内置 10.8MB 原生字体校验管理工具，零遥测纯本地，但缺设计软件自动激活与高级筛选。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    color-type-engine: native-pro-engine
+    precision-scale: basic-utility
+    workflow-automation: manual-basic
+    format-interop: standard-interop
+    local-privacy: pure-local-zero-tel

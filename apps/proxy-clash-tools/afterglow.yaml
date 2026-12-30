@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized sandboxed native macOS utility (78.2 MB, zero telemetry) from Morphing; not a proxy or
+    TUN client.
+  summaryZh: 被误归类的沙盒原生 macOS 独立工具（78.2 MB，零遥测），并非代理或 Clash 客户端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: closed-zero-telemetry

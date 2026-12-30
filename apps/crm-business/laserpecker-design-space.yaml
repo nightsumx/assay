@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 407 MB Electron laser-engraver design and control suite with Sentry SDK; unrelated to
+    invoicing, accounting, or CRM.
+  summaryZh: 误归类的 407 MB Electron 激光雕刻机设计与控制软件，含 Sentry，与开票、记账或 CRM 完全无关。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: local-account-locked

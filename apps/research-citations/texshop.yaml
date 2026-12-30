@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: true
   offline_local: true
+expert:
+  summary: 107.5 MB GPL native MacTeX front-end with rock-solid TeX Live pipelines and SyncTeX; dated UI and
+    minimal modern editor aids.
+  summaryZh: 107.5 MB 开源原生 MacTeX 前端，TeX Live 与 SyncTeX 稳如磐石，但界面与补全偏旧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: focused-daily-flow
+    standards-interop: open-standards-hub
+    local-ownership: plain-offline-zero-tel

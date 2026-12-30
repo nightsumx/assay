@@ -1,6 +1,7 @@
 id: typing-flashcards
 name: Flashcards & Learning
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Spaced repetition flashcards, touch-typing trainers, and study tools.
 capabilities:
   - id: srs_algo
@@ -21,3 +22,160 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open 10,000-card deck
+expertDimensions:
+  - id: learning-engine
+    label: Learning & SRS Engine
+    shortLabel: SRS Engine
+    labelZh: 记忆内核
+    description: Core pedagogical architecture, from adaptive spaced repetition (FSRS/SM-2) to interactive drills
+      or non-learning tools.
+    descriptionZh: 核心学习与调度引擎架构，涵盖 FSRS/SM-2 间隔重复、交互式学科工具及非学习类软件。
+    options:
+      - value: full-srs-engine
+        label: FSRS / Tunable SM-2 Engine
+        shortLabel: FSRS / SM-2
+        labelZh: FSRS/SM-2 记忆引擎
+        shortLabelZh: FSRS内核
+        score: 3
+      - value: domain-learning-engine
+        label: Basic SRS / Subject Engine
+        shortLabel: Subject/Basic
+        labelZh: 基础 SRS 或学科练习引擎
+        shortLabelZh: 学科练习核
+        score: 2
+      - value: auxiliary-study-tool
+        label: Typing / Classroom Utility
+        shortLabel: Study Utility
+        labelZh: 打字辅助或教学管理工具
+        shortLabelZh: 辅助工具
+        score: 1
+      - value: non-learning-tool
+        label: Off-Domain / No Learning Core
+        shortLabel: Off-Domain
+        labelZh: 非学习类偏移工具
+        shortLabelZh: 非学习类
+        score: 0
+  - id: scale-fidelity
+    label: Scale & Rich Media
+    shortLabel: Scale/Media
+    labelZh: 规模与富媒体
+    description: Throughput on large decks or corpora plus fidelity for LaTeX, audio, code, or notation.
+    descriptionZh: 十万级卡片或大型语料库的响应速度，以及公式、音频、乐谱等富媒体保真度。
+    options:
+      - value: pro-scale-media
+        label: 100k+ Scale & Full Rich Media
+        shortLabel: 100k+ & Media
+        labelZh: 十万级规模与全富媒体支持
+        shortLabelZh: 大规模全媒体
+        score: 3
+      - value: solid-rich-media
+        label: Rich Media / Solid Medium Scale
+        shortLabel: Rich / Medium
+        labelZh: 富媒体完善、中等规模流畅
+        shortLabelZh: 中规模富媒体
+        score: 2
+      - value: light-text-basic
+        label: Light / Text-Only or Basic UI
+        shortLabel: Basic / Light
+        labelZh: 轻量文本或基础多媒体能力
+        shortLabelZh: 轻量基础
+        score: 1
+      - value: heavy-constrained
+        label: Heavy Wrapper / Narrow Ceiling
+        shortLabel: Constrained
+        labelZh: 臃肿封装或能力天花板受限
+        shortLabelZh: 受限封装
+        score: 0
+  - id: workflow-ergonomics
+    label: Workflow & Automation
+    shortLabel: Workflow
+    labelZh: 效率与自动化
+    description: Keyboard-first review speed, batch card/content editing, custom templates, and CLI or API automation.
+    descriptionZh: 纯键盘高频操控、批量编辑制作、自定义模板及 CLI/脚本/API 自动化能力。
+    options:
+      - value: keyboard-scriptable
+        label: Keyboard-First & Scriptable
+        shortLabel: Keys + CLI/API
+        labelZh: 全键盘操控且支持脚本/API
+        shortLabelZh: 全键盘可编程
+        score: 3
+      - value: fast-hotkeys-batch
+        label: Fast Hotkeys / Batch Tools
+        shortLabel: Hotkeys/Batch
+        labelZh: 快捷键完善或支持批量处理
+        shortLabelZh: 快捷键/批量
+        score: 2
+      - value: gui-driven-basic
+        label: Mouse-Driven / Basic Controls
+        shortLabel: GUI-Driven
+        labelZh: 鼠标点选为主、自动化较弱
+        shortLabelZh: 鼠标为主
+        score: 1
+      - value: rigid-single-purpose
+        label: Rigid / Zero Workflow Hooks
+        shortLabel: Rigid / None
+        labelZh: 封闭流程、无效率或自动化
+        shortLabelZh: 无自动化
+        score: 0
+  - id: standards-ecosystem
+    label: Standards & Ecosystem
+    shortLabel: Ecosystem
+    labelZh: 标准与生态
+    description: Support for open standard formats (APKG, Markdown, CSV, MusicXML) and community plugins or decks.
+    descriptionZh: 对开放标准格式（APKG/Markdown/CSV/MusicXML 等）的支持度及社区插件与资源生态。
+    options:
+      - value: open-std-rich-eco
+        label: Open Standards & Rich Ecosystem
+        shortLabel: Open + Plugins
+        labelZh: 开放标准格式且社区生态庞大
+        shortLabelZh: 标准+强生态
+        score: 3
+      - value: open-format-niche-eco
+        label: Open Formats / Focused Eco
+        shortLabel: Open Formats
+        labelZh: 开放标准格式、生态规模中等
+        shortLabelZh: 开放格式
+        score: 2
+      - value: partial-interop
+        label: Partial Export / Limited Interop
+        shortLabel: Partial Export
+        labelZh: 部分导入导出、扩展能力有限
+        shortLabelZh: 部分互通
+        score: 1
+      - value: walled-garden
+        label: Proprietary Walled Garden
+        shortLabel: Walled Garden
+        labelZh: 封闭私有格式与围墙花园
+        shortLabelZh: 封闭围墙
+        score: 0
+  - id: local-autonomy
+    label: Offline & Ownership
+    shortLabel: Local/Privacy
+    labelZh: 离线与隐私
+    description: 100% offline local-first execution with zero mandatory account, no telemetry SDKs, and clean data exit.
+    descriptionZh: 纯本地离线运行、免登录账号、零遥测 SDK 以及无损数据迁移的自主可控度。
+    options:
+      - value: pure-local-clean
+        label: 100% Offline, Open Local, 0 Tel
+        shortLabel: Local / 0 Tel
+        labelZh: 纯本地开放存储、免账号零遥测
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: offline-minor-tradeoff
+        label: Offline-First w/ Minor Tradeoff
+        shortLabel: Offline+Caveat
+        labelZh: 支持离线但含私有库或轻度遥测
+        shortLabelZh: 离线有妥协
+        score: 2
+      - value: offline-sdk-or-gated
+        label: Telemetry / Partial Cloud Gate
+        shortLabel: Tel / Partial
+        labelZh: 含遥测封装或部分云端/账号门禁
+        shortLabelZh: 含遥测受限
+        score: 1
+      - value: cloud-account-locked
+        label: Account-Gated / Cloud Lock-In
+        shortLabel: Cloud Locked
+        labelZh: 强制账号登录或云端深度锁定
+        shortLabelZh: 账号云锁定
+        score: 0

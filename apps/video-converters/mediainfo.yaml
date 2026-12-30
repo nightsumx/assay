@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: 33.1 MB native reference inspector exposing exact codec, HDR, bitrate, and track metadata via
+    GUI/CLI, but strictly read-only.
+  summaryZh: 33.1MB原生媒体信息解析标杆，GUI/CLI秒查编码、HDR与码率参数，但纯只读不做转码。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: solid-hd-4k
+    batch-automation: cli-and-batch-pro
+    format-breadth: universal-open
+    offline-autonomy: pure-offline-local

@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: false
   coin_control: false
+expert:
+  summary: 433 MB source-available Electron companion locked to Trezor hardware, with built-in Tor, coin
+    control, and zero telemetry SDKs.
+  summaryZh: 433 MB Electron Trezor 专属伴侣，内置 Tor 与手动币控、零遥测，但单品牌锁定且非 OSI。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: consumer-companion
+    hw-standards: single-vendor-hw
+    privacy-autonomy: open-sdk-or-notor

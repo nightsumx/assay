@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: true
   offline-local: true
+expert:
+  summary: Nimble 57 MB native MySQL/MariaDB client in the App Sandbox, limited to one DB family and bundling
+    Firebase and Segment SDKs.
+  summaryZh: 57 MB 原生轻量 MySQL 客户端，仅限单系数据库且内置 Firebase 与 Segment 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: solid-daily-scale
+    power-workflow: streamlined-basic
+    protocol-interop: narrow-or-proprietary
+    local-autonomy: local-telemetry-sub

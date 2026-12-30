@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Zero-telemetry 7.3 MB MIT menu bar hider using a spacer hack without Screen Recording; breaks on
+    notched MacBooks and lacks search.
+  summaryZh: 7.3 MB 开源零遥测菜单栏隐藏器，无需录屏权限但用占位符方案，刘海屏易错位且无搜索。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: heavy-or-quirky
+    power-ergonomics: minimal-toggle
+    config-interop: gui-plist-only
+    privacy-auditability: oss-zero-telemetry

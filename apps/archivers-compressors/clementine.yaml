@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: Off-domain 181.4 MB GPL-3.0 Qt music player with Sentry SDK miscategorized here; unrelated to file
+    archiving.
+  summaryZh: 被误归入本类的 181.4 MB Qt 开源音乐播放器，内置 Sentry SDK，与文件归档无关。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: non-archiver
+    scale-throughput: no-archive-scale
+    workflow-ergonomics: no-archive-workflow
+    format-standards: no-archive-formats
+    offline-privacy: telemetry-sdk

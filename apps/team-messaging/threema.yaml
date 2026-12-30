@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Swiss NaCl E2EE messenger using anonymous IDs and zero telemetry, constrained by a closed central
+    server and a heavy 483 MB Electron desktop.
+  summaryZh: 瑞士零遥测匿名 ID 端到端加密聊天，隐私口碑稳健，但 483MB Electron 桌面端偏重且协议闭源不互通。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-crypto: standard-e2ee
+    client-scale: heavy-or-limited
+    workflow-craft: basic-mobile-port
+    open-protocol: single-network-api
+    data-autonomy: self-host-anon

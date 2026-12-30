@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Native 217 MB Finder mounter for S3, SFTP, WebDAV, and major clouds with optional AES-256 encryption,
+    but no offline sync rules.
+  summaryZh: 217 MB 原生多协议挂载器，支持 S3/SFTP/WebDAV 与本地加密，但不做离线同步。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: steady-mainstream
+    power-controls: basic-gui
+    protocol-interop: open-multi-proto
+    privacy-sovereignty: local-p2p-zero-cloud

@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Lean 3.4 MB GPL-3.0 persistence scanner with CLI and JSON/VirusTotal checks; gold-standard malware
+    audit, read-only.
+  summaryZh: 3.4 MB GPL-3.0 macOS 持久化启动项扫描标杆，支持 CLI 与 JSON/VT 校验，纯本地只读审计。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: cli-profiles
+    open-standards: structured-export
+    local-autonomy: oss-local-only

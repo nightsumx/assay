@@ -15,3 +15,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 936 MB Electron VS Code fork with deep AI agent workflows, trading local autonomy for Sentry
+    telemetry and cloud lock-in.
+  summaryZh: 936 MB Electron 套壳 AI 编辑器，Agent 体验领先，但含 Sentry 遥测且重度绑定云端订阅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    text-engine: electron-dom
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: cloud-ai-tethered

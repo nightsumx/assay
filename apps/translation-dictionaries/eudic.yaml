@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: Native Chinese-English powerhouse supporting offline MDX/StarDict/Apple dicts with zero static
+    telemetry, though bloated at 206.7 MB.
+  summaryZh: 老牌原生双语词典，支持离线 MDX/StarDict 扩展且无静态遥测，但 206.7 MB 客户端偏臃肿。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: hotkey-focused
+    format-interop: open-standards-extensible
+    offline-privacy: offline-hybrid-tel

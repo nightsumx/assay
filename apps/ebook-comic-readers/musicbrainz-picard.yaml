@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Off-domain 133.7 MB Qt open-source audio file tagger powered by AcoustID and MusicBrainz; local and
+    clean, but unrelated to reading.
+  summaryZh: 跨类误入的 133.7 MB Qt 开源音频元数据标签工具，纯本地无遥测，与电子书或漫画无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: AGPL Flutter client for Jellyfin, Navidrome, and Emby with direct lossless play, offline downloads,
+    and AirPlay/Cast/DLNA, bundling Sentry.
+  summaryZh: AGPL Flutter 自托管客户端，通连 Jellyfin/Navidrome 并支持离线与多协议投射，内置 Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: generic-media-engine
+    dsp-scale: basic-no-dsp
+    library-workflow: polished-daily
+    formats-protocols: open-lossless-standard
+    offline-autonomy: local-or-selfhosted-caveat

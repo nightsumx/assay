@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: C++20 OpenGL terminal prized for strict VT525, Sixel, and ligature compliance, shipping a 236 MB Qt
+    bundle without splits.
+  summaryZh: 严苛遵循 VT525、Sixel 与连字标准的 C++ OpenGL 终端，Qt 包体 236 MB 且无原生分屏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: opengl-gpu
+    perf-ceiling: fast-with-overhead
+    workflow-power: minimal-single-pane
+    protocol-standards: full-modern-vt
+    local-autonomy: plain-zero-tel

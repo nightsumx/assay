@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Long-running bootstrapped GTD task and small-team project app shipped as a 506 MB Electron shell;
+    zero bundled telemetry, basic workflow.
+  summaryZh: 老牌独立团队 GTD 与轻量项目清单，无内置追踪 SDK，但 506 MB Electron 壳较重且排期能力有限。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: task-kanban-basic
+    scale-responsiveness: local-heavy-or-small
+    power-workflow: basic-shortcuts
+    interoperability: limited-connectors
+    data-ownership: cloud-partial-offline

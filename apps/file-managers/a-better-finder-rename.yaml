@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Battle-tested 37 MB native macOS batch renamer with multi-step regex, EXIF/ID3 rules, and droplets,
+    though single-purpose.
+  summaryZh: 37 MB 老牌原生批量重命名标杆，支持多步正则、EXIF/ID3 与液滴，仅专注改名。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: high-scale-async
+    power-workflow: shortcuts-or-batch
+    interop-vfs: metadata-finder
+    privacy-ownership: closed-offline-zero-tel

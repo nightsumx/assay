@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Battle-tested 8.7 MB GPL-3.0 NetworkExtension outbound firewall with open blocklists and zero
+    telemetry; lacks CLI/profiles.
+  summaryZh: 8.7 MB GPL-3.0 开源 NE 出站防火墙标杆，支持公开黑名单且零遥测，但缺少 CLI 与情景模式。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: ne-or-pf
+    enforcement-depth: active-granular
+    ops-workflow: lean-native-gui
+    open-standards: open-protocols
+    local-autonomy: oss-local-only

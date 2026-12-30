@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: Sandboxed 189 MB Swift BYOK client with inline macOS commands, Shortcuts hooks, and MCP; closed
+    source with Sentry telemetry.
+  summaryZh: 189 MB 沙盒原生 Swift 客户端，支持系统级内联指令与 MCP，买断闭源且含 Sentry 崩溃上报。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: multi-provider-router
+    scale-ceiling: multi-doc-session
+    power-workflow: cli-automation
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-crash-sdk

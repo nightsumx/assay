@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: true
+expert:
+  summary: 854 MB pure-Rust clean-room word processor (Apache-2.0) with MCP agent control and zero telemetry;
+    hefty bundle and young DOCX parity.
+  summaryZh: 854MB 纯 Rust 开源文字处理器，支持 MCP Agent 控制且零遥测，但包体偏大且复杂排版尚待打磨。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: native-core
+    scale-fidelity: medium-scale-solid
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

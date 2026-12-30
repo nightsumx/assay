@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Real-time AI meeting coach capturing system audio, penalized by an 873 MB Flutter bundle, cloud lock,
+    and 3 telemetry SDKs.
+  summaryZh: 实时AI会议辅助教练，但873 MB Flutter体积全场最重，绑定云端且含Firebase/Segment等三项遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: severe-bloat
+    meeting-workflow: standard-ui
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-telemetry

@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: Open-source GPL-3.0 multi-store hub (Epic/GOG/Amazon) with GPTK/Wine controls and offline play,
+    trading a 350 MB Electron footprint.
+  summaryZh: 开源跨商店启动器，聚合 Epic/GOG/Amazon 并深度调优 GPTK/Wine，仅 Electron 体积偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: moderate-electron
+    power-workflow: full-instance-control
+    ecosystem-interop: multi-store-open-std
+    offline-ownership: local-offline-clean

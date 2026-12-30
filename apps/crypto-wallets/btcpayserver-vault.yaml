@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 66 MB MIT .NET HWI bridge letting browser BTCPay Server sign via local USB hardware wallets; not a
+    standalone wallet client.
+  summaryZh: 66 MB 开源 .NET 本地硬件桥接器，供网页端 BTCPay 调用 USB 硬件签名，非独立钱包。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: non-wallet-utility
+    tx-privacy-control: no-tx-control
+    power-workflow: narrow-utility
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: open-sdk-or-notor

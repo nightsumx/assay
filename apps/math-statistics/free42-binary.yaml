@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 7.6 MB native HP-42S RPN programmable calculator using fast 64-bit IEEE-754 binary floats, trading
+    decimal exactness for speed.
+  summaryZh: 7.6 MB 原生 HP-42S RPN 可编程计算器二进制浮点版，速度快且纯离线，但存在二进制小数舍入误差。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: standard-float-handheld
+    power-workflow: keyboard-rpn-automation
+    standards-interop: legacy-calc-formats
+    offline-autonomy: pure-offline-clean

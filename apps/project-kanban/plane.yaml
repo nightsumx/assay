@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Modern open-core sprint and Kanban tracker with self-hostable backend and zero bundled telemetry
+    SDKs, wrapped in a 472 MB Electron app.
+  summaryZh: 支持自托管的现代敏捷看板与迭代工具，472 MB Electron 壳内无追踪 SDK，但离线仍依赖服务端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: self-host-or-lan

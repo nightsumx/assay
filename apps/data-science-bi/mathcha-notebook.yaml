@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Electron WYSIWYG LaTeX equation and TikZ diagram editor (280 MB); strong math typesetting, but lacks
+    any live compute kernel.
+  summaryZh: Electron 所见即所得 LaTeX 公式与 TikZ 绘图笔记（280 MB），排版顺手但无任何数据计算内核。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: gui-manual-only
+    standards-interop: proprietary-doc-export
+    local-sovereignty: offline-local-limited

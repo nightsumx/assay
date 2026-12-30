@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Official CNCF Kubernetes UI with Go backend, strict RBAC fidelity, and rich plugins; ships a 404 MB
+    Electron desktop wrapper.
+  summaryZh: CNCF 官方 K8s 界面，Go 后端严守 RBAC 且插件生态成熟，缺点是 404 MB Electron 壳。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: solid-medium-load
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

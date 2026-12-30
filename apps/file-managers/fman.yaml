@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Keyboard-driven 58 MB Python/Qt dual-pane commander with fuzzy Cmd+P jump and Python plugins,
+    hindered by stagnant maintenance.
+  summaryZh: 58 MB Python/Qt 双栏管理器，主打模糊跳转与 Python 插件，但长期停滞维护。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: hybrid-crossplat
+    scale-ceiling: light-or-sluggish
+    power-workflow: shortcuts-or-batch
+    interop-vfs: local-archives-ext
+    privacy-ownership: closed-offline-zero-tel

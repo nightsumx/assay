@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Lightweight native Cocoa USB serial host (88.4 MB) for classic Marlin/Repetier printers; delegates
+    slicing to legacy engines.
+  summaryZh: 轻量原生 Cocoa 串口主机（88.4 MB），适合老式 Marlin 机型手控与发码，切片仅依赖旧外部引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: dated-or-basic
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: multi-brand-proprietary
+    offline-autonomy: pure-local-clean

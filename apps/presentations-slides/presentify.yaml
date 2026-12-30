@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 12.8 MB sandboxed Swift screen annotation and cursor overlay with hotkeys and zero telemetry; a live
+    companion, not a deck editor.
+  summaryZh: 12.8 MB 沙盒原生屏幕批注与光标高亮工具，快捷键顺手且零遥测，但仅作演讲辅助而非制稿软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: fast-focused-controls
+    format-interop: standard-media-interop
+    offline-autonomy: local-zero-telemetry

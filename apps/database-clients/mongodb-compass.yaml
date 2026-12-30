@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Official 402 MB Electron MongoDB GUI with schema analyzer, explain plans, and embedded mongosh;
+    single-engine and RAM-hungry.
+  summaryZh: MongoDB 官方 402 MB Electron 客户端，内置 Schema 分析与 mongosh，但单引擎且偏吃内存。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: single-specialist
+    local-autonomy: local-commercial-gate

@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Mature 76 MB native macOS volume cloner with scheduled Smart Updates; local drives/images only and no
+    crypto dedup or cloud.
+  summaryZh: 76 MB 老牌原生 macOS 卷克隆与增量同步工具，稳健可靠，但仅限本地盘且无去重加密与云目标。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: dedup-or-apfs
+    integrity-recovery: clone-or-restore
+    automation-cli: scheduled-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

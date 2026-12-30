@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Misclassified PHP/Laravel local dev environment by Beyond Code (306.6 MB, Aptabase+Sentry); offers
+    zero diagramming features.
+  summaryZh: 分类错配：实为 Laravel 本地开发环境，含 Aptabase/Sentry 遥测，无图表功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: non-diagram-host
+    scale-fluidity: not-applicable-canvas
+    power-workflow: no-diagram-workflow
+    format-interop: no-diagram-interop
+    offline-ownership: cloud-push-telemetry

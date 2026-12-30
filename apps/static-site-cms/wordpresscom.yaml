@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: true
+expert:
+  summary: Open-source 299 MB Electron wrapper around WordPress.com Calypso; requires a cloud account and lacks
+    offline static authoring.
+  summaryZh: 299 MB Electron 套壳客户端，强依赖 WordPress.com 账号与云端，无离线静态建站能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    authoring-engine: basic-wrapper-helper
+    output-fidelity: bloated-or-narrow
+    power-workflow: basic-or-single-step
+    standards-interop: walled-or-proprietary
+    data-ownership: account-or-cloud-tied

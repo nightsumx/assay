@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Heavy 577 MB Electron compliance agent reporting macOS security posture to Drata SaaS; employer
+    telemetry, not user privacy.
+  summaryZh: 577 MB Electron 企业合规采集代理，定时向 Drata 云端上报设备安全基线，非个人隐私防护工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: app-scope-tool
+    enforcement-depth: no-defense
+    ops-workflow: rigid-bloat
+    open-standards: walled-or-none
+    local-autonomy: cloud-surveillance

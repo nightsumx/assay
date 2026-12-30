@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: 73 MB Tauri bot-free meeting recorder streaming local audio to GDPR EU cloud servers; lean client,
+    but account- and cloud-bound.
+  summaryZh: 73 MB Tauri 无 Bot 会议助手，本地拾音后发往欧盟合规云端转写，体积轻巧但强制登录联网。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: hybrid-cloud-capture
+    capture-scale: fast-native-dictation
+    workflow-craft: simple-ptt-or-notes
+    open-interop: hybrid-saas-integrations
+    privacy-autonomy: account-hybrid-cloud

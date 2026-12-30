@@ -1,6 +1,7 @@
 id: animation-motion
 name: Animation & Motion
 domain: Photo & Design
+deepBenchmarked: true
 tagline: 2D frame animation, vector motion graphics, and sprite animators.
 capabilities:
   - id: timeline_curves
@@ -21,3 +22,164 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Real-time playback frame rate
+expertDimensions:
+  - id: motion-engine
+    label: Motion & Render Engine
+    shortLabel: Render Engine
+    labelZh: 动画引擎
+    description: "Underlying rendering and animation architecture: procedural vector GPU, native keyframe/frame
+      engine, web canvas, or none."
+    descriptionZh: 底层动画与渲染管线架构：程序化矢量 GPU、原生关键帧/逐帧内核、Web 画布或无动画内核。
+    options:
+      - value: procedural-vector-gpu
+        label: Procedural / Native Vector GPU
+        shortLabel: Vector GPU
+        labelZh: 程序化/原生矢量 GPU 引擎
+        shortLabelZh: 矢量GPU
+        score: 3
+      - value: frame-or-dom-engine
+        label: Dedicated 2D Frame / Web DOM
+        shortLabel: 2D Frame/DOM
+        labelZh: 2D 逐帧或 DOM 动画引擎
+        shortLabelZh: 逐帧/DOM
+        score: 2
+      - value: playback-or-effect-canvas
+        label: Media Playback / Effect Canvas
+        shortLabel: Player/Canvas
+        labelZh: 序列回放或音频特效画布
+        shortLabelZh: 回放/特效
+        score: 1
+      - value: no-animation-engine
+        label: No Animation Authoring Engine
+        shortLabel: Non-Animation
+        labelZh: 无动画创作与渲染引擎
+        shortLabelZh: 非动画类
+        score: 0
+  - id: render-fidelity
+    label: Playback & Color Scale
+    shortLabel: Render Scale
+    labelZh: 性能与精度
+    description: Real-time playback ceiling, resolution/bit-depth fidelity, and stability on dense timelines or
+      multi-layer scenes.
+    descriptionZh: 高密时间轴、复杂多图层或高色深序列下的实时回放帧率与渲染精度上限。
+    options:
+      - value: studio-realtime-hdr
+        label: High-Density / Studio Fidelity
+        shortLabel: Studio Grade
+        labelZh: 专业级实时与高色深精度
+        shortLabelZh: 专业级
+        score: 3
+      - value: smooth-2d-production
+        label: Smooth 2D Vector / Web Output
+        shortLabel: Smooth 2D
+        labelZh: 流畅 2D 矢量与网页渲染
+        shortLabelZh: 流畅2D
+        score: 2
+      - value: lightweight-raster-bound
+        label: Light Scenes / Raster-Bound
+        shortLabel: Light Scenes
+        labelZh: 轻量场景/高分易卡顿
+        shortLabelZh: 轻量级
+        score: 1
+      - value: no-render-pipeline
+        label: No Motion Rendering Pipeline
+        shortLabel: No Pipeline
+        labelZh: 无动画帧渲染管线
+        shortLabelZh: 无管线
+        score: 0
+  - id: timeline-workflow
+    label: Timeline & Automation
+    shortLabel: Workflow
+    labelZh: 时间轴与效率
+    description: Graph editor precision, procedural/data rigging, keyboard shortcuts, and headless CLI or
+      scripting automation.
+    descriptionZh: 曲线编辑器精度、程序化/数据驱动绑定、快捷键体系及脚本或 CLI 自动化能力。
+    options:
+      - value: procedural-script-cli
+        label: Graph Curves + Script / CLI
+        shortLabel: Curves+CLI
+        labelZh: 曲线+脚本/CLI 自动化
+        shortLabelZh: 曲线+脚本
+        score: 3
+      - value: keyframe-curves-ui
+        label: Keyframe Curves + Symbols UI
+        shortLabel: Keyframe UI
+        labelZh: 关键帧曲线与元件可视化工作流
+        shortLabelZh: 关键帧曲线
+        score: 2
+      - value: basic-frame-or-review
+        label: Frame-by-Frame / Playback Only
+        shortLabel: Frame/Review
+        labelZh: 纯逐帧/特效栈或仅回放审片
+        shortLabelZh: 逐帧/审片
+        score: 1
+      - value: no-motion-workflow
+        label: No Animation Timeline UI
+        shortLabel: No Timeline
+        labelZh: 无动画时间轴与创作流程
+        shortLabelZh: 无时间轴
+        score: 0
+  - id: format-interop
+    label: Formats & Pipeline
+    shortLabel: Interop
+    labelZh: 格式与生态
+    description: "Support for open animation and VFX interchange standards: Lottie, SVG, FLA/XFL, HTML5, EXR/OCIO,
+      and ProRes/FFmpeg."
+    descriptionZh: 对 Lottie、SVG、FLA/XFL、HTML5、EXR/OCIO 及 FFmpeg/ProRes 等开放标准与管线生态的支持度。
+    options:
+      - value: broad-open-pipeline
+        label: Lottie / SVG / VFX Standards
+        shortLabel: Full Pipeline
+        labelZh: 完整开放动画与影视管线
+        shortLabelZh: 开放管线
+        score: 3
+      - value: web-or-video-standard
+        label: Standard Web / FFmpeg Exports
+        shortLabel: Web / FFmpeg
+        labelZh: 标准 HTML5/视频导出
+        shortLabelZh: 网页/视频
+        score: 2
+      - value: narrow-video-export
+        label: Video-Only / Limited Interchange
+        shortLabel: Video Only
+        labelZh: 仅限视频导出/缺乏矢量交换
+        shortLabelZh: 仅视频导出
+        score: 1
+      - value: no-motion-formats
+        label: No Animation Media Formats
+        shortLabel: No Media I/O
+        labelZh: 不支持动画媒体格式导入导出
+        shortLabelZh: 无动画格式
+        score: 0
+  - id: local-autonomy
+    label: Local Files & Privacy
+    shortLabel: Autonomy
+    labelZh: 本地与隐私
+    description: Offline execution without vendor accounts, open local project storage, and absence of bundled
+      telemetry SDKs.
+    descriptionZh: 无强制账号纯离线运行、开放本地工程文件存储以及零内置遥测 SDK 情况。
+    options:
+      - value: open-local-zero-tel
+        label: Open Local Files + 0 Telemetry
+        shortLabel: Open+Offline
+        labelZh: 开放本地文件且零遥测离线
+        shortLabelZh: 开放纯本地
+        score: 3
+      - value: closed-local-offline
+        label: Closed Local Format / Offline
+        shortLabel: Local Closed
+        labelZh: 本地离线但闭源或专有格式
+        shortLabelZh: 本地闭源
+        score: 2
+      - value: local-with-telemetry
+        label: Offline / Server + Telemetry
+        shortLabel: Has Telemetry
+        labelZh: 本地或自托管但内置遥测
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: account-or-cloud-gated
+        label: Account Wall / Cloud-First
+        shortLabel: Account/Cloud
+        labelZh: 强制登录账号或云端依赖
+        shortLabelZh: 账号/云锁
+        score: 0

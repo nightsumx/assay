@@ -14,3 +14,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Built-in 39.5 MB Core Image/Metal library with top Display P3/HDR fidelity, but locks originals
+    inside .photoslibrary without XMP batch tools.
+  summaryZh: 39.5MB 原生 Metal 与 HDR/P3 色彩标杆，但图片封装进封闭图库且缺少专业 XMP 批处理。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    render-engine: native-gpu-pipeline
+    color-and-scale: pro-icc-and-scale
+    culling-workflow: fast-keyboard-browse
+    format-interop: standard-photo-formats
+    local-privacy: local-catalog-or-tel

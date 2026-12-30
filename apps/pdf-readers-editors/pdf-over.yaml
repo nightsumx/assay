@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: true
   ocr_text: true
+expert:
+  summary: 198.8 MB EUPL-1.2 OSS JVM tool from A-SIT dedicated to Austrian/EU eIDAS qualified PDF signatures;
+    zero telemetry, no editing.
+  summaryZh: 198.8 MB 开源零遥测 JVM 签章工具，专攻欧盟 eIDAS 合规电子签名，不面向日常 PDF 阅读与编辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    pdf-engine: jvm-qt-pipeline
+    fidelity-depth: single-domain
+    batch-automation: gui-manual
+    standards-interop: standard-pdf
+    privacy-autonomy: airgap-clean

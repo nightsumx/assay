@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: true
   offline_edit: true
+expert:
+  summary: Lean 28 MB Tauri + Skia/Yoga OSS editor natively reading/writing .fig and .pen JSON with CLI, MCP,
+    and WebRTC P2P, young ecosystem.
+  summaryZh: 28MB Tauri+Skia 开源工具，原生读写 .fig 与 JSON、内置 CLI/MCP/P2P，唯生态尚处早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: cli-mcp-programmable
+    format-interop: open-standard-multi
+    data-autonomy: local-clean-offline

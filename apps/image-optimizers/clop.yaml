@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Native Swift auto-optimizer for clipboard, screenshots, and folders wrapping multi-codec CLIs;
+    bundles Sentry, paid Pro.
+  summaryZh: 原生 Swift 剪贴板与文件夹自动压缩神器，封装多款专业编解码器并支持 CLI，含 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: solid-batch-basic-meta
+    automation-workflow: cli-watch-system-hooks
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-crash-telemetry

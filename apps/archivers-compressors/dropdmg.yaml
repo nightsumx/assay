@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 39.8 MB native pro DMG/ZIP/TAR packager with AES-256, segments, signing, and CLI; built for creation
+    rather than browsing.
+  summaryZh: 39.8 MB 原生专业 DMG/ZIP/TAR 打包工具，支持 AES-256、分卷、签名与 CLI，偏重创建而非浏览。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: multicore-aes-split
+    workflow-ergonomics: cli-or-browse
+    format-standards: common-or-read-only
+    offline-privacy: closed-zero-telemetry

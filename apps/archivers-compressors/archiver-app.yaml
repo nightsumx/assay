@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: Offline archiver supporting preview, conversion, and AES-256, but bloated into a 547.3 MB Electron
+    shell with no CLI.
+  summaryZh: 支持免解压预览与 AES-256 加密的离线归档器，但 547.3 MB Electron 体积臃肿且缺 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: web-runtime-wrapped
+    scale-throughput: basic-or-heavy
+    workflow-ergonomics: basic-gui-only
+    format-standards: common-or-read-only
+    offline-privacy: oss-zero-telemetry

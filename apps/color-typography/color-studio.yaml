@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: 41.2 MB Apache-2.0 Flutter palette generator with contrast and color-blind previews; lacks native
+    screen loupe and Display P3.
+  summaryZh: 41.2MB Apache-2.0 开源 Flutter 配色与对比度工具，零遥测但缺原生屏幕取色与广色域。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    color-type-engine: heavy-web-shell
+    precision-scale: basic-utility
+    workflow-automation: manual-basic
+    format-interop: narrow-format
+    local-privacy: pure-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Full 367 MB Chromium multi-account workspace supporting Chrome extensions and unified search, but
+    heavy on RAM and gated by Shift accounts.
+  summaryZh: 367 MB 完整 Chromium 多账号工作区，支持 Chrome 扩展与统一搜索，但吃内存且强绑付费账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    wrapper-engine: native-ssb-chromium
+    resource-discipline: heavy-isolated
+    workspace-workflow: solid-workspace
+    web-extensibility: full-chrome-ext
+    autonomy-privacy: wrapper-account-wall

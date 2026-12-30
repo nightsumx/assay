@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 2 MB free native utility for editing macOS Spotlight extended attributes (xattr), not embedded ID3 or
+    EXIF media headers.
+  summaryZh: 2 MB 免费原生 macOS Spotlight 扩展属性编辑器，仅改文件系统 xattr 而不写入媒体内嵌标签，跨平台易丢失。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: partial-or-strip
+    batch-scale: single-or-offdomain
+    automation-craft: manual-or-passive
+    format-standards: narrow-container
+    local-autonomy: free-offline-clean

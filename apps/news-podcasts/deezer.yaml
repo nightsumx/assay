@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 465 MB Electron music and podcast client offering 16-bit FLAC audio, locked to a paid cloud catalog
+    with no RSS or OPML support.
+  summaryZh: 465 MB Electron 音乐与播客客户端，支持 16-bit FLAC，但曲库封闭且不支持 RSS/OPML。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: closed-streaming-silo
+    offline-privacy: cloud-drm-lockin

@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: 7.7 MB MIT-licensed native menu-bar launcher for Xcode iOS Simulators and Android Emulators; zero
+    telemetry, not a transfer tool.
+  summaryZh: 7.7 MB MIT 开源原生菜单栏 iOS/安卓模拟器启动器，纯净离线但并非文件传输工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: oss-offline-clean

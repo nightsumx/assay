@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Ultra-lean 22.3 MB native AppKit MIT comic viewer opening CBZ/CBR/PDF instantly in a sandbox, with no
+    library DB or EPUB support.
+  summaryZh: 仅 22.3 MB 的原生 AppKit 沙盒漫画查看器，秒开 CBZ/CBR/PDF 零臃肿，但无书库与 EPUB 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: high-scale-accurate
+    power-workflow: focused-reading-craft
+    format-interop: open-standard-subset
+    data-ownership: local-zero-telemetry

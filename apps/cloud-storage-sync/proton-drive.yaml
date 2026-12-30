@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Sandboxed 194 MB native File Provider drive with strict zero-knowledge E2EE, but slow large-tree
+    sync, no CLI/API, and Sentry SDK.
+  summaryZh: 194 MB 原生零知识加密虚拟盘，隐私强但大目录偏慢、无开放协议且含 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: constrained-overhead
+    power-controls: basic-gui
+    protocol-interop: walled-garden
+    privacy-sovereignty: e2ee-or-byo-cloud

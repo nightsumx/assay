@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: 84 MB sandboxed native SwiftNIO MITM proxy with macOS Network Extension capture, iOS mirroring, JS
+    scripts, and zero telemetry SDKs.
+  summaryZh: 84 MB 沙盒化原生 SwiftNIO 抓包代理，支持系统网络扩展截获、iOS 直连与 JS 脚本且零遥测，生态尚年轻。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: native-net-core
+    traffic-scale: high-throughput-lean
+    debug-workflow: solid-script-workflow
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: git-plain-zero-tel

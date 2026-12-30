@@ -1,6 +1,7 @@
 id: data-science-bi
 name: Data Science & BI
 domain: AI & Data
+deepBenchmarked: true
 tagline: Jupyter notebooks, RStudio, SQL analytics, and visual BI dashboards.
 capabilities:
   - id: notebooks
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to load 1M-row CSV
+expertDimensions:
+  - id: compute-engine
+    label: Compute Engine
+    shortLabel: Engine
+    labelZh: 计算引擎
+    description: Underlying analytical runtime for code execution, SQL queries, or statistical modeling.
+    descriptionZh: 底层代码执行、SQL 查询或统计建模所依赖的核心计算引擎。
+    options:
+      - value: code-olap-engine
+        label: Code Kernel / Columnar OLAP
+        shortLabel: Kernel / OLAP
+        labelZh: 代码内核 / 列式计算
+        shortLabelZh: 代码/列式
+        score: 3
+      - value: visual-stats-engine
+        label: Visual Pipeline / R Stats GUI
+        shortLabel: Visual / Stats
+        labelZh: 可视化流程 / 统计引擎
+        shortLabelZh: 流程/统计
+        score: 2
+      - value: plotting-formula-only
+        label: Formula Plotting Engine Only
+        shortLabel: Plotting Only
+        labelZh: 仅绘图与公式计算
+        shortLabelZh: 仅绘图计算
+        score: 1
+      - value: no-compute-engine
+        label: No Analytical Compute Engine
+        shortLabel: No Compute
+        labelZh: 无数据分析计算引擎
+        shortLabelZh: 无计算引擎
+        score: 0
+  - id: data-scale
+    label: Dataset Scale Ceiling
+    shortLabel: Data Scale
+    labelZh: 数据吞吐规模
+    description: Practical row scale and memory efficiency when loading large CSV, Parquet, or tabular datasets.
+    descriptionZh: 处理大体积 CSV、Parquet 与多维表格时的吞吐上限与内存效率。
+    options:
+      - value: multi-million-columnar
+        label: Multi-Million / Columnar Scale
+        shortLabel: Multi-Million
+        labelZh: 千万行 / 列式大表吞吐
+        shortLabelZh: 千万行级
+        score: 3
+      - value: in-memory-hundreds-k
+        label: In-Memory / Hundreds of K Rows
+        shortLabel: In-Memory RAM
+        labelZh: 内存驻留 / 十万至百万行
+        shortLabelZh: 百万行内存
+        score: 2
+      - value: row-capped-small
+        label: Row-Capped / Small Tables Only
+        shortLabel: Row-Capped
+        labelZh: 免费版行数受限 / 仅小表
+        shortLabelZh: 受限小表
+        score: 1
+      - value: no-tabular-scale
+        label: No General Dataset Processing
+        shortLabel: No Datasets
+        labelZh: 不支持通用数据集处理
+        shortLabelZh: 无数据集
+        score: 0
+  - id: repro-automation
+    label: Workflow & Automation
+    shortLabel: Workflow
+    labelZh: 复现与自动化
+    description: Reproducibility, keyboard-driven productivity, headless CLI execution, and batch scripting depth.
+    descriptionZh: 分析流程的可复现性、键盘操作效率、命令行批处理与脚本自动化深度。
+    options:
+      - value: code-cli-repro
+        label: Code-First + Headless CLI / Git
+        shortLabel: Code + CLI
+        labelZh: 代码优先 + 批处理与 Git
+        shortLabelZh: 代码/批处理
+        score: 3
+      - value: hybrid-script-gui
+        label: GUI-First + SQL / Script / CLI
+        shortLabel: GUI + Script
+        labelZh: 界面为主 + 脚本或 CLI 辅助
+        shortLabelZh: 界面+脚本
+        score: 2
+      - value: gui-manual-only
+        label: Interactive GUI / Point-Click
+        shortLabel: GUI Only
+        labelZh: 纯图形点选 / 有限脚本复现
+        shortLabelZh: 图形点选
+        score: 1
+      - value: off-domain-workflow
+        label: Not an Analytical Workflow
+        shortLabel: Non-Analytics
+        labelZh: 非数据分析工作流
+        shortLabelZh: 非分析流
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Interop
+    labelZh: 标准与生态
+    description: Support for open data formats (Parquet, Arrow, ipynb, SQL) and extensible package or plugin ecosystems.
+    descriptionZh: 对 Parquet/Arrow/ipynb/SQL 等开放标准格式与扩展包生态的支持广度。
+    options:
+      - value: open-polyglot-ecosystem
+        label: Open Formats + Deep Ecosystem
+        shortLabel: Open + Plugins
+        labelZh: 开放格式 + 庞大扩展生态
+        shortLabelZh: 开放全生态
+        score: 3
+      - value: open-formats-focused
+        label: Open Formats / Focused Niche
+        shortLabel: Open Niche
+        labelZh: 开放格式 / 垂直生态
+        shortLabelZh: 开放垂直
+        score: 2
+      - value: proprietary-doc-export
+        label: Proprietary Project / Export
+        shortLabel: Prop. Project
+        labelZh: 专有工程格式 / 支持导出
+        shortLabelZh: 专有可导出
+        score: 1
+      - value: no-ds-interop
+        label: No Data Science Interop
+        shortLabel: No DS Interop
+        labelZh: 无数据科学生态互通
+        shortLabelZh: 无分析生态
+        score: 0
+  - id: local-sovereignty
+    label: Local Ownership
+    shortLabel: Ownership
+    labelZh: 本地主权
+    description: Offline local-first execution, plain-file portability, and absence of mandatory accounts or cloud walls.
+    descriptionZh: 纯本地离线执行、标准文件可迁移性，以及是否免账号登录与免云端绑定。
+    options:
+      - value: offline-plain-files
+        label: Offline Plain Files / Zero Wall
+        shortLabel: Local Plain
+        labelZh: 纯离线标准文件 / 零账号墙
+        shortLabelZh: 纯离线明文
+        score: 3
+      - value: offline-local-limited
+        label: Offline Local / Custom Format
+        shortLabel: Local Custom
+        labelZh: 本地离线 / 专有或受限存储
+        shortLabelZh: 离线专有
+        score: 2
+      - value: account-gated-local
+        label: Local Engine / Account License
+        shortLabel: Account Gate
+        labelZh: 本地引擎但需账号授权绑定
+        shortLabelZh: 需账号授权
+        score: 1
+      - value: cloud-account-locked
+        label: Cloud-First / Account Locked
+        shortLabel: Cloud Locked
+        labelZh: 云端托管 / 强制账号锁死
+        shortLabelZh: 云端锁死
+        score: 0

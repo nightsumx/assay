@@ -13,3 +13,17 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Streaming multi-GB Qt hex editor with C-like Binary Templates and scripting; paid license, zero telemetry.
+  summaryZh: 支持多GB流式编辑与类C二进制模板的Qt十六进制标杆，商业授权但零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: multi-gb-streaming
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: Sandboxed Finder volume mounter for SFTP/S3/WebDAV with Smart Sync and Cryptomator; heavy 328.1 MB
+    JVM trades RAM for utility.
+  summaryZh: 将 SFTP/S3/WebDAV 挂载为 Finder 本地磁盘，支持加密同步但 328.1 MB JVM 占内存。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: pro-ops-automation
+    protocol-standards: multi-open-standards
+    autonomy-privacy: direct-zero-telemetry

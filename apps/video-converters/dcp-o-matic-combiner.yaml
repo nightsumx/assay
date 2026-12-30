@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Single-purpose utility that merges multiple cinema DCPs into one multi-reel package while duplicating
+    a 362.6 MB runtime stack.
+  summaryZh: 单功能院线DCP多本合并工具，实用但为此重复打包了362.6MB完整底层依赖。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: solid-hd-4k
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

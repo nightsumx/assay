@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Massive 485 MB Electron wrapper for Harvest's cloud manual timer; strong web PM/invoicing ecosystem,
+    bloated desktop footprint.
+  summaryZh: 485MB巨型Electron手动计时客户端，网页端集成与开票生态成熟，但桌面端极其臃肿且强制云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: manual-timer
+    precision-efficiency: bloated-or-stale
+    workflow-automation: basic-controls
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-account-saas

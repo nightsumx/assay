@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: All-in-one enterprise CRM, deal invoicing, and workspace desktop client, weighed down by an 812 MB
+    bundle and cloud account lock-in.
+  summaryZh: 全栈企业 CRM 与单据协同客户端，但安装包高达 812 MB 且高度依赖 Bitrix24 账号体系。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: smb-multi-currency
+    workflow-automation: structured-business-flow
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: cloud-first-wall

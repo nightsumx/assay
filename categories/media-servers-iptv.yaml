@@ -1,6 +1,7 @@
 id: media-servers-iptv
 name: Media Servers & TV
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Home theater frontends, Plex/Jellyfin clients, DLNA, and IPTV players.
 capabilities:
   - id: hw_decode
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU usage during 4K60 playback
+expertDimensions:
+  - id: media-engine
+    label: Media Engine
+    shortLabel: Engine
+    labelZh: 影音内核
+    description: Core playback, transcoding, or streaming pipeline architecture.
+    descriptionZh: 核心解码、转码或流媒体接收引擎架构。
+    options:
+      - value: hw-ffmpeg-mpv
+        label: Native FFmpeg / mpv Pipeline
+        shortLabel: FFmpeg / mpv
+        labelZh: 原生FFmpeg/mpv
+        shortLabelZh: 原生硬解
+        score: 3
+      - value: managed-av-pipeline
+        label: Managed / Cross-Platform Core
+        shortLabel: Managed Core
+        labelZh: 跨平台托管运行时引擎
+        shortLabelZh: 托管引擎
+        score: 2
+      - value: webview-or-receiver
+        label: WebView / Mirroring Receiver
+        shortLabel: Web / Mirror
+        labelZh: 网页封装或投屏接收器
+        shortLabelZh: 投屏/网页
+        score: 1
+      - value: non-media-engine
+        label: Non-Media / Off-Domain App
+        shortLabel: Off-Domain
+        labelZh: 非影音流媒体架构
+        shortLabelZh: 非影音类
+        score: 0
+  - id: playback-fidelity
+    label: 4K HDR & Codec Ceiling
+    shortLabel: HDR & Codecs
+    labelZh: 画质与解码
+    description: 4K HDR/Dolby Vision, lossless audio, ASS/PGS subs, and HW transcode ceiling.
+    descriptionZh: 4K HDR/杜比视界、无损音频直通、特效字幕及硬件转码上限。
+    options:
+      - value: remux-hdr-hw
+        label: 4K HDR Remux & HW Transcode
+        shortLabel: 4K HDR Remux
+        labelZh: 4K HDR原盘直出或硬转
+        shortLabelZh: 4K原盘硬解
+        score: 3
+      - value: solid-hd-4k
+        label: 4K/HD with Codec or Tier Limits
+        shortLabel: 4K w/ Limits
+        labelZh: 支持4K但受限格式或层级
+        shortLabelZh: 常规4K流
+        score: 2
+      - value: basic-stream-mirror
+        label: Basic HLS / Wireless Mirroring
+        shortLabel: Basic Stream
+        labelZh: 基础流媒体或无线投屏
+        shortLabelZh: 基础流/投屏
+        score: 1
+      - value: no-media-playback
+        label: No Media Playback Pipeline
+        shortLabel: No Playback
+        labelZh: 无影音流媒体解码能力
+        shortLabelZh: 无影音解码
+        score: 0
+  - id: theater-workflow
+    label: HTPC & Admin Workflow
+    shortLabel: Workflow
+    labelZh: 影院与运维流
+    description: 10-foot remote UI, library automation, EPG/DVR scheduling, and power controls.
+    descriptionZh: 客厅遥控交互、片库自动化管理、EPG/DVR 编排与高级控制。
+    options:
+      - value: pro-theater-admin
+        label: Full HTPC / Library Automation
+        shortLabel: Full HTPC/Ops
+        labelZh: 完整客厅操控或片库运维
+        shortLabelZh: 深度操控
+        score: 3
+      - value: capable-daily-ui
+        label: Capable Desktop / Multi-Server
+        shortLabel: Capable UI
+        labelZh: 完善桌面端或聚合发现流
+        shortLabelZh: 实用桌面流
+        score: 2
+      - value: single-purpose-basic
+        label: Single-Purpose Receiver / Tray
+        shortLabel: Single-Task
+        labelZh: 单一投屏或托盘工具流
+        shortLabelZh: 单一工具流
+        score: 1
+      - value: non-media-workflow
+        label: Off-Domain Non-Media Workflow
+        shortLabel: Off-Domain
+        labelZh: 非影音使用场景流程
+        shortLabelZh: 非影音流
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Ecosystem
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Open streaming protocols (DLNA, M3U, SMB, HDHomeRun) and plugin/server breadth.
+    descriptionZh: 开放流媒体协议（DLNA/M3U/SMB/HDHomeRun）与插件、多服务端互通性。
+    options:
+      - value: open-multi-protocol
+        label: Open Protocols & Rich Plugins
+        shortLabel: Open + Plugins
+        labelZh: 开放多协议与丰富插件
+        shortLabelZh: 开放多协议
+        score: 3
+      - value: standard-iptv-cast
+        label: Standard IPTV / Cast / API
+        shortLabel: Std Protocols
+        labelZh: 主流投屏/IPTV/API
+        shortLabelZh: 主流协议
+        score: 2
+      - value: vendor-locked-protocol
+        label: Single-Vendor / Closed Link
+        shortLabel: Single-Vendor
+        labelZh: 单一厂商或私有协议绑定
+        shortLabelZh: 单生态绑定
+        score: 1
+      - value: no-media-protocol
+        label: No Media Streaming Protocols
+        shortLabel: No Media Proto
+        labelZh: 不支持影音流媒体协议
+        shortLabelZh: 无影音协议
+        score: 0
+  - id: local-sovereignty
+    label: Local LAN & Privacy
+    shortLabel: Local Privacy
+    labelZh: 本地自主隐私
+    description: Pure LAN/offline autonomy, zero mandatory vendor account, and clean telemetry posture.
+    descriptionZh: 纯局域网离线自治、免厂商账号强制登录及零追踪遥测表现。
+    options:
+      - value: pure-local-clean
+        label: Pure LAN, No Account, Zero SDK
+        shortLabel: Pure Local
+        labelZh: 纯局域网免账号且零遥测
+        shortLabelZh: 纯本地无追踪
+        score: 3
+      - value: local-commercial-or-sdk
+        label: Local LAN w/ License or SDK
+        shortLabel: LAN + License
+        labelZh: 本地运行但含授权或遥测SDK
+        shortLabelZh: 本地含授权
+        score: 2
+      - value: telemetry-or-soft-cloud
+        label: Analytics SDK or Cloud Sync
+        shortLabel: SDK / Cloud
+        labelZh: 含行为分析SDK或云同步依赖
+        shortLabelZh: 追踪或云依赖
+        score: 1
+      - value: mandatory-cloud-auth
+        label: Vendor Cloud Auth & Paywalls
+        shortLabel: Cloud Auth
+        labelZh: 强绑厂商云账号与付费墙
+        shortLabelZh: 强绑云账号
+        score: 0

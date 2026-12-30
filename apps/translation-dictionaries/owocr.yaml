@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: true
   menubar_agent: true
+expert:
+  summary: GPL-3.0 sandboxed multi-engine OCR built for vertical Japanese, furigana, and Yomitan pipelines; zero
+    telemetry, hefty 974.9 MB.
+  summaryZh: 开源沙盒多引擎 OCR，专精日文竖排与振假名过滤并零遥测，但打包运行时达 974.9 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: open-standards-extensible
+    offline-privacy: offline-clean

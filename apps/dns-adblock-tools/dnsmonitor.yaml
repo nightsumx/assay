@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 0.5 MB native NEDNSProxyProvider utility logging system-wide DNS queries with PID attribution;
+    passive monitor, not an ad blocker.
+  summaryZh: 0.5MB原生NEDNSProxy系统扩展，带进程溯源监控全局DNS解析；偏被动审计而非广告拦截器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-dns-proxy
+    filtering-scale: lean-scoped-engine
+    power-workflow: cli-or-single-purpose
+    standards-interop: open-filter-standards
+    privacy-autonomy: oss-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Open-source 158.7 MB Avalonia NativeAOT + Magick.NET viewer opening AVIF, HEIC, RAW, PSD, and CBZ/CBR
+    locally with zero telemetry.
+  summaryZh: 158.7MB 开源 NativeAOT+Magick.NET 看图器，通吃 AVIF/RAW/PSD/漫画包且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: cross-platform-imaging
+    color-and-scale: fast-modern-limited-icc
+    culling-workflow: fast-keyboard-browse
+    format-interop: encyclopedic-open-meta
+    local-privacy: plain-folder-zero-tel

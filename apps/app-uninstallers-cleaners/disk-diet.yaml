@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Lean 10.9 MB zero-telemetry cache and download cleaner with simple category toggles; lacks disk
+    visualizer or deep app uninstaller.
+  summaryZh: 10.9MB轻量零遥测缓存与下载清理器，按分类勾选瘦身；缺少磁盘可视化与深度应用卸载。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: verifiable-preview
+    power-workflow: wizard-checklist
+    ecosystem-scope: local-presets-only
+    privacy-autonomy: zero-tel-proprietary

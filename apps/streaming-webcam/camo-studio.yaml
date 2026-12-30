@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Native Swift/Metal CoreMediaIO virtual camera turning phones and UVC gear into 4K60 feeds with manual
+    optics and zero telemetry; no RTMP output.
+  summaryZh: 原生 Swift+Metal 虚拟摄像头标杆，支持手机与 UVC 手动光学及零遥测，但无直接 RTMP 推流。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: native-gpu-av
+    stream-fidelity: pro-hw-4k-dsp
+    studio-workflow: presets-and-automation
+    broadcast-interop: standard-vcam-or-lan
+    local-privacy: offline-zero-telemetry

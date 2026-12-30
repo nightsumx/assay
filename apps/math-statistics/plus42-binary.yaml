@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 12.6 MB native Free42 successor adding algebraic equations, units, TVM, and plotting over 64-bit
+    binary floats, fully offline.
+  summaryZh: 12.6 MB 原生 RPN 进阶科学计算器，在 HP-42S 基础上扩展代数求解、单位与绘图，纯离线无遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: standard-float-handheld
+    power-workflow: keyboard-rpn-automation
+    standards-interop: legacy-calc-formats
+    offline-autonomy: pure-offline-clean

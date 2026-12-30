@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Off-domain native Swift hardware and thermal monitor (47.6 MB) with CSV session export; not a general
+    dataset analytics tool.
+  summaryZh: 跨界收录的原生 Swift 系统硬件与温控监控工具（47.6 MB），仅导系统 CSV，非通用数据分析软件。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: off-domain-workflow
+    standards-interop: no-ds-interop
+    local-sovereignty: offline-local-limited

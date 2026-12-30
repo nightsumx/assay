@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: true
+expert:
+  summary: Local-first crypto bookkeeping wallet with W-9 forms, invoicing, and exchange API sync, burdened by a
+    massive 948.5 MB Electron bundle.
+  summaryZh: 本地优先加密资产记账钱包，支持开票、W-9 与交易所同步，但 948.5 MB Electron 体积极其臃肿。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: smb-multi-currency
+    workflow-automation: manual-narrow-flow
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: local-first-caveat

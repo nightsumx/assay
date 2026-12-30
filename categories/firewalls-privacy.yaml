@@ -1,6 +1,7 @@
 id: firewalls-privacy
 name: Firewalls & Privacy
 domain: Security & Network
+deepBenchmarked: true
 tagline: Application firewalls, outbound connection monitors, and malware scanners.
 capabilities:
   - id: per_app_fw
@@ -21,3 +22,159 @@ metrics:
     unit: µs
     direction: lower-is-better
     description: Latency added per new socket
+expertDimensions:
+  - id: interception-layer
+    label: Interception Layer
+    shortLabel: Engine Layer
+    labelZh: 拦截内核
+    description: OS-level enforcement hook or inspection engine used to control or audit system security.
+    descriptionZh: 用于拦截流量或审计系统安全的底层内核机制与架构层级。
+    options:
+      - value: ne-or-pf
+        label: NetworkExtension or BSD PF
+        shortLabel: NE / BSD PF
+        labelZh: 苹果NE或BSD封包防火墙
+        shortLabelZh: 内核防火墙
+        score: 3
+      - value: system-sensor
+        label: OS Security or LAN Sensor
+        shortLabel: OS/LAN Sensor
+        labelZh: 系统安全探针或局域网扫描
+        shortLabelZh: 系统探针
+        score: 2
+      - value: app-scope-tool
+        label: Browser, Token, or Audit Only
+        shortLabel: Scoped Util
+        labelZh: 仅浏览器、密钥或合规采集
+        shortLabelZh: 局部工具
+        score: 1
+      - value: off-domain
+        label: No Security or Firewall Engine
+        shortLabel: Non-Security
+        labelZh: 无安全防护或网络审计内核
+        shortLabelZh: 非安全类
+        score: 0
+  - id: enforcement-depth
+    label: Enforcement & Depth
+    shortLabel: Defense Depth
+    labelZh: 防护粒度
+    description: Granularity of active blocking, process/signature verification, and live traffic depth.
+    descriptionZh: 主动阻断能力、进程签名校验与网络/系统审计的颗粒度深度。
+    options:
+      - value: active-granular
+        label: Active Per-App/Packet Blocking
+        shortLabel: Active Block
+        labelZh: 进程或封包级主动精细阻断
+        shortLabelZh: 精细阻断
+        score: 3
+      - value: deep-inspection
+        label: Deep Forensic or Runtime Guard
+        shortLabel: Deep Audit
+        labelZh: 深度进程、持久化或局域网审计
+        shortLabelZh: 深度审计
+        score: 2
+      - value: narrow-surface
+        label: Single-Surface Privacy Utility
+        shortLabel: Narrow Scope
+        labelZh: 单一场景静态扫描或隐私清理
+        shortLabelZh: 单一场景
+        score: 1
+      - value: no-defense
+        label: No Active Host Protection
+        shortLabel: No Defense
+        labelZh: 无本机主动防御或隐私控制
+        shortLabelZh: 无防御力
+        score: 0
+  - id: ops-workflow
+    label: Automation & Workflow
+    shortLabel: Ops Workflow
+    labelZh: 操控与自动化
+    description: Power-user efficiency across CLI/scripting, rule profiles, silent alerts, and footprint.
+    descriptionZh: 命令行脚本化、网络情景模式、静默拦截与常驻资源占用的高效程度。
+    options:
+      - value: cli-profiles
+        label: Profiles, CLI & Batch Rules
+        shortLabel: CLI+Profiles
+        labelZh: 支持情景模式、CLI与批量规则
+        shortLabelZh: 情景+CLI
+        score: 3
+      - value: lean-native-gui
+        label: Lean Native GUI & Fast Alerts
+        shortLabel: Lean GUI
+        labelZh: 轻量原生界面与低干扰告警
+        shortLabelZh: 轻量原生
+        score: 2
+      - value: manual-or-heavy
+        label: Basic GUI or Heavy Runtime
+        shortLabel: Basic/Heavy
+        labelZh: 基础交互或高开销跨平台封装
+        shortLabelZh: 基础/偏重
+        score: 1
+      - value: rigid-bloat
+        label: Rigid Bloat or Unrelated Flow
+        shortLabel: Bloat/Rigid
+        labelZh: 臃肿后台封装或非安全工作流
+        shortLabelZh: 臃肿/无关
+        score: 0
+  - id: open-standards
+    label: Standards & Formats
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open protocols, standard blocklists, PF/JSON/CTAP2 formats, and integrations.
+    descriptionZh: 对开源拦截规则集、PF/JSON/CTAP2 标准协议及加密 DNS 的兼容度。
+    options:
+      - value: open-protocols
+        label: Open Lists, PF, DoH, or CTAP2
+        shortLabel: Open Std
+        labelZh: 兼容PF、DoH或开源规则集
+        shortLabelZh: 开放标准
+        score: 3
+      - value: structured-export
+        label: JSON/CSV Audit or Open Hooks
+        shortLabel: JSON / Hooks
+        labelZh: 支持JSON导出或开放安全接口
+        shortLabelZh: 标准导出
+        score: 2
+      - value: partial-interop
+        label: Limited Format or App Coupling
+        shortLabel: Partial
+        labelZh: 仅有限跨浏览器或专有格式
+        shortLabelZh: 有限互通
+        score: 1
+      - value: walled-or-none
+        label: Closed SaaS or No Security Std
+        shortLabel: Closed/None
+        labelZh: 封闭云协议或无安全标准支持
+        shortLabelZh: 封闭/无标准
+        score: 0
+  - id: local-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Autonomy
+    labelZh: 本地与隐私
+    description: Verifiable local-only execution, zero mandatory accounts, and absence of cloud telemetry.
+    descriptionZh: 纯本地离线运行能力、无强制云账号以及代码可审计的隐私自治程度。
+    options:
+      - value: oss-local-only
+        label: OSS & 100% Local Autonomous
+        shortLabel: OSS Local
+        labelZh: 开源可审计且纯本地零云端
+        shortLabelZh: 开源纯本地
+        score: 3
+      - value: local-closed
+        label: Local-Only, Closed or Optional
+        shortLabel: Local Closed
+        labelZh: 纯本地运行（闭源或云端可选）
+        shortLabelZh: 本地闭源
+        score: 2
+      - value: account-or-proxy
+        label: Account Wall or Opaque Proxy
+        shortLabel: Acct / Proxy
+        labelZh: 需云账号激活或依赖闭源代理
+        shortLabelZh: 需账号/代理
+        score: 1
+      - value: cloud-surveillance
+        label: Cloud-Tethered Telemetry SaaS
+        shortLabel: Cloud Tether
+        labelZh: 强绑定云端账号与后台上报
+        shortLabelZh: 云端强绑定
+        score: 0

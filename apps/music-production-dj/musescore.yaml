@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: Flagship open-source engraving suite with VST3/AU hosting and MusicXML/MIDI I/O; heavy 513.4 MB Qt
+    desktop bundle.
+  summaryZh: 旗舰开源制谱软件，支持VST3/AU插件与MusicXML无损互通，但Qt安装包达513.4 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: rt-dsp-pro
+    timing-scale: stage-grade
+    power-workflow: scriptable-pro
+    protocol-interop: multi-protocol
+    offline-autonomy: open-zero-tel

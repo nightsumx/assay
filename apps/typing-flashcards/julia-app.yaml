@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: 774 MB LLVM-backed Julia scientific runtime and REPL for STEM computing on plain .jl files, lacking
+    built-in GUI or SRS drills.
+  summaryZh: 774 MB Julia 科学计算运行环境与 REPL，性能强且纯本地开源生态丰富，但无图形界面和记忆复习功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: pro-scale-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-std-rich-eco
+    local-autonomy: pure-local-clean

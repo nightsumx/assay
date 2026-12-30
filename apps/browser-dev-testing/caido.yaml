@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 428 MB Rust-core HTTP proxy with SQLite storage, HTTPQL, and plugin SDK; fast Burp rival but requires
+    vendor account auth.
+  summaryZh: 428MB Rust 内核 HTTP 安全抓包代理，支持 HTTPQL 与插件扩展，但启动需登录官方账号。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: purpose-built-inspection-engine
+    scale-and-fidelity: high-scale-high-fidelity
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: open-standards-and-extensible
+    local-autonomy: local-with-license-or-telemetry

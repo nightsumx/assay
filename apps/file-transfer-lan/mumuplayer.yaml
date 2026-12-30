@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: 1.54 GB NetEase Apple Silicon Android VM emulator with Sentry telemetry; built for mobile gaming
+    rather than LAN file sharing.
+  summaryZh: 1.54 GB 网易 Apple Silicon 安卓虚拟机模拟器且含 Sentry，定位手游运行而非局域网文件快传。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: telemetry-or-relay

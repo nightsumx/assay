@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: true
   offline_local: true
+expert:
+  summary: Ultra-lean 2.2 MB open-source Cocoa image slideshow viewer with instant keyboard nav and lossless
+    JPEG rotate, but no text slide decks.
+  summaryZh: 仅 2.2 MB 的开源原生看图幻灯片工具，键盘切换与无损旋转极快且零遥测，但不支持图文演示稿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: fast-focused-controls
+    format-interop: standard-media-interop
+    offline-autonomy: local-zero-telemetry

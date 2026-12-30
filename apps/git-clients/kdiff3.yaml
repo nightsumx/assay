@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: KDE Qt/C++ 2/3-way file and directory merge tool with smart auto-merge and zero telemetry; heavy 332
+    MB bundle and no Git repo UI.
+  summaryZh: KDE 老牌三方文件/目录合并工具，自动解决冲突算法强且零遥测，但 Qt 打包达 332 MB 且无仓库管理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: diff-merge-specialist
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

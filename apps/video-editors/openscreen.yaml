@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: MIT open-source Screen Studio alternative in Electron with auto-zoom, offline captions, and MCP; 336
+    MB footprint for demo clips.
+  summaryZh: MIT 开源的 Screen Studio 替代品，支持自动缩放、离线字幕与 MCP，但 Electron 体积 336 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

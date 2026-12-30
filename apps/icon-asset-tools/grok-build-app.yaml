@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: Off-domain 673.6 MB Electron AI coding IDE with Sentry telemetry and account requirement; unrelated
+    to icon or mockup design.
+  summaryZh: 跨类误入的 673.6 MB Electron AI 编程 IDE，内置 Sentry 且依赖云账号，非图标样机工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: cloud-account-walled

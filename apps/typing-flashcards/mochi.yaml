@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Indie 322 MB Electron Markdown-first SRS flashcard app with KaTeX, REST API, and Anki import, trading
+    Sentry telemetry for polish.
+  summaryZh: 322 MB 独立开发 Markdown 间隔重复闪卡工具，支持公式与 REST API 且可离线，但含 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: full-srs-engine
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: offline-minor-tradeoff

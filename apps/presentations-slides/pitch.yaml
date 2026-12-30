@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Collaborative deck maker with smart layouts and speaker view, held back by a 635 MB Electron shell
+    and mandatory cloud lock-in.
+  summaryZh: 协作排版与演讲视图精致的现代幻灯片工具，但 635 MB Electron 且强制账号与云端强绑定。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    presentation-engine: canvas-web-suite
+    stage-fidelity: dual-screen-smooth
+    workflow-craft: fast-focused-controls
+    format-interop: partial-export-walled
+    offline-autonomy: cloud-locked-saas

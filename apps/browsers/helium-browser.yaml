@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: Stripped 327 MB ungoogled Chromium with zero boot pings and built-in MV2 uBlock Origin, trading away
+    sync and vertical tabs.
+  summaryZh: 327MB去谷歌Chromium，启动零外联且内置MV2版uBO，取舍为无云同步与极简界面。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: lean-efficient
+    tab-workspace-ux: classic-tab-strip
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: hardened-zero-tel

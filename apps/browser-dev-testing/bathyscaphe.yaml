@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 16.8 MB native Cocoa reader for Japanese 2ch/5ch BBS forums; ultra-lean and offline, but completely
+    off-domain for web QA.
+  summaryZh: 16.8MB 原生 Cocoa 日文 2ch/5ch 论坛客户端，极简离线，但完全不属于网页测试工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: consumer-or-off-domain
+    scale-and-fidelity: no-testing-capability
+    automation-workflow: no-dev-workflow
+    standards-interop: walled-or-irrelevant
+    local-autonomy: local-offline-no-account

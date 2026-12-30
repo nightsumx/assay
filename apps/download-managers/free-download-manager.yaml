@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: Mature 172.1 MB Qt/C++ multi-stream HTTP and libtorrent manager with snail-mode throttling and
+    browser extensions, but closed-source.
+  summaryZh: 成熟的 172.1 MB Qt/C++ 多线程与 BT 管理器，带浏览器接管与蜗牛限速模式，但已闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: gigabit-high-scale
+    workflow-automation: browser-and-rules
+    protocol-breadth: multi-protocol-open
+    privacy-autonomy: closed-local-clean

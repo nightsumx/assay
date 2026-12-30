@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Crisp 125 MB native Cocoa API client (formerly Paw) with Dynamic Values and codegen, stalled by
+    acquisitions, Sentry SDK, and .paw lock-in.
+  summaryZh: 原 Paw 原生 Cocoa 客户端，125 MB 极致流畅、动态值好用，但收购后迭代迟缓，.paw 格式闭源且含 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    network-engine: native-net-core
+    traffic-scale: high-throughput-lean
+    debug-workflow: solid-script-workflow
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: cloud-nudged-lockin

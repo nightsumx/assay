@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Deprecated Qt Cura 4.x fork (341.2 MB) for legacy Creality printers; offline and clean, but
+    superseded by modern Creality Print.
+  summaryZh: 旧版 Qt Cura 4 分支（341.2 MB），纯本地无追踪但算法落后，已被 Creality Print 取代。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: dated-or-basic
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

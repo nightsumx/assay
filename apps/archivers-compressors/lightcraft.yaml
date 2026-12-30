@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: true
   offline_local: true
+expert:
+  summary: Off-domain 891.5 MB Apache-2.0 RAW photo library manager miscategorized here; unrelated to ZIP/7z
+    file archiving.
+  summaryZh: 被误归入本类的 891.5 MB Apache-2.0 开源 RAW 照片管理与修图软件，与文件压缩无关。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: non-archiver
+    scale-throughput: no-archive-scale
+    workflow-ergonomics: no-archive-workflow
+    format-standards: no-archive-formats
+    offline-privacy: oss-zero-telemetry

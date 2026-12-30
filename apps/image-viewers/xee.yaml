@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Classic 29.6 MB native OpenGL/ColorSync folder and ZIP/RAR/CBZ archive viewer with lossless JPEG
+    rotation, held back by aging modern codec support.
+  summaryZh: 29.6MB 经典原生 OpenGL+ColorSync 看图与压缩包直读神器，键盘极快但新格式迭代停滞。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: native-gpu-pipeline
+    color-and-scale: fast-modern-limited-icc
+    culling-workflow: fast-keyboard-browse
+    format-interop: standard-photo-formats
+    local-privacy: plain-folder-zero-tel

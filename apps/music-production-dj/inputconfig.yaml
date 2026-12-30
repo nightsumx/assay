@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: MIT open-source macOS accessibility remapper bridging MIDI, gamepads, and HID offline; bulky 160.5 MB
+    for a utility.
+  summaryZh: MIT开源输入重映射工具，离线打通MIDI、手柄与键鼠映射，但160.5 MB体积对小工具偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: basic-utility
+    timing-scale: casual-ceiling
+    power-workflow: pro-ergonomic
+    protocol-interop: open-midi-std
+    offline-autonomy: open-zero-tel

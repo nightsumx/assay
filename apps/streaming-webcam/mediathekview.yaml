@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: 292 MB JVM public-TV VOD browser handing DACH streams off to VLC/FFmpeg locally with zero telemetry,
+    not a creator broadcast tool.
+  summaryZh: 292 MB JVM 德语区公共电视点播下载器，纯本地零埋点调用 VLC/FFmpeg，非推流创作工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: companion-or-receiver
+    stream-fidelity: basic-control-or-playback
+    studio-workflow: single-panel-basic
+    broadcast-interop: standard-vcam-or-lan
+    local-privacy: offline-zero-telemetry

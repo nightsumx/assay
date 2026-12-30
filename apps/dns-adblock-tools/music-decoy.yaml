@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 0.5 MB native GPL utility intercepting media keys to stop Apple Music auto-launch; off-domain for
+    DNS, hosts, or web ad blocking.
+  summaryZh: 0.5MB原生开源媒体键拦截工具，仅防Apple Music自动启动；非网络DNS或广告拦截器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: oss-offline-zero-tel

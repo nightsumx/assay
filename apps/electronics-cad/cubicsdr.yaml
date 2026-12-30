@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: Lightweight 35 MB SoapySDR/liquid-dsp spectrum receiver with multi-modem demodulation and Hamlib; not
+    for PCB work.
+  summaryZh: 35MB轻量SoapySDR+liquid-dsp接收器，支持多路解调与Hamlib，非PCB设计工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: web-eda-or-dsp
+    design-signal-depth: deep-hw-capture
+    automation-workflow: rpc-macro-control
+    standards-interop: open-eda-hw-std
+    offline-sovereignty: airgapped-plain-clean

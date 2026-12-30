@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 71.3 MB GPL-2.0 Qt keyboard-first scientific calculator with 50-digit precision, custom functions,
+    and zero telemetry or cloud.
+  summaryZh: 71.3 MB 开源 Qt 键盘流科学计算器，具备 50 位高精度、实时补全与自定义函数，纯离线零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: extended-prec-matrix
+    power-workflow: keyboard-rpn-automation
+    standards-interop: portable-math-plugins
+    offline-autonomy: pure-offline-clean

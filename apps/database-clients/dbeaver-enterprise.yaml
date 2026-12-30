@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: 462 MB JVM/JDBC flagship supporting 100+ SQL and NoSQL engines with ERD and visual query builder,
+    trading startup speed for breadth.
+  summaryZh: 462 MB JVM/JDBC 企业版，覆盖百余关系与 NoSQL 引擎且功能极全，但启动与内存偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: jvm-jdbc
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: polyglot-pro
+    local-autonomy: local-commercial-gate

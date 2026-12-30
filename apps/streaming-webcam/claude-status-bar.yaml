@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: Off-domain 1.1 MB MIT menu-bar utility monitoring Claude API usage status, with zero streaming,
+    capture, or webcam functionality.
+  summaryZh: 跨类误入的 1.1 MB MIT 菜单栏 Claude 状态监控工具，与直播或摄像头完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: local-telemetry-or-cloud

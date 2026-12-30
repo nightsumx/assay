@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Entry commercial 428 MB JVM DBeaver tier for relational SQL databases; strips NoSQL drivers, visual
+    builder, and enterprise tools.
+  summaryZh: 428 MB JVM 轻量商业版，保留多关系库编辑能力，但砍掉 NoSQL 驱动与企业级分析工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: jvm-jdbc
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: multi-capped
+    local-autonomy: local-commercial-gate

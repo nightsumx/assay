@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Modern Metal GPU and DAW-audio studio with dual-canvas scenes, RTMP/WHIP, and zero static telemetry,
+    though CEF bloats the bundle to 1.16 GB.
+  summaryZh: 原生 Metal 与 DAW 音频引擎直播台，支持双画布与 RTMP/WHIP 且零静态埋点，但含 CEF 达 1.16 GB。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    av-pipeline: native-gpu-av
+    stream-fidelity: pro-hw-4k-dsp
+    studio-workflow: full-live-director
+    broadcast-interop: open-protocols-any-gear
+    local-privacy: local-telemetry-or-cloud

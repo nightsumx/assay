@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Flagship 67 MB native ARK menu-bar audio controller with per-app volume, routing, AutoEQ, full AU
+    hosting, and zero telemetry.
+  summaryZh: 旗舰 67 MB 原生 ARK 菜单栏音频总控，集分应用路由、AutoEQ、全 AU 挂载与零遥测于一身。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: user-space-per-app
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: instant-automatable
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: offline-open-clean

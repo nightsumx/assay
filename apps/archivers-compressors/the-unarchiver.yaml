@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 46.9 MB XADMaster extractor prized for legacy formats and CJK encodings, but extract-only and ships
+    Segment + Sentry SDKs.
+  summaryZh: 46.9 MB 老牌 XADMaster 解压器，冷门格式与中文编码识别极强，但不能压缩且内置 Segment+Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: solid-streaming
+    workflow-ergonomics: basic-gui-only
+    format-standards: common-or-read-only
+    offline-privacy: telemetry-sdk

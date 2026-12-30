@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: true
   keyboard_nav: true
+expert:
+  summary: AGPL open-source offline file tagger using portable filename and JSON sidecars with zero DB lock-in,
+    slowed by a 387 MB Electron shell.
+  summaryZh: AGPL 开源离线标签文件工具，纯文件名/JSON 零数据库锁死，但 387 MB Electron 偏慢。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: electron-wrapper
+    scale-ceiling: heavy-electron-lag
+    power-workflow: basic-gui-helper
+    interop-vfs: local-archives-ext
+    privacy-ownership: oss-plain-zero-tel

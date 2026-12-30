@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 201 MB Electron wrapper for Gmail web with multi-account tabs and Sentry telemetry; strictly
+    Gmail-only with minimal offline power.
+  summaryZh: 201 MB Electron 封装的 Gmail 网页客户端，含 Sentry 遥测，仅限 Gmail 且离线能力弱。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: online-or-bloated
+    triage-workflow: basic-or-single-use
+    protocol-interop: single-provider-locked
+    privacy-ownership: cloud-relay-or-tracked

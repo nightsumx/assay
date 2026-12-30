@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: AGPL open-source MITM debugger with unmatched one-click Docker, Node, and Android interception and
+    mocking, trading off 454 MB Electron.
+  summaryZh: 开源 MITM 抓包与 Mock 利器，支持 Docker/终端/安卓一键精准拦截且零遥测，缺点是 454 MB Electron 偏吃内存。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: solid-managed-scale
+    debug-workflow: full-pro-automation
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: git-plain-zero-tel

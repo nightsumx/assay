@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Cloud-first team chat client in a 490 MB Electron wrapper; handles basic messaging and to-dos but
+    lacks CRM pipelines or invoicing.
+  summaryZh: 490 MB Electron 团队即时通讯客户端，仅覆盖聊天与待办，缺乏 CRM 线索管理与开票计费能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: narrow-biz-utility
+    financial-fidelity: team-pipeline-only
+    workflow-automation: manual-narrow-flow
+    accounting-interop: proprietary-silo
+    data-sovereignty: cloud-first-wall

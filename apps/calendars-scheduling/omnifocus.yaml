@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 101 MB sandboxed native GTD engine with EventKit Forecast, Omni Automation JS, self-hosted WebDAV,
+    and zero telemetry; task-first, not an RSVP calendar.
+  summaryZh: 101MB原生GTD旗舰，支持EventKit预测视图、JS自动化与自建WebDAV且零遥测，但偏任务非会议日历。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cal-engine: eventkit-companion
+    scheduling-depth: focused-planner
+    power-workflow: keyboard-nlp-mastery
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 494.1 MB Electron OSS RSS reader with Mercury full-text, regex auto-rules, and multi-sync, held back
+    by Chromium RAM.
+  summaryZh: 494.1 MB 开源 Electron 阅读器，全文提取与正则规则极强且免账号，但体积和内存开销大。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: cross-runtime-local
+    article-fidelity: clean-extract-heavy
+    triage-workflow: keyboard-rules-smart
+    feed-standards: multi-protocol-opml
+    offline-autonomy: local-archive-zero-account

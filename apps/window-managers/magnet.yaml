@@ -14,3 +14,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Lean 8.3 MB zero-telemetry drag-and-hotkey window snapper; rock-solid basics, but free MIT Rectangle
+    matches and exceeds it.
+  summaryZh: 8.3 MB 轻巧零遥测拖拽吸附工具，基础体验极稳，但无脚本导出且功能已被免费开源的 Rectangle 覆盖。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: simple-presets
+    config-interop: gui-plist-only
+    privacy-auditability: closed-zero-telemetry

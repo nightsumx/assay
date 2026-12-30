@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 521 MB Apache-2.0 Electron multi-chain wallet and OneKey hardware companion relying on cloud APIs and
+    bundling Sentry telemetry.
+  summaryZh: 521 MB 开源 Electron 多链与 OneKey 硬件伴侣，绑定单品牌硬件且含 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    node-engine: vendor-cloud-api
+    tx-privacy-control: basic-auto-tx
+    power-workflow: consumer-companion
+    hw-standards: single-vendor-hw
+    privacy-autonomy: open-sdk-or-notor

@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Native 80 MB Swift file/folder AES-256 encryptor for offline batches, held back by its app-specific
+    .atc container format.
+  summaryZh: 80 MB 原生文件/目录 AES-256 批量加密工具，纯离线零遥测，但受限于专属 .atc 容器格式。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: lean-high-scale
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: custom-format-export
+    privacy-autonomy: airgap-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: 24.9 MB zero-telemetry native router for links, mail, and files with GUI + JS rules and profile
+    targeting; paid closed-source app.
+  summaryZh: 24.9 MB 零遥测原生路由，支持 GUI 与 JS 规则精准分发多浏览器配置，闭源收费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: system-url-hook-engine
+    routing-scale: pro-rules-high-scale
+    workflow-automation: scriptable-system-workflow
+    browser-interop: multi-browser-open-std
+    ownership-privacy: local-clean-portable

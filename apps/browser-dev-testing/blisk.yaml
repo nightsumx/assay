@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 310 MB commercial Chromium dev browser with dual mobile/desktop preview and auto-refresh; dated
+    audits vs Polypane.
+  summaryZh: 310MB 商业多设备预览浏览器，支持自动刷新，但无障碍审计与扩展生态落后于 Polypane。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: light-or-constrained
+    automation-workflow: manual-gui-only
+    standards-interop: limited-interop
+    local-autonomy: local-with-license-or-telemetry

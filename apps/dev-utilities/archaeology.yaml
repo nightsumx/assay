@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Crisp 12.7 MB sandboxed Swift inspector for Mach-O binaries, codesigning, and entitlements; read-only
+    GUI without CLI.
+  summaryZh: 12.7MB原生沙盒工具，专精Mach-O、代码签名与权限解析，但仅限只读GUI无CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: gui-single-task
+    format-ecosystem: standard-formats-interop
+    offline-privacy: airgap-open-local

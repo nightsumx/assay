@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Native 133 MB Swift offline toolbox with 35+ utilities, JSONPath, and Quick Look; closed-source with
+    no CLI/plugins.
+  summaryZh: 133MB原生Swift离线工具箱，含35+工具与Quick Look扩展，闭源且缺CLI和插件体系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: standard-formats-interop
+    offline-privacy: airgap-open-local

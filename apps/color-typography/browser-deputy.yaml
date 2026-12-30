@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: Miscategorized 21.5 MB browser bookmark and command launcher by Anybox; provides no color or font
+    tools and bundles Sentry.
+  summaryZh: 错归类的 21.5MB 浏览器书签与命令面板启动器，无任何色彩或字体功能，内置 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: off-domain-engine
+    precision-scale: no-domain-capability
+    workflow-automation: misaligned-workflow
+    format-interop: no-domain-standards
+    local-privacy: local-minor-compromise

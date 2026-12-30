@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 21.8 MB Apache-2.0 native Swift code and Markdown editor; zero-telemetry and offline, but unrelated
+    to computer vision or AI media.
+  summaryZh: 21.8 MB 开源原生 Swift 代码与 Markdown 编辑器，零遥测纯离线，仅因名称含 Vision 误入此分类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: pure-offline-zero-tel

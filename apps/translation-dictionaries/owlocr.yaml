@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: On-device Vision and local-AI OCR with CLI and searchable PDF export, but bloated to a 688.3 MB
+    Electron bundle containing Sentry.
+  summaryZh: 端侧双引擎 OCR，支持 CLI 与可搜索 PDF 导出，但 688.3 MB Electron 偏重且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: instant-system-wide
+    format-interop: macos-system-interop
+    offline-privacy: offline-hybrid-tel

@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Off-domain 190 MB Flutter WireGuard mesh VPN client requiring a cloud account; provides zero
+    invoicing, ledger, or CRM capabilities.
+  summaryZh: 误归类的 190 MB Flutter 组网 VPN 客户端，需登录云账号，不含任何开票、记账或 CRM 功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: off-domain-utility
+    financial-fidelity: no-financial-model
+    workflow-automation: unrelated-workflow
+    accounting-interop: no-biz-interop
+    data-sovereignty: cloud-first-wall

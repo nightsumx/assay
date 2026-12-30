@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: 156 MB JVM linguistic audio/video annotation tool using open XML (.eaf) tiers; playback-only
+    reference with no DSP or plugin hosting.
+  summaryZh: 156 MB JVM 语言学音视频多轨标注工具，采用开放 XML（.eaf）格式，仅支持回放标注而无音频 DSP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: specialized-playback
+    session-scale: capped-or-heavy
+    workflow-automation: guided-single-purpose
+    plugins-standards: format-only-no-plugins
+    ownership-autonomy: local-plain-offline

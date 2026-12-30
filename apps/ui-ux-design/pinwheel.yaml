@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Focused 63 MB native macOS token, OKLCH palette, and contrast manager with CLI and Git-friendly open
+    files; not a screen canvas tool.
+  summaryZh: 63MB 原生色彩变量与对比度管理工具，支持 OKLCH、CLI 与 Git 开放格式，不做界面排版。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: wireframe-or-narrow
+    workflow-automation: cli-mcp-programmable
+    format-interop: open-standard-multi
+    data-autonomy: local-tel-or-auth

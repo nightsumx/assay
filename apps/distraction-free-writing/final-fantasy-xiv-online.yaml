@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: 2.2 GB Square Enix MMORPG client requiring a paid online account; completely off-domain with zero
+    writing or editing functionality.
+  summaryZh: 2.2 GB 史克威尔艾尼克斯大型网游客户端，强绑云端账号，完全属于跨类误归且无任何写作功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: account-cloud-wall

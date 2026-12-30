@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: false
   devtools: true
+expert:
+  summary: Minimalist 276 MB Electron browser with distraction-free task tabs and basic ad-blocking, but
+    unsigned, deprecated, and extensionless.
+  summaryZh: 276MB极简Electron套壳浏览器，无扩展无配置文件，且未签名并已停止活跃维护。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: wrapped-shell
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: minimal-restricted
+    web-ext-ecosystem: no-extensions
+    privacy-telemetry: privacy-first

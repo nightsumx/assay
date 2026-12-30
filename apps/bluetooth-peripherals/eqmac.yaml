@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: true
   low_overhead: true
+expert:
+  summary: CoreAudio HAL system EQ and mixer working on any Mac audio peripheral, held back by Sentry telemetry
+    and Pro-gated advanced DSP.
+  summaryZh: 基于CoreAudio HAL的全设备系统级均衡器与混音器，兼容任意音频外设，但含Sentry遥测且高阶DSP收费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    hardware-bus: system-hal-bus
+    control-depth: pro-realtime-control
+    automation-ergonomics: power-utility-ux
+    hardware-breadth: universal-open-std
+    local-privacy: local-with-telemetry

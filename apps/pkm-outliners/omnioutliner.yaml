@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: 82.4 MB sandboxed native AppKit benchmark for multi-column structured outlines with Omni Automation
+    JS and lossless OPML, minus graph links.
+  summaryZh: 82.4 MB 原生沙盒多栏大纲标杆，支持 Omni JS 自动化与无损 OPML，但定位纯大纲、无双向知识图谱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: native-100k-scale
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: open-std-rich-eco
+    data-ownership: local-plain-sovereign

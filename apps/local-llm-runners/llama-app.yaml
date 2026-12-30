@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: Official 4.5 MB native ggml menu-bar llama.cpp Metal runner with HF GGUF auto-unload and OpenAI API,
+    marred only by bundled Sentry SDK.
+  summaryZh: ggml 官方 4.5 MB 原生菜单栏 llama.cpp 推理器，按需加载卸载并暴露本地 API，仅内嵌 Sentry 遥测扣分。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: native-metal-mlx
+    workload-scale: elastic-or-sharded
+    workflow-craft: daemon-or-mcp-suite
+    protocol-ecosystem: local-api-and-weights
+    offline-privacy: local-minor-caveat

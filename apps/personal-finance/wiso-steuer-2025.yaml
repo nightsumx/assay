@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 1.57 GB Qt German ELSTER tax suite for 2025 with automated VaSt data fetch; strong tax depth, huge
+    footprint, annual Buhl lock-in.
+  summaryZh: 1.57 GB Qt 德国 2025 报税套件，ELSTER 自动化强但体积惊人且需每年续购专有版。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: core-finance
+    workflow-automation: rules-guided
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

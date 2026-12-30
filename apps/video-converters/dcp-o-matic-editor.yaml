@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Tweaks metadata, markers, and CPL properties of existing cinema DCPs without re-encoding, inside a
+    duplicated 362.8 MB bundle.
+  summaryZh: 免重编修改既有DCP元数据与CPL标记的专职工具，同样背负362.8MB重复打包体积。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: solid-hd-4k
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

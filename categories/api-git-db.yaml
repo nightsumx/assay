@@ -1,7 +1,8 @@
 id: api-git-db
 name: API, Git & DB Tools
-tagline: Developer clients for HTTP/API testing, Git GUIs, database browsers,
-  and containers.
+domain: Dev & Code
+deepBenchmarked: true
+tagline: Developer clients for HTTP/API testing, Git GUIs, database browsers, and containers.
 capabilities:
   - id: http-client
     label: HTTP / Proxy
@@ -21,4 +22,153 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: App launch to ready process.
-domain: Dev & Code
+expertDimensions:
+  - id: engine-architecture
+    label: Core Protocol Engine
+    shortLabel: Core Engine
+    labelZh: 核心协议引擎
+    description: Underlying protocol driver, runtime, and system architecture powering requests, repos, DBs, or VMs.
+    descriptionZh: 驱动网络协议、代码仓库、数据库或容器运行的底层引擎与架构。
+    options:
+      - value: native-driver-engine
+        label: Native Protocol / System Engine
+        shortLabel: Native Engine
+        labelZh: 原生协议与系统引擎
+        shortLabelZh: 原生引擎
+        score: 3
+      - value: compiled-core-web-ui
+        label: Compiled Core + Cross-UI Shell
+        shortLabel: Compiled+UI
+        labelZh: 编译核心加跨端界面
+        shortLabelZh: 编译核心
+        score: 2
+      - value: jvm-protocol-runtime
+        label: JVM Runtime / JDBC Protocol
+        shortLabel: JVM / JDBC
+        labelZh: JVM与JDBC驱动引擎
+        shortLabelZh: JVM引擎
+        score: 2
+      - value: electron-node-wrapper
+        label: Electron + Node/JS Runtime
+        shortLabel: Electron/Node
+        labelZh: Node网页容器引擎
+        shortLabelZh: 网页容器
+        score: 1
+  - id: scale-performance
+    label: Scale & Responsiveness
+    shortLabel: Scale & Speed
+    labelZh: 大载与响应
+    description: Speed and memory discipline under huge repos, million-row tables, heavy HTTP traffic, or containers.
+    descriptionZh: 面对巨型仓库、百万行表、高并发抓包或容器负载时的流畅度与内存控制。
+    options:
+      - value: high-throughput-lean
+        label: Extreme Scale & Low Overhead
+        shortLabel: Lean High-Load
+        labelZh: 高载低耗极端流畅
+        shortLabelZh: 极致流畅
+        score: 3
+      - value: solid-daily-scale
+        label: Production Scale, Some Overhead
+        shortLabel: Solid Scale
+        labelZh: 生产可用但略有开销
+        shortLabelZh: 生产稳健
+        score: 2
+      - value: medium-workload-lag
+        label: Lags on Large Repos or Payloads
+        shortLabel: Large-Load Lag
+        labelZh: 大仓或大载荷易卡顿
+        shortLabelZh: 大载易卡
+        score: 1
+      - value: bloated-throttled
+        label: Heavy Bloat & Chronic Slowness
+        shortLabel: Heavy Bloat
+        labelZh: 资源臃肿且交互卡顿
+        shortLabelZh: 臃肿卡顿
+        score: 0
+  - id: power-workflow
+    label: Power Workflow & CLI
+    shortLabel: Power Flow
+    labelZh: 极客工作流
+    description: Keyboard-first speed, deep domain ergonomics, scripting hooks, and companion CLI automation.
+    descriptionZh: 键盘优先效率、高阶领域操控、脚本扩展与命令行自动化能力。
+    options:
+      - value: pro-keyboard-scriptable
+        label: Power-User Craft + CLI/Scripts
+        shortLabel: Pro + CLI
+        labelZh: 极客键盘流配脚本CLI
+        shortLabelZh: 极客脚本流
+        score: 3
+      - value: strong-gui-craft
+        label: Strong Pro GUI, Lighter CLI
+        shortLabel: Strong Pro GUI
+        labelZh: 专业图形操控与基础自动化
+        shortLabelZh: 专业图形流
+        score: 2
+      - value: streamlined-basic
+        label: Clean Basics, Limited Pro Depth
+        shortLabel: Basic Workflow
+        labelZh: 基础够用但高阶深度有限
+        shortLabelZh: 基础操作
+        score: 1
+      - value: beginner-simplified
+        label: Beginner-Only, Missing Power Ops
+        shortLabel: Beginner-Only
+        labelZh: 入门简化版缺高阶操作
+        shortLabelZh: 入门简化
+        score: 0
+  - id: protocol-interop
+    label: Protocol & Format Span
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Breadth of open protocols, database/API standards, and lossless import/export interoperability.
+    descriptionZh: 对开放协议、多数据库或接口标准及无损导入导出的覆盖广度。
+    options:
+      - value: broad-open-standards
+        label: Broad Open Protocols & Formats
+        shortLabel: Broad Open
+        labelZh: 广谱开放协议与标准格式
+        shortLabelZh: 广谱标准
+        score: 3
+      - value: standard-core-interop
+        label: Standard Protocol, Core Scope
+        shortLabel: Standard Core
+        labelZh: 标准协议与主流格式兼容
+        shortLabelZh: 标准兼容
+        score: 2
+      - value: narrow-or-proprietary
+        label: Single-Stack or Partial Lock
+        shortLabel: Narrow / Lock
+        labelZh: 单一协议栈或导出受限
+        shortLabelZh: 单一受限
+        score: 1
+  - id: local-autonomy
+    label: Local & Privacy
+    shortLabel: Local / Priv
+    labelZh: 本地与隐私
+    description: Offline-first storage, zero mandatory cloud login, and absence of bundled analytics SDKs.
+    descriptionZh: 纯本地离线存储、免强制账号登录以及无第三方遥测追踪 SDK 程度。
+    options:
+      - value: pure-local-clean
+        label: Offline-First, Zero Account/SDK
+        shortLabel: Pure Local
+        labelZh: 纯本地离线无账号无遥测
+        shortLabelZh: 纯本地无遥测
+        score: 3
+      - value: local-telemetry-sub
+        label: Local-First, Telemetry or Sub
+        shortLabel: Local+Telem
+        labelZh: 本地优先但含遥测或订阅
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: local-account-push
+        label: Local Mode, Account/Cloud Push
+        shortLabel: Account Push
+        labelZh: 可本地但强推账号或云端
+        shortLabelZh: 强推账号
+        score: 1
+      - value: cloud-account-wall
+        label: Mandatory Account / Cloud Wall
+        shortLabel: Cloud-Locked
+        labelZh: 强制登录账号或云端锁死
+        shortLabelZh: 强制账号
+        score: 0

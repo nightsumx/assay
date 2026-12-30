@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 955.1 MB KDE Qt planetarium and Ekos/INDI observatory suite with 100M+ stars and plate solving; heavy
+    bundle but unmatched.
+  summaryZh: 955.1 MB KDE 开源星图与 Ekos/INDI 天文台套件，支持亿级星表与自动解析，体量大但专业度顶尖。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: full-gis-ephemeris
+    scale-fidelity: massive-dataset-pro
+    pro-workflow: scriptable-batch-pro
+    open-standards: broad-open-ecosystem
+    offline-autonomy: full-offline-local

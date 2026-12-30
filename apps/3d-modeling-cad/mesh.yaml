@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: 957 MB Electron cloud-first personal CRM (formerly Clay) with Sentry SDK and mandatory account;
+    unrelated to 3D mesh modeling despite its name.
+  summaryZh: 957 MB Electron 云端人脉 CRM（原 Clay），含 Sentry 遥测且需账号登录，因重名误入三维分类。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    geometry-kernel: non-modeling-tool
+    modeling-scale: no-3d-workload
+    parametric-scripting: not-cad-workflow
+    cad-interop: no-cad-interop
+    offline-sovereignty: cloud-dependent

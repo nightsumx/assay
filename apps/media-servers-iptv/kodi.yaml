@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: 178MB native C++/FFmpeg HTPC benchmark with 4K HDR direct play, 10-foot UI, SMB/PVR addons, and zero
+    cloud or telemetry.
+  summaryZh: 178MB原生C++/FFmpeg客厅影院标杆，支持4K HDR直通、遥控界面与SMB/PVR插件生态，纯离线零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: pro-theater-admin
+    protocol-interop: open-multi-protocol
+    local-sovereignty: pure-local-clean

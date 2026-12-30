@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: Audited XChaCha20/Argon2 cloud vault in a 284 MB Electron shell with smooth passkey autofill, but
+    closed-source and GUI-only without CLI.
+  summaryZh: 采用 XChaCha20 加密且通行密钥填充流畅的 284 MB 云端库，但纯图形化无 CLI 且闭源绑定官方云。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    crypto-vault-arch: audited-closed-e2ee
+    autofill-auth-fidelity: full-native-passkeys
+    dev-power-workflow: gui-vault-only
+    standards-interop: custom-broad-interop
+    vault-sovereignty: vendor-cloud-clean

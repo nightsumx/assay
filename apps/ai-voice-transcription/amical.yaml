@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: MIT open-source Whisper/Parakeet dictation with app-context formatting and zero telemetry, weighed
+    down by a 565 MB Electron shell.
+  summaryZh: MIT 开源多引擎本地听写，支持分应用格式与词库且零遥测，代价是 565 MB Electron 壳体较重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: heavy-or-basic-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

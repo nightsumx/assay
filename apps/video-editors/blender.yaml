@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: GPL 3D/VFX suite with Metal node compositor, Python API, and VSE; steep UI and 937 MB bundle are
+    heavy for simple cuts.
+  summaryZh: 开源 3D 与影视合成套件，内置 Metal 节点合成与 Python 自动化，但纯剪辑门槛高、体积近 1 GB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: pro-multi-track-4k
+    editing-craft: precision-and-scriptable
+    interchange-ecosystem: open-interchange-plugins
+    offline-autonomy: oss-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: 10.7 MB BSD-2-Clause native hex editor handling 100+ GB files via piece-tables, Tcl templates, and
+    hexf CLI.
+  summaryZh: 10.7MB原生BSD开源十六进制编辑器，凭片段表零拷贝秒开百GB文件，支持Tcl模板与CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: multi-gb-streaming
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: standard-formats-interop
+    offline-privacy: airgap-open-local

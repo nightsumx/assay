@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Widget-rich 1.30 GB Qt broker desktop with Level 2 quotes and TurboTrader hotkeys, hampered by
+    massive bloat, Sentry SDK, and broker lock.
+  summaryZh: 组件丰富的 1.3GB Qt 券商端，支持 LV2 与快捷下单，但体积极度臃肿、含 Sentry 且封闭单一券商。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: tracked-locked

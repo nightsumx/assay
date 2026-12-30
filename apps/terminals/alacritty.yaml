@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: false
+expert:
+  summary: 14 MB Rust OpenGL terminal built for minimal latency, trading away native splits, ligatures, and
+    image protocols for tmux.
+  summaryZh: 14 MB Rust/OpenGL 极速终端，零遥测纯 TOML，但刻意砍掉分屏、连字与内联图像。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: opengl-gpu
+    perf-ceiling: low-latency-fast
+    workflow-power: minimal-single-pane
+    protocol-standards: basic-vt
+    local-autonomy: plain-zero-tel

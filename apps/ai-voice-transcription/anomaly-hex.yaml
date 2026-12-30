@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: 117 MB Swift MIT powerhouse pairing Parakeet/Whisper/Qwen3-ASR with CLI, local API, and meeting MCP
+    server at zero telemetry.
+  summaryZh: 117 MB 原生 Swift 开源标杆，集多引擎本地识别与 CLI/MCP 自动化于一身，零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: dictation-meetings-diarize
+    workflow-craft: programmable-power
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

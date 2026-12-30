@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Heavy 415 MB Electron client for Tencent's consumer cloud drive; mandatory account, Sentry SDK, no
+    client E2EE or cloning.
+  summaryZh: 415 MB Electron 腾讯微云网盘客户端，强制登录且含 Sentry 遥测，无端到端加密与真备份能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    backup-engine: cloud-or-nonbackup
+    integrity-recovery: unverified-or-none
+    automation-cli: no-workflow
+    destinations-format: proprietary-locked
+    ownership-privacy: cloud-locked-other

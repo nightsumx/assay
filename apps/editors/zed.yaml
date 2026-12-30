@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 191 MB Rust Metal-accelerated editor with 120fps rope engine, native Vim, and LSP; plugin ecosystem
+    still trails VS Code.
+  summaryZh: 191 MB Rust Metal 渲染编辑器，百兆丝滑、内置 Vim 与 LSP，但插件生态仍在追赶 VS Code。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    text-engine: gpu-native-rope
+    scale-latency: instant-huge
+    keyboard-craft: modal-scriptable
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: local-with-telemetry

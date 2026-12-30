@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Modern Apache-2.0 MQTT 5.0 client with JS payload scripts, Protobuf decode, and CLI benching in an
+    offline SQLite store on 346 MB Electron.
+  summaryZh: 现代开源 MQTT 5.0 客户端，支持脚本、Protobuf 解码与压测 CLI，离线 SQLite 零遥测但 346 MB Electron 偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: solid-managed-scale
+    debug-workflow: solid-script-workflow
+    protocol-interop: single-protocol-niche
+    local-autonomy: local-db-or-light-tel

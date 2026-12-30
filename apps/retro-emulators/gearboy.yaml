@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Open-source C++ GB/GBC emulator with ImGui hardware debugger and libretro core; simpler shaders than
+    mGBA or RetroArch.
+  summaryZh: 开源C++ GB/GBC模拟器，内置ImGui硬件调试器与libretro核心，着色器较基础。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

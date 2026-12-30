@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Native Swift headless hi-fi audio cast receiver by Plex's co-founder with zero telemetry, strictly
+    tied to Plexamp/Caldera.
+  summaryZh: Plex联合创始人打造的原生Swift无头高保真音频接收器，零遥测但仅服务Plexamp/Caldera音乐流。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: webview-or-receiver
+    playback-fidelity: solid-hd-4k
+    theater-workflow: single-purpose-basic
+    protocol-interop: vendor-locked-protocol
+    local-sovereignty: local-commercial-or-sdk

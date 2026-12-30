@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Free 8.8 MB closed-source drag-and-hotkey window snapper with zero telemetry; lacks custom layouts,
+    export, or scripting.
+  summaryZh: 8.8 MB 免费闭源零遥测窗口吸附工具，轻巧够用但无自定义网格、配置导出及脚本能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: simple-presets
+    config-interop: gui-plist-only
+    privacy-auditability: closed-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Dedicated 174 MB macOS wrapper tied strictly to DeutschlandGPT's hosted AI portal; zero telemetry
+    SDKs but no multi-site SSB capability.
+  summaryZh: 174 MB 单站点桌面壳，仅用于访问 DeutschlandGPT 托管 AI 门户，虽零遥测但无法通用封装。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: single-site-wrapper
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: cloud-locked-service

@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 14 MB sandboxed AGPL Swift EventKit companion pairing a quiet menu bar countdown with full-screen
+    1-click meeting takeovers and zero telemetry.
+  summaryZh: 14MB开源原生EventKit伴侣，平时隐身菜单栏、开会全屏强提醒一键入会且零遥测，非完整排程端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: eventkit-companion
+    scheduling-depth: compact-menubar-or-basic
+    power-workflow: fast-capture-command
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: local-zero-telemetry

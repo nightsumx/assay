@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: All-in-one E2EE task and note app in a 490 MB Electron shell that requires a cloud account and
+    bundles Sentry telemetry.
+  summaryZh: 端到端加密待办与笔记整合应用，490 MB Electron 偏重，强制云账号并内置 Sentry 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: basic-utility-crypto
+    scale-efficiency: heavy-runtime
+    power-workflow: basic-gui-only
+    crypto-standards: custom-format-export
+    privacy-autonomy: telemetry-or-cloud-sync

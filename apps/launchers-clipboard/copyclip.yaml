@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: Zero-telemetry 12.3 MB sandboxed menu-bar clipboard list for quick plain-text recall; lacks rich
+    search, scripting, and export.
+  summaryZh: 12.3 MB 零遥测沙盒菜单栏剪贴板，适合轻量纯文本回溯，缺富格式检索与导出。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: legacy-or-minimal
+    scale-fidelity: plain-or-shallow
+    power-ergonomics: pointer-or-menu
+    extensibility: closed-zero-ext
+    privacy-autonomy: local-closed-or-crash

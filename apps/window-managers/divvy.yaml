@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Ultra-tiny 4.2 MB grid-based window resizer with zero telemetry; aging $14 utility lacking modern
+    edge snapping or scripting.
+  summaryZh: 4.2 MB 极简网格缩放老牌工具，零遥测但 $14 偏贵，缺少现代边缘吸附与脚本自动化能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: basic-ui-file-hook
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: simple-presets
+    config-interop: gui-plist-only
+    privacy-auditability: closed-zero-telemetry

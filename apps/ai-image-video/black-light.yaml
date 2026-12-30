@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: Lightweight 5.9 MB native macOS display color-inversion and tint utility; zero AI inference,
+    upscaling, or image-processing pipeline.
+  summaryZh: 5.9 MB 原生屏幕反色与滤镜小工具，纯离线零遥测，但与 AI 图像生成或超分完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Polished 597 MB Electron multi-DB client with visual change review and AI queries, but heavy RAM and
+    a 2-connection free cap.
+  summaryZh: 597 MB 现代 Electron 多库客户端，带可视化变更审查与 AI 辅助，内存较重且免费版限 2 连接。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: multi-capped
+    local-autonomy: local-commercial-gate

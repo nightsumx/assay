@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 528 MB Apache-2.0 Electron + Go workspace blending terminal panes with web/file widgets and SSH,
+    paying heavy Chromium overhead.
+  summaryZh: 528 MB 开源 Electron+Go 工作台，融合终端、网页与文件预览块，但高内存且无原生图像协议。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: electron-xterm
+    perf-ceiling: heavy-sluggish
+    workflow-power: rich-multiplex-ops
+    protocol-standards: modern-vt-or-ext
+    local-autonomy: local-minor-caveat

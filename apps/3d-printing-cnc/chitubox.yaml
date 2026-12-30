@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Dominant MSLA resin slicer (2,544.3 MB Qt bundle) supporting most resin printers; bloated install,
+    mandatory login, Pro paywall.
+  summaryZh: 主流光固化切片软件（2.54 GB 庞大 Qt 包），兼容绝大多数树脂机，但强制登录且高级修复付费墙多。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: multi-brand-proprietary
+    offline-autonomy: account-gated

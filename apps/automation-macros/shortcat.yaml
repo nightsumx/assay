@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 16.7 MB native Accessibility-API Spotlight for clicking macOS UI elements by keyboard; focused
+    single-task utility with Sentry.
+  summaryZh: 16.7MB原生无障碍UI元素键盘搜索点击器，轻量专注但不可脚本化且含Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: keyboard-fixed-actions
+    interop-standards: narrow-standalone
+    local-autonomy: local-with-telemetry

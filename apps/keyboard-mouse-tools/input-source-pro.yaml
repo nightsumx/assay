@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 16.8 MB native TIS/AX input-source switcher automating IME layouts per app and browser URL with zero
+    telemetry, closed-source freemium.
+  summaryZh: 16.8MB原生输入法自动切换工具，支持分应用与分网站自动切IME且零遥测，闭源免费增值。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: os-service-hook
+    latency-footprint: moderate-native
+    workflow-control: per-app-or-layers
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-closed-local

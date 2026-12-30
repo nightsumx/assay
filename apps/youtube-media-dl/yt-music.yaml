@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: true
   batch_playlist: true
+expert:
+  summary: 15.5 MB MIT native WebKit wrapper for YouTube Music with media-key controls; pure cloud streaming
+    client with no downloading.
+  summaryZh: 15.5MB开源原生WebKit套壳客户端，仅用于在线播放YouTube Music，无下载功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: walled-platform
+    local-autonomy: stream-no-archive

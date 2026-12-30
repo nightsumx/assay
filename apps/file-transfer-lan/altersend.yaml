@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: Apache-2.0 Noise-encrypted P2P transfer with uncapped sizes and web receive, weighed down by a 490 MB
+    Electron bundle and Sentry.
+  summaryZh: Apache-2.0 开源 Noise 加密直传且支持网页接收与超大文件，但 490 MB Electron 体积偏重且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: lan-e2e-direct
+    throughput-scale: uncapped-line-rate
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: open-all-os
+    offline-privacy: telemetry-or-relay

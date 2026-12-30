@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 61 MB native YouTube-only downloader supporting 4K and MP3; narrowly scoped compared to sibling
+    VideoDuke with a 2-download trial wall.
+  summaryZh: 61MB原生YouTube专用下载器，支持4K与MP3，但单站局限且免费仅限下载2次。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: single-site-dl
+    media-fidelity: hd-4k-basic
+    batch-workflow: single-url-manual
+    site-codec-breadth: yt-or-audio-narrow
+    local-autonomy: plain-unsandboxed

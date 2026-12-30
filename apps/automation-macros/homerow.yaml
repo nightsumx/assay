@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 21 MB native Accessibility-API click and scroll overlay for mouseless macOS control; non-scriptable
+    and bundles PostHog SDK.
+  summaryZh: 21MB原生无障碍API键盘点击滚动工具，响应极快但不可编排且含PostHog遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: keyboard-fixed-actions
+    interop-standards: narrow-standalone
+    local-autonomy: local-with-telemetry

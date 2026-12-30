@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Off-domain 25 MB audio VST/AU plugin installer and license manager for Kilohearts synths; completely
+    unrelated to vector graphics.
+  summaryZh: 错分品类的25MB Kilohearts音频插件安装与授权管理器，属音乐制作生态，无绘图能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: account-or-cloud-push

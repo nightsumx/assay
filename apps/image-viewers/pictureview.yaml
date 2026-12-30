@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Ultra-light 9.1 MB zero-cache native macOS folder viewer with SVG/PSD/ZIP preview and EXIF/GPS,
+    trading off pro ICC and batch DAM tools.
+  summaryZh: 仅 9.1MB 原生无缓存极速看图器，支持 SVG/PSD/ZIP 直读与防休眠，缺专业校色与批处理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: native-gpu-pipeline
+    color-and-scale: fast-modern-limited-icc
+    culling-workflow: fast-keyboard-browse
+    format-interop: standard-photo-formats
+    local-privacy: plain-folder-zero-tel

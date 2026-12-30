@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: 44.8 MB native Swift Apple Notes enhancer adding Markdown shortcuts, slash commands, quick-open, and
+    BYOK AI, still tied to Notes DB.
+  summaryZh: 44.8 MB 原生苹果备忘录增强器，补齐 Markdown、斜杠命令与 BYOK AI，仍受限于原生库。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: companion-or-adjacent
+    archive-scale: solid-mainstream-scale
+    capture-workflow: keyboard-automation-pro
+    format-interop: proprietary-store-bound
+    privacy-autonomy: local-offline-clean

@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Fast 4.7 MB GPL-3.0 forensic process viewer inspecting code signing, dylibs, files, and sockets;
+    read-only local diagnostics.
+  summaryZh: 4.7 MB GPL-3.0 深度进程取证工具，透视签名、动态库、文件句柄与网络连接，纯本地只读诊断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: lean-native-gui
+    open-standards: structured-export
+    local-autonomy: oss-local-only

@@ -1,6 +1,7 @@
 id: mindmaps-diagrams
 name: Mind Maps & Diagrams
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Diagramming tools, architecture flowcharts, mind maps, and whiteboards.
 capabilities:
   - id: infinite_canvas
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Pan/zoom smoothness with 500 nodes
+expertDimensions:
+  - id: canvas-engine
+    label: Graph & Canvas Engine
+    shortLabel: Engine
+    labelZh: 图形引擎
+    description: Underlying layout solver, connector routing, and vector/grid rendering architecture.
+    descriptionZh: 底层布局求解、连线路由与矢量/画布渲染架构。
+    options:
+      - value: semantic-graph-vector
+        label: Semantic Graph & Auto-Layout
+        shortLabel: Auto-Layout
+        labelZh: 语义图谱与自动布局引擎
+        shortLabelZh: 自动布局图
+        score: 3
+      - value: structured-tree-grid
+        label: Structured Tree / Grid Engine
+        shortLabel: Tree / Grid
+        labelZh: 结构化导图或字符网格引擎
+        shortLabelZh: 结构化引擎
+        score: 2
+      - value: freeform-whiteboard
+        label: Freeform Whiteboard / Manual
+        shortLabel: Freeform
+        labelZh: 自由白板或手动连线画布
+        shortLabelZh: 自由白板
+        score: 1
+      - value: non-diagram-host
+        label: No Diagramming Engine
+        shortLabel: No Engine
+        labelZh: 无图表或思维导图引擎
+        shortLabelZh: 无图表引擎
+        score: 0
+  - id: scale-fluidity
+    label: Large-Graph Scale
+    shortLabel: Scale & Speed
+    labelZh: 大图性能
+    description: Rendering fluidity and memory discipline on dense 500+ node diagrams and big canvases.
+    descriptionZh: 面对 500+ 节点大图与复杂画布时的渲染流畅度与内存克制。
+    options:
+      - value: high-density-fluid
+        label: Dense 1k+ Nodes, Fast Render
+        shortLabel: 1k+ Nodes
+        labelZh: 千级节点流畅与高效渲染
+        shortLabelZh: 千节点流畅
+        score: 3
+      - value: solid-mid-scale
+        label: Smooth Mid-Size, Heavier RAM
+        shortLabel: Mid-Scale
+        labelZh: 中大型图表顺畅但内存偏重
+        shortLabelZh: 中大图顺畅
+        score: 2
+      - value: small-board-lag
+        label: Small Boards / Heavy Wrapper
+        shortLabel: Small Boards
+        labelZh: 适合中小图或外壳臃肿
+        shortLabelZh: 中小图/重壳
+        score: 1
+      - value: not-applicable-canvas
+        label: Unfit for Diagram Canvases
+        shortLabel: Unfit
+        labelZh: 不具备图表画布承载能力
+        shortLabelZh: 无画布能力
+        score: 0
+  - id: power-workflow
+    label: Keyboard & Automation
+    shortLabel: Workflow
+    labelZh: 效率与自动化
+    description: Keyboard-first node velocity, scripting, CLI headless export, and text-to-diagram tooling.
+    descriptionZh: 全键盘建节点速度、脚本扩展、CLI 导出与文本生成图表能力。
+    options:
+      - value: keyboard-cli-script
+        label: Keyboard + CLI / Scripting
+        shortLabel: Keys + Script
+        labelZh: 全键盘高效且支持脚本或CLI
+        shortLabelZh: 键盘+脚本
+        score: 3
+      - value: fast-authoring-ui
+        label: Fast Authoring, No Scripting
+        shortLabel: Fast UI
+        labelZh: 高效键鼠编辑但缺脚本扩展
+        shortLabelZh: 高效编辑
+        score: 2
+      - value: mouse-heavy-basic
+        label: Mouse-Heavy / Basic Shortcuts
+        shortLabel: Mouse-Heavy
+        labelZh: 偏重鼠标拖拽与基础操作
+        shortLabelZh: 鼠标驱动
+        score: 1
+      - value: no-diagram-workflow
+        label: No Diagramming Workflow
+        shortLabel: None
+        labelZh: 无图表编辑工作流
+        shortLabelZh: 无图表流
+        score: 0
+  - id: format-interop
+    label: Standards & Formats
+    shortLabel: Interop
+    labelZh: 标准与互通
+    description: Support for open editable diagram formats (GraphML/XML/VSDX/OPML/SVG) and stencil ecosystems.
+    descriptionZh: 对开放可编辑图表格式（GraphML/XML/VSDX/OPML/SVG）与图标库生态的支持。
+    options:
+      - value: open-standards-rich
+        label: Open Editable Formats & Libs
+        shortLabel: Open Standards
+        labelZh: 开放可编辑格式与丰富组件库
+        shortLabelZh: 开放标准
+        score: 3
+      - value: good-export-niche
+        label: Clean Vector/Text, Niche Native
+        shortLabel: Good Export
+        labelZh: 矢量文本导出全但原格式专用
+        shortLabelZh: 导出完善
+        score: 2
+      - value: walled-raster-pdf
+        label: Walled Native, Static Export
+        shortLabel: Static Export
+        labelZh: 封闭原生格式仅静态导出
+        shortLabelZh: 封闭仅导出
+        score: 1
+      - value: no-diagram-interop
+        label: No Diagram Format Support
+        shortLabel: No Formats
+        labelZh: 不支持图表标准格式
+        shortLabelZh: 无图表格式
+        score: 0
+  - id: offline-ownership
+    label: Offline & Ownership
+    shortLabel: Offline
+    labelZh: 离线与归属
+    description: Local-first file ownership, full offline execution, telemetry hygiene, and account-free usage.
+    descriptionZh: 本地文件完全归属、断网独立运行、无强制账号与遥测克制程度。
+    options:
+      - value: local-first-open
+        label: 100% Offline, Open Local Files
+        shortLabel: Local & Open
+        labelZh: 纯离线运行且开放本地文件
+        shortLabelZh: 纯本地开放
+        score: 3
+      - value: offline-closed-nudge
+        label: Offline, Closed Store or Nudge
+        shortLabel: Offline/Closed
+        labelZh: 可离线但格式封闭或引导登录
+        shortLabelZh: 离线/偏封闭
+        score: 2
+      - value: cloud-push-telemetry
+        label: Cloud Push / Telemetry Bundled
+        shortLabel: Cloud Push
+        labelZh: 强推云端账号或内置遥测
+        shortLabelZh: 云推/含遥测
+        score: 1
+      - value: cloud-mandatory
+        label: Cloud-Only, Mandatory Account
+        shortLabel: Cloud Lock-In
+        labelZh: 纯云端存储且强制账号登录
+        shortLabelZh: 云端强制账号
+        score: 0

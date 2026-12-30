@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 2.44 GB Amazon Electron AI agent workspace miscategorized here; offers no dedicated dictionary,
+    translation lookup, or OCR workflow.
+  summaryZh: 2.44 GB 亚马逊 Electron 通用 AI 代理平台，错归入本类，无专用词典、划词翻译或 OCR 能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    lookup-engine: off-domain-engine
+    linguistic-fidelity: unspecialized
+    capture-workflow: heavy-unrelated
+    format-interop: no-domain-interop
+    offline-privacy: cloud-account-walled

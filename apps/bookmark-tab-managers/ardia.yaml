@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: 451 MB GPL-3.0 Chromium browser with Arc-style spaces, agent CLI, and zero Google telemetry; siloed
+    to one heavy browser engine.
+  summaryZh: 451 MB GPL 开源侧栏 Chromium 浏览器，零遥测且含代理 CLI，但仅管自身标签且体量大。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: single-browser-workspace
+    routing-scale: heavy-browser-bound
+    workflow-automation: in-app-sidebar-workflow
+    browser-interop: single-engine-ecosystem
+    ownership-privacy: local-clean-portable

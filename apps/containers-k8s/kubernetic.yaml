@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Veteran 489 MB commercial Electron K8s client with Helm and multi-cluster basics; dated UX and heavy
+    footprint versus newer rivals.
+  summaryZh: 老牌 489 MB 商业 Electron K8s 客户端，覆盖多集群与 Helm，但交互陈旧且缺乏生态优势。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: heavy-footprint
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: local-proprietary-or-tel

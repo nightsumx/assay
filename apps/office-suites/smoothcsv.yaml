@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: true
+expert:
+  summary: Open-source Rust+Tauri CSV editor (156 MB) with virtualized large-file grid, built-in SQL queries,
+    and zero telemetry; CSV/TSV only.
+  summaryZh: 156MB Rust+Tauri 开源 CSV 编辑器，内置 SQL 查询与虚拟滚动、零遥测，专精纯文本表格。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    document-engine: hybrid-web-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

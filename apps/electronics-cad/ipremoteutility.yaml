@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: 166 MB Qt LAN remote utility strictly for Flanders Scientific broadcast reference monitors; zero
+    electronics CAD use.
+  summaryZh: 166MB Qt局域网遥控工具，仅限Flanders广电基准监视器调校使用，与电子CAD无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: gui-only-workflow
+    standards-interop: proprietary-walled
+    offline-sovereignty: offline-proprietary-or-tel

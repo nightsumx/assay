@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Tiny 3.8 MB native Network Extension proxifier with zero telemetry and per-app chains; limited to
+    SOCKS/HTTP upstreams.
+  summaryZh: 仅 3.8 MB 原生 NE 按进程透明代理且零遥测，支持链式容灾，但仅转发 SOCKS/HTTP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: ne-socket-forwarder
+    routing-ceiling: basic-app-or-pac
+    automation-craft: gui-rules-chains
+    protocol-interop: legacy-single-proto
+    privacy-auditability: closed-zero-telemetry

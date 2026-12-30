@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Full-featured Qt chess GUI supporting UCI/WinBoard engines, tournaments, and PGN/Syzygy standards;
+    closed-source and 315 MB on disk.
+  summaryZh: Qt 跨平台国际象棋客户端，支持 UCI/PGN 与引擎锦标赛，但闭源且包体达 315 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: managed-toolkit
+    sim-scale: deep-efficient
+    controls-craft: pro-controls
+    mod-standards: rich-open-eco
+    offline-ownership: closed-offline

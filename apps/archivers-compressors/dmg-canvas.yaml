@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 27.5 MB native visual DMG layout builder with CLI and signing/notarization; single-purpose DMG
+    publisher, not general zip.
+  summaryZh: 27.5 MB 原生 DMG 可视化打包工具，支持 CLI 与公证签名，但仅限 DMG 制作而非通用压缩。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: solid-streaming
+    workflow-ergonomics: cli-or-browse
+    format-standards: single-container
+    offline-privacy: closed-zero-telemetry

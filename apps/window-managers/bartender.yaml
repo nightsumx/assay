@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Feature-rich menu bar manager with triggers and presets, but bloated at 95.8 MB with lingering trust
+    concerns after ownership sale.
+  summaryZh: 触发器与预设完善的菜单栏管理器，但 95.8 MB 体积臃肿且闭源易主后高权限信任度受损。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: heavy-or-quirky
+    power-ergonomics: rich-customizable
+    config-interop: gui-plist-only
+    privacy-auditability: trust-ownership-risk

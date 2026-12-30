@@ -1,6 +1,7 @@
 id: api-network-debug
 name: API & Proxy Debuggers
 domain: Dev & Code
+deepBenchmarked: true
 tagline: REST, GraphQL, gRPC, WebSocket clients and MITM HTTP debuggers.
 capabilities:
   - id: git_friendly
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Client overhead on localhost echo
+expertDimensions:
+  - id: network-engine
+    label: Network & Proxy Engine
+    shortLabel: Net Engine
+    labelZh: 底层网络引擎
+    description: Underlying HTTP/TLS stack, native MITM interception depth, and runtime architecture.
+    descriptionZh: 底层网络协议栈、本地 TLS 抓包深度与客户端运行架构。
+    options:
+      - value: native-net-core
+        label: Native Swift/Rust/Go/C++ core
+        shortLabel: Native Core
+        labelZh: 原生编译高频网络内核
+        shortLabelZh: 原生网络核
+        score: 3
+      - value: managed-full-engine
+        label: Electron/JVM/.NET full engine
+        shortLabel: Managed Full
+        labelZh: 托管运行时全功能引擎
+        shortLabelZh: 托管全功能
+        score: 2
+      - value: narrow-or-secondary
+        label: Heavy single-proto or add-on
+        shortLabel: Narrow/Add-on
+        labelZh: 重型单协议或附属模块
+        shortLabelZh: 单协议/附属
+        score: 1
+      - value: companion-bridge
+        label: Web companion bridge daemon
+        shortLabel: Web Bridge
+        labelZh: 仅网页代理伴生守护进程
+        shortLabelZh: 网页伴生桥
+        score: 0
+  - id: traffic-scale
+    label: Scale & Payload Perf
+    shortLabel: Scale & Perf
+    labelZh: 性能与吞吐
+    description: Memory discipline, cold-start speed, and smoothness under large payloads or live traffic.
+    descriptionZh: 高并发实时抓包、大响应体解析下的内存占用与流畅度。
+    options:
+      - value: high-throughput-lean
+        label: Lean native, smooth high load
+        shortLabel: Lean & Fast
+        labelZh: 轻量原生高负载大包丝滑
+        shortLabelZh: 轻量高吞吐
+        score: 3
+      - value: solid-managed-scale
+        label: Solid throughput, higher RAM
+        shortLabel: Solid Managed
+        labelZh: 稳定处理大包但内存偏高
+        shortLabelZh: 稳定偏吃内存
+        score: 2
+      - value: heavy-electron-lag
+        label: Heavy bundle, sluggish at scale
+        shortLabel: Heavy / Laggy
+        labelZh: 包体臃肿大响应易卡顿
+        shortLabelZh: 臃肿易卡顿
+        score: 1
+      - value: extreme-bloat
+        label: Extreme bloat for task scope
+        shortLabel: Extreme Bloat
+        labelZh: 体积与资源开销严重失衡
+        shortLabelZh: 极度臃肿
+        score: 0
+  - id: debug-workflow
+    label: Debug & Script Flow
+    shortLabel: Debug Flow
+    labelZh: 调试与脚本流
+    description: Breakpoints, rewrite/mock rules, pre/post scripting, CLI runners, and capture ergonomics.
+    descriptionZh: 断点改包、Mock 重写、前后置脚本、CLI 自动化与抓包体验。
+    options:
+      - value: full-pro-automation
+        label: Breakpoints/scripts/CLI power
+        shortLabel: Full Pro Flow
+        labelZh: 断点改包脚本与自动化全栈
+        shortLabelZh: 全能调试流
+        score: 3
+      - value: solid-script-workflow
+        label: Scripting, env vars & CLI/diff
+        shortLabel: Script & Env
+        labelZh: 支持脚本变量与常规自动化
+        shortLabelZh: 脚本与变量
+        score: 2
+      - value: basic-manual-craft
+        label: Manual send, light scripting
+        shortLabel: Basic Manual
+        labelZh: 侧重手动发包与基础调试
+        shortLabelZh: 基础手动调试
+        score: 1
+      - value: no-standalone-ui
+        label: No standalone debug workflow
+        shortLabel: No Local UI
+        labelZh: 无独立调试界面与工作流
+        shortLabelZh: 无独立工作流
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Standards
+    shortLabel: Protocols
+    labelZh: 协议与标准
+    description: Multi-protocol reach (HTTP/2+, GraphQL, gRPC, WS) and OpenAPI/HAR/cURL/Proto interchange.
+    descriptionZh: 对 HTTP/GraphQL/gRPC/WS 协议覆盖及 OpenAPI/HAR/cURL 互通度。
+    options:
+      - value: multi-proto-open-std
+        label: Multi-proto + OpenAPI/HAR/cURL
+        shortLabel: Multi-Proto+
+        labelZh: 多协议覆盖且开放标准互通
+        shortLabelZh: 全协议互通
+        score: 3
+      - value: focused-http-or-grpc
+        label: Deep HTTP/MITM or gRPC + stds
+        shortLabel: Deep Focused
+        labelZh: 深耕抓包或 gRPC 标准
+        shortLabelZh: 专精标准互通
+        score: 2
+      - value: single-protocol-niche
+        label: Single-protocol specialist
+        shortLabel: Single-Proto
+        labelZh: 单一协议专用客户端
+        shortLabelZh: 单协议专用
+        score: 1
+      - value: vendor-protocol-only
+        label: Vendor web bridge only
+        shortLabel: Vendor Only
+        labelZh: 仅服务单一厂商网页协议
+        shortLabelZh: 仅厂商私有桥
+        score: 0
+  - id: local-autonomy
+    label: Local & Privacy
+    shortLabel: Local-First
+    labelZh: 本地与隐私
+    description: Git-friendly plain files, zero mandatory login, offline autonomy, and telemetry cleanliness.
+    descriptionZh: 纯文本 Git 托管、免登录离线可用性与遥测 SDK 干净度。
+    options:
+      - value: git-plain-zero-tel
+        label: Plain Git files, offline, clean
+        shortLabel: Git & Clean
+        labelZh: 纯文本或无状态离线零遥测
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-db-or-light-tel
+        label: Offline local DB or light tel
+        shortLabel: Local / Minor
+        labelZh: 本地离线但含闭源库或轻遥测
+        shortLabelZh: 本地库/遥测
+        score: 2
+      - value: cloud-nudged-lockin
+        label: Cloud-nudged or hybrid lock-in
+        shortLabel: Cloud Nudged
+        labelZh: 强推云账号或混合闭源锁死
+        shortLabelZh: 强推云账号
+        score: 1
+      - value: cloud-mandatory-wall
+        label: Forced cloud account & sync
+        shortLabel: Cloud Locked
+        labelZh: 强制云端账号登录与云存储
+        shortLabelZh: 强制云锁死
+        score: 0

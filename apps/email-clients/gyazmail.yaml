@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 25 MB veteran native Cocoa client with pure local IMAP/POP3, standard mbox storage, AppleScript, and
+    zero cloud dependencies.
+  summaryZh: 25 MB 老牌独立原生 Cocoa 客户端，纯本地 IMAP/POP3 与标准 mbox 归档，零云端零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: solid-desktop-flow
+    protocol-interop: universal-open-std
+    privacy-ownership: local-first-private

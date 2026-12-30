@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: 49.4 MB closed freemium beginner cleaner for routine macOS caches; zero telemetry SDKs, but heavy
+    footprint for basic preset cleaning.
+  summaryZh: 49.4MB闭源入门级本机缓存清理工具，无遥测但对基础预设清理而言包体偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: preset-blackbox
+    power-workflow: wizard-checklist
+    ecosystem-scope: local-presets-only
+    privacy-autonomy: heavy-or-upsell

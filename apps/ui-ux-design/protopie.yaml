@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Heavy 581 MB Electron prototyper leading in hardware sensors, variables, and multi-device flows,
+    gated by account login and closed .pie.
+  summaryZh: 581MB Electron 交互原型强手，擅长传感器与多设备联动，但需登录且 .pie 文件私有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: web-dom-live-canvas
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: solid-gui-shortcuts
+    format-interop: rich-ecosystem-prop
+    data-autonomy: local-tel-or-auth

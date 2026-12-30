@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Offline 171 MB artist defense utility adding adversarial style cloaks against AI scrapers; local-only
+    post-processor, not a canvas.
+  summaryZh: 171MB纯离线画师防AI抓取加扰工具，完全本地运算零遥测，仅做成品后处理而非绘画编辑软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: specialized-2d-tool
+    precision-scale: narrow-task-fidelity
+    pro-workflow: single-purpose-flow
+    format-interop: partial-or-siloed-io
+    local-autonomy: local-zero-telemetry

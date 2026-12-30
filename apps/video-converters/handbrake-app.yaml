@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: 130.6 MB sandboxed OSS benchmark for VideoToolbox, SVT-AV1, and x265 batch transcoding, but never
+    passes through video losslessly.
+  summaryZh: 130.6MB沙盒开源转码标杆，支持VideoToolbox、SVT-AV1与批处理，但不支持视频流无损直通。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: universal-open
+    offline-autonomy: pure-offline-local

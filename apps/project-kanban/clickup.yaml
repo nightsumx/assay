@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Feature-dense cloud workspace packing Kanban, Gantt, and automations into a 464 MB Electron client
+    with Sentry telemetry and cloud lock-in.
+  summaryZh: 集看板、甘特与自动化于一体的重型云端工作台，464 MB Electron 壳强依赖云端且内置 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-tracked-lockin

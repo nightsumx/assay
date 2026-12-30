@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: Non-profit open SQLite reference manager with unrivaled CSL, browser capture, and Better BibTeX
+    plugins; bulky 449.9 MB Gecko.
+  summaryZh: 非营利开源 SQLite 文献标杆，CSL 与 Better BibTeX 生态无敌，唯 449.9 MB Gecko 偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: cross-platform-local
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: open-standards-hub
+    local-ownership: plain-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: GPL-3.0 Dynamic Island notch hub supporting external displays, timers, lyrics, and stats, at a
+    heavier 50.3 MB unsandboxed footprint.
+  summaryZh: GPL-3.0 开源刘海控制中心，覆盖媒体、计时、监控与外接屏，但 50.3 MB 且未沙盒化略显偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: heavy-resident
+    workflow-control: keyboard-rich
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: oss-zero-telemetry

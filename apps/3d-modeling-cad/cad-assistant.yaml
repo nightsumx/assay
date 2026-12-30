@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: Free 117 MB Qt/OCCT offline viewer and lossless STEP/IGES/glTF converter with zero telemetry,
+    strictly read-only with no CAD modeling tools.
+  summaryZh: 117 MB Qt/OCCT 免费离线看图与 STEP/glTF 无损转换器，零遥测但仅支持只读检视。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    geometry-kernel: specialized-or-cloud
+    modeling-scale: lightweight-or-capped
+    parametric-scripting: manual-gui-basic
+    cad-interop: full-open-interop
+    offline-sovereignty: pure-local-oss

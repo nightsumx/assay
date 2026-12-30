@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 9.2 MB Apache-2.0 menu bar CPU monitor featuring an animated runner sprite; not an
+    animation authoring tool.
+  summaryZh: 被误归类的 9.2 MB 开源菜单栏奔跑猫 CPU 监控小工具，仅展示小图标动画而非创作软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

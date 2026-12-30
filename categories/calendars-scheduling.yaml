@@ -1,6 +1,7 @@
 id: calendars-scheduling
 name: Calendars & Scheduling
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Menu bar calendars, multi-account schedulers, and time-blocking apps.
 capabilities:
   - id: caldav_sync
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory staying resident all day
+expertDimensions:
+  - id: cal-engine
+    label: Calendar Sync Engine
+    shortLabel: Sync Engine
+    labelZh: 日历引擎
+    description: Underlying calendar protocol engine, local store, and desktop runtime architecture.
+    descriptionZh: 底层日历协议引擎、本地存储机制与桌面运行架构。
+    options:
+      - value: direct-native-protocol
+        label: Direct Native / CalDAV Engine
+        shortLabel: Direct Native
+        labelZh: 原生直连或本地协议引擎
+        shortLabelZh: 原生直连
+        score: 3
+      - value: eventkit-companion
+        label: EventKit Companion / Utility
+        shortLabel: EventKit Util
+        labelZh: 系统EventKit轻量挂载
+        shortLabelZh: 系统挂载
+        score: 2
+      - value: cloud-proxy-electron
+        label: Cloud-Proxied Web Engine
+        shortLabel: Cloud Proxy
+        labelZh: 云端中转Electron引擎
+        shortLabelZh: 云端套壳
+        score: 1
+      - value: wrapper-or-offdomain
+        label: WebView Wrapper / Auxiliary
+        shortLabel: Wrapper/Aux
+        labelZh: 网页封装或非日历辅助工具
+        shortLabelZh: 网页/辅助
+        score: 0
+  - id: scheduling-depth
+    label: Scheduling & Scale
+    shortLabel: Sched Depth
+    labelZh: 排程与规模
+    description: Depth of multi-calendar views, RRULE/RSVP fidelity, time-blocking, and heavy-schedule scale.
+    descriptionZh: 多日历视图完整度、重复规则与邀约精度、时间块排程及大日程性能。
+    options:
+      - value: full-pro-scheduler
+        label: Full Pro Calendar & Time-Block
+        shortLabel: Full Pro
+        labelZh: 全功能专业日历与排程
+        shortLabelZh: 全功能排程
+        score: 3
+      - value: focused-planner
+        label: Focused Calendar / Planner
+        shortLabel: Planner
+        labelZh: 轻量日历或时间块规划
+        shortLabelZh: 日历/规划
+        score: 2
+      - value: compact-menubar-or-basic
+        label: Menu Bar / Basic Calendar
+        shortLabel: Menu Bar
+        labelZh: 菜单栏或基础日程视图
+        shortLabelZh: 菜单栏/基础
+        score: 1
+      - value: clock-or-tracker-only
+        label: World Clock / Time Tracker
+        shortLabel: Clock/Tracker
+        labelZh: 世界时钟或工时统计工具
+        shortLabelZh: 时钟/工时
+        score: 0
+  - id: power-workflow
+    label: Keyboard & Quick Flow
+    shortLabel: Quick Flow
+    labelZh: 快捷与自动化
+    description: Keyboard-first navigation, natural-language entry, 1-click meeting join, and automation.
+    descriptionZh: 键盘优先操控、自然语言录入、一键入会与脚本自动化效率。
+    options:
+      - value: keyboard-nlp-mastery
+        label: Keyboard-First + NLP / Script
+        shortLabel: Keys+NLP
+        labelZh: 键盘优先与自然语言/脚本
+        shortLabelZh: 键盘+NLP
+        score: 3
+      - value: fast-capture-command
+        label: Command Bar / Menu Bar Join
+        shortLabel: Cmd+Join
+        labelZh: 全局指令栏或菜单栏一键入会
+        shortLabelZh: 指令/入会
+        score: 2
+      - value: standard-gui-shortcuts
+        label: Standard GUI & Basic NLP
+        shortLabel: Basic GUI
+        labelZh: 常规桌面交互与基础快捷
+        shortLabelZh: 常规快捷
+        score: 1
+      - value: mouse-heavy-limited
+        label: Mouse-Driven / Narrow Utility
+        shortLabel: Mouse-First
+        labelZh: 鼠标操作为主或流程受限
+        shortLabelZh: 鼠标为主
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Ecosystem
+    shortLabel: Protocols
+    labelZh: 协议与生态
+    description: Support for open CalDAV/.ics standards, multi-provider accounts, and task/video ecosystems.
+    descriptionZh: 对开放CalDAV/.ics协议、多服务商账号及任务/会议生态的兼容广度。
+    options:
+      - value: open-caldav-multi
+        label: Open CalDAV + Multi-Provider
+        shortLabel: CalDAV+Multi
+        labelZh: 开放CalDAV与多服务商兼容
+        shortLabelZh: 开放全协议
+        score: 3
+      - value: eventkit-or-multi-eco
+        label: EventKit / Multi-Ecosystem
+        shortLabel: EventKit/Eco
+        labelZh: 系统日历桥接或多生态集成
+        shortLabelZh: 系统/多生态
+        score: 2
+      - value: major-cloud-limited
+        label: Google / O365 Only
+        shortLabel: GCal/O365
+        labelZh: 仅限谷歌或微软云日历
+        shortLabelZh: 仅大厂云
+        score: 1
+      - value: no-cal-protocol
+        label: No Calendar Protocol Sync
+        shortLabel: No Cal Sync
+        labelZh: 无标准日历协议同步能力
+        shortLabelZh: 无日历协议
+        score: 0
+  - id: data-privacy
+    label: Privacy & Local Data
+    shortLabel: Privacy/Local
+    labelZh: 隐私与离线
+    description: Local-first storage, zero mandatory vendor cloud wall, clean exit portability, and telemetry hygiene.
+    descriptionZh: 本地离线存储、无强制厂商云端墙、无损导出与三方遥测洁净度。
+    options:
+      - value: local-zero-telemetry
+        label: Local-First, Zero Telemetry
+        shortLabel: Local & Clean
+        labelZh: 本地离线无账号且零遥测
+        shortLabelZh: 本地零遥测
+        score: 3
+      - value: direct-local-telem
+        label: Direct Local / Some Telemetry
+        shortLabel: Direct+Telem
+        labelZh: 直连本地但含遥测或账号
+        shortLabelZh: 直连含遥测
+        score: 2
+      - value: cloud-account-clean
+        label: Cloud Account, Low Telemetry
+        shortLabel: Cloud+Clean
+        labelZh: 强制云端账号但无三方遥测
+        shortLabelZh: 云端低遥测
+        score: 1
+      - value: cloud-walled-tracked
+        label: Cloud-First + Telemetry SDKs
+        shortLabel: Cloud+Tracked
+        labelZh: 强制云端账号且捆绑遥测
+        shortLabelZh: 云端+遥测
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Ultra-lean 14 MB sandboxed native macOS notch ticker for glanceable stock/crypto prices and alerts,
+    not a serious charting or ledger tool.
+  summaryZh: 仅 14MB 原生沙盒刘海盯盘小工具，适合轻量看价提醒，不具备专业图表或持仓账本能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    market-engine: quote-viewer
+    analytics-scale: basic-snapshot
+    pro-workflow: gui-click
+    ecosystem-interop: single-venue-silo
+    data-sovereignty: local-workspace

@@ -1,6 +1,7 @@
 id: download-managers
 name: Downloads & Torrents
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Multi-thread download accelerators and BitTorrent clients.
 capabilities:
   - id: multi_conn
@@ -21,3 +22,159 @@ metrics:
     unit: MB/s
     direction: higher-is-better
     description: Peak download throughput under load
+expertDimensions:
+  - id: transfer-engine
+    label: Transfer Engine
+    shortLabel: Engine
+    labelZh: 下载内核
+    description: Core transport and segmentation engine powering network transfers.
+    descriptionZh: 驱动网络传输与分片调度的底层下载内核。
+    options:
+      - value: compiled-multi-core
+        label: Compiled Multi-Stream / BT Core
+        shortLabel: Compiled Core
+        labelZh: 编译型多流或BT原生内核
+        shortLabelZh: 编译内核
+        score: 3
+      - value: dedicated-custom-core
+        label: Scripted / Specialized Engine
+        shortLabel: Custom Engine
+        labelZh: 脚本驱动或专用传输引擎
+        shortLabelZh: 专用引擎
+        score: 2
+      - value: js-or-single-target
+        label: JS Swarm / Single-Target Core
+        shortLabel: JS / Niche
+        labelZh: JS流式或单站协议抓取器
+        shortLabelZh: JS/单站
+        score: 1
+      - value: vendor-stub-fetcher
+        label: Vendor-Only Storefront Stub
+        shortLabel: Vendor Stub
+        labelZh: 单一厂商封闭下载安装器
+        shortLabelZh: 厂商专享
+        score: 0
+  - id: throughput-scale
+    label: Throughput & Scale
+    shortLabel: Throughput
+    labelZh: 吞吐与规模
+    description: Ability to saturate fast links, resume huge transfers, and scale concurrent queues.
+    descriptionZh: 跑满高速带宽、大文件断点续传及高并发队列的稳定性上限。
+    options:
+      - value: gigabit-high-scale
+        label: High-Concurrency & Huge Files
+        shortLabel: High-Scale
+        labelZh: 高并发大文件稳跑满速
+        shortLabelZh: 高并发满速
+        score: 3
+      - value: solid-multi-stream
+        label: Solid Multi-Stream & Resume
+        shortLabel: Multi-Stream
+        labelZh: 稳定多线程与断点续传
+        shortLabelZh: 稳定多线程
+        score: 2
+      - value: basic-single-or-stream
+        label: Light Queue / Stream-Only
+        shortLabel: Light / Stream
+        labelZh: 轻量队列或边下边播上限
+        shortLabelZh: 轻量/流式
+        score: 1
+      - value: installer-only
+        label: Opaque Single-Vendor Sync
+        shortLabel: Vendor Sync
+        labelZh: 黑盒厂商同步无速率调优
+        shortLabelZh: 黑盒同步
+        score: 0
+  - id: workflow-automation
+    label: Automation & Control
+    shortLabel: Automation
+    labelZh: 自动化操控
+    description: Browser capture, CLI/RPC scripting, watch folders, and scheduling controls.
+    descriptionZh: 浏览器接管、CLI/RPC 脚本控制、监控目录与定时限速能力。
+    options:
+      - value: full-rpc-cli-browser
+        label: CLI / RPC + Browser / Watch
+        shortLabel: CLI/RPC+Ext
+        labelZh: CLI/RPC与浏览器全接管
+        shortLabelZh: RPC+扩展
+        score: 3
+      - value: browser-and-rules
+        label: Browser Ext + Rules / Schedule
+        shortLabel: Ext + Rules
+        labelZh: 浏览器接管与规则调度
+        shortLabelZh: 扩展+规则
+        score: 2
+      - value: basic-gui-flow
+        label: Basic GUI / Manual Triggers
+        shortLabel: Manual GUI
+        labelZh: 基础图形界面手动操作
+        shortLabelZh: 手动界面
+        score: 1
+      - value: locked-launcher
+        label: One-Click Vendor Launcher
+        shortLabel: Launcher Only
+        labelZh: 单一厂商安装更新启动器
+        shortLabelZh: 仅限安装器
+        score: 0
+  - id: protocol-breadth
+    label: Protocol & Standards
+    shortLabel: Protocols
+    labelZh: 协议兼容性
+    description: Breadth of open transfer protocols supported versus proprietary or single-site walls.
+    descriptionZh: 对开放传输协议的覆盖广度，对比单协议或封闭厂商协议。
+    options:
+      - value: multi-protocol-open
+        label: Multi-Protocol (HTTP+BT+More)
+        shortLabel: HTTP+BT+All
+        labelZh: HTTP/BT等全开放多协议
+        shortLabelZh: 全能多协议
+        score: 3
+      - value: single-open-protocol
+        label: Standard Single Open Protocol
+        shortLabel: Single Open
+        labelZh: 标准单一开放传输协议
+        shortLabelZh: 单开放协议
+        score: 2
+      - value: niche-or-proprietary-net
+        label: Niche / Site-Specific Protocol
+        shortLabel: Site / Niche
+        labelZh: 特定站点或专用网络协议
+        shortLabelZh: 单站/专用
+        score: 1
+      - value: walled-vendor-portal
+        label: Walled Vendor Portal Only
+        shortLabel: Vendor Walled
+        labelZh: 仅限单一厂商封闭服务
+        shortLabelZh: 厂商围墙
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与自主
+    description: Open-source auditability, zero telemetry SDKs, and freedom from vendor login walls.
+    descriptionZh: 开源可审计性、零遥测 SDK 与免账号完全本地自主控制。
+    options:
+      - value: oss-zero-tel-local
+        label: OSS, Zero Telemetry, No Login
+        shortLabel: OSS Clean
+        labelZh: 开源零遥测且免账号
+        shortLabelZh: 开源纯净
+        score: 3
+      - value: closed-local-clean
+        label: Closed-Source, Local, No Tel
+        shortLabel: Local Clean
+        labelZh: 闭源但纯本地且零遥测
+        shortLabelZh: 闭源纯净
+        score: 2
+      - value: account-gated-service
+        label: Account-Gated, No Tel SDKs
+        shortLabel: Login Gated
+        labelZh: 需登录账号但无遥测SDK
+        shortLabelZh: 需登账号
+        score: 1
+      - value: account-and-telemetry
+        label: Mandatory Account + Telemetry
+        shortLabel: Login + Tel
+        labelZh: 强制账号且内置遥测SDK
+        shortLabelZh: 账号+遥测
+        score: 0

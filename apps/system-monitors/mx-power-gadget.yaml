@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 8.7 MB native Apple Silicon power and cluster-frequency profiler with zero telemetry and CSV export,
+    though read-only with no menu bar.
+  summaryZh: 8.7 MB 原生零遥测 M 芯片功耗与频率分析器，支持 CSV 日志导出，但仅独立窗口只读监控。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-readonly
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: passive-viewer
+    interoperability: csv-or-cli-interchange
+    privacy-autonomy: local-zero-telemetry

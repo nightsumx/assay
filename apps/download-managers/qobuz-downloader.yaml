@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 277.9 MB Flutter companion with Sentry telemetry solely for DRM-free Qobuz store hi-res audio
+    purchases; requires Qobuz login.
+  summaryZh: 277.9 MB Flutter 客户端含 Sentry 遥测，仅限下载 Qobuz 已购无损专辑，需账号登录。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    transfer-engine: vendor-stub-fetcher
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: walled-vendor-portal
+    privacy-autonomy: account-and-telemetry

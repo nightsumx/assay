@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: Miscategorized 321 MB AGPL-3.0 Electron cloud file-sync client for Twake/Cozy Drive with Sentry
+    telemetry; not a social feed client.
+  summaryZh: 归类错位：实为 321 MB Electron 网盘同步端（Twake/Cozy Drive）且含 Sentry 遥测，非社交端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

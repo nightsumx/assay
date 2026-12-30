@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: MIT open-source GUI for browsing and restoring encrypted Restic repos across local, S3, and B2;
+    relies on CLI to run backups.
+  summaryZh: MIT 开源 Restic 加密仓库图形恢复浏览器，通吃本地与 S3/B2，但创建与定时备份仍需 CLI。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: clone-or-restore
+    automation-cli: manual-gui
+    destinations-format: multi-cloud-open
+    ownership-privacy: local-e2ee-clean

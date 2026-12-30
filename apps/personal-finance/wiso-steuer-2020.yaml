@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 939.5 MB Qt legacy German tax suite for the 2020 filing year; proprietary format and Buhl activation,
+    useful only for old amendments.
+  summaryZh: 940 MB Qt 德国 2020 财年过期报税软件，专有格式且需 Buhl 激活，仅适合补报旧账。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: basic-legacy
+    workflow-automation: manual-legacy
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

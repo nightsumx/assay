@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: MIT/Scratch Foundation's offline 654 MB Electron block-coding environment using open .sb3 files, zero
+    accounts, and rich extensions.
+  summaryZh: MIT 出品的 654 MB Electron 图形化编程学习环境，开放 .sb3 格式且纯离线零遥测，但桌面包体偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: open-std-rich-eco
+    local-autonomy: pure-local-clean

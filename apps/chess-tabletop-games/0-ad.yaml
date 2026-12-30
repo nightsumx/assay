@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Open-source C++ Pyrogenesis 3D historical RTS with mod tools and zero telemetry, weighed down by a
+    3.55 GB bundle and late-game lag.
+  summaryZh: 开源 Pyrogenesis 3D 历史即时战略，模组完善零遥测，但 3.55 GB 体积庞大且后期易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: heavy-or-classic
+    controls-craft: solid-controls
+    mod-standards: rich-open-eco
+    offline-ownership: foss-zero-tel

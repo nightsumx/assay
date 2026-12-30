@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: 33.2 MB sunburst disk analyzer with largest-files view and staging zone; zero telemetry but pushed
+    via Nektony freemium upsells.
+  summaryZh: 33.2MB旭日图磁盘分析器，带大文件排行与暂存删功能；零遥测但受制于Nektony商业促购。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: verifiable-preview
+    power-workflow: pro-drilldown
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: heavy-or-upsell

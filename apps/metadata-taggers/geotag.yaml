@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: Clean 32 MB native sandboxed ExifTool wrapper for map-based GPS geotagging across JPEG/RAW; free,
+    zero telemetry, GPS-only.
+  summaryZh: 32 MB 原生沙盒版 ExifTool 地图定位打标工具，免费零遥测且支持 RAW，但专注 GPS 不做通用标签。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tag-engine: bridge-or-nfo
+    batch-scale: folder-batch
+    automation-craft: basic-bulk
+    format-standards: domain-standard
+    local-autonomy: free-offline-clean

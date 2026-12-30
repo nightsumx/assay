@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: true
   ocr_text: true
+expert:
+  summary: 116.7 MB AGPL-3.0 OSS JVM workhorse for lossless batch split, merge, and rotate with zero telemetry;
+    no reader, markup, or OCR.
+  summaryZh: 116.7 MB AGPL 开源零遥测页面拆分合并老牌主力，结构保真稳定，但不带 PDF 阅读器、批注或 OCR。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    pdf-engine: jvm-qt-pipeline
+    fidelity-depth: single-domain
+    batch-automation: fast-gui-batch
+    standards-interop: standard-pdf
+    privacy-autonomy: airgap-clean

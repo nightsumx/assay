@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: true
+expert:
+  summary: Open-source Rust/GPUI workspace for orchestrating parallel CLI AI coding agents; misclassified via
+    name match, not a site builder.
+  summaryZh: 开源 Rust/GPUI 多 AI 编码代理工作台，因名称误入本分类，并非静态建站或博客工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    authoring-engine: not-site-engine
+    output-fidelity: no-web-output
+    power-workflow: no-publishing-flow
+    standards-interop: hosted-lockin-or-na
+    data-ownership: cloud-locked-or-na

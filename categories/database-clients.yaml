@@ -1,6 +1,7 @@
 id: database-clients
 name: Database GUIs
 domain: Dev & Code
+deepBenchmarked: true
 tagline: PostgreSQL, MySQL, SQLite, MongoDB, and Redis desktop clients.
 capabilities:
   - id: multi_engine
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to display 10,000 rows
+expertDimensions:
+  - id: driver-arch
+    label: Driver & Client Core
+    shortLabel: Driver Core
+    labelZh: 驱动与内核
+    description: Wire-protocol drivers and desktop runtime versus JDBC, JS/Electron wrappers, or server daemons.
+    descriptionZh: 原生协议驱动与客户端内核，区别于 JDBC 虚拟机、JS 包装壳或服务端后台。
+    options:
+      - value: native-wire
+        label: Direct Native Wire Driver
+        shortLabel: Native Wire
+        labelZh: 原生 C/Rust 协议直连
+        shortLabelZh: 原生直连
+        score: 3
+      - value: jvm-jdbc
+        label: JVM / JDBC Driver Runtime
+        shortLabel: JVM / JDBC
+        labelZh: JVM 与 JDBC 驱动层
+        shortLabelZh: JVM驱动
+        score: 2
+      - value: js-web-runtime
+        label: Electron / JS or Web Proxy
+        shortLabel: JS / Web
+        labelZh: JS 驱动或本地 Web 后端
+        shortLabelZh: JS/Web
+        score: 1
+      - value: server-or-nonclient
+        label: Server Daemon / Off-Domain
+        shortLabel: Non-Client
+        labelZh: 服务端进程或非数据库客户端
+        shortLabelZh: 非客户端
+        score: 0
+  - id: grid-scale
+    label: Large Result & Memory
+    shortLabel: Result Scale
+    labelZh: 大数据与内存
+    description: Cursor streaming, virtualized grid responsiveness, and memory footprint on large tables or keyspaces.
+    descriptionZh: 游标流式拉取、虚拟化表格流畅度与大表或海量键下的内存控制能力。
+    options:
+      - value: streaming-lean
+        label: Streaming Cursor & Low RAM
+        shortLabel: Lean Stream
+        labelZh: 流式游标且低内存占用
+        shortLabelZh: 流式低占
+        score: 3
+      - value: paged-heavy
+        label: Paged Grid, Heavy Runtime
+        shortLabel: Paged Heavy
+        labelZh: 支持分页但运行时偏重
+        shortLabelZh: 分页偏重
+        score: 2
+      - value: basic-buffer
+        label: Small-Query / Web-Bound UI
+        shortLabel: Small / Web
+        labelZh: 仅适小查询或 Web 瓶颈
+        shortLabelZh: 小查询级
+        score: 1
+      - value: unsuited-client
+        label: Server Footprint / N/A
+        shortLabel: Server / N/A
+        labelZh: 服务端巨型占用或不适用
+        shortLabelZh: 不适用
+        score: 0
+  - id: sql-workflow
+    label: Query & Editing Craft
+    shortLabel: Workflow
+    labelZh: 查询与编辑流
+    description: Autocomplete, safe inline edits with SQL preview, explain plans, ERD, and keyboard-first speed.
+    descriptionZh: 语法补全、带 SQL 预览的安全内联编辑、执行计划、ER 图与快捷键操控。
+    options:
+      - value: pro-craft
+        label: Safe Diff Edit, Plans & Tools
+        shortLabel: Pro DB Craft
+        labelZh: 预览编辑、计划与专业工具
+        shortLabelZh: 专业工作流
+        score: 3
+      - value: solid-workbench
+        label: Autocomplete & Inline Edit
+        shortLabel: Solid Editor
+        labelZh: 语法补全与常规内联编辑
+        shortLabelZh: 标准编辑
+        score: 2
+      - value: basic-browser
+        label: Basic Query or Table Viewer
+        shortLabel: Basic Viewer
+        labelZh: 基础查表或简易查询器
+        shortLabelZh: 基础查询
+        score: 1
+      - value: none-or-offdomain
+        label: Admin Console / Off-Domain
+        shortLabel: Non-Workflow
+        labelZh: 仅服务端后台或非查询工具
+        shortLabelZh: 无查询流
+        score: 0
+  - id: engine-breadth
+    label: Engines & Protocols
+    shortLabel: Engines
+    labelZh: 引擎与协议
+    description: Database engine coverage, SSH/TLS/IAM auth, standard CSV/JSON/SQL export, and plugin or CLI ecosystem.
+    descriptionZh: 支持的数据库引擎范围、SSH/TLS/云鉴权、标准导入导出与扩展生态。
+    options:
+      - value: polyglot-pro
+        label: Multi-Engine + SSH/IAM/Ext
+        shortLabel: Polyglot Pro
+        labelZh: 多引擎与完整鉴权扩展
+        shortLabelZh: 多引擎全栈
+        score: 3
+      - value: multi-capped
+        label: Multi-DB (Capped or Basic)
+        shortLabel: Multi-DB Cap
+        labelZh: 多引擎但版本或功能受限
+        shortLabelZh: 多引擎受限
+        score: 2
+      - value: single-specialist
+        label: Single-Engine Specialist
+        shortLabel: Single DB
+        labelZh: 单数据库专精与完整协议
+        shortLabelZh: 单引擎专精
+        score: 1
+      - value: locked-or-na
+        label: Single Server / Off-Domain
+        shortLabel: Locked / N/A
+        labelZh: 单服务端绑定或非数据库
+        shortLabelZh: 绑定/无关
+        score: 0
+  - id: local-autonomy
+    label: Offline & Privacy
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Local-first connection storage, zero embedded telemetry SDKs, and offline use without an account wall.
+    descriptionZh: 本地存储连接配置、零内置遥测 SDK 与免账号完全离线可用性。
+    options:
+      - value: pure-local
+        label: 100% Offline, No Account/Tel
+        shortLabel: Pure Local
+        labelZh: 纯本地免账号且零遥测
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: local-commercial-gate
+        label: Local State, License/Tier Gate
+        shortLabel: License Gate
+        labelZh: 本地存储但有授权或限额
+        shortLabelZh: 本地含限额
+        score: 2
+      - value: telemetry-or-cloud-acct
+        label: Telemetry SDK or Cloud Sync
+        shortLabel: Tel / Cloud
+        labelZh: 含遥测 SDK 或强绑云端
+        shortLabelZh: 含遥测/云
+        score: 1
+      - value: mandatory-external
+        label: Server/External Account Lock
+        shortLabel: External Lock
+        labelZh: 强绑服务端或外部政务账号
+        shortLabelZh: 强绑外部
+        score: 0

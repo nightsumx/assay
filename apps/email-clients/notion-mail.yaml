@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 258 MB Electron client layering Notion views and AI over Gmail; requires a Notion account with no
+    generic IMAP or offline vault.
+  summaryZh: 258 MB Electron 端，为 Gmail 叠加 Notion 视图与 AI，强制登录且无通用 IMAP。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: cloud-relay-proxy
+    mailbox-scale: online-or-bloated
+    triage-workflow: solid-desktop-flow
+    protocol-interop: single-provider-locked
+    privacy-ownership: cloud-relay-or-tracked

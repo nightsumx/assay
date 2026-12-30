@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Off-domain 649.3 MB Electron remote workspace for AI coding agents bundling PostHog telemetry;
+    unrelated to e-book or comic reading.
+  summaryZh: 跨类误入的 649.3 MB Electron AI 编程代理远控工作台，内含 PostHog 遥测，与书漫无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: account-cloud-gated

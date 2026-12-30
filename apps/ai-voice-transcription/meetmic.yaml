@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 242 MB native Swift transcriber for dictation, files, and bot-free meetings with diarization,
+    shipping Sentry and TelemetryDeck.
+  summaryZh: 242 MB 原生转写，覆盖听写、文件与无 Bot 会议分轨，但内嵌 Sentry/TelemetryDeck。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asr-engine: local-whisper-cpp
+    capture-scale: dictation-meetings-diarize
+    workflow-craft: context-modes-vocab
+    open-interop: open-models-basic-io
+    privacy-autonomy: local-with-telemetry-or-opt-cloud

@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: true
   pgp_smime: true
+expert:
+  summary: 251 MB AGPL-3.0 Rust and Slint native client supporting IMAP, POP3, JMAP, calendar, and contacts
+    locally with zero telemetry.
+  summaryZh: 251 MB AGPL 开源 Rust+Slint 客户端，零 WebView 原生渲染，支持全协议离线与零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: solid-desktop-flow
+    protocol-interop: universal-open-std
+    privacy-ownership: local-first-private

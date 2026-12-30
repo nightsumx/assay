@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Tiny 6.5 MB native menu bar TOTP client with global autofill hotkeys and local API, lacking formal
+    audits or hardware key isolation.
+  summaryZh: 6.5 MB 原生菜单栏 TOTP 工具，带全局快捷键与本地接口，但未经审计且无硬件隔离。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: basic-utility-crypto
+    scale-efficiency: capable-midweight
+    power-workflow: fast-gui-ergonomics
+    crypto-standards: open-rfc-interop
+    privacy-autonomy: airgap-zero-tel

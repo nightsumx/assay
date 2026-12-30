@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: 2.1 GB full Couchbase database server daemon with a web admin console, not a standalone multi-DB
+    desktop GUI client.
+  summaryZh: 2.1 GB 的 Couchbase 完整服务端及网页后台，并非独立的桌面数据库客户端。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    driver-arch: server-or-nonclient
+    grid-scale: unsuited-client
+    sql-workflow: none-or-offdomain
+    engine-breadth: locked-or-na
+    local-autonomy: mandatory-external

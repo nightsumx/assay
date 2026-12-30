@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: true
   no_logs: true
+expert:
+  summary: 18.1 MB GPL-3.0 native NetworkExtension client for BYO WireGuard and OpenVPN with zero telemetry and
+    on-demand rules.
+  summaryZh: 18.1 MB GPL-3.0 零遥测原生客户端，支持自导入 WireGuard/OpenVPN 与按需自动化，行业标杆。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: modern-wg-mesh
+    perf-footprint: lean-high-speed
+    power-workflow: pro-routing-scripts
+    open-standards: byo-open-configs
+    privacy-autonomy: oss-zero-telemetry

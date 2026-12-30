@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Lean 115 MB native macOS client streaming Steam/Epic/Xbox games from the cloud, but requires paid sub
+    and constant internet.
+  summaryZh: 115MB 轻量原生云游戏客户端，支持串流多家 PC 游戏库，但强依赖付费订阅与在线网络。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: remote-video-stream
+    memory-launch-perf: lean-clean-exit
+    power-workflow: basic-launch-only
+    ecosystem-interop: broad-single-open
+    offline-ownership: no-offline-play

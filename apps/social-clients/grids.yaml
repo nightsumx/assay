@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: 191 MB Qt desktop Instagram client with multi-account views, DMs, and zero telemetry, constrained by
+    Instagram's closed private API.
+  summaryZh: 191 MB Qt 第三方 Instagram 客户端，支持多账号与网格私信且零遥测，但受制于封闭私有接口。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    client-engine: cross-platform-api
+    feed-throughput: smooth-multi-feed
+    power-workflow: shortcuts-multi-acct
+    protocol-openness: proprietary-silo
+    data-sovereignty: walled-or-telemetry

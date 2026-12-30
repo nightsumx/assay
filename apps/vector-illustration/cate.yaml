@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Off-domain 1 GB Electron spatial canvas IDE for AI coding agents and git worktrees; ships Sentry and
+    lacks graphic design tools.
+  summaryZh: 错分品类的1GB空间画布AI编程IDE，面向多代理与Worktree，含Sentry且非绘图工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-with-nags-tel

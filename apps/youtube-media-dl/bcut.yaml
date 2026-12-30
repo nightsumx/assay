@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 301.4 MB sandboxed Qt video editor by Bilibili for creator uploads; off-domain here with zero online
+    video downloading capability.
+  summaryZh: 301.4MB B站官方Qt视频剪辑工具（必剪），属跨品类误入且不具备网页视频下载功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: walled-platform
+    local-autonomy: tel-or-platform-lock

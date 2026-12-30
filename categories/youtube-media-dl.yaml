@@ -1,6 +1,7 @@
 id: youtube-media-dl
 name: Video Downloaders
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: YouTube, bilibili, HLS, and online media downloaders.
 capabilities:
   - id: yt_dlp_core
@@ -21,3 +22,159 @@ metrics:
     unit: x
     direction: higher-is-better
     description: Post-download container remux speed
+expertDimensions:
+  - id: extractor-engine
+    label: Extraction Engine
+    shortLabel: Extractor
+    labelZh: 解析引擎
+    description: How media streams are extracted across sites, adaptive manifests, and site breakage.
+    descriptionZh: 解析视频流、自适应分片与应对站点改版的核心机制。
+    options:
+      - value: ytdlp-hybrid
+        label: yt-dlp / Hybrid Stream Engine
+        shortLabel: yt-dlp/Hybrid
+        labelZh: yt-dlp与混合流解析引擎
+        shortLabelZh: 多核抓流
+        score: 3
+      - value: proprietary-multi
+        label: Proprietary Multi-Site Engine
+        shortLabel: Proprietary
+        labelZh: 闭源多站点自研解析
+        shortLabelZh: 闭源多站
+        score: 2
+      - value: single-site-dl
+        label: Single-Site Extractor Only
+        shortLabel: Single-Site
+        labelZh: 仅支持单一站点解析
+        shortLabelZh: 单站解析
+        score: 1
+      - value: player-non-dl
+        label: Player / Editor (No DL Engine)
+        shortLabel: Non-DL App
+        labelZh: 播放器或剪辑器无下载内核
+        shortLabelZh: 非下载核
+        score: 0
+  - id: media-fidelity
+    label: Quality & Remux
+    shortLabel: Fidelity
+    labelZh: 画质与封装
+    description: Maximum stream resolution, lossless FFmpeg remuxing, and subtitle/metadata preservation.
+    descriptionZh: 最高分辨率支持、无损混流封装及字幕与元数据保留能力。
+    options:
+      - value: lossless-4k-subs
+        label: 4K/8K HDR Remux + Subs/Meta
+        shortLabel: 4K+HDR+Subs
+        labelZh: 4K/8K无损混流含字幕
+        shortLabelZh: 4K无损
+        score: 3
+      - value: hd-4k-basic
+        label: 4K/HD Video (Basic Remux/Subs)
+        shortLabel: 4K Basic
+        labelZh: 支持4K视频但字幕封装较弱
+        shortLabelZh: 4K基础
+        score: 2
+      - value: audio-or-sd-only
+        label: Audio-Only or Basic Stream Save
+        shortLabel: Audio / Basic
+        labelZh: 仅音频提取或基础单流保存
+        shortLabelZh: 纯音/基础
+        score: 1
+      - value: stream-only-none
+        label: No Standard Media File Download
+        shortLabel: No File DL
+        labelZh: 不支持标准媒体文件本地下载
+        shortLabelZh: 无文件下载
+        score: 0
+  - id: batch-workflow
+    label: Batch & Power Workflow
+    shortLabel: Workflow
+    labelZh: 批量与自动化
+    description: Playlist/channel batching, browser handoff, custom flags, automation, and quota friction.
+    descriptionZh: 播放列表批量队列、浏览器联动、自定义参数自动化与配额限制。
+    options:
+      - value: full-batch-auto
+        label: Batch, Automation & No Quotas
+        shortLabel: Batch+Auto
+        labelZh: 批量队列含自动化且无配额墙
+        shortLabelZh: 批量自动化
+        score: 3
+      - value: gui-batch-capped
+        label: Playlist Queue (Paywall/Basic)
+        shortLabel: Batch (Capped)
+        labelZh: 支持列表批量但含付费配额墙
+        shortLabelZh: 批量有配额
+        score: 2
+      - value: single-url-manual
+        label: Manual Single-URL / Heavy Nag
+        shortLabel: Manual / Nag
+        labelZh: 偏手动单条操作或强弹窗导流
+        shortLabelZh: 手动单条
+        score: 1
+      - value: no-dl-workflow
+        label: No Downloader Batch Workflow
+        shortLabel: No DL Flow
+        labelZh: 无视频下载队列与批量工作流
+        shortLabelZh: 无下载流
+        score: 0
+  - id: site-codec-breadth
+    label: Sites & Open Formats
+    shortLabel: Sites/Codecs
+    labelZh: 站点与格式
+    description: Breadth of supported sites, HLS/DASH streams, and open containers/codecs (MKV, WebM, AV1).
+    descriptionZh: 支持的网站广度、HLS/DASH流协议及开放容器与编码格式兼容性。
+    options:
+      - value: thousand-sites-open
+        label: 1000+ Sites, HLS & Open Codecs
+        shortLabel: 1000+ & Open
+        labelZh: 千站支持含HLS及开放编码
+        shortLabelZh: 千站全格式
+        score: 3
+      - value: multi-site-common
+        label: Multi-Site & Mainstream Formats
+        shortLabel: Multi-Site
+        labelZh: 多主流站点与常见音视频格式
+        shortLabelZh: 多站主流
+        score: 2
+      - value: yt-or-audio-narrow
+        label: Single-Site or Audio-Only Scope
+        shortLabel: Narrow Scope
+        labelZh: 仅单站视频或纯音频格式输出
+        shortLabelZh: 单站/纯音
+        score: 1
+      - value: walled-platform
+        label: Walled Platform / Closed Scope
+        shortLabel: Walled
+        labelZh: 单一平台生态或封闭格式限制
+        shortLabelZh: 平台封闭
+        score: 0
+  - id: local-autonomy
+    label: Privacy & Ownership
+    shortLabel: Ownership
+    labelZh: 隐私与归属
+    description: Plain local media output, sandboxing/openness, zero telemetry, and account-free offline exit.
+    descriptionZh: 本地标准文件归属、开源或沙盒隔离、零遥测及无账号离线自主权。
+    options:
+      - value: plain-sandbox-or-oss
+        label: Plain Files + OSS or Sandboxed
+        shortLabel: OSS/Sandboxed
+        labelZh: 本地标准文件且开源或系统沙盒
+        shortLabelZh: 开源/沙盒
+        score: 3
+      - value: plain-unsandboxed
+        label: Plain Files (Unsandboxed Binary)
+        shortLabel: Plain Local
+        labelZh: 本地标准文件但闭源未沙盒
+        shortLabelZh: 本地闭源
+        score: 2
+      - value: stream-no-archive
+        label: Stream-Only (No Local Archive)
+        shortLabel: Stream Only
+        labelZh: 仅在线流播无本地标准文件归属
+        shortLabelZh: 仅在线播
+        score: 1
+      - value: tel-or-platform-lock
+        label: Telemetry SDK or Platform Lock
+        shortLabel: Tel / Locked
+        labelZh: 含遥测或平台封闭绑定
+        shortLabelZh: 遥测/封闭
+        score: 0

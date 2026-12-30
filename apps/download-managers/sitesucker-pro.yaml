@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 7.4 MB sandboxed native recursive site archiver with WebKit JS rendering and regex filters;
+    specialized for full-site HTML mirroring.
+  summaryZh: 7.4 MB 沙盒原生整站镜像工具，支持 WebKit 渲染动态网页与正则过滤，专攻网站归档而非通用下载。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: dedicated-custom-core
+    throughput-scale: solid-multi-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: closed-local-clean

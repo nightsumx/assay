@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 445.5 MB native commercial suite covering text edits, OCR, forms, and conversion, weighed down by
+    Firebase/GA tracking and paywalls.
+  summaryZh: 445.5 MB 原生全功能商业套件，覆盖正文编辑、OCR 与表单转换，但体量偏大、含 Firebase 遥测且付费墙重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: full-pro-edit
+    batch-automation: gui-manual
+    standards-interop: iso-full-spec
+    privacy-autonomy: local-light-tel

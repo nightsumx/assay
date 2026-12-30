@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: true
   offline_local: true
+expert:
+  summary: 19 MB open-source native SVG vector editor and animator with zero telemetry; not a raster image
+    optimizer or batch tool.
+  summaryZh: 19MB 开源原生 SVG 矢量图与动画编辑器，零遥测沙盒运行，但并非位图压缩或批量转换工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: narrow-format-subset
+    offline-privacy: local-zero-telemetry

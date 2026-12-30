@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: 216 MB native zero-knowledge E2EE cloud drive with virtual mount, granular DRM, and zero telemetry
+    SDKs, at steep enterprise pricing.
+  summaryZh: 216 MB 原生零知识加密网盘，支持虚拟盘与企业权限控管且零遥测，但价格偏高。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: steady-mainstream
+    power-controls: selective-gui
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: e2ee-or-byo-cloud

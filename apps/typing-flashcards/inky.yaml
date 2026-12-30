@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Open-source interactive fiction IDE for plain-text .ink scripts with live preview, weighed down by a
+    bloated 815 MB Electron shell.
+  summaryZh: 开源互动叙事语言 ink 编辑器，纯文本文件且支持实时预览与 JSON 导出，但 815 MB Electron 过于臃肿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: pure-local-clean

@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: MacPaw's 261 MB Catalyst VPN offers one-click WireGuard shortcuts, but bundles Sentry, requires
+    login, and locks you to its fleet.
+  summaryZh: MacPaw 出品 261 MB Catalyst 消费级 VPN，一键 WireGuard 但内嵌 Sentry 且锁定账号节点。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: standard-wg-multi
+    perf-footprint: heavy-suite-wrapper
+    power-workflow: consumer-toggles
+    open-standards: vendor-walled-vpn
+    privacy-autonomy: closed-account-tel

@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Automated AES-256/GPG incremental backup engine with full CLI and broad cloud targets, carrying a 242
+    MB .NET runtime.
+  summaryZh: 支持 AES-256/GPG 的增量加密备份引擎，命令行与存储后端丰富，但 .NET 包体 242 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: capable-midweight
+    power-workflow: system-cli-pro
+    crypto-standards: documented-open-spec
+    privacy-autonomy: airgap-zero-tel

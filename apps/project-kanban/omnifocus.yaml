@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Best-in-class 101 MB native sandboxed GTD task engine with Omni Automation JS and offline autonomy,
+    but lacks Kanban boards and team Gantt.
+  summaryZh: 101 MB 原生沙盒 GTD 标杆，脚本与离线体验顶级，但在本品类中缺乏看板与团队甘特排期。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: task-kanban-basic
+    scale-responsiveness: native-high-scale
+    power-workflow: native-scriptable
+    interoperability: limited-connectors
+    data-ownership: local-first-autonomous

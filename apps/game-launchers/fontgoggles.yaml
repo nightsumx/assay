@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: Open-source native font viewer (219 MB) by Just van Rossum; miscategorized here with zero game
+    launching or mod features.
+  summaryZh: 219MB 开源字体预览工具，误归入游戏启动器分类，不具备任何游戏启动或模组能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    runtime-engine: non-launcher-utility
+    memory-launch-perf: ad-bloated-or-unfit
+    power-workflow: locked-or-irrelevant
+    ecosystem-interop: strictly-closed-or-none
+    offline-ownership: no-offline-play

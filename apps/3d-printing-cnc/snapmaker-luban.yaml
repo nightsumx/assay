@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Electron 3-in-1 tool (391.1 MB) combining legacy CuraEngine, basic laser, and CNC relief for
+    Snapmaker rigs; bundles Sentry SDK.
+  summaryZh: Snapmaker 三合一 Electron 工具（391.1 MB），集旧版切片与基础激光/CNC，性能偏弱且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: dated-or-basic
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: offline-with-telemetry

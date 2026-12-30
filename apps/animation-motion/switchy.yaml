@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 22 MB native utility handing off Apple Magic peripherals over LAN; no animation or
+    motion design features.
+  summaryZh: 被误归类的 22 MB 原生局域网蓝牙外设切换工具，零遥测，完全不具备动画创作能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: closed-local-offline

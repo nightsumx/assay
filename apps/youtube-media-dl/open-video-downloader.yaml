@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: true
   batch_playlist: true
+expert:
+  summary: 14.5 MB AGPL Tauri GUI over yt-dlp and FFmpeg with 4K remuxing and playlists; lacks Downie-style
+    authenticated page sniffing.
+  summaryZh: 仅14.5MB的AGPL开源yt-dlp客户端，支持4K无损混流与批量列表，缺内置抓流浏览器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    extractor-engine: ytdlp-hybrid
+    media-fidelity: lossless-4k-subs
+    batch-workflow: full-batch-auto
+    site-codec-breadth: thousand-sites-open
+    local-autonomy: plain-sandbox-or-oss

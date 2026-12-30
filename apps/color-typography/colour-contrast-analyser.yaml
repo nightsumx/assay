@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: Authoritative GPL-3.0 WCAG 2.1 AA/AAA and color-blindness checker with zero telemetry, bloated to
+    443.6 MB by Electron.
+  summaryZh: 权威 GPL-3.0 开源 WCAG 对比度与色盲模拟工具，零遥测但 Electron 打包重达 443.6MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    color-type-engine: heavy-web-shell
+    precision-scale: solid-production
+    workflow-automation: manual-basic
+    format-interop: standard-interop
+    local-privacy: pure-local-zero-tel

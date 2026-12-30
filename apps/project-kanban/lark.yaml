@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Global edition of Feishu delivering flexible Base Kanban/timeline workflows and bots inside a heavy
+    2.0 GB cloud-first desktop bundle.
+  summaryZh: 飞书海外版，多维表看板与工作流能力扎实，但 2.0 GB 客户端沉重且强绑定云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-partial-offline

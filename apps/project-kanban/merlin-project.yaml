@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Sandboxed 130 MB native macOS powerhouse combining CPM, EVM, Kanban, AppleScript automation, and full
+    MS Project round-trip offline.
+  summaryZh: 130 MB 原生沙盒 macOS 排期旗舰，兼具关键路径、看板、AppleScript 与 MS Project 无损互通。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: cpm-resource
+    scale-responsiveness: native-high-scale
+    power-workflow: native-scriptable
+    interoperability: open-pm-standards
+    data-ownership: local-first-autonomous

@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Open-source zero-telemetry desktop client for Navidrome/Subsonic servers featuring local index, LUFS
+    normalization, EQ, offline cache, and Orbit sync.
+  summaryZh: 零遥测开源 Navidrome/Subsonic 客户端，具备本地索引、LUFS 响度均衡、离线缓存与同步听歌。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: solid-eq-lossless
+    library-workflow: polished-daily
+    formats-protocols: open-lossless-standard
+    offline-autonomy: local-or-selfhosted-caveat

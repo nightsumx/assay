@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Customizable 552 MB Electron HK/US broker terminal with clean OpenAPI hooks, but cloud-locked and
+    ships Sentry telemetry.
+  summaryZh: 552MB Electron 港美股券商端，布局可定制且带 OpenAPI，但强绑云端并含 Sentry 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: tracked-locked

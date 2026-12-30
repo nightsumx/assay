@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Native 139 MB dual-pane commander with broad SFTP/S3/cloud/MTP mounts and built-in terminal, gated
+    behind a commercial Pro Pack.
+  summaryZh: 139 MB 原生双栏管理器，支持多协议远程与 MTP 挂载并带内置终端，核心协议需买 Pro。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: solid-daily-scale
+    power-workflow: shortcuts-or-batch
+    interop-vfs: full-remote-vfs
+    privacy-ownership: closed-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 11.6 MB native macOS visual editor for plain-text Markdown and LaTeX tabular files; crisp craft but
+    single-purpose scope.
+  summaryZh: 11.6 MB 原生纯文本表格编辑器，直改 Markdown 与 LaTeX 表格，轻巧精致但功能单一。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: snippet-or-throttled
+    academic-workflow: basic-manual-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

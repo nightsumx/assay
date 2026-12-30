@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: 442 MB Electron cloud IAM session manager for AWS/Azure CLI creds, not a web password vault, and
+    ships PostHog analytics telemetry.
+  summaryZh: 面向 AWS/Azure 临时云会话的 442 MB Electron 工具，非网页密码库且内置 PostHog 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: opaque-or-stalled
+    autofill-auth-fidelity: no-web-autofill
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: custom-broad-interop
+    vault-sovereignty: telemetry-or-locked

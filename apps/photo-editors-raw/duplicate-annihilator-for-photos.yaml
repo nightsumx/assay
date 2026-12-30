@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 1.5 MB native single-purpose Apple Photos duplicate detector; lightweight offline helper with zero
+    editing or RAW tools.
+  summaryZh: 1.5MB原生Apple照片查重小工具，离线纯净但仅做去重扫描，无任何修图功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: no-imaging-scale
+    workflow-batch: basic-photo-util
+    standards-interop: narrow-vendor-format
+    local-autonomy: local-zero-telemetry

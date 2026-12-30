@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Miscategorized 696 MB JVM Minecraft client and mod launcher matched by name; provides zero DAW or
+    audio editing functionality.
+  summaryZh: 误归类的 696 MB JVM Minecraft 游戏启动器（因名称含 daw 混入），无任何音频编辑或 DAW 功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: no-audio-dsp
+    session-scale: non-audio-scope
+    workflow-automation: no-audio-workflow
+    plugins-standards: no-audio-standards
+    ownership-autonomy: cloud-first-lockin

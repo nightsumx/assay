@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: true
   pgp_smime: true
+expert:
+  summary: 143 MB sandboxed Swift client connecting directly to IMAP and major providers with tracker blocking
+    and optional local AI.
+  summaryZh: 143 MB 原生 Swift 沙盒客户端，直连多协议无云端代理，默认拦截追踪像素并支持本地或 BYOK AI。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: solid-desktop-flow
+    protocol-interop: universal-open-std
+    privacy-ownership: local-first-private

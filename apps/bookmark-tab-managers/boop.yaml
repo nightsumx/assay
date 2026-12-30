@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: "Off-domain: 13.1 MB MIT sandboxed Swift developer text scratchpad with JS scripts; provides no
+    bookmark or URL routing features."
+  summaryZh: 非本领域：13.1 MB MIT 开源开发者文本脚本草稿本，零遥测纯本地，不含书签或链接路由。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-clean-portable

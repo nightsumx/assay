@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 279.3 MB Electron icon manager exporting SVG, React, and icon fonts with zero telemetry; requires a
+    Nucleo account to log in.
+  summaryZh: 279.3MB Electron 图标管理器，支持 SVG 与代码导出且零遥测，但需登录 Nucleo 账号。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: heavy-web-shell
+    precision-scale: solid-production
+    workflow-automation: streamlined-gui
+    format-interop: standard-interop
+    local-privacy: local-minor-compromise

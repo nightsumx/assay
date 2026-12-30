@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: false
   extensions: false
+expert:
+  summary: 58.8 MB visual clipboard shelf with polished rich previews and iCloud pinboards, locked behind $30/yr
+    subscription and Sentry.
+  summaryZh: 58.8 MB 视觉化富预览剪贴板托盘，依赖云同步且绑定 $30/年订阅、不可无损导出。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: rich-ui-native
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: pointer-or-menu
+    extensibility: basic-hooks-rules
+    privacy-autonomy: cloud-lock-or-heavy-tel

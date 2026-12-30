@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 16.1 MB native OSS HTTP/REST API testing client with zero telemetry; miscategorized here with no DNS,
+    hosts, or ad-block features.
+  summaryZh: 16.1MB原生开源HTTP/REST接口调试工具，零遥测；属误分类应用，无DNS/Hosts/拦截功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: oss-offline-zero-tel

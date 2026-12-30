@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 231 MB Apache-2.0 KMP/JVM RSS reader with SQLite, Readability4J full-text, OPML, and multi-sync,
+    trading JVM weight.
+  summaryZh: 231 MB 开源 KMP/JVM 阅读器，支持全文提取、OPML 与多端同步，代价是 JVM 体积偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: cross-runtime-local
+    article-fidelity: clean-extract-heavy
+    triage-workflow: keyboard-triage-basic
+    feed-standards: multi-protocol-opml
+    offline-autonomy: local-archive-zero-account

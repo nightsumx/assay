@@ -16,3 +16,18 @@ capabilities:
   git-builtin: false
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 95.7 MB lightweight C/Scintilla IDE with built-in terminal and zero telemetry, lacking native LSP and
+    modern macOS polish.
+  summaryZh: 95.7 MB 轻量 Scintilla 编辑器，启动快、零遥测带终端，但缺原生 LSP 与现代 Mac 质感。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: fast-daily
+    keyboard-craft: gui-centric
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

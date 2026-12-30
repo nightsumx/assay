@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 254 MB AGPL-3.0 Electron ADB workstation bundling scrcpy mirroring, logcat, shell, and APK/file
+    tools; zero telemetry, Android-only.
+  summaryZh: 254 MB 开源 ADB 工作台，集成 scrcpy 投屏、日志、终端与文件管理，零遥测但依赖 Electron。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: hybrid-bridge-wrapper
+    debug-perf-ceiling: heavy-capable
+    dev-workflow: strong-gui-craft
+    standards-interop: domain-standard
+    offline-autonomy: clean-local-oss

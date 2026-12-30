@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: 743 MB Electron accessibility-context assistant syncing desktop state to cloud with Sentry telemetry;
+    zero local LLM execution.
+  summaryZh: 743 MB Electron 屏幕上下文助手，同步桌面状态至云端并含 Sentry 遥测，不支持本地大模型推理。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

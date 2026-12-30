@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Indie Electron task manager pairing basic projects with automatic time tracking; clean of telemetry
+    SDKs, yet cloud-bound and small-scale.
+  summaryZh: 独立开发的 Electron 任务与自动计时工具，包内无第三方追踪 SDK，但仅适合轻量云端个人协作。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: task-kanban-basic
+    scale-responsiveness: local-heavy-or-small
+    power-workflow: basic-shortcuts
+    interoperability: limited-connectors
+    data-ownership: cloud-partial-offline

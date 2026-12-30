@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: Battle-tested MIT Whisper GUI/CLI with lossless TXT/SRT/VTT batch exports and zero telemetry,
+    hampered by a 1.25 GB Qt bundle.
+  summaryZh: 老牌 MIT 开源 Whisper 批量工具，支持 SRT/VTT 导出与 CLI 且零遥测，但 1.25 GB Qt 包偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asr-engine: local-whisper-cpp
+    capture-scale: fast-native-dictation
+    workflow-craft: programmable-power
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

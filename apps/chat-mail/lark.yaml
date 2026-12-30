@@ -16,3 +16,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: 2.01 GB all-in-one suite fusing chat, mail, docs, and video with sharp enterprise workflows, but
+    massive footprint and tight lock-in.
+  summaryZh: 2.01GB全能协同套件，深度打通聊天邮件文档审批，但体积庞大、无端到端加密且强云端锁死。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: hybrid-core
+    scale-speed: heavy-sluggish
+    power-workflow: good-shortcuts
+    protocol-interop: bridged-api
+    privacy-ownership: locked-opaque-silo

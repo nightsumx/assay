@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 98 MB zero-telemetry offline utility for merging PDFs and tweaking basic metadata; bloated relative
+    to Preview for simple joins.
+  summaryZh: 98 MB 离线零遥测合并工具，仅负责页面拼接与基础元数据，相比系统预览完成同任务体积偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: narrow-shim
+    fidelity-depth: minimal-util
+    batch-automation: gui-manual
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

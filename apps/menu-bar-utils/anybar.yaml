@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 1.3 MB open-source status dot driven over local UDP for infinite shell/CI scripting, though unsigned
+    and strictly minimalist.
+  summaryZh: 1.3 MB 开源状态圆点，通过本地 UDP 协议任意脚本驱动，极客可扩展性拉满但安装包未签名。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: scriptable-cli
+    ecosystem-interop: open-interop
+    privacy-autonomy: oss-zero-telemetry

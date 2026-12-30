@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Native 40 MB audiophile player with Integer Mode and AU plugin hosting, limited to its own playback
+    behind account-gated auth.
+  summaryZh: 40 MB 原生发烧播放器，支持独占直出与 AU 插件，但仅限自身播放且强绑账号订阅鉴权。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: manual-windowed
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: account-sub-wall

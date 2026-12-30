@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Monolithic 1.47 GB Microsoft Bedrock classroom client requiring a school M365 license, with zero
+    standard modloader support.
+  summaryZh: 1.47GB 微软教育版基岩客户端，强绑学校 M365 授权，不支持主流模组加载器与开放生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: heavy-daemon-cef
+    power-workflow: locked-or-irrelevant
+    ecosystem-interop: strictly-closed-or-none
+    offline-ownership: no-offline-play

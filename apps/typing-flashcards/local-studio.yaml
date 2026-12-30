@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Off-domain 440 MB MIT-licensed Electron control panel for local LLM backends and coding agents,
+    miscategorized as learning.
+  summaryZh: 440 MB MIT 开源本地大模型与编程代理控制台，兼容 OpenAI 接口且纯本地，属误归类的非学习软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: non-learning-tool
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: pure-local-clean

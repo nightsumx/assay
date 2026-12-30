@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 45.9 MB native macOS frontend for yt-dlp and FFmpeg with format picker and playlists; unsandboxed
+    closed binary, infrequent updates.
+  summaryZh: 45.9MB原生yt-dlp前端，支持选流与列表下载；闭源未沙盒且更新频率偏低。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: ytdlp-hybrid
+    media-fidelity: lossless-4k-subs
+    batch-workflow: full-batch-auto
+    site-codec-breadth: thousand-sites-open
+    local-autonomy: plain-unsandboxed

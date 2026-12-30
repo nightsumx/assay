@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Apache-2.0 dual-engine leader combining Apple VF and full QEMU across architectures with utmctl CLI,
+    though Windows 3D GPU lags Parallels.
+  summaryZh: Apache-2.0 双引擎标杆，兼顾 Apple VF 原生速度与 QEMU 跨架构模拟及 utmctl CLI，仅 Windows 3D 加速弱于 Parallels。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: cli-snapshots-auto
+    guest-interop: multi-os-open-std
+    ownership-autonomy: oss-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: true
+expert:
+  summary: AI-native VC-backed CRM turning meetings into deals inside a heavy 667 MB Electron cloud shell with
+    no invoicing or offline books.
+  summaryZh: AI 驱动的云端 CRM，可由会议自动生成商机，但 667 MB Electron 体积庞大且无开票与离线账本。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: team-pipeline-only
+    workflow-automation: structured-business-flow
+    accounting-interop: proprietary-silo
+    data-sovereignty: cloud-first-wall

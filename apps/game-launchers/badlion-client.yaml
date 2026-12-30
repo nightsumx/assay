@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Electron Minecraft PvP client (384 MB) with built-in HUD mods, but closed to ESL's commercial
+    cosmetics ecosystem.
+  summaryZh: 384MB Electron 架构 Minecraft PvP 客户端，内置预设模组，但封闭于商业外观生态。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: moderate-electron
+    power-workflow: guided-presets
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: drm-vendor-wall

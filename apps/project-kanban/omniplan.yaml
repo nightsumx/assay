@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Reference 153 MB native macOS CPM and resource-leveling planner with XML .oplx files, Monte Carlo
+    simulation, and Omni Automation JS.
+  summaryZh: 153 MB 原生 macOS 关键路径与资源平衡标杆，支持开放 XML、蒙特卡洛模拟与 JS 自动化。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    scheduling-engine: cpm-resource
+    scale-responsiveness: native-high-scale
+    power-workflow: native-scriptable
+    interoperability: open-pm-standards
+    data-ownership: local-first-autonomous

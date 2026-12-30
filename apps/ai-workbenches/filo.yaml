@@ -14,3 +14,18 @@ capabilities:
   local-llm: true
   mcp-tools: true
   offline-local: true
+expert:
+  summary: 389 MB Electron multi-agent desktop workbench unifying CLI coding agents, BYOK channels, and MCP
+    locally with zero telemetry SDKs.
+  summaryZh: 389 MB Electron 多智能体工作台，统一编排 CLI 代理、BYOK 与 MCP，纯本地零遥测但闭源。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-arch: multi-provider-router
+    scale-ceiling: deep-engine-rag
+    power-workflow: cli-automation
+    protocol-interop: open-api-mcp
+    privacy-autonomy: offline-zero-sdk

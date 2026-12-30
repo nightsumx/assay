@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: true
   keyboard_nav: true
+expert:
+  summary: VC-backed 144 MB Rust+Tauri open-source VDFS indexing cross-device files in SQLite with P2P sync,
+    trading low-latency browsing.
+  summaryZh: 144 MB Rust+Tauri 开源分布式索引器，用 SQLite 管理跨设备文件，非传统双栏低延迟体验。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    fs-engine: hybrid-crossplat
+    scale-ceiling: solid-daily-scale
+    power-workflow: basic-gui-helper
+    interop-vfs: local-archives-ext
+    privacy-ownership: db-index-or-sub

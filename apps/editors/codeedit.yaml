@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: false
+expert:
+  summary: Open-source native Swift editor aiming for Xcode-grade Mac feel, still early with no multi-cursor or
+    plugin marketplace.
+  summaryZh: 开源原生 Swift 编辑器，追求类 Xcode 原生体验，但尚处早期，缺多光标与插件生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: gui-centric
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

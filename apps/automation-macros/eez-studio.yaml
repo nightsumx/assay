@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: 427 MB GPL-3.0 Electron visual flow and SCPI bench-instrument automator with zero telemetry;
+    specialized for embedded hardware.
+  summaryZh: 427MB GPL开源Electron可视化流与SCPI仪器自动化工具，零遥测但专精硬件领域。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    trigger-engine: heavy-runtime-engine
+    trigger-depth: manual-or-heavy-lag
+    scripting-power: visual-or-macro-vars
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

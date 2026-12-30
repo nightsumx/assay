@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Massive 1.29 GB Qt Quick/QML visual IDE generating production embedded/desktop UI code directly,
+    weighed down by Qt licensing and Sentry.
+  summaryZh: 1.29GB 工业级 Qt/QML 界面设计环境，设计即生产代码，但体积庞大且受 Qt 账号与商业授权约束。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: full-system-proto
+    workflow-automation: cli-mcp-programmable
+    format-interop: open-standard-multi
+    data-autonomy: local-tel-or-auth

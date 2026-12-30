@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: 264 MB Creative Sound Blaster peripheral EQ/driver utility shipping Segment telemetry; zero
+    electronics CAD role.
+  summaryZh: 264MB创新声卡外设驱动与EQ调节套件，内置Segment遥测SDK，与电子CAD完全无关。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: rigid-companion
+    standards-interop: proprietary-walled
+    offline-sovereignty: telemetry-or-unsigned

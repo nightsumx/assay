@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: Qt Instagram downloader saving photos and stories as plain local files; zero telemetry, but fragile
+    against rate limits and login walls.
+  summaryZh: Qt 编写的 Instagram 媒体下载归档工具，纯本地文件保存且零遥测，但受限于私有抓取与账号风控。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    client-engine: web-wrapper-scraper
+    feed-throughput: single-stream-basic
+    power-workflow: basic-manual-utility
+    protocol-openness: proprietary-silo
+    data-sovereignty: clean-client-hosted

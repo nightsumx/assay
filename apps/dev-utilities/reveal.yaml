@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Specialized 153 MB native iOS/macOS live view-hierarchy debugger; bundles Sentry and TelemetryDeck
+    with narrow scope.
+  summaryZh: 专精苹果端实时视图层级调试的153MB原生工具，但内置Sentry与TelemetryDeck双遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: native-utility-parser
+    scale-fidelity: large-binary-fast
+    automation-workflow: gui-single-task
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: telemetry-or-cloud-api

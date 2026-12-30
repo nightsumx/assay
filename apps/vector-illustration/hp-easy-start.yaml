@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Off-domain 15 MB HP printer onboarding and driver installer wizard; pushes HP Smart ecosystem and
+    offers zero creative tools.
+  summaryZh: 错分品类的15MB惠普打印机驱动安装向导，会引导接入HP Smart生态，无任何图形创作能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: account-or-cloud-push

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: true
+expert:
+  summary: Open-source Markdown image uploader for S3/R2/GitHub/OSS plugins; handy blog asset utility, but 405
+    MB Electron and not a site builder.
+  summaryZh: 开源 Markdown 图床上传工具，插件覆盖 S3/GitHub/OSS，但仅管图片上传且 Electron 重达 405 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    authoring-engine: basic-wrapper-helper
+    output-fidelity: bloated-or-narrow
+    power-workflow: basic-or-single-step
+    standards-interop: partial-open-export
+    data-ownership: local-sovereign-clean

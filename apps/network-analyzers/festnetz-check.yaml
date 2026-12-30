@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Official German broadband SLA speed-test tool with certified CSV/PDF proof, hampered by a 658 MB
+    Electron bundle and Sentry SDK.
+  summaryZh: 德国官方固网宽带测速取证工具，支持导出合规 CSV/PDF，但 658 MB Electron 包体臃肿且含 Sentry。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: probe-utility
+    diagnostic-depth: realtime-metering
+    pro-workflow: basic-or-heavy
+    standards-interop: standard-exports-mounts
+    offline-privacy: telemetry-or-license

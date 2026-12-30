@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 25.8 MB $8 buyout native clipboard manager with smart lists and iCloud sync, penalized by
+    PostHog/Sentry SDKs and closed store.
+  summaryZh: 25.8 MB 买断制原生剪贴板，支持智能列表与多格式，但内嵌 PostHog/Sentry 且闭源库。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: rich-ui-native
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: fast-keyboard-utility
+    extensibility: basic-hooks-rules
+    privacy-autonomy: local-with-analytics

@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: Sandboxed 38.8 MB SwiftUI clipboard manager with paste queue and smart lists, undermined by embedded
+    Firebase and Segment SDKs.
+  summaryZh: 38.8 MB 沙盒 SwiftUI 剪贴板，顺序粘贴与智能列表顺手，但内嵌 Firebase 与 Segment 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: rich-ui-native
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: fast-keyboard-utility
+    extensibility: basic-hooks-rules
+    privacy-autonomy: local-with-analytics

@@ -1,6 +1,7 @@
 id: music-players
 name: Hi-Fi Music Players
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Local FLAC/DSD players, lightweight audio players, and streaming clients.
 capabilities:
   - id: flac_dsd
@@ -21,3 +22,160 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory playing 24-bit FLAC
+expertDimensions:
+  - id: audio-pipeline
+    label: Audio Engine
+    shortLabel: Audio Engine
+    labelZh: 音频管线
+    description: How the playback engine decodes audio and drives macOS CoreAudio hardware.
+    descriptionZh: 音频解码管线及驱动 macOS CoreAudio 硬件输出的方式。
+    options:
+      - value: bit-perfect-hog
+        label: CoreAudio Hog & Auto-Rate Sync
+        shortLabel: Hog Bit-Exact
+        labelZh: 独占输出与自动切采样率
+        shortLabelZh: 独占直出
+        score: 3
+      - value: native-shared-mixer
+        label: Native Engine (Shared Mixer)
+        shortLabel: Native Shared
+        labelZh: 原生音频引擎(共享混音器)
+        shortLabelZh: 原生共享
+        score: 2
+      - value: generic-media-engine
+        label: Cross-Platform / Web Audio
+        shortLabel: Generic Audio
+        labelZh: 通用跨平台或网页音频管线
+        shortLabelZh: 通用管线
+        score: 1
+      - value: non-hifi-utility
+        label: Non-Hi-Fi / Off-Domain Engine
+        shortLabel: Non-Hi-Fi
+        labelZh: 非高保真或非音乐播放内核
+        shortLabelZh: 非音频向
+        score: 0
+  - id: dsp-scale
+    label: DSP & Library Scale
+    shortLabel: DSP & Scale
+    labelZh: 音效规模
+    description: Real-world ceiling for parametric/convolution DSP, loudness leveling, gapless precision, and
+      large libraries.
+    descriptionZh: 参量/卷积 DSP、响度均衡、无缝精度及大规模曲库的实际性能上限。
+    options:
+      - value: pro-dsp-scale
+        label: Parametric/Pro DSP & 100k+ Scale
+        shortLabel: Pro DSP+Scale
+        labelZh: 专业DSP与十万级曲库性能
+        shortLabelZh: 专业DSP
+        score: 3
+      - value: solid-eq-lossless
+        label: Gapless Lossless & Standard EQ
+        shortLabel: Lossless + EQ
+        labelZh: 无损无缝播放与常规均衡器
+        shortLabelZh: 无损+EQ
+        score: 2
+      - value: basic-no-dsp
+        label: Basic Playback / Minimal DSP
+        shortLabel: Basic / No EQ
+        labelZh: 基础播放能力或无内置音效
+        shortLabelZh: 基础播放
+        score: 1
+      - value: lossy-or-offdomain
+        label: Lossy Stream / Non-Music Tool
+        shortLabel: Lossy / Other
+        labelZh: 仅压缩流媒体或非音乐工具
+        shortLabelZh: 非高保真
+        score: 0
+  - id: library-workflow
+    label: Library & Workflow
+    shortLabel: Workflow
+    labelZh: 曲库操控
+    description: Depth of batch tagging, smart playlists, keyboard ergonomics, and scripting for serious collectors.
+    descriptionZh: 批量标签、智能歌单、键盘效率与自动化脚本的曲库操控深度。
+    options:
+      - value: power-curator
+        label: Pro Tagging, Rules & Scripting
+        shortLabel: Power Curator
+        labelZh: 批量标签、智能规则与脚本
+        shortLabelZh: 专业曲库
+        score: 3
+      - value: polished-daily
+        label: Smart Lists, Queue & Good UX
+        shortLabel: Polished UI
+        labelZh: 智能歌单与流畅日常曲库操控
+        shortLabelZh: 流畅曲库
+        score: 2
+      - value: minimal-playlist
+        label: Basic Queue / Folder / Minimal
+        shortLabel: Basic Player
+        labelZh: 基础列表或极简播放操控
+        shortLabelZh: 基础列表
+        score: 1
+      - value: headless-or-offdomain
+        label: Headless Daemon / Off-Domain
+        shortLabel: No Music UI
+        labelZh: 无界面后台或非音乐交互
+        shortLabelZh: 无乐库UI
+        score: 0
+  - id: formats-protocols
+    label: Formats & Protocols
+    shortLabel: Formats
+    labelZh: 格式协议
+    description: Breadth of lossless/DSD/CUE audio codecs and open network streaming or casting protocols.
+    descriptionZh: 无损/DSD/CUE 音频格式覆盖度与开放串流/投射协议生态。
+    options:
+      - value: audiophile-universal
+        label: FLAC/DSD/CUE or Multi-Protocol
+        shortLabel: Full Hi-Res
+        labelZh: 全无损含DSD/CUE或全协议
+        shortLabelZh: 全格式协议
+        score: 3
+      - value: open-lossless-standard
+        label: FLAC/ALAC & Open Server APIs
+        shortLabel: Open Lossless
+        labelZh: 主流无损或开放自托管协议
+        shortLabelZh: 开放无损
+        score: 2
+      - value: narrow-or-walled
+        label: Proprietary Server / No FLAC
+        shortLabel: Walled / Slim
+        labelZh: 单一私有生态或格式受限
+        shortLabelZh: 受限生态
+        score: 1
+      - value: lossy-or-non-audio
+        label: Lossy Stream / Non-Music Format
+        shortLabel: Lossy / Other
+        labelZh: 仅压缩流或非音乐格式支持
+        shortLabelZh: 非无损格式
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Privacy
+    shortLabel: Offline
+    labelZh: 离线隐私
+    description: Independence from mandatory vendor accounts, cloud lock-in, and bundled telemetry SDKs.
+    descriptionZh: 对厂商强制账号、云端锁死及内置遥测 SDK 的独立自主程度。
+    options:
+      - value: pure-local-clean
+        label: Offline Local, Zero Telemetry
+        shortLabel: Pure Offline
+        labelZh: 纯本地离线且零遥测SDK
+        shortLabelZh: 纯离线零测
+        score: 3
+      - value: local-or-selfhosted-caveat
+        label: Local/Self-Hosted (Minor Caveat)
+        shortLabel: Local+Caveat
+        labelZh: 本地/自托管(含轻度限制)
+        shortLabelZh: 本地含限
+        score: 2
+      - value: cloud-upsell-or-ecosystem
+        label: Vendor Ecosystem / Analytics
+        shortLabel: Cloud-Leaning
+        labelZh: 偏向厂商云生态或含分析遥测
+        shortLabelZh: 云生态向
+        score: 1
+      - value: vendor-account-gated
+        label: Mandatory Vendor Account/Cloud
+        shortLabel: Account Gate
+        labelZh: 强依赖厂商账号或在线平台
+        shortLabelZh: 账号强绑定
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Unsigned 27.4 MB SPICE/VNC display client for remote KVM/QEMU VMs; carries no local hypervisor and
+    relies on dated non-native UI.
+  summaryZh: 27.4 MB 未签名 SPICE/VNC 远程虚拟机显示客户端，本身不含本地虚拟化引擎，仅用于连接远程 KVM/QEMU。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: no-local-runtime
+    perf-gpu-fidelity: legacy-or-stream
+    lifecycle-workflow: minimal-manual
+    guest-interop: focused-os-solid
+    ownership-autonomy: closed-local-clean

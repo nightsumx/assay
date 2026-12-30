@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: true
   pgp_smime: true
+expert:
+  summary: 605 MB MIT Electron inbox-cleanup and footprint auditor connecting locally via IMAP/API; not a daily
+    compose-and-reply client.
+  summaryZh: 605 MB MIT 开源工具，本地直连邮箱做退订清理与隐私足迹审计，并非日常收发邮件客户端。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: online-or-bloated
+    triage-workflow: basic-or-single-use
+    protocol-interop: multi-provider-capped
+    privacy-ownership: local-first-private

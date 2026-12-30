@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Red Hat's rootless Podman and Kubernetes GUI over AppleHV/libkrun with rich extensions; 500 MB
+    Electron shell adds baseline weight.
+  summaryZh: 红帽出品的无根 Podman 与 K8s 管理器，扩展生态强但 500 MB Electron 壳体偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: solid-medium-load
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

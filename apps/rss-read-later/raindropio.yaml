@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 271.8 MB Electron cloud-first bookmark/read-later manager with Pro web archives; mandatory account,
+    no RSS/OPML.
+  summaryZh: 271.8 MB Electron 云端书签稍后读，归档检索强但强绑账号、离线需付费且无 RSS。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    feed-engine: cloud-wrapper-or-niche
+    article-fidelity: clean-extract-heavy
+    triage-workflow: mouse-collection-ui
+    feed-standards: proprietary-or-single-api
+    offline-autonomy: cloud-first-paywalled

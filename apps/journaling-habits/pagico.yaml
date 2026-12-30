@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: 144.5 MB timeline planner linking tasks, recurring routines, contacts, and notes in a local DB,
+    traded off by proprietary storage.
+  summaryZh: 144.5 MB 时间线规划与笔记工具，整合任务周期与日程，但依赖专有本地库且导出受限。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: general-notes-pkm
+    archive-scale: solid-mainstream-scale
+    capture-workflow: structured-daily-flow
+    format-interop: proprietary-store-bound
+    privacy-autonomy: local-offline-clean

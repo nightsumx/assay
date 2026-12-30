@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: MIT 14 MB native macOS settings snapshotter diffing 500+ Apple plists against clean baselines;
+    read-only, backs up no user files.
+  summaryZh: MIT 开源 macOS 系统设置快照对比工具，追踪 500+ 偏好项漂移，仅只读且不备份用户文件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

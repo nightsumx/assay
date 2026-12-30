@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Heavy 564 MB Electron cloud spec-inspection and dev-handoff viewer with solid design-tool bridges,
+    offering no canvas authoring or export.
+  summaryZh: 564MB Electron 云端研发标注与交付查看器，对接主流设计工具成熟，但无编辑能力且数据锁云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: wireframe-or-narrow
+    workflow-automation: solid-gui-shortcuts
+    format-interop: rich-ecosystem-prop
+    data-autonomy: cloud-locked-tracked

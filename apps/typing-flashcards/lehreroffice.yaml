@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: 393 MB native Swiss teacher administration and grading tool with offline .lhf files, built for school
+    records rather than study.
+  summaryZh: 393 MB 原生瑞士教师成绩与班级管理软件，支持纯本地离线且零遥测，但面向教务而非个人记忆学习。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: auxiliary-study-tool
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-minor-tradeoff

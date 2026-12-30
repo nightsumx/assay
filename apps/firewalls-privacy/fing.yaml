@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Tauri LAN discovery and Wi-Fi monitor (59 MB) backed by Fing's cloud fingerprint DB; account-gated
+    features, no host firewall.
+  summaryZh: 59 MB Tauri 局域网设备扫描工具，依赖 Fing 云端指纹库且核心功能需账号付费，非本机防火墙。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: manual-or-heavy
+    open-standards: partial-interop
+    local-autonomy: account-or-proxy

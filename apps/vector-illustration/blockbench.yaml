@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Open-source 307 MB Electron/WebGL low-poly 3D and pixel-art painter with strong plugin ecosystem,
+    though not a Bezier SVG editor.
+  summaryZh: 307MB开源Electron低模3D与像素贴图绘制器，插件丰富且零遥测离线，但并非SVG矢量工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: cross-plat-canvas
+    precision-scale: solid-with-ceiling
+    pro-workflow: deep-pro-ergonomics
+    format-interop: open-std-ecosystem
+    local-autonomy: local-zero-telemetry

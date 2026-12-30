@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Indie 276 MB Electron K8s IDE featuring visual cluster topology, Helm, and RBAC inspection;
+    closed-source without plugin support.
+  summaryZh: 独立开发的 276 MB Electron K8s 工具，提供集群拓扑与 Helm 管理，但闭源且无插件体系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: solid-medium-load
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: local-proprietary-or-tel

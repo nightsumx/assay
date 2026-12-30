@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 2.1 MB open-source native Swift menu-bar controller for Elgato Key Lights over LAN; zero AI inference
+    or media processing.
+  summaryZh: 2.1 MB 开源原生 Elgato 补光灯菜单栏控制工具，纯局域网控制，无任何 AI 图像或视频能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: pure-offline-zero-tel

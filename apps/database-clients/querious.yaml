@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: 103 MB native Cocoa MySQL/MariaDB client featuring schema compare, query profiler, and streaming
+    CSV/SQL tools; MySQL-only.
+  summaryZh: 103 MB 原生 Cocoa MySQL 客户端，内置结构对比、性能剖析与流式导入导出，仅支持 MySQL 系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    driver-arch: native-wire
+    grid-scale: streaming-lean
+    sql-workflow: pro-craft
+    engine-breadth: single-specialist
+    local-autonomy: pure-local

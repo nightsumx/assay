@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Off-domain 35.9 MB native macOS plain-file writing and document organizer; zero code execution,
+    charting, or tabular analytics.
+  summaryZh: 跨界收录的 35.9 MB 原生明文写作与文档管理器，无代码执行、制表或数据可视化引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: no-compute-engine
+    data-scale: no-tabular-scale
+    repro-automation: off-domain-workflow
+    standards-interop: no-ds-interop
+    local-sovereignty: offline-plain-files

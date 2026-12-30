@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Essential 20.6 MB CoreMIDI sniffer with spy-driver output tapping and zero telemetry; strictly MIDI,
+    no OSC or DMX.
+  summaryZh: 20.6 MB原生CoreMIDI抓包利器，支持监听他应用输出且零遥测，仅限MIDI不含OSC。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: native-midi-osc
+    timing-scale: studio-solid
+    power-workflow: pro-ergonomic
+    protocol-interop: open-midi-std
+    offline-autonomy: open-zero-tel

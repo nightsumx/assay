@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 26 MB native single-purpose fixer restoring Apple Music Romanized CJK titles back to original
+    scripts; tied to Music.app and web.
+  summaryZh: 26 MB 原生专精小工具，可将 Apple Music 罗马音/拼音歌名还原为中日韩原文，但仅限苹果音乐库且需联网。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: partial-or-strip
+    batch-scale: small-batch
+    automation-craft: basic-bulk
+    format-standards: narrow-container
+    local-autonomy: online-tel-or-sub

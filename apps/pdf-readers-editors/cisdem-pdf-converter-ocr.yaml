@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 210.4 MB Qt batch PDF-to-Office converter with local OCR and Sentry SDK; strictly a format converter,
+    not a PDF editor.
+  summaryZh: 210.4 MB Qt 批量转 Office 与本地 OCR 工具，内置 Sentry 遥测，仅做格式转换而非 PDF 编辑器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: jvm-qt-pipeline
+    fidelity-depth: single-domain
+    batch-automation: fast-gui-batch
+    standards-interop: narrow-io
+    privacy-autonomy: local-light-tel

@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: Acclaimed GPL-3.0 turn-based roguelike with crisp keyboard/gamepad craft and zero telemetry; bundled
+    JVM lifts footprint to 126 MB.
+  summaryZh: 口碑极佳的开源回合制肉鸽，键鼠手柄打磨细腻且零遥测，内嵌 JVM 使体积达 126 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: managed-toolkit
+    sim-scale: deep-efficient
+    controls-craft: pro-controls
+    mod-standards: standard-formats
+    offline-ownership: foss-zero-tel

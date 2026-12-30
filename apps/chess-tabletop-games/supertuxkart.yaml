@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 845.7 MB native C++ open-source 3D kart racer with split-screen, online servers, and add-on tracks;
+    bulky asset footprint on disk.
+  summaryZh: 845.7 MB 开源原生 C++ 3D 卡丁车竞速，支持分屏联机与社区赛道模组，资源体积偏大。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: heavy-or-classic
+    controls-craft: solid-controls
+    mod-standards: rich-open-eco
+    offline-ownership: foss-zero-tel

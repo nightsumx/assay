@@ -1,6 +1,7 @@
 id: browser-dev-testing
 name: Web Dev & Testing
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Responsive browsers, web scrapers, SEO crawlers, and QA tools.
 capabilities:
   - id: multi_viewport
@@ -21,3 +22,161 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory with 3 viewports open
+expertDimensions:
+  - id: inspection-engine
+    label: Inspection Engine
+    shortLabel: Engine
+    labelZh: 检测内核
+    description: Underlying browser rendering, protocol proxy, or crawl engine powering web analysis.
+    descriptionZh: 驱动网页渲染、协议抓包、爬取或目录调试的底层技术内核。
+    options:
+      - value: purpose-built-inspection-engine
+        label: Purpose-Built Inspect/Crawl Core
+        shortLabel: Pro Inspect
+        labelZh: 专业级多视口/抓包/爬虫内核
+        shortLabelZh: 专业检测内核
+        score: 3
+      - value: dev-browser-or-api-suite
+        label: Dev Browser / API Suite Engine
+        shortLabel: Dev Suite
+        labelZh: 开发浏览器或接口套件内核
+        shortLabelZh: 开发套件内核
+        score: 2
+      - value: lightweight-client-or-adjacent
+        label: Basic Client / Adjacent Protocol
+        shortLabel: Basic/Adjacent
+        labelZh: 基础客户端或相邻协议工具
+        shortLabelZh: 基础或相邻
+        score: 1
+      - value: consumer-or-off-domain
+        label: Consumer Browser / Off-Domain
+        shortLabel: Off-Domain
+        labelZh: 消费级浏览器或非测试工具
+        shortLabelZh: 非测试工具
+        score: 0
+  - id: scale-and-fidelity
+    label: Scale & Test Fidelity
+    shortLabel: Fidelity
+    labelZh: 规模与保真度
+    description: Ability to handle large crawls, heavy traffic logs, multi-viewport rendering, or complex
+      assertions accurately.
+    descriptionZh: 面对海量抓包、百万级爬取、多视口高保真渲染或复杂断言时的上限。
+    options:
+      - value: high-scale-high-fidelity
+        label: High-Scale & Deep Diagnostic
+        shortLabel: High Scale
+        labelZh: 大规模吞吐与深层诊断保真
+        shortLabelZh: 高规模高保真
+        score: 3
+      - value: solid-project-scale
+        label: Solid Project-Scale Testing
+        shortLabel: Project Scale
+        labelZh: 中大型项目级调试与验证能力
+        shortLabelZh: 项目级稳定
+        score: 2
+      - value: light-or-constrained
+        label: Basic / Constrained Ceiling
+        shortLabel: Constrained
+        labelZh: 轻量单页调试或性能上限受限
+        shortLabelZh: 上限受限
+        score: 1
+      - value: no-testing-capability
+        label: No Dedicated Testing Depth
+        shortLabel: None
+        labelZh: 无专业网页测试与诊断能力
+        shortLabelZh: 无测试深度
+        score: 0
+  - id: automation-workflow
+    label: CLI, CI & Automation
+    shortLabel: Automation
+    labelZh: 自动化工作流
+    description: Support for headless CI runners, CLI scripting, query languages, replay pipelines, and
+      keyboard-first speed.
+    descriptionZh: 对无头 CI 执行、CLI 脚本化、流量重放流水线与键盘效率的支持。
+    options:
+      - value: cli-ci-and-scriptable
+        label: Headless CLI / Scriptable Flow
+        shortLabel: CLI + Script
+        labelZh: 无头CLI与可编程脚本
+        shortLabelZh: CLI+脚本
+        score: 3
+      - value: interactive-power-workflow
+        label: Power GUI & Synced Shortcuts
+        shortLabel: Power GUI
+        labelZh: 高效同步界面与快捷键工作流
+        shortLabelZh: 高效交互流
+        score: 2
+      - value: manual-gui-only
+        label: Manual GUI-Driven Workflow
+        shortLabel: Manual GUI
+        labelZh: 以手动点击为主的图形界面流
+        shortLabelZh: 纯手动界面
+        score: 1
+      - value: no-dev-workflow
+        label: No Dev / QA Automation Flow
+        shortLabel: None
+        labelZh: 缺乏面向开发测试的自动化流
+        shortLabelZh: 无开发流
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Support for open web/API specs (OpenAPI, HAR, cURL, WebDriver, plain HTML/CSS) and extensibility.
+    descriptionZh: 对 OpenAPI、HAR、cURL、纯源码等开放标准与插件生态的兼容度。
+    options:
+      - value: open-standards-and-extensible
+        label: Open Specs + Plugin Ecosystem
+        shortLabel: Open + Plugins
+        labelZh: 开放标准无损互通且支持插件
+        shortLabelZh: 开放+插件
+        score: 3
+      - value: standard-import-export
+        label: Standard Formats (OAS/HAR/LDIF)
+        shortLabel: Standard I/O
+        labelZh: 支持主流标准格式导入导出
+        shortLabelZh: 主流标准互通
+        score: 2
+      - value: limited-interop
+        label: Narrow / Basic Interop
+        shortLabel: Limited
+        labelZh: 仅有限兼容或封闭配置格式
+        shortLabelZh: 兼容受限
+        score: 1
+      - value: walled-or-irrelevant
+        label: Consumer / Walled Ecosystem
+        shortLabel: Walled
+        labelZh: 封闭消费级生态或非标准兼容
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: local-autonomy
+    label: Offline & Ownership
+    shortLabel: Autonomy
+    labelZh: 离线与主权
+    description: Ability to run fully offline with local-first data, zero mandatory account walls, and minimal telemetry.
+    descriptionZh: 是否支持纯本地离线运行、免登录账号墙与低遥测数据主权。
+    options:
+      - value: local-offline-no-account
+        label: Local-First, Offline, No Account
+        shortLabel: Local Offline
+        labelZh: 纯本地离线免登录且零锁定
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: local-with-license-or-telemetry
+        label: Local Data, License / Telemetry
+        shortLabel: Local+License
+        labelZh: 本地存储但需账号授权或含遥测
+        shortLabelZh: 本地需授权
+        score: 2
+      - value: cloud-account-gated
+        label: Cloud-First / Mandatory Account
+        shortLabel: Cloud Account
+        labelZh: 云端优先或强制登录账号墙
+        shortLabelZh: 云端强登录
+        score: 1
+      - value: vendor-walled-or-telemetry-heavy
+        label: Vendor-Tied / Privacy Trade-offs
+        shortLabel: Vendor-Tied
+        labelZh: 强绑定商业生态或高隐私妥协
+        shortLabelZh: 强绑定生态
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: Off-domain 1.7 MB MIT native utility that toggles macOS Fn-key behavior per app, offering no audio,
+    video, or streaming features.
+  summaryZh: 跨类误入的 1.7 MB MIT 原生按应用切换 Fn 键工具，无任何音视频或直播功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: offline-zero-telemetry

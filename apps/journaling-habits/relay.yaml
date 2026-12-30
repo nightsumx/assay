@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: Off-domain 24.3 MB native Swift menu bar app assembling voice notes, clipboard, and screen markups
+    into LLM prompts, not a journal.
+  summaryZh: 错配分类的 24.3 MB 原生菜单栏语音与剪贴板上下文组装器，面向 LLM 提问而非日记。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: basic-manual-entry
+    format-interop: no-journal-interop
+    privacy-autonomy: local-offline-clean

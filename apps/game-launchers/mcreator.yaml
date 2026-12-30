@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: Open-source 638 MB JVM visual IDE for authoring standard Minecraft mods offline; a creator tool
+    rather than a game launcher.
+  summaryZh: 638MB 开源 JVM 架构 Minecraft 模组可视化创作工具，可离线导出标准包，但非玩家启动器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    runtime-engine: non-launcher-utility
+    memory-launch-perf: heavy-daemon-cef
+    power-workflow: basic-launch-only
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: local-offline-clean

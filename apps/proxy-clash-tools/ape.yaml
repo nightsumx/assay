@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized DNA plasmid sequence editor (32.7 MB native, zero telemetry); unrelated to proxy or
+    Clash networking.
+  summaryZh: 被误归类的生物学 DNA 质粒序列编辑器（32.7 MB，零遥测），与网络代理完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: closed-zero-telemetry

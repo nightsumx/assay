@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Off-domain 96 MB native menu-bar utility for launching React Native simulators and Expo builds;
+    completely unrelated to painting.
+  summaryZh: 错分品类的96MB原生菜单栏工具，用于管理React Native模拟器与Expo构建，无任何绘图能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: account-or-cloud-push

@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Bloated 608 MB Electron wrapper strictly for Douyin social DMs with mandatory ByteDance login, cloud
+    lock-in, and no E2EE.
+  summaryZh: 608MB 臃肿 Electron 封装的抖音私信桌面端，强制账号绑定、云端锁死且无端到端加密与团队流。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    protocol-crypto: non-e2ee-opaque
+    client-scale: bloated-or-slow
+    workflow-craft: non-team-ux
+    open-protocol: walled-garden
+    data-autonomy: locked-or-tracked

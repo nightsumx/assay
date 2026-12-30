@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: 641 MB Electron GUI by Imbue for orchestrating parallel AI coding agents in Git worktrees with
+    PostHog telemetry; completely unrelated to 3D sculpting.
+  summaryZh: 641 MB Electron 并行 AI 编程 Agent 管理工具，含 PostHog 遥测，因名字含 Sculptor 误入三维分类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    geometry-kernel: non-modeling-tool
+    modeling-scale: no-3d-workload
+    parametric-scripting: not-cad-workflow
+    cad-interop: no-cad-interop
+    offline-sovereignty: account-or-telemetry

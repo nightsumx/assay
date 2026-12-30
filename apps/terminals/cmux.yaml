@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: false
   ssh-manager: false
+expert:
+  summary: Swift/AppKit AI-agent workspace embedding libghostty Metal and browser panes, offset by a 450 MB
+    bundle and PostHog/Sentry SDKs.
+  summaryZh: 嵌入 libghostty Metal 与浏览器的 AI 终端，450 MB 较重且含 PostHog/Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: fast-with-overhead
+    workflow-power: programmable-power
+    protocol-standards: modern-vt-or-ext
+    local-autonomy: telemetry-or-closed

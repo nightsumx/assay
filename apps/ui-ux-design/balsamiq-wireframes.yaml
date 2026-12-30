@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Sandboxed native macOS low-fi wireframer storing local SQLite .bmpr files with zero telemetry,
+    intentionally lacking tokens or handoff.
+  summaryZh: 110MB 原生沙盒低保真线框工具，SQLite .bmpr 本地零遥测，刻意不做高保真与交付。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: basic-2d-wireframe
+    design-system-scale: wireframe-or-narrow
+    workflow-automation: manual-gui-only
+    format-interop: basic-export-silo
+    data-autonomy: local-clean-offline

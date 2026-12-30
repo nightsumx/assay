@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Gold-standard 35 MB native ARK visual patchbay creating up to 64-channel virtual CoreAudio devices
+    for OBS, DAWs, and calls.
+  summaryZh: 标杆级 35 MB 原生 ARK 虚拟跳线盘，可建 64 通道虚拟声卡，无损串接任意应用与 OBS/DAW。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: user-space-per-app
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: menubar-presets
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: offline-open-clean

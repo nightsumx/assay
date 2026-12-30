@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: macOS-exclusive 4K60 broadcast studio with NDI, SRT, multi-cam, and guests, weighed down by a 1.71 GB
+    CEF footprint, account gate, and Firebase.
+  summaryZh: macOS 旗舰多机位导播台，支持 4K60/NDI/SRT，但 1.71 GB 体积庞大且需登录并含 Firebase 埋点。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: native-gpu-av
+    stream-fidelity: pro-hw-4k-dsp
+    studio-workflow: full-live-director
+    broadcast-interop: open-protocols-any-gear
+    local-privacy: account-or-cloud-push

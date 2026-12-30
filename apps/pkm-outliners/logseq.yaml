@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: AGPL-3.0 local Markdown/Org block outliner with Datalog queries and rich plugins, undermined by 518
+    MB Electron lag on big graphs.
+  summaryZh: 开源本地 MD/Org 块级大纲支持 Datalog 查询与丰富插件，但 518 MB Electron 在大图谱下明显卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: open-std-rich-eco
+    data-ownership: local-plain-sovereign

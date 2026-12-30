@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Lean 3.1 MB GPL-3.0 daemon alerting on mic and webcam activation with custom action hooks; narrow
+    hardware-privacy scope.
+  summaryZh: 3.1 MB GPL-3.0 麦克风与摄像头实时调用告警工具，纯本地且可触发脚本，专注硬件防偷窥。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-sensor
+    enforcement-depth: deep-inspection
+    ops-workflow: lean-native-gui
+    open-standards: partial-interop
+    local-autonomy: oss-local-only

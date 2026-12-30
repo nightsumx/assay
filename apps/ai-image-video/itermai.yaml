@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 0.5 MB native Swift plugin adding BYOK cloud-LLM command generation inside iTerm2; no image, video,
+    or local visual inference.
+  summaryZh: 0.5 MB iTerm2 终端自然语言命令插件，依赖外部 LLM API，不涉及任何图像或视频 AI 处理。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: byok-cloud-hybrid

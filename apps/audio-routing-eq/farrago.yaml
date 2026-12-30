@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: 70 MB native Rogue Amoeba soundboard for podcast/live SFX with MIDI and Stream Deck triggers, not a
+    system-wide audio router.
+  summaryZh: 70 MB 原生播客直播音效板，支持快捷键与 MIDI/Stream Deck 触发，非系统音频路由器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: basic-gain-control
+    workflow-ergonomics: menubar-presets
+    audio-interop: standard-device-eq
+    offline-privacy: offline-open-clean

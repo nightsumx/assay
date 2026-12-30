@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: Infinitely programmable Lisp/C workbench with built-in Eglot LSP and offline freedom, hampered by
+    single-threaded UI stalls.
+  summaryZh: 极致可编程的 Lisp 生态工作台，纯本地且内置 LSP，但单线程架构遇超长行易卡顿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: modal-scriptable
+    lsp-ecosystem: full-lsp-ecosystem
+    autonomy-privacy: local-zero-telemetry

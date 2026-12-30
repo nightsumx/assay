@@ -13,3 +13,17 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Miscategorized native macOS source port of Pangea's 2003 game (100 MB), not a retro hardware emulator.
+  summaryZh: 误归类的2003年原生Mac游戏开源移植版（100MB），并非复古硬件模拟器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: off-domain-app
+    fidelity-latency: no-emulation-target
+    power-workflow: no-emu-workflow
+    standards-ecosystem: unrelated-ecosystem
+    offline-sovereignty: pure-oss-offline

@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Tiny 1.6 MB native Apple Virtualization.framework runner for ARM64 Linux GUI VMs with Rosetta 2
+    x86_64 binary translation.
+  summaryZh: 仅 1.6 MB 的原生 Apple VF Linux 虚拟机工具，支持 Rosetta 2 转译与目录共享，闭源无快照与 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: focused-os-solid
+    ownership-autonomy: closed-local-clean

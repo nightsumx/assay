@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Open-source 530.4 MB Qt EPUB 2/3 editor with XHTML/CSS view, live preview, and Python plugins; built
+    for authoring, not reading.
+  summaryZh: 530.4 MB Qt 开源 EPUB 2/3 编辑器，支持源码排版与 Python 插件，专攻电子书制作而非日常阅读。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: web-or-studio-canvas
+    scale-fidelity: solid-everyday-scale
+    power-workflow: pro-library-automation
+    format-interop: open-standard-subset
+    data-ownership: local-zero-telemetry

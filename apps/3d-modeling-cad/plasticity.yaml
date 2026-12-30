@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: Indie Parasolid B-Rep surface modeler pairing Blender-fast hotkeys with perpetual licensing (658 MB
+    Electron, 0 tel SDKs), trading away parametric history trees.
+  summaryZh: 基于 Parasolid 内核的独立曲面建模器，快捷键流畅且买断制无遥测，但为 658 MB Electron 且无参数历史树。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: mid-production
+    parametric-scripting: parametric-or-batch
+    cad-interop: domain-standard-io
+    offline-sovereignty: local-with-caveats

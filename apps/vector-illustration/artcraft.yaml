@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Open-source 151 MB native 2D/3D AI staging studio for generative art; fast footprint, but not a
+    precision Bezier or stylus canvas.
+  summaryZh: 151MB开源原生AI视觉编排工作室，擅长2D/3D场景生成，但不具备传统精密贝塞尔与手绘笔刷引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: specialized-2d-tool
+    precision-scale: narrow-task-fidelity
+    pro-workflow: single-purpose-flow
+    format-interop: partial-or-siloed-io
+    local-autonomy: local-with-nags-tel

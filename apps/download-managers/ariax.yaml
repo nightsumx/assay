@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 13.4 MB SwiftUI frontend wrapping C++ aria2 for local or remote NAS JSON-RPC downloads; young project
+    with macOS sandbox folder limits.
+  summaryZh: 13.4 MB 原生 SwiftUI 封装 C++ aria2，支持本地与远程 NAS JSON-RPC，新项目受沙盒目录限制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: gigabit-high-scale
+    workflow-automation: full-rpc-cli-browser
+    protocol-breadth: multi-protocol-open
+    privacy-autonomy: oss-zero-tel-local

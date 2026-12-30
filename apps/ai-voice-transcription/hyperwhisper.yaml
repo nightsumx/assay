@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 94 MB sandboxed Swift local Whisper dictation with optional pay-as-you-go cloud credits, carrying
+    Sentry crash telemetry.
+  summaryZh: 94 MB 沙盒化原生 Swift 本地 Whisper 听写，可选按量云端补强，但二进制内含 Sentry 遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asr-engine: local-whisper-cpp
+    capture-scale: fast-native-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: open-models-basic-io
+    privacy-autonomy: local-with-telemetry-or-opt-cloud

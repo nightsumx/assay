@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 441 MB custom Chromium browser isolating AI agent tasks into parallel Spaces; web-only automation
+    with heavy browser footprint.
+  summaryZh: 441MB定制Chromium浏览器，用独立Spaces并行跑AI网页任务，仅限Web且体量偏重。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    trigger-engine: heavy-runtime-engine
+    trigger-depth: manual-or-heavy-lag
+    scripting-power: visual-or-macro-vars
+    interop-standards: exportable-integrations
+    local-autonomy: platform-tied-hybrid

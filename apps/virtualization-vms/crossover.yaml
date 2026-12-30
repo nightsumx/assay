@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Commercial Wine layer pairing D3DMetal/DXMT/MoltenVK for fast Windows apps and games, trading 982 MB
+    footprint and paid license.
+  summaryZh: 商业 Wine 转译层，集成 D3DMetal/DXMT 跑 Windows 应用游戏流畅，代价是 982 MB 体积与付费订阅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: modern-translation-emu
+    perf-gpu-fidelity: metal-3d-high-fps
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: focused-os-solid
+    ownership-autonomy: commercial-license-tel

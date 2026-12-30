@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 580 MB commercial Electron desktop wrapper for Gmail and Google Workspace; cloud-account bound with
+    zero AI media functionality.
+  summaryZh: 580 MB 商业 Electron Gmail 桌面套壳客户端，强绑定云端账号，与 AI 图像或视频完全无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: no-model-interop
+    offline-privacy: cloud-account-walled

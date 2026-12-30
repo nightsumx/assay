@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Full schematic/PCB/3D CAD tightly linked to LCSC/JLCPCB BOMs, but a 954 MB Electron shell requiring
+    account activation.
+  summaryZh: 深度绑定立创商城与嘉立创DFM的完整PCB工具，但954MB Electron体积庞大且离线也需账号激活。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    eda-engine: web-eda-or-dsp
+    design-signal-depth: full-pcb-3d
+    automation-workflow: rpc-macro-control
+    standards-interop: partial-vendor-std
+    offline-sovereignty: account-cloud-gated

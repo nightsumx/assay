@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: false
+expert:
+  summary: 353 MB Chromium CEF client locked to NetEase's cloud catalog with VIP-gated lossless audio, encrypted
+    .ncm DRM files, and ad clutter.
+  summaryZh: 353 MB Chromium壳客户端，强绑云账号与VIP无损付费，下载文件为加密.ncm DRM且广告冗杂。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-engine: chromium-stream-shell
+    fidelity-ceiling: lossy-web-capped
+    power-workflow: walled-consumer-ui
+    format-interop: drm-walled-garden
+    offline-autonomy: cloud-drm-locked

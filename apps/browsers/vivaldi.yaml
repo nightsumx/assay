@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Deeply customizable Chromium power suite with tab stacks, tiling, and mail without tracking,
+    penalized by heavier React UI overhead.
+  summaryZh: 高度可定制Chromium重度套件，支持标签堆叠分屏且无追踪，但React界面层略显笨重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: heavy-overhead
+    tab-workspace-ux: power-workspace
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: privacy-first

@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: Apache-2.0 local-first AI client with Ollama, MCP, and shell skills, but bloated to 1.21 GB Electron
+    with no bundled inference engine.
+  summaryZh: Apache-2.0 开源本地优先客户端，支持 Ollama 与 MCP，但 1.21 GB Electron 过于臃肿且无内置引擎。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: basic-or-heavy-local
+    workflow-craft: multi-model-mcp
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

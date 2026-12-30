@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Closed-source 408 MB Chromium fork bundling ad blocking and a proprietary proxy; browser-only with
+    opaque proxy routing.
+  summaryZh: 408 MB 闭源 Chromium 隐私浏览器，内置去广告与专有代理，仅限网页场景且代理链路不可审计。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: app-scope-tool
+    enforcement-depth: narrow-surface
+    ops-workflow: manual-or-heavy
+    open-standards: partial-interop
+    local-autonomy: account-or-proxy

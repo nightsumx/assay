@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 124 MB Unity launcher managing Editor installs, Android/iOS build modules, and licenses; not an IDE
+    and gates work behind Unity ID.
+  summaryZh: 124 MB Unity 版本与移动构建模块启动器，并非独立开发环境，且强制绑定 Unity ID 与联网授权校验。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    target-architecture: thin-utility-launcher
+    debug-perf-ceiling: basic-consumer-tier
+    dev-workflow: point-and-click-basic
+    standards-interop: vendor-ecosystem
+    offline-autonomy: account-gated

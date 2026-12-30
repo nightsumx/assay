@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 76.9 MB sandboxed native batch optimizer/resizer for JPG/PNG/WebP/AVIF/HEIC with 0 telemetry; lacks
+    CLI and watch folders.
+  summaryZh: 76.9MB 原生沙盒图片批量压缩缩放器，零遥测支持 WebP/AVIF 与预设，但缺 CLI 与文件夹监听。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: standard-encoder-gui
+    fidelity-and-scale: solid-batch-basic-meta
+    automation-workflow: presets-and-cli-or-actions
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-zero-telemetry

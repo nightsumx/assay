@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Battle-tested native C/C++ SIP/VoIP softphone with ZRTP/SRTP E2EE, Opus/H.264, and full BYO-server
+    autonomy.
+  summaryZh: 老牌原生C/C++开源内核SIP软电话，支持ZRTP/SRTP加密与任意自建服务器，零厂商锁死。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: hidpi-lean
+    meeting-workflow: pro-team-flow
+    protocol-interop: open-standards
+    privacy-autonomy: local-selfhost

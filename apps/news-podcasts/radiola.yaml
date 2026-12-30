@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: true
   menubar_ctrl: true
+expert:
+  summary: 22 MB MIT-licensed native macOS menu bar internet radio tuner with OPML bookmarks, Radio Browser
+    search, and local stream recording.
+  summaryZh: 22 MB MIT 开源原生菜单栏网络收音机，支持 OPML 书签、公开电台库搜索与本地直录，免登纯净。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: native-audio-dsp
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: menubar-cli-or-pro
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-first-zero-acct

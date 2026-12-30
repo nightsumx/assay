@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: true
   ocr_text: true
+expert:
+  summary: 436 MB OSS JVM Swiss-army knife packing 50+ local tools, OCR, PDF/A, and REST API pipelines; zero
+    telemetry, no WYSIWYG native editor.
+  summaryZh: 436 MB 开源零遥测 JVM 瑞士军刀，内置 50+ 本地批处理、OCR 与 REST API 流水线，但无原生所见即所得编辑器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    pdf-engine: jvm-qt-pipeline
+    fidelity-depth: view-annotate-org
+    batch-automation: scriptable-batch
+    standards-interop: iso-full-spec
+    privacy-autonomy: airgap-clean

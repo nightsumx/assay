@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: GPL Tauri (81 MB) local-first vault using Rust Argon2id and WebRTC/Nostr P2P sync with no account,
+    though custom format and young Safari UX.
+  summaryZh: 81 MB Tauri 本地优先开源库，Rust 加密与 P2P 同步免账号，但格式自研且 Safari 生态尚嫩。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: quick-access-cli
+    standards-interop: custom-broad-interop
+    vault-sovereignty: local-first-zero-tel

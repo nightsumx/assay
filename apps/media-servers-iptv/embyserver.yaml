@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: Mature .NET+FFmpeg LAN media server with DVR and zero telemetry, but closed-source and paywalls HW
+    transcoding behind Premiere.
+  summaryZh: 成熟.NET+FFmpeg本地影音服务器，零遥测且支持DVR，但闭源且硬解转码需Emby Premiere付费。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: pro-theater-admin
+    protocol-interop: standard-iptv-cast
+    local-sovereignty: local-commercial-or-sdk

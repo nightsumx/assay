@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 215 MB sandboxed Qt client from NetEase supporting major protocols and offline caching; bundles
+    Sentry and promotes cloud sync.
+  summaryZh: 215 MB 网易 Qt 沙盒客户端，兼容主流协议与本地缓存，但内嵌 Sentry 且强推大师账号云同步。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: cached-heavy-shell
+    triage-workflow: solid-desktop-flow
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

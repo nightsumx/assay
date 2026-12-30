@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: Open-source Electron wrapper manager (334 MB) automating GOG/Steam Wine/D3DMetal game ports for free,
+    with heavier UI than native tools.
+  summaryZh: 免费开源的 Electron 游戏移植管理器（334 MB），内置大量 Wine/D3DMetal 脚本，适合免费跑 Windows 游戏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: modern-translation-emu
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: focused-os-solid
+    ownership-autonomy: oss-local-zero-tel

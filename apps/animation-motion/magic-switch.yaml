@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 7.1 MB GPL-3.0 utility switching Apple Magic Bluetooth peripherals between Macs; zero
+    animation tools.
+  summaryZh: 被误归类的 7.1 MB 开源工具，用于在多台 Mac 间切换苹果蓝牙外设，无动画功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: open-local-zero-tel

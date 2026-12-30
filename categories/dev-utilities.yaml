@@ -1,6 +1,7 @@
 id: dev-utilities
 name: Dev Toolboxes & Hex
 domain: Dev & Code
+deepBenchmarked: true
 tagline: Offline developer toolboxes, JSON/regex testers, hex editors, and docs.
 capabilities:
   - id: offline_local
@@ -21,3 +22,163 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to load 100 MB payload
+expertDimensions:
+  - id: processing-engine
+    label: Processing Engine
+    shortLabel: Engine
+    labelZh: 处理引擎
+    description: "Underlying binary or data engine: streaming hex/IL core, native parser, web toolbox, or heavy
+      off-domain shell."
+    descriptionZh: 底层处理架构：流式二进制/反编译引擎、原生解析工具、Web/托管工具箱或重型偏题外壳。
+    options:
+      - value: streaming-binary-il
+        label: Streaming Hex / IL Engine
+        shortLabel: Stream / IL
+        labelZh: 流式二进制与反编译引擎
+        shortLabelZh: 流式/反编译
+        score: 3
+      - value: native-utility-parser
+        label: Native Parser / Inspector
+        shortLabel: Native Core
+        labelZh: 原生解析与运行时检测引擎
+        shortLabelZh: 原生解析
+        score: 2
+      - value: webview-managed-toolbox
+        label: WebView / Managed Wrapper
+        shortLabel: Web / Managed
+        labelZh: WebView/托管封装
+        shortLabelZh: Web/托管
+        score: 1
+      - value: heavy-offdomain-shell
+        label: Heavy IDE / Off-Domain Shell
+        shortLabel: Heavy / Off
+        labelZh: 重型运行时或非本类外壳
+        shortLabelZh: 重型/偏题
+        score: 0
+  - id: scale-fidelity
+    label: Large-File & Scale
+    shortLabel: Scale
+    labelZh: 大文件与吞吐
+    description: Throughput and memory discipline on multi-GB binaries, large codebases, and big text payloads.
+    descriptionZh: 处理 GB 级二进制、大型代码库与超大载荷时的内存控制和响应速度。
+    options:
+      - value: multi-gb-streaming
+        label: Multi-GB Streaming Zero-Copy
+        shortLabel: Multi-GB Safe
+        labelZh: 多GB流式零拷贝无卡顿
+        shortLabelZh: GB级流式
+        score: 3
+      - value: large-binary-fast
+        label: Large Binary / Fast Native
+        shortLabel: Large / Fast
+        labelZh: 大型二进制或轻量秒开
+        shortLabelZh: 大型/秒开
+        score: 2
+      - value: mid-payload-ram-bound
+        label: In-Memory / Payload-Bound
+        shortLabel: RAM-Bound
+        labelZh: 全量内存载入易受载荷限制
+        shortLabelZh: 内存受限
+        score: 1
+      - value: heavy-runtime-bloat
+        label: Heavy Runtime Overhead
+        shortLabel: Heavy Bloat
+        labelZh: 重型运行时高内存高开销
+        shortLabelZh: 重型高耗
+        score: 0
+  - id: automation-workflow
+    label: CLI & Automation
+    shortLabel: Automation
+    labelZh: 自动化脚本
+    description: Support for CLI invocation, programmable templates or scripts, smart clipboard detection, and
+      batch workflows.
+    descriptionZh: 对命令行调用、可编程脚本/模板、剪贴板自动识别与批处理工作流的支持。
+    options:
+      - value: cli-plus-scripting
+        label: CLI + Programmable Scripts
+        shortLabel: CLI + Scripts
+        labelZh: 支持CLI与可编程脚本模板
+        shortLabelZh: CLI+脚本
+        score: 3
+      - value: keyboard-smart-ux
+        label: Smart Detect / Shortcuts
+        shortLabel: Smart / Keys
+        labelZh: 智能识别快捷键或IDE集成
+        shortLabelZh: 快捷/集成
+        score: 2
+      - value: gui-single-task
+        label: Focused GUI Only (No CLI)
+        shortLabel: GUI Only
+        labelZh: 纯GUI单点工具无命令行
+        shortLabelZh: 纯GUI
+        score: 1
+      - value: manual-tray-walled
+        label: Manual / Passive Workflow
+        shortLabel: Manual / Tray
+        labelZh: 被动提醒或纯手工交互流
+        shortLabelZh: 手工/被动
+        score: 0
+  - id: format-ecosystem
+    label: Formats & Ecosystem
+    shortLabel: Ecosystem
+    labelZh: 格式与生态
+    description: Breadth of open binary/data formats, community templates or plugins, and standard toolchain
+      interoperability.
+    descriptionZh: 对开放二进制/数据格式、社区模板插件及标准工具链互通的覆盖广度。
+    options:
+      - value: open-templates-plugins
+        label: Open Templates & Plugin Eco
+        shortLabel: Plugin Eco
+        labelZh: 丰富社区模板与插件生态
+        shortLabelZh: 插件模板
+        score: 3
+      - value: standard-formats-interop
+        label: Standard Formats & Interop
+        shortLabel: Std Formats
+        labelZh: 标准格式互通但扩展有限
+        shortLabelZh: 标准互通
+        score: 2
+      - value: narrow-ecosystem-bound
+        label: Narrow Single-Stack Scope
+        shortLabel: Narrow Scope
+        labelZh: 单一生态或窄场景绑定
+        shortLabelZh: 窄场景
+        score: 1
+      - value: proprietary-silo
+        label: Proprietary Walled Format
+        shortLabel: Walled Format
+        labelZh: 封闭专有格式难以迁移
+        shortLabelZh: 封闭格式
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: True air-gapped local execution, zero telemetry SDKs, no mandatory vendor account, and lossless
+      local ownership.
+    descriptionZh: 是否支持完全离线运行、零遥测 SDK、免账号登录及无损本地文件所有权。
+    options:
+      - value: airgap-open-local
+        label: Air-Gapped & Lossless Local
+        shortLabel: Air-Gap Clean
+        labelZh: 纯本地离线零遥测无锁定
+        shortLabelZh: 纯离线无锁
+        score: 3
+      - value: offline-closed-db
+        label: Offline, Proprietary Project
+        shortLabel: Offline DB
+        labelZh: 离线零遥测但含专有工程库
+        shortLabelZh: 离线专有库
+        score: 2
+      - value: telemetry-or-cloud-api
+        label: Telemetry SDK or Cloud API
+        shortLabel: Tel / Cloud
+        labelZh: 含遥测SDK或依赖云端API
+        shortLabelZh: 遥测/云API
+        score: 1
+      - value: account-cloud-locked
+        label: Account Wall / Cloud-Bound
+        shortLabel: Account Wall
+        labelZh: 需账号登录或强云端绑定
+        shortLabelZh: 账号/云绑
+        score: 0

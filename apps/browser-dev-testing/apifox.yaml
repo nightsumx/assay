@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: true
   headless_ci: true
+expert:
+  summary: 746 MB Electron API lifecycle suite combining Swagger, mock server, and CI runner; strong workflow
+    but cloud-account gated.
+  summaryZh: 746MB 一体化接口研发与自动化测试平台，Mock 与 CLI 能力强，但强制登录云端且重型。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: standard-import-export
+    local-autonomy: cloud-account-gated

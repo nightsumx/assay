@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Popular 356 MB Electron Minecraft PvP/FPS client with turnkey presets, locked to Moonsworth's closed
+    mod and cosmetics store.
+  summaryZh: 356MB Electron Minecraft PvP 启动器，开箱即用帧率与模组预设，但封闭于自有商业生态。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: moderate-electron
+    power-workflow: guided-presets
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: drm-vendor-wall

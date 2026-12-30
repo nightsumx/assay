@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: JVM visual AutoML workbench (754 MB, ex-RapidMiner); strong operators but row-capped free tier
+    requires Altair account login.
+  summaryZh: JVM 可视化 AutoML 平台（754 MB），算子成熟但免费版限行数且须绑定 Altair 账号。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    compute-engine: visual-stats-engine
+    data-scale: row-capped-small
+    repro-automation: hybrid-script-gui
+    standards-interop: proprietary-doc-export
+    local-sovereignty: account-gated-local

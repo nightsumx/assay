@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Off-domain 36 MB Tauri utility for Keychron keyboard firmware and keymap config; lightweight local
+    tool, not a design app.
+  summaryZh: 错分品类的36MB Tauri渴创键盘固件与改键助手，纯本地轻量无遥测，并非设计绘画软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Closed-source native 8-bit microcomputer emulator (ZX Spectrum, CPC, MSX) with cycle-accurate timing,
+    debugger, and CRT visuals.
+  summaryZh: 闭源原生 8 位复古微机模拟器（ZX Spectrum/CPC/MSX），具备时钟级精度、调试器与 CRT 视觉效果。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: modern-translation-emu
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: focused-os-solid
+    ownership-autonomy: closed-local-clean

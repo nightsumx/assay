@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 81 MB Qt/C++ open-source audio tagger with TagLib/id3lib, full kid3-cli automation, and broad codec
+    support; dated UI, zero lock-in.
+  summaryZh: 81 MB Qt 开源全能音频标签器，内置 kid3-cli 命令行批处理与全编码覆盖，界面略复古但零遥测零锁定。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: library-grade
+    automation-craft: programmable-pipeline
+    format-standards: broad-open-standards
+    local-autonomy: free-offline-clean

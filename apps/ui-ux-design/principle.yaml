@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Featherweight 13 MB native CoreAnimation timeline/driver motion prototyper for quick
+    micro-interactions, lacking tokens and code export.
+  summaryZh: 13MB 极轻原生 CoreAnimation 时间轴动效原型工具，交互丝滑但无组件变量与代码导出，含 AppCenter。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: manual-gui-only
+    format-interop: basic-export-silo
+    data-autonomy: local-tel-or-auth

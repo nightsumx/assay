@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Fast 47 MB Swift/AppKit multi-pane Finder replacement with Footprints undo and archive peek, lacking
+    built-in SFTP/S3 VFS.
+  summaryZh: 47 MB 原生四栏访达替代品，带操作足迹撤销与压缩包直览，缺内置 SFTP/S3 协议。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-full-vfs
+    scale-ceiling: high-scale-async
+    power-workflow: shortcuts-or-batch
+    interop-vfs: local-archives-ext
+    privacy-ownership: closed-offline-zero-tel

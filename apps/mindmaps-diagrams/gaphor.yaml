@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: true
+expert:
+  summary: Open-source UML/SysML/C4 modeling suite with semantic metamodel, open XML, and CLI export; overkill
+    for casual mind maps.
+  summaryZh: 开源 UML/SysML/C4 语义建模套件，开放 XML 且支持 CLI 导出，但偏向工程建模非轻度导图。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: semantic-graph-vector
+    scale-fluidity: solid-mid-scale
+    power-workflow: keyboard-cli-script
+    format-interop: open-standards-rich
+    offline-ownership: local-first-open

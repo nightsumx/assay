@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Zero-telemetry 504 MB Electron SSB launcher and Spaces manager with rich routing, badges, and
+    hibernation, trading high disk/RAM and free caps.
+  summaryZh: 504 MB 零遥测 Electron 应用目录与 Spaces 管理器，路由/休眠/角标完善，但内存开销大且免费版限量。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: electron-multi-app
+    resource-discipline: heavy-isolated
+    workspace-workflow: pro-workspace-craft
+    web-extensibility: custom-url-scripts
+    autonomy-privacy: local-with-telemetry

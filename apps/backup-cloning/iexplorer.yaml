@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Native 54 MB iOS device and local backup file browser with message export; no Mac backup engine and
+    bundles Sentry SDK.
+  summaryZh: 54 MB iOS 设备与本地备份文件提取工具，无 Mac 备份引擎且内置 Sentry 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-tel-or-paywall

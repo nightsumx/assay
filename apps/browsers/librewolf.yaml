@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: Hardened 442 MB Gecko fork that strips Mozilla telemetry, bundles uBlock Origin, and enforces
+    anti-fingerprinting out of the box.
+  summaryZh: 442MB硬核Gecko分支，彻底剥离Mozilla遥测并内置uBO与防指纹，零配置即极简安全。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: classic-tab-strip
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: hardened-zero-tel

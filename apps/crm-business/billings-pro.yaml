@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Native 114 MB macOS time-tracking and multi-currency invoicing app, held back by mandatory
+    Marketcircle Cloud sync and aging UX.
+  summaryZh: 原生 114 MB 计时与多币种开票软件，但强绑定 Marketcircle 云端订阅且交互显老旧。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: smb-multi-currency
+    workflow-automation: structured-business-flow
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: local-account-locked

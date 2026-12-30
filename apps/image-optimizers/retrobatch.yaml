@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 98.8 MB native node-graph batch processor with ICC/EXIF control, droplets, CLI, JS plugins, and 0
+    telemetry; Pro paid.
+  summaryZh: 98.8MB 原生节点流批处理标杆，支持色管/元数据精控、CLI 与脚本扩展，零遥测离线运行。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: icc-exif-pro-batch
+    automation-workflow: cli-watch-system-hooks
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-zero-telemetry

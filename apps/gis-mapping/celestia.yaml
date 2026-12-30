@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: 70.5 MB GPL-2.0 C++/OpenGL 3D space simulator with SPICE ephemerides and Lua scripting; lacks
+    observatory hardware control.
+  summaryZh: 70.5 MB 开源三维宇宙模拟器，支持 SPICE 历元与 Lua 脚本，纯离线极轻量，但不含望远镜硬件控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: full-gis-ephemeris
+    scale-fidelity: massive-dataset-pro
+    pro-workflow: rich-interactive-tools
+    open-standards: focused-open-formats
+    offline-autonomy: full-offline-local

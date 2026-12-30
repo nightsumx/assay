@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: true
   low_overhead: true
+expert:
+  summary: Open-source 11.7 MB CoreBluetooth GATT browser for raw BLE service inspection and hex writes, aimed
+    at engineers over casual users.
+  summaryZh: MIT开源11.7MB BLE GATT底层调试器，支持原始特征值读写与广播分析，极客向无遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    hardware-bus: system-hal-bus
+    control-depth: pro-realtime-control
+    automation-ergonomics: power-utility-ux
+    hardware-breadth: universal-open-std
+    local-privacy: local-zero-telemetry

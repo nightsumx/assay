@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: true
   offline_local: true
+expert:
+  summary: 123 MB sandboxed Swift local Whisper/Parakeet dictation with per-app modes, custom vocab, Ollama
+    BYOK, and zero telemetry.
+  summaryZh: 123 MB 沙盒原生听写利器，多引擎本地离线配分应用模式、词库与 Ollama 接口，零遥测买断。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asr-engine: apple-silicon-multi
+    capture-scale: dictation-meetings-diarize
+    workflow-craft: programmable-power
+    open-interop: open-models-byok-export
+    privacy-autonomy: airgapped-zero-telemetry

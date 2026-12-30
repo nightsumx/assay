@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Native Swift/AppKit browser on custom WebKit (583 MB) with zero telemetry and vertical tabs, though
+    Chrome/Firefox ext shims vary.
+  summaryZh: 定制WebKit+原生Swift壳层(583MB)，省电零遥测，但双端扩展兼容层偶发失效。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: native-webkit
+    resource-discipline: lean-efficient
+    tab-workspace-ux: pro-tabs-profiles
+    web-ext-ecosystem: limited-ext-shim
+    privacy-telemetry: privacy-first

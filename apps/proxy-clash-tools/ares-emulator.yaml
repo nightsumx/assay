@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized open-source multi-system retro console emulator (153 MB, zero telemetry); not a proxy
+    client.
+  summaryZh: 被误归类的开源多机种复古游戏机模拟器（153 MB，零遥测），并非网络代理软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

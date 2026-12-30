@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 55.8 MB sandboxed native text expander with dynamic macros, zero telemetry, and no mandatory cloud
+    subscription.
+  summaryZh: 55.8MB原生沙盒文本展开器，支持动态宏与本地运行，无订阅墙且零遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-scoped-hook
+    trigger-depth: focused-low-latency
+    scripting-power: visual-or-macro-vars
+    interop-standards: exportable-integrations
+    local-autonomy: pure-local-clean

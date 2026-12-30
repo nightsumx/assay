@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Nelogica pro B3 trading terminal with DOM tape-reading and NTSL strategy scripting, constrained to
+    Brazilian broker routing and cloud licensing.
+  summaryZh: 面向巴西B3的专业盘口读带与NTSL脚本终端，撮合深度强，但高度绑定区域券商与云端授权。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: pro-engine
+    analytics-scale: institutional-math
+    pro-workflow: script-multi
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: cloud-clean

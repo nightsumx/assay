@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 16.3 MB native IOKit/CGEventTap powerhouse disabling pointer acceleration with per-device/app rules
+    and dotfiles-ready JSON config.
+  summaryZh: 16.3MB原生鼠标标杆，可禁指针加速与分设备/应用规则，支持明文JSON同步且开源零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: hid-or-os-native
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: deep-programmable-rules
+    hardware-standards: universal-hid-or-std
+    privacy-config-ownership: zero-tel-auditable

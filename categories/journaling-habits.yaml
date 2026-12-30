@@ -1,6 +1,7 @@
 id: journaling-habits
 name: Journals & Habits
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Private daily journals, mood logs, and habit trackers.
 capabilities:
   - id: e2ee_lock
@@ -21,3 +22,161 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to new daily entry
+expertDimensions:
+  - id: journal-engine
+    label: Journal Architecture
+    shortLabel: Engine
+    labelZh: 日记架构
+    description: Whether the core data model is purpose-built for chronological journals and habits versus general
+      notes or off-domain tasks.
+    descriptionZh: 核心数据模型是否专为时间线日记与习惯追踪构建，而非通用笔记或非相关工具。
+    options:
+      - value: dedicated-journal
+        label: Dedicated Journal & Habit Engine
+        shortLabel: Journal Core
+        labelZh: 专用日记与习惯追踪引擎
+        shortLabelZh: 专用日记引擎
+        score: 3
+      - value: general-notes-pkm
+        label: General Notes or Archive Engine
+        shortLabel: Notes / PKM
+        labelZh: 通用笔记或个人归档引擎
+        shortLabelZh: 通用笔记归档
+        score: 2
+      - value: companion-or-adjacent
+        label: Host Companion or Adjacent Tool
+        shortLabel: Companion
+        labelZh: 宿主增强插件或相邻文本工具
+        shortLabelZh: 辅助增强工具
+        score: 1
+      - value: non-journal-tool
+        label: Off-Domain Utility (No Journal)
+        shortLabel: Off-Domain
+        labelZh: 非日记习惯类无关工具
+        shortLabelZh: 非日记工具
+        score: 0
+  - id: archive-scale
+    label: Search & Archive Scale
+    shortLabel: Scale & Speed
+    labelZh: 检索与规模
+    description: Full-text search speed, multi-year archive scaling, and runtime footprint across thousands of entries.
+    descriptionZh: 多年数千篇日记与附件规模下的全文检索速度、响应延迟与运行时内存开销。
+    options:
+      - value: instant-indexed-light
+        label: Instant Indexed & Lightweight
+        shortLabel: Instant Light
+        labelZh: 轻量秒级全文索引架构
+        shortLabelZh: 轻量秒搜
+        score: 3
+      - value: solid-mainstream-scale
+        label: Solid Multi-Year Scale
+        shortLabel: Solid Scale
+        labelZh: 常规多年日记规模流畅
+        shortLabelZh: 多年规模稳健
+        score: 2
+      - value: heavy-or-basic-scale
+        label: Heavy Runtime or Basic Search
+        shortLabel: Heavy / Basic
+        labelZh: 高开销运行时或基础检索
+        shortLabelZh: 偏重或基础搜
+        score: 1
+      - value: no-journal-indexing
+        label: No Journal Archive Indexing
+        shortLabel: No Archive
+        labelZh: 无个人日记与文本归档检索
+        shortLabelZh: 无日记检索
+        score: 0
+  - id: capture-workflow
+    label: Capture & Automation
+    shortLabel: Capture Flow
+    labelZh: 速记与工作流
+    description: Daily capture friction, keyboard-first navigation, Markdown or template ergonomics, and macOS automation.
+    descriptionZh: 日常速记摩擦、键盘优先导航、Markdown 与模板体验以及 macOS 自动化能力。
+    options:
+      - value: keyboard-automation-pro
+        label: Keyboard-First & Automatable
+        shortLabel: Key+Automate
+        labelZh: 键盘优先且支持脚本或快捷指令
+        shortLabelZh: 键盘+自动化
+        score: 3
+      - value: structured-daily-flow
+        label: Structured Daily Capture
+        shortLabel: Daily Flow
+        labelZh: 结构化日常记录与模板流
+        shortLabelZh: 结构化速记
+        score: 2
+      - value: basic-manual-entry
+        label: Basic or Single-Purpose Entry
+        shortLabel: Basic Entry
+        labelZh: 基础录入或单一辅助动作
+        shortLabelZh: 基础单一流程
+        score: 1
+      - value: no-capture-workflow
+        label: No Journaling Capture Flow
+        shortLabel: No Capture
+        labelZh: 无个人日记或习惯录入流
+        shortLabelZh: 无记录流程
+        score: 0
+  - id: format-interop
+    label: Formats & Interop
+    shortLabel: Formats
+    labelZh: 格式与互通
+    description: Support for open Markdown or Finder files, standard media attachments, and external ecosystem sync.
+    descriptionZh: 对开放纯文本与原生文件格式、标准媒体附件及外部工具生态互通的支持度。
+    options:
+      - value: open-md-fs-interop
+        label: Open Markdown / Finder Files
+        shortLabel: Open MD/Files
+        labelZh: 开放纯文本与原生文件互通
+        shortLabelZh: 开放文件互通
+        score: 3
+      - value: rich-export-ecosystem
+        label: Standard Export & Sync Bridges
+        shortLabel: Std Export
+        labelZh: 支持标准格式导出与生态同步
+        shortLabelZh: 标准导出互通
+        score: 2
+      - value: proprietary-store-bound
+        label: Proprietary Store / Partial Out
+        shortLabel: Partial / Host
+        labelZh: 绑定专有库或仅支持部分导出
+        shortLabelZh: 专有库部分出
+        score: 1
+      - value: no-journal-interop
+        label: Non-Journal Data Format
+        shortLabel: Non-Journal
+        labelZh: 非日记文本格式与生态
+        shortLabelZh: 非日记格式
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Offline
+    shortLabel: Privacy
+    labelZh: 隐私与离线
+    description: Offline-first execution, built-in encryption or vault lock, zero mandatory account, and zero
+      telemetry SDKs.
+    descriptionZh: 离线优先运行、内置加密锁、无强制账号壁垒与零遥测 SDK 状况。
+    options:
+      - value: local-e2ee-zero-tel
+        label: Local-First, Encrypted & Clean
+        shortLabel: Local + E2EE
+        labelZh: 本地优先加密且零遥测无账号
+        shortLabelZh: 加密零遥测
+        score: 3
+      - value: local-offline-clean
+        label: Local Offline, No Telemetry
+        shortLabel: Local Clean
+        labelZh: 纯本地离线运行且无遥测组件
+        shortLabelZh: 纯本地无遥测
+        score: 2
+      - value: telemetry-or-hybrid-sync
+        label: Telemetry SDK or Cloud Sync
+        shortLabel: Tel / Cloud
+        labelZh: 含遥测组件或依赖云端同步
+        shortLabelZh: 含遥测或云联
+        score: 1
+      - value: cloud-account-walled
+        label: Cloud-First Account Required
+        shortLabel: Cloud Walled
+        labelZh: 云端优先且强制登录厂商账号
+        shortLabelZh: 强制云账号
+        score: 0

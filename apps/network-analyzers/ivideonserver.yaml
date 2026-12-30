@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: 112 MB Qt cloud video-surveillance and IP camera client; off-domain for network diagnostics and gated
+    behind an Ivideon account.
+  summaryZh: 112 MB Qt 云端视频监控客户端，误归入网络分析分类，需绑定厂商账号且无网络诊断功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    capture-engine: off-domain-client
+    diagnostic-depth: no-telemetry
+    pro-workflow: unrelated-or-bloated
+    standards-interop: proprietary-silo
+    offline-privacy: cloud-account-wall

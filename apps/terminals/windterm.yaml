@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 69 MB Apache-2.0 C++/Qt SSH/SFTP/serial client running leaner than Electron peers, limited by
+    unsigned builds and stalled updates.
+  summaryZh: 69 MB C++/Qt 开源 SSH/SFTP/串口客户端，比 Electron 轻快且零遥测，但无签名且维护停滞。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: cpu-modest
+    workflow-power: rich-multiplex-ops
+    protocol-standards: basic-vt
+    local-autonomy: plain-zero-tel

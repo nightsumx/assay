@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: true
+expert:
+  summary: Fast 106 MB native AppKit Git client with interactive rebase and line staging, offering
+    zero-telemetry buyout simplicity.
+  summaryZh: 106 MB 原生 AppKit Git 客户端，交互式变基与逐行暂存顺手，买断制且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: high-throughput-lean
+    power-workflow: strong-gui-craft
+    protocol-interop: standard-core-interop
+    local-autonomy: pure-local-clean

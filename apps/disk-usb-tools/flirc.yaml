@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Off-domain 55.9 MB Qt utility solely for programming Flirc USB infrared receivers and firmware;
+    hardware-locked peripheral tool, not storage.
+  summaryZh: 非存储类工具：55.9MB Qt红外遥控接收器刷写工具，仅限Flirc专属USB硬件，非磁盘工具。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: closed-local-clean

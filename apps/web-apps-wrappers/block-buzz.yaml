@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Open-source 242 MB native Nostr team-chat and AI-agent client by Block with zero telemetry;
+    off-domain as a general web app wrapper.
+  summaryZh: Block 开源的 242 MB 原生 Nostr 团队与 Agent 聊天客户端，零遥测但并非通用网页封装器。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    wrapper-engine: non-wrapper-app
+    resource-discipline: no-web-scale
+    workspace-workflow: off-domain-ux
+    web-extensibility: no-web-ecosystem
+    autonomy-privacy: local-clean

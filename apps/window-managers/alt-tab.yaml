@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Lean 11.5 MB GPL-3.0 Windows-style window switcher with live thumbnails across Spaces; ships
+    AppCenter SDK in the bundle.
+  summaryZh: 11.5 MB 轻量 GPL 开源窗口切换器，跨空间实时缩略图丝滑，但安装包内实测含 AppCenter SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: rich-customizable
+    config-interop: standard-plist-export
+    privacy-auditability: telemetry-sdk-present

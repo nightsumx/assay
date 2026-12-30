@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: true
   offline_local: true
+expert:
+  summary: Open-source 95 MB native launcher for installing and updating Craft suite apps; not a vector or
+    digital painting editor itself.
+  summaryZh: 95MB开源原生启动器，用于安装校验并更新Craft套件，本身不提供任何矢量或绘画画布。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: no-drawing-canvas
+    precision-scale: not-applicable-scale
+    pro-workflow: irrelevant-workflow
+    format-interop: no-art-interop
+    local-autonomy: local-with-nags-tel

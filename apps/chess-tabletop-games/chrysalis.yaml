@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: Miscategorized 503 MB Electron GPL-3.0 keymap configurator for Keyboardio hardware—not a game, though
+    offline with zero telemetry.
+  summaryZh: 误入分类的 503 MB Electron 开源键盘改键工具（Keyboardio 专用），并非游戏。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: foss-zero-tel

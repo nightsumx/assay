@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 2.43 GB open-source CAS combining Python, Maxima, FLINT, PARI, and Jupyter for exact
+    symbolic/numerical research with zero lock-in.
+  summaryZh: 2.43 GB 全能开源符号与数值计算系统，集成 Python/Maxima/FLINT/Jupyter，纯离线零锁死。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: cas-numerical-kernel
+    precision-scale: exact-arbitrary-scale
+    power-workflow: full-lang-cli-batch
+    standards-interop: open-scientific-eco
+    offline-autonomy: pure-offline-clean

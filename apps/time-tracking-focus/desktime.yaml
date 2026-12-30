@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Cloud-mandatory 278 MB Electron employee monitor tracking apps, URLs, and screenshots; heavy daemon
+    built for team surveillance.
+  summaryZh: 278MB Electron强制云账号员工监控工具，支持截屏与团队统计，后台重且偏向雇主监工。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: heavy-electron
+    workflow-automation: basic-controls
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-surveillance

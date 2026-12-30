@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Enterprise super-app with powerful Bitable Kanban/Gantt views and open APIs, at the cost of a massive
+    2.1 GB footprint and cloud lock-in.
+  summaryZh: 多维表格看板与自动化能力极强的企业套件，但 2.1 GB 庞大体积且数据深度绑定云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-partial-offline

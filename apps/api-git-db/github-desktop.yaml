@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: true
+expert:
+  summary: Free zero-telemetry Git client for basic commits and PRs, shipping a bloated 1.15 GB Electron build
+    without rebase or graph tools.
+  summaryZh: 免登录零遥测的入门 Git 客户端，但 1.15 GB Electron 体积臃肿且缺失变基与提交图等高阶能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: medium-workload-lag
+    power-workflow: beginner-simplified
+    protocol-interop: narrow-or-proprietary
+    local-autonomy: pure-local-clean

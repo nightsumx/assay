@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: Off-domain 50.9 MB native Swift menu bar battery monitor and charge limiter bundling TelemetryDeck;
+    not a journaling or habit app.
+  summaryZh: 错配分类的 50.9 MB 原生电池监控与充电上限工具，内置 TelemetryDeck，非日记软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: telemetry-or-hybrid-sync

@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: true
   offline_local: true
+expert:
+  summary: Official NumFOCUS Electron desktop (534 MB) for standard ipynb notebooks and 100+ local kernels;
+    unmatched plugin breadth.
+  summaryZh: NumFOCUS 官方 Electron 桌面版（534 MB），标准 ipynb 与百种本地内核，生态广度无出其右。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: code-olap-engine
+    data-scale: multi-million-columnar
+    repro-automation: code-cli-repro
+    standards-interop: open-polyglot-ecosystem
+    local-sovereignty: offline-plain-files

@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: Stripe payment notifier for the menu bar with zero telemetry SDKs, severely penalized by a 491.3 MB
+    Electron bundle and Stripe lock-in.
+  summaryZh: 面向 Stripe 的收款提醒工具，虽无遥测但强绑定云账号且 Electron 体积高达 491.3 MB。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: electron-runtime
+    resident-footprint: bloated-runtime
+    workflow-control: mouse-configurable
+    ecosystem-interop: vendor-hw-lock
+    privacy-autonomy: crash-or-cloud-tied

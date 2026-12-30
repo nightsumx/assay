@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: 33.2 MB keyboard-first bookmark launcher indexing Safari, Chrome, Edge, and Brave with templates;
+    bundles AppCenter telemetry.
+  summaryZh: 33.2 MB 纯键盘跨浏览器书签速搜启动器，支持动态模板，但内置 AppCenter 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: cross-browser-indexer
+    routing-scale: fast-lookup-mid-scale
+    workflow-automation: global-hotkey-ergonomics
+    browser-interop: multi-browser-read-only
+    ownership-privacy: local-minor-compromise

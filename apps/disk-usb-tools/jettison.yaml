@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: 8.4 MB native DiskArbitration daemon that auto-ejects external drives before Mac sleep and remounts
+    on wake with AppleScript hooks; zero tel.
+  summaryZh: 8.4MB原生休眠自动弹出与唤醒重挂守护进程，支持AppleScript且零遥测，防外置盘异常断电。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: reliable-scoped
+    power-workflow: pro-scriptable-fast
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: closed-local-clean

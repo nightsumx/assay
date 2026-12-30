@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Mac-native text, image, folder, and 3-way merge specialist with deep ksdiff/Xcode CLI;
+    subscription-priced and embeds PostHog+Sentry.
+  summaryZh: Mac 旗舰多格式三方对比合并工具，ksdiff 集成极佳，但不含分支管理且带 PostHog+Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: mid-repo-accurate
+    git-workflow: diff-merge-specialist
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Full-track 6 GB DAW with EQ Eight and AU/VST3 routing, built for studio production rather than
+    system-wide macOS audio control.
+  summaryZh: 标准版 6 GB 宿主，含无限音轨与 EQ Eight，定位专业编曲而非系统级音频路由。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: app-scoped-coreaudio
+    dsp-routing-depth: pro-dsp-matrix
+    workflow-ergonomics: menubar-presets
+    audio-interop: open-au-and-coreaudio
+    offline-privacy: account-or-hw-auth

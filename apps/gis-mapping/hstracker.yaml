@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: Misclassified 206.3 MB .NET Hearthstone card-game overlay shipping Mixpanel and Sentry SDKs; zero GIS
+    or astronomy features.
+  summaryZh: 误分类的 206.3 MB .NET 炉石传说记牌器，内置 Mixpanel/Sentry 遥测，无任何地图或天文功能。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: no-geo-standards
+    offline-autonomy: vendor-walled-offline

@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Miscategorized 32.4 MB native Swift utility that locks keyboard input during physical Mac
+    cleaning—completely unrelated to gaming.
+  summaryZh: 误入分类的 32.4 MB 原生 Swift 键盘防误触清洁锁工具，与游戏品类完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: closed-offline

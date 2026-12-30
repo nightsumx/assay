@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 2.2 MB sandboxed native Safari WebKit blocker stripping cookie nags with zero permissions;
+    Safari-only with no custom filter lists.
+  summaryZh: 2.2MB沙盒原生Safari内容拦截器，零权限屏蔽Cookie弹窗；仅限Safari且不支持自定义规则。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: hosts-or-content-blocker
+    filtering-scale: lean-scoped-engine
+    power-workflow: cli-or-single-purpose
+    standards-interop: platform-or-proxy-std
+    privacy-autonomy: oss-offline-zero-tel

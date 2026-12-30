@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: Misclassified 286.7 MB GPL-3.0 Qt IMAP/SMTP encryption proxy for paid Proton Mail accounts; zero GIS
+    or astronomy capability.
+  summaryZh: 误分类的 286.7 MB Qt Proton 邮件加密代理，强制绑定付费邮箱云账号，无任何地图或天文功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: no-geo-standards
+    offline-autonomy: cloud-account-gated

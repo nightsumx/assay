@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Razor-sharp 14.5 MB native ASCII diagrammer with CLI export and zero lock-in, specialized for
+    plain-text engineering docs.
+  summaryZh: 14.5 MB 原生 ASCII 架构图利器，带 CLI 与纯文本零锁死导出，专为代码注释与技术文档打造。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: structured-tree-grid
+    scale-fluidity: high-density-fluid
+    power-workflow: keyboard-cli-script
+    format-interop: good-export-niche
+    offline-ownership: local-first-open

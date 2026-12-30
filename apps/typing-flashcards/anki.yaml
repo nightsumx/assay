@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: true
   open_decks: true
+expert:
+  summary: Gold-standard open-source SRS with FSRS/SM-2, SQLite local decks, and huge add-on ecosystem, packaged
+    in a heavy 635 MB Qt bundle.
+  summaryZh: 开源间隔重复标杆，内置 FSRS 算法、SQLite 本地库与庞大插件生态，代价是 635 MB Qt 包体较重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    learning-engine: full-srs-engine
+    scale-fidelity: pro-scale-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-std-rich-eco
+    local-autonomy: pure-local-clean

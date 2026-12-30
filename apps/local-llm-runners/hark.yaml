@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Compact 54 MB Tauri shell for Hark's cloud browser-agent assistant; embeds Firebase/GA telemetry with
+    zero local LLM inference.
+  summaryZh: 54 MB Tauri 壳应用，任务全在厂商云端执行且含 Firebase/GA 遥测，无本地大模型推理能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

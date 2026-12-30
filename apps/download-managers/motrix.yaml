@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: Popular open-source aria2 GUI covering HTTP, FTP, and BitTorrent with zero telemetry, weighed down by
+    a 306.1 MB Electron shell.
+  summaryZh: 热门开源 aria2 全能下载界面，零遥测且支持多协议，但 306.1 MB Electron 壳子偏沉重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: solid-multi-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: multi-protocol-open
+    privacy-autonomy: oss-zero-tel-local

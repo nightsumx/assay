@@ -1,6 +1,7 @@
 id: vpn-clients
 name: VPN & Mesh Tunnels
 domain: Security & Network
+deepBenchmarked: true
 tagline: WireGuard, OpenVPN, zero-trust mesh networks, and privacy VPN apps.
 capabilities:
   - id: wireguard
@@ -21,3 +22,159 @@ metrics:
     unit: Mbps
     direction: higher-is-better
     description: WireGuard throughput on 1 Gbps link
+expertDimensions:
+  - id: tunnel-engine
+    label: Tunnel Protocol Core
+    shortLabel: Tunnel Core
+    labelZh: 隧道协议内核
+    description: Underlying VPN/mesh transport stack and macOS packet tunnel architecture.
+    descriptionZh: 底层 VPN/组网传输协议栈与 macOS 隧道接管架构。
+    options:
+      - value: modern-wg-mesh
+        label: Modern WireGuard / Mesh
+        shortLabel: WG / Mesh
+        labelZh: 现代 WG / 加密组网
+        shortLabelZh: WG/组网
+        score: 3
+      - value: standard-wg-multi
+        label: Commercial WG / IKEv2 Stack
+        shortLabel: Consumer WG
+        labelZh: 商业常规 WG/IKEv2
+        shortLabelZh: 常规WG
+        score: 2
+      - value: legacy-ssl-ovpn
+        label: Legacy OpenVPN / IPSec / SSL
+        shortLabel: OpenVPN/SSL
+        labelZh: 传统 OpenVPN/SSL
+        shortLabelZh: 传统协议
+        score: 1
+      - value: p2p-proxy-or-admin
+        label: P2P Proxy / Non-Client Tool
+        shortLabel: Proxy/Admin
+        labelZh: P2P 代理或非客户端工具
+        shortLabelZh: 代理/管理
+        score: 0
+  - id: perf-footprint
+    label: Speed & Footprint
+    shortLabel: Speed & Size
+    labelZh: 速率与开销
+    description: WireGuard/mesh throughput ceiling paired with always-on menu-bar app footprint.
+    descriptionZh: 隧道吞吐上限与常驻菜单栏应用的体积及内存开销。
+    options:
+      - value: lean-high-speed
+        label: Lean Native High-Throughput
+        shortLabel: Lean Native
+        labelZh: 轻量原生高吞吐
+        shortLabelZh: 轻量高速
+        score: 3
+      - value: mid-native-or-ovpn
+        label: Mid-Weight Native / Legacy
+        shortLabel: Mid Native
+        labelZh: 中等原生或传统协议速率
+        shortLabelZh: 中等开销
+        score: 2
+      - value: heavy-suite-wrapper
+        label: Heavy Suite / Electron Shell
+        shortLabel: Heavy Shell
+        labelZh: 臃肿套件/Electron
+        shortLabelZh: 体积偏重
+        score: 1
+      - value: bloated-or-proxy-lag
+        label: 500MB+ Electron / Proxy Lag
+        shortLabel: Bloat / Lag
+        labelZh: 超重外壳或代理高延迟
+        shortLabelZh: 超重/高延
+        score: 0
+  - id: power-workflow
+    label: Routing & Automation
+    shortLabel: Automation
+    labelZh: 路由与自动化
+    description: Split tunneling, on-demand network triggers, CLI/script hooks, and multi-tunnel control.
+    descriptionZh: 分流路由、按需网络触发器、CLI/脚本钩子及多隧道精细控制。
+    options:
+      - value: pro-routing-scripts
+        label: Split-Tunnel, Triggers & CLI
+        shortLabel: Pro Routing
+        labelZh: 分流路由、触发器与脚本
+        shortLabelZh: 高级路由
+        score: 3
+      - value: managed-profiles
+        label: Managed Routing & Profiles
+        shortLabel: Profiles
+        labelZh: 托管路由与多配置切换
+        shortLabelZh: 配置管理
+        score: 2
+      - value: consumer-toggles
+        label: Basic Consumer Toggles
+        shortLabel: Basic UI
+        labelZh: 基础消费级开关界面
+        shortLabelZh: 基础开关
+        score: 1
+      - value: minimal-or-nonclient
+        label: One-Button / Non-Client UI
+        shortLabel: Minimal UI
+        labelZh: 极简按钮或非隧道面板
+        shortLabelZh: 极简/管理
+        score: 0
+  - id: open-standards
+    label: Protocol Portability
+    shortLabel: Portability
+    labelZh: 协议开放互通
+    description: Support for bring-your-own standard configs and self-hosted servers versus vendor-locked fleets.
+    descriptionZh: 对自建服务器与标准配置文件（.ovpn/.conf）的互通支持，或是否绑定单一服务商。
+    options:
+      - value: byo-open-configs
+        label: BYO Config / Self-Hosted
+        shortLabel: BYO Standard
+        labelZh: 自建服务器与标准配置通用
+        shortLabelZh: 自建通用
+        score: 3
+      - value: open-proto-managed
+        label: Open Protocol, Vendor Plane
+        shortLabel: Managed Open
+        labelZh: 开放协议但绑定控制面
+        shortLabelZh: 托管开放
+        score: 2
+      - value: vendor-walled-vpn
+        label: Vendor-Locked VPN Fleet
+        shortLabel: Vendor Fleet
+        labelZh: 仅限单一商业节点网络
+        shortLabelZh: 单一服务商
+        score: 1
+      - value: p2p-proxy-network
+        label: P2P / Residential Proxy Net
+        shortLabel: P2P Proxy
+        labelZh: P2P 节点或住宅代理网络
+        shortLabelZh: P2P代理
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与零遥测
+    description: Client auditability, zero-telemetry hygiene, local profile autonomy, and absence of proxy monetization.
+    descriptionZh: 客户端开源可审计性、零遥测 SDK 洁净度、无账号本地自主权及无代理变现风险。
+    options:
+      - value: oss-zero-telemetry
+        label: OSS, Zero Telemetry & Local
+        shortLabel: OSS Zero-Tel
+        labelZh: 开源零遥测且本地自主
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: audited-or-clean
+        label: Audited Privacy / Clean Local
+        shortLabel: Audited/Clean
+        labelZh: 隐私审计或洁净本地工具
+        shortLabelZh: 审计/洁净
+        score: 2
+      - value: closed-account-tel
+        label: Closed Account + Telemetry
+        shortLabel: Closed + Tel
+        labelZh: 闭源账号且内嵌遥测 SDK
+        shortLabelZh: 闭源含遥测
+        score: 1
+      - value: proxy-peer-risk
+        label: P2P / Bandwidth Monetization
+        shortLabel: Proxy Risk
+        labelZh: 带宽变现或未知节点风险
+        shortLabelZh: 代理风险
+        score: 0

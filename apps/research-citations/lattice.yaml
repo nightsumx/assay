@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: true
   offline_local: true
+expert:
+  summary: Apache-2.0 local-first LaTeX workspace with local TeX Live, Overleaf sync, and AI CLI diffs; heavy
+    479 MB early-stage app.
+  summaryZh: 开源本地 LaTeX 工作台，支持 Overleaf 同步与 AI 差异审核，479 MB 体积偏大且尚年轻。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: medium-project-scale
+    academic-workflow: deep-automation-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

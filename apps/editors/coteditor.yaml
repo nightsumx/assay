@@ -16,3 +16,18 @@ capabilities:
   git-builtin: false
   terminal-builtin: false
   extensions: false
+expert:
+  summary: Clean sandboxed Swift plain-text editor with zero telemetry and CLI support, intentionally omitting
+    LSP, Git, and plugins.
+  summaryZh: 纯粹沙盒原生 Swift 文本编辑器，零遥测且带 CLI，刻意不做 LSP、Git 与插件扩展。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: fast-daily
+    keyboard-craft: gui-centric
+    lsp-ecosystem: syntax-only
+    autonomy-privacy: local-zero-telemetry

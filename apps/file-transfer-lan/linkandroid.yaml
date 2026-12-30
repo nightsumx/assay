@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: Apache-2.0 sandboxed Android USB/Wi-Fi ADB file bridge and scrcpy mirror with zero telemetry,
+    hampered by an 894 MB Electron bundle.
+  summaryZh: Apache-2.0 开源沙盒化安卓 ADB 文件桥接与投屏工具，离线零遥测，但 894 MB Electron 极其臃肿且无 iOS。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: device-ssh-direct
+    throughput-scale: solid-lan-usb
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: standard-partial-os
+    offline-privacy: oss-offline-clean

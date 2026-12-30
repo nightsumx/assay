@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: 1.05 GB Electron cloud screen-context assistant bundling Amplitude and Sentry telemetry; locked to
+    vendor cloud with no local runner.
+  summaryZh: 1.05 GB Electron 云端屏幕上下文助手，内置 Amplitude 与 Sentry 遥测，强绑定云端且无本地推理。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: consumer-cloud-only
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-locked-or-tracked

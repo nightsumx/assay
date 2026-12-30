@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: 625 MB Telekom/Cisco enterprise VoIP client bundling Sentry; off-domain for LAN file transfer and
+    locked to a cloud PBX account.
+  summaryZh: 625 MB 德国电信/思科企业云电话客户端且含 Sentry，强制云账号绑定，与局域网文件传输无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: cloud-account-walled

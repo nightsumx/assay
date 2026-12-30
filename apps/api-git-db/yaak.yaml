@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Local-first Rust/Tauri API client for REST, GraphQL, gRPC, and WebSockets with Git directory sync and
+    zero bundled telemetry.
+  summaryZh: Rust/Tauri 打造的纯本地开源接口客户端，通吃 REST/gRPC/WS、支持目录 Git 同步且零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: compiled-core-web-ui
+    scale-performance: solid-daily-scale
+    power-workflow: strong-gui-craft
+    protocol-interop: broad-open-standards
+    local-autonomy: pure-local-clean

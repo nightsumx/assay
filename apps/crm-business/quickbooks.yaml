@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Native 365 MB double-entry accounting and invoicing suite with deep tax reporting, penalized by
+    proprietary .qb files and Intuit lock-in.
+  summaryZh: 365 MB 原生复式记账与税务开票套件，账务能力扎实，但 .qb 专有格式与 Intuit 订阅锁死严重。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    ledger-engine: double-entry-ledger
+    financial-fidelity: audit-grade-compliance
+    workflow-automation: structured-business-flow
+    accounting-interop: proprietary-silo
+    data-sovereignty: local-account-locked

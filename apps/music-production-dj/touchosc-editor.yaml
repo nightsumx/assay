@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Deprecated 40 MB Java/JVM layout editor strictly for obsolete TouchOSC Mk1 files; superseded by
+    native TouchOSC.
+  summaryZh: 40 MB老旧Java/JVM布局编辑器，仅兼容已淘汰的TouchOSC Mk1格式，已被新版原生端取代。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: legacy-or-drm
+    timing-scale: heavy-or-dated
+    power-workflow: rigid-legacy
+    protocol-interop: walled-or-legacy
+    offline-autonomy: closed-zero-tel

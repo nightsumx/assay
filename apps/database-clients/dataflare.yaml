@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Lean 32 MB Tauri/Rust client supporting 27+ SQL, analytical, and edge DBs with SQL preview; free tier
+    caps at 2 connections.
+  summaryZh: 32 MB 轻量 Tauri/Rust 客户端，支持 27+ 数据库与 SQL 预览，免费版限 2 个连接。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    driver-arch: native-wire
+    grid-scale: streaming-lean
+    sql-workflow: solid-workbench
+    engine-breadth: polyglot-pro
+    local-autonomy: local-commercial-gate

@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Industry-benchmark multi-asset charting, Pine Script ecosystem, and multi-broker execution in 500 MB
+    Electron, gated by cloud subscriptions.
+  summaryZh: 全资产图表与 Pine 脚本生态标杆，支持多屏与多券商对接，但核心数据云端强绑且按级付费。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: pro-engine
+    analytics-scale: institutional-math
+    pro-workflow: script-multi
+    ecosystem-interop: broker-agnostic
+    data-sovereignty: cloud-clean

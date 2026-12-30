@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 31.3 MB sandboxed zero-telemetry WordNet thesaurus via macOS Services; rock-solid offline English
+    synonyms but no translation or OCR.
+  summaryZh: 31.3 MB 沙盒零遥测 WordNet 离线同义词典，英文选词可靠，但仅限单语且无翻译与 OCR。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: narrow-basic
+    capture-workflow: window-project-bound
+    format-interop: closed-ecosystem
+    offline-privacy: offline-clean

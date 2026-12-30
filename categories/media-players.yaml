@@ -1,7 +1,8 @@
 id: media-players
 name: Media Players & Editors
-tagline: Video/audio players and lightweight media utilities weighed for native
-  efficiency.
+domain: Media & Audio
+deepBenchmarked: true
+tagline: Video/audio players and lightweight media utilities weighed for native efficiency.
 capabilities:
   - id: video-play
     label: Video Playback
@@ -21,4 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory during 1080p playback.
-domain: Media & Audio
+expertDimensions:
+  - id: media-engine
+    label: Media Engine
+    shortLabel: Engine
+    labelZh: 媒体引擎
+    description: Underlying decode, playback, or processing pipeline driving audio and video.
+    descriptionZh: 底层音视频解码、渲染或处理引擎架构。
+    options:
+      - value: native-hw-core
+        label: Native macOS + Pro Media Core
+        shortLabel: Native Pro
+        labelZh: 原生框架+专业媒体内核
+        shortLabelZh: 原生专业核
+        score: 3
+      - value: xplat-pro-core
+        label: Cross-Platform Media Core
+        shortLabel: X-Plat Core
+        labelZh: 跨平台专业媒体内核
+        shortLabelZh: 跨平台内核
+        score: 2
+      - value: web-hybrid-or-system
+        label: Web-Wrapped or System-Only
+        shortLabel: Hybrid/Sys
+        labelZh: Web混合壳或仅系统框架
+        shortLabelZh: 混合/系统
+        score: 1
+      - value: chromium-stream-shell
+        label: Chromium Streaming Shell
+        shortLabel: Web Shell
+        labelZh: Chromium网页流媒体壳
+        shortLabelZh: 网页流媒体壳
+        score: 0
+  - id: fidelity-ceiling
+    label: Fidelity & Scale
+    shortLabel: Fidelity
+    labelZh: 画质音质上限
+    description: 4K HDR decode, bit-perfect lossless audio, lossless edits, or 100k-track scale.
+    descriptionZh: 4K HDR硬解、无损独占音质、无损剪辑或十万级曲库性能上限。
+    options:
+      - value: pro-hdr-lossless
+        label: Pro HDR / Bit-Perfect / Lossless
+        shortLabel: Pro/Lossless
+        labelZh: 专业HDR/无损/超大库
+        shortLabelZh: 专业无损级
+        score: 3
+      - value: solid-hd-multitrack
+        label: Solid HD / Multi-Track / Batch
+        shortLabel: Solid Prosumer
+        labelZh: 主流高清/多轨编辑/批量处理
+        shortLabelZh: 主流高水准
+        score: 2
+      - value: basic-or-paywalled
+        label: Basic Fidelity or Pro-Paywalled
+        shortLabel: Basic/Gated
+        labelZh: 基础画质音质或付费解锁
+        shortLabelZh: 基础/受限
+        score: 1
+      - value: lossy-web-capped
+        label: Lossy / VIP-Gated Web Streams
+        shortLabel: VIP/Web Cap
+        labelZh: 网页流受限/高音质须VIP
+        shortLabelZh: 流媒体受限
+        score: 0
+  - id: power-workflow
+    label: Power-User Workflow
+    shortLabel: Workflow
+    labelZh: 专业工作流
+    description: Keyboard speed, scripting/CLI hooks, batch operations, and custom profiles.
+    descriptionZh: 快捷键效率、脚本/CLI自动化、批处理能力与深度自定义。
+    options:
+      - value: scriptable-power
+        label: CLI / Scripting / Full Hotkeys
+        shortLabel: Script/CLI
+        labelZh: CLI/脚本/全快捷键批处理
+        shortLabelZh: 脚本批处理
+        score: 3
+      - value: pro-gui-controls
+        label: Rich GUI Shortcuts & Batch
+        shortLabel: Rich GUI
+        labelZh: 丰富桌面快捷键与专业操控
+        shortLabelZh: 丰富桌面操控
+        score: 2
+      - value: casual-gui-only
+        label: Point-and-Click / Limited Keys
+        shortLabel: Basic GUI
+        labelZh: 偏鼠标点选/快捷操控有限
+        shortLabelZh: 基础点选
+        score: 1
+      - value: walled-consumer-ui
+        label: Consumer Feed / Ad-Cluttered
+        shortLabel: Consumer UI
+        labelZh: 娱乐信息流界面/缺乏效率操控
+        shortLabelZh: 信息流界面
+        score: 0
+  - id: format-interop
+    label: Formats & Ecosystem
+    shortLabel: Formats
+    labelZh: 格式与生态
+    description: Breadth of open codecs, containers, subtitles, plugins, and open protocols.
+    descriptionZh: 对开源编解码、封装格式、字幕、插件与开放协议的兼容广度。
+    options:
+      - value: universal-open
+        label: Universal Open Codecs & Plugins
+        shortLabel: Universal
+        labelZh: 全能开源格式与开放插件生态
+        shortLabelZh: 全格式开源
+        score: 3
+      - value: broad-domain-std
+        label: Broad Domain Formats & Protocols
+        shortLabel: Broad Std
+        labelZh: 覆盖领域主流开源格式与协议
+        shortLabelZh: 主流开放格式
+        score: 2
+      - value: narrow-or-vendor-hub
+        label: Narrow System or Vendor Hub
+        shortLabel: Narrow/Hub
+        labelZh: 窄格式支持或绑定厂商服务端
+        shortLabelZh: 窄格式/绑端
+        score: 1
+      - value: drm-walled-garden
+        label: DRM Walled Streaming Garden
+        shortLabel: DRM Walled
+        labelZh: DRM加密围墙花园/单一平台
+        shortLabelZh: DRM围墙
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Privacy
+    shortLabel: Offline
+    labelZh: 离线与隐私
+    description: Zero-account local execution, telemetry discipline, and clean file portability.
+    descriptionZh: 无账号纯本地运行、遥测节制程度与媒体数据可迁移性。
+    options:
+      - value: pure-local-zero-tel
+        label: 100% Offline, No Account, Open
+        shortLabel: Pure Local
+        labelZh: 纯本地免登录/零遥测/无锁死
+        shortLabelZh: 纯本地零锁
+        score: 3
+      - value: local-with-caveat
+        label: Local-First w/ Online/Org Caveat
+        shortLabel: Local Caveat
+        labelZh: 本地为主但有联网或服务端依赖
+        shortLabelZh: 本地含前提
+        score: 2
+      - value: online-dependent
+        label: Online-Dependent / Cloud Auth
+        shortLabel: Online/Auth
+        labelZh: 依赖联网服务或云端账号鉴权
+        shortLabelZh: 依赖云鉴权
+        score: 1
+      - value: cloud-drm-locked
+        label: Cloud Account & DRM Locked
+        shortLabel: Cloud/DRM
+        labelZh: 强绑定云账号与DRM无法导出
+        shortLabelZh: 云端DRM锁死
+        score: 0

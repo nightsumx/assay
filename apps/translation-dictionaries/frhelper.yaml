@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: Native French-Chinese dictionary with full conjugation lookup, offline MDX support, and zero
+    telemetry; oversized 419.4 MB footprint.
+  summaryZh: 原生法汉词典，支持动词变位反查与离线 MDX 扩展且零遥测，但 419.4 MB 体积过大且仅限法语。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: open-standards-extensible
+    offline-privacy: offline-hybrid-tel

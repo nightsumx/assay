@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: true
   live_log: true
+expert:
+  summary: Native 26 MB NetworkExtension outbound app firewall with drag-and-drop groups and Murus PF pairing;
+    smaller rule ecosystem.
+  summaryZh: 26 MB 原生 NE 出站应用防火墙，支持拖拽分组并与 Murus PF 联动，但社区规则生态较小。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: ne-or-pf
+    enforcement-depth: active-granular
+    ops-workflow: lean-native-gui
+    open-standards: structured-export
+    local-autonomy: local-closed

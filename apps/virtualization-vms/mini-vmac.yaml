@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: false
   headless_cli: false
+expert:
+  summary: Ultra-minimal 0.1 MB 68k classic Macintosh emulator requiring a user-supplied ROM and manual disk
+    drops, built purely for retro Mac.
+  summaryZh: 仅 0.1 MB 的经典 68k Mac 模拟器，需自备 ROM 并手动拖放磁盘镜像，专注复古系统且零冗余开销。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    virt-engine: legacy-wrapper-emu
+    perf-gpu-fidelity: legacy-or-stream
+    lifecycle-workflow: minimal-manual
+    guest-interop: narrow-single-target
+    ownership-autonomy: closed-local-clean

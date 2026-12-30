@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Free 11.9 MB macOS maintenance suite for APFS checks, cache/index rebuilds, and hidden prefs;
+    requires OS-version-specific builds.
+  summaryZh: 11.9MB免费macOS底层维护瑞士军刀，支持APFS校验、缓存索引重建与隐藏参数；须匹配系统版本。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: apfs-system
+    accuracy-safety: verifiable-preview
+    power-workflow: structured-batch
+    ecosystem-scope: broad-volumes-export
+    privacy-autonomy: zero-tel-free

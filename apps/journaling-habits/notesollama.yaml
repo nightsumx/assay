@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: 6.2 MB native Swift bridge running local Ollama LLMs inside Apple Notes with zero telemetry, but adds
+    no journaling or export engine.
+  summaryZh: 6.2 MB 原生轻量插件，将本地 Ollama 模型接入苹果备忘录且零遥测，但无独立日记引擎。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: companion-or-adjacent
+    archive-scale: heavy-or-basic-scale
+    capture-workflow: basic-manual-entry
+    format-interop: proprietary-store-bound
+    privacy-autonomy: local-offline-clean

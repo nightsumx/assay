@@ -16,3 +16,18 @@ capabilities:
   snippets: true
   offline-local: true
   extensions: false
+expert:
+  summary: Aging 38.4 MB MIT clipboard and snippet menu utility slowed by stalled maintenance and three bundled
+    analytics SDKs.
+  summaryZh: 老牌 38.4 MB 开源剪贴板与片段菜单，维护停滞且发行包内嵌三套行为分析遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: legacy-or-minimal
+    scale-fidelity: plain-or-shallow
+    power-ergonomics: pointer-or-menu
+    extensibility: closed-zero-ext
+    privacy-autonomy: cloud-lock-or-heavy-tel

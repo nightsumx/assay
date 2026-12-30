@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 7 MB sandboxed menu-bar color wheel and eyedropper with zero telemetry; lacks OKLCH, Display P3
+    precision, and WCAG tools.
+  summaryZh: 7MB 沙盒轻量菜单栏色轮拾色器，零遥测纯离线，但缺少 P3/OKLCH 精度与 WCAG 检测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: basic-utility
+    workflow-automation: manual-basic
+    format-interop: narrow-format
+    local-privacy: pure-local-zero-tel

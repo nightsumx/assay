@@ -1,6 +1,7 @@
 id: virtualization-vms
 name: VMs & Compatibility
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: macOS/Linux/Windows virtual machines, Wine wrappers, and hypervisors.
 capabilities:
   - id: apple_vf
@@ -21,3 +22,159 @@ metrics:
     unit: s
     direction: lower-is-better
     description: Cold boot time to SSH ready
+expertDimensions:
+  - id: virt-engine
+    label: Virtualization Engine
+    shortLabel: Engine
+    labelZh: 虚拟化引擎
+    description: Underlying hypervisor, CPU virtualization, or binary translation architecture.
+    descriptionZh: 底层虚拟化框架、指令集模拟或二进制转译引擎架构。
+    options:
+      - value: hw-hypervisor
+        label: Hardware Hypervisor (VF / HV)
+        shortLabel: HW Hypervisor
+        labelZh: 原生硬件虚拟化框架引擎
+        shortLabelZh: 硬件虚拟化
+        score: 3
+      - value: modern-translation-emu
+        label: Modern Wine/Metal or Retro Emu
+        shortLabel: Modern Trans
+        labelZh: 现代转译层或精准模拟器
+        shortLabelZh: 现代转译
+        score: 2
+      - value: legacy-wrapper-emu
+        label: Legacy Wine Wrapper / Old Emu
+        shortLabel: Legacy Wrap
+        labelZh: 旧版封装或传统模拟器
+        shortLabelZh: 旧版封装
+        score: 1
+      - value: no-local-runtime
+        label: Remote Client or Non-VM App
+        shortLabel: No Local VM
+        labelZh: 纯远程客户端或非虚拟化
+        shortLabelZh: 无本地引擎
+        score: 0
+  - id: perf-gpu-fidelity
+    label: GPU & Execution Perf
+    shortLabel: GPU & Perf
+    labelZh: 性能与图形
+    description: CPU throughput, Metal/DirectX GPU acceleration, and runtime execution fidelity.
+    descriptionZh: 原生指令吞吐、Metal/DirectX 图形加速能力与运行保真度。
+    options:
+      - value: metal-3d-high-fps
+        label: Near-Native + Metal 3D Accel
+        shortLabel: Metal 3D Pro
+        labelZh: 近原生算力与图形加速
+        shortLabelZh: 满血图形
+        score: 3
+      - value: native-cpu-virtio
+        label: Fast CPU / Virtio or CRT Emu
+        shortLabel: Fast CPU/2D
+        labelZh: 近原生算力与基础图形
+        shortLabelZh: 基础图形
+        score: 2
+      - value: legacy-or-stream
+        label: Legacy Software / Stream Only
+        shortLabel: Legacy/Stream
+        labelZh: 旧版软渲染或远程串流
+        shortLabelZh: 软渲染流
+        score: 1
+      - value: not-applicable-vm
+        label: No VM Execution Pipeline
+        shortLabel: Not a VM
+        labelZh: 无虚拟化执行管线
+        shortLabelZh: 非虚拟机
+        score: 0
+  - id: lifecycle-workflow
+    label: CLI & VM Lifecycle
+    shortLabel: Workflow
+    labelZh: 编排与效率
+    description: Automation via CLI/headless runners, instant snapshots, and power-user ergonomics.
+    descriptionZh: 命令行与无头自动化、快照回滚及高频管理体验。
+    options:
+      - value: cli-snapshots-auto
+        label: CLI / Headless + Fast Rollback
+        shortLabel: CLI + Rollback
+        labelZh: 命令行无头编排与快照回滚
+        shortLabelZh: 无头快照
+        score: 3
+      - value: guided-gui-profiles
+        label: Guided Profiles / Bottle Mgr
+        shortLabel: Profile GUI
+        labelZh: 预设模板与图形容器管理
+        shortLabelZh: 模板管理
+        score: 2
+      - value: minimal-manual
+        label: Minimal Runner / Manual Config
+        shortLabel: Minimal/Manual
+        labelZh: 极简单用途或纯手动配置
+        shortLabelZh: 极简手动
+        score: 1
+      - value: off-domain-tool
+        label: Non-VM Authoring Workflow
+        shortLabel: Non-VM Tool
+        labelZh: 非虚拟化类文本创作工具
+        shortLabelZh: 非虚拟化
+        score: 0
+  - id: guest-interop
+    label: Guest OS & Standards
+    shortLabel: Interop
+    labelZh: 系统与标准
+    description: Breadth of supported guest OS/architectures and adherence to open disk/protocol standards.
+    descriptionZh: 支持的客户机系统架构广度及对开放磁盘与协议标准的兼容度。
+    options:
+      - value: multi-os-open-std
+        label: Multi-OS/Arch + Open Standards
+        shortLabel: Multi-OS Open
+        labelZh: 跨系统架构与开放磁盘标准
+        shortLabelZh: 跨架构开放
+        score: 3
+      - value: focused-os-solid
+        label: Focused Guest OS / Broad Win
+        shortLabel: Focused Guest
+        labelZh: 主流特定系统或广谱兼容
+        shortLabelZh: 主流兼容
+        score: 2
+      - value: narrow-single-target
+        label: Single OS / Niche Target Only
+        shortLabel: Single Target
+        labelZh: 单一系统或单一场景专用
+        shortLabelZh: 单一目标
+        score: 1
+      - value: non-vm-format
+        label: HTML Fiction (Not VM/Guest)
+        shortLabel: Non-VM Scope
+        labelZh: 仅导出网页故事非虚拟化
+        shortLabelZh: 非虚拟化
+        score: 0
+  - id: ownership-autonomy
+    label: Ownership & Privacy
+    shortLabel: Ownership
+    labelZh: 自主与隐私
+    description: Local-first VM/image ownership, open source transparency, zero telemetry, and offline freedom.
+    descriptionZh: 本地镜像自主权、开源透明度、零遥测与离线无账号运行能力。
+    options:
+      - value: oss-local-zero-tel
+        label: OSS + Local Files + Zero SDKs
+        shortLabel: OSS Local
+        labelZh: 开源纯本地离线且零遥测
+        shortLabelZh: 开源纯本地
+        score: 3
+      - value: closed-local-clean
+        label: Closed Local + Zero Telemetry
+        shortLabel: Local Clean
+        labelZh: 闭源本地离线且零遥测
+        shortLabelZh: 本地零遥测
+        score: 2
+      - value: commercial-license-tel
+        label: Commercial License / Telemetry
+        shortLabel: License/Tel
+        labelZh: 商业授权激活或含遥测
+        shortLabelZh: 商业遥测
+        score: 1
+      - value: account-sub-lockin
+        label: Vendor Account + Proprietary
+        shortLabel: Acct Lock-in
+        labelZh: 强制厂商账号与私有镜像
+        shortLabelZh: 账号锁死
+        score: 0

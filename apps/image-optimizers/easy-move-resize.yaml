@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: true
   offline_local: true
+expert:
+  summary: 1.4 MB MIT native macOS window-drag/resize utility with zero telemetry; completely off-domain for
+    image optimization.
+  summaryZh: 仅 1.4MB 的 MIT 开源原生窗口拖拽缩放工具，零遥测，完全不属于图片压缩与批处理品类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-zero-telemetry

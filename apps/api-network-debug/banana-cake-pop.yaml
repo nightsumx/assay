@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Electron GraphQL client tailored to ChilliCream's Hot Chocolate stack; local tabs work offline but
+    workspaces nudge Nitro cloud.
+  summaryZh: 面向 ChilliCream 生态的 Electron GraphQL 客户端，支持本地请求但工作区强推 Nitro 云端。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: narrow-or-secondary
+    traffic-scale: heavy-electron-lag
+    debug-workflow: basic-manual-craft
+    protocol-interop: single-protocol-niche
+    local-autonomy: cloud-nudged-lockin

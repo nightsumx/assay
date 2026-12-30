@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Unmatched input/window automation engine with JS, CLI, and JSON presets; zero telemetry but a massive
+    269.5 MB monolithic bundle.
+  summaryZh: 输入与窗口自动化全能引擎，支持脚本与 JSON 预设分享且零遥测，但 269.5 MB 体积过于庞大。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: deep-subsystem-api
+    daemon-efficiency: monolithic-bloat
+    power-ergonomics: scriptable-pro
+    config-interop: portable-open-eco
+    privacy-auditability: closed-zero-telemetry

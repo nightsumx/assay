@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: Veteran double-entry & investment ledger with Python scripting and zero telemetry; 192.4 MB JVM
+    runtime with a dated Swing interface.
+  summaryZh: 老牌复式与投资账本，支持 Python 脚本扩展且零遥测免账号；192 MB JVM 界面较陈旧。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: full-ledger
+    financial-depth: multi-asset-pro
+    workflow-automation: scriptable-auto
+    interoperability: open-std-extensible
+    data-sovereignty: local-prop-offline

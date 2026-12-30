@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Deep block outliner fusing spaced-repetition flashcards and PDF pins, burdened by a 711 MB Electron
+    bundle, Sentry SDK, and lossy export.
+  summaryZh: 深度融合间隔重复闪卡与 PDF 标注的块级大纲，但 711 MB 全场最重、含 Sentry 遥测且导出丢卡片调度。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: heavy-graph-drag
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

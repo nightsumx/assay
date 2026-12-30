@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: Fast Readdle C++ PDF engine with top-tier macOS editing ergonomics, held back by Catalyst 217.3 MB
+    bloat, 3 telemetry SDKs, and subscription pricing.
+  summaryZh: Readdle 自研引擎阅读编辑丝滑度顶尖，但 Catalyst 包体 217.3 MB、含 3 个商业遥测 SDK 且订阅昂贵。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: full-pro-edit
+    batch-automation: fast-gui-batch
+    standards-interop: standard-pdf
+    privacy-autonomy: multi-tel-cloud

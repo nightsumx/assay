@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: Open-source Rust VFX and motion-graphics compositor rivaling After Effects; fast and offline, with a
+    young plugin ecosystem.
+  summaryZh: Rust 从零编写的开源特效合成器，对标 AE 且零遥测离线运行，但第三方插件生态尚在起步。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: pro-multi-track-4k
+    editing-craft: precision-and-scriptable
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

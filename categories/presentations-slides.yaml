@@ -1,6 +1,7 @@
 id: presentations-slides
 name: Presentations & Slides
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Markdown slide decks, visual presentation makers, and teleprompters.
 capabilities:
   - id: md_slides
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Presentation animation smoothness
+expertDimensions:
+  - id: presentation-engine
+    label: Presentation Engine
+    shortLabel: Slide Engine
+    labelZh: 演示内核
+    description: Core architecture for authoring slides, rendering vector layouts, or driving live multi-screen stages.
+    descriptionZh: 负责幻灯片排版、矢量渲染或现场多屏舞台输出的核心引擎架构。
+    options:
+      - value: dedicated-slide-stage
+        label: Dedicated Slide / Stage Engine
+        shortLabel: Slide/Stage
+        labelZh: 原生幻灯片/舞台渲染引擎
+        shortLabelZh: 原生引擎
+        score: 3
+      - value: canvas-web-suite
+        label: Web / Office Canvas Engine
+        shortLabel: Web/Office
+        labelZh: 网页/办公套件画布引擎
+        shortLabelZh: 画布套件
+        score: 2
+      - value: delivery-media-helper
+        label: Delivery / Media Helper Engine
+        shortLabel: Helper/Media
+        labelZh: 提词/批注/看图辅助引擎
+        shortLabelZh: 辅助引擎
+        score: 1
+      - value: non-deck-utility
+        label: Non-Presentation Utility
+        shortLabel: Non-Deck
+        labelZh: 非演示类提取/远程工具
+        shortLabelZh: 非演示类
+        score: 0
+  - id: stage-fidelity
+    label: Stage & Output Scale
+    shortLabel: Stage Scale
+    labelZh: 舞台与画质
+    description: Multi-display presenter output, GPU smoothness, typography crispness, and heavy-deck reliability.
+    descriptionZh: 多屏演讲者输出、高帧率动画、矢量排版清晰度与大型演示的稳定性。
+    options:
+      - value: broadcast-multi-out
+        label: High-Fidelity Vector / Stage
+        shortLabel: Vector/Stage
+        labelZh: 高清矢量与多屏播控输出
+        shortLabelZh: 矢量/播控
+        score: 3
+      - value: dual-screen-smooth
+        label: Crisp Dual-Screen / Live View
+        shortLabel: Dual-Screen
+        labelZh: 流畅双屏演讲与高清显示
+        shortLabelZh: 流畅双屏
+        score: 2
+      - value: heavy-or-basic-output
+        label: Basic Playback or Heavy Shell
+        shortLabel: Basic/Heavy
+        labelZh: 基础播放或重型外壳开销
+        shortLabelZh: 基础/重壳
+        score: 1
+      - value: no-stage-output
+        label: No Live Presentation Output
+        shortLabel: No Stage Out
+        labelZh: 无现场演示输出能力
+        shortLabelZh: 无演示输出
+        score: 0
+  - id: workflow-craft
+    label: Authoring & Cue Craft
+    shortLabel: Workflow
+    labelZh: 创作与操控
+    description: Speed of deck authoring, automation (Markdown/CLI/MCP/MIDI), and frictionless live speaker controls.
+    descriptionZh: 幻灯片创作效率、自动化能力（Markdown/CLI/MIDI）与现场操控顺手度。
+    options:
+      - value: text-cli-or-cue-pro
+        label: Text/CLI/MCP or Cue Automation
+        shortLabel: Text/Cue Pro
+        labelZh: 纯文本/自动化或专业播控
+        shortLabelZh: 文本/播控
+        score: 3
+      - value: fast-focused-controls
+        label: Fast Hotkeys & Focused UI
+        shortLabel: Fast Hotkeys
+        labelZh: 快捷键顺手与专注交互
+        shortLabelZh: 快捷顺手
+        score: 2
+      - value: mouse-template-heavy
+        label: Mouse-Driven / Template Heavy
+        shortLabel: Mouse/Manual
+        labelZh: 鼠标拖拽为主或模板繁琐
+        shortLabelZh: 鼠标繁琐
+        score: 1
+      - value: unrelated-workflow
+        label: No Presentation Workflow
+        shortLabel: No Deck Flow
+        labelZh: 无演示创作与演讲工作流
+        shortLabelZh: 无演示流
+        score: 0
+  - id: format-interop
+    label: Formats & Standards
+    shortLabel: Standards
+    labelZh: 格式与生态
+    description: Support for open slide formats (Markdown/PPTX/ODP/PDF) and standard AV or automation protocols.
+    descriptionZh: 对开放幻灯片格式（Markdown/PPTX/ODP/PDF）及标准音视频/自动化协议的兼容性。
+    options:
+      - value: open-std-or-broadcast
+        label: Open Deck or Pro AV Standards
+        shortLabel: Open/Pro Std
+        labelZh: 开放文档或专业播控标准
+        shortLabelZh: 开放/播控
+        score: 3
+      - value: standard-media-interop
+        label: Standard Media / OS Protocols
+        shortLabel: Std Media/OS
+        labelZh: 标准媒体或系统级协议兼容
+        shortLabelZh: 标准媒体
+        score: 2
+      - value: partial-export-walled
+        label: Partial Export / Narrow Scope
+        shortLabel: Partial/Narrow
+        labelZh: 受限导出或窄场景兼容
+        shortLabelZh: 受限导出
+        score: 1
+      - value: closed-proprietary-silo
+        label: Closed Proprietary Ecosystem
+        shortLabel: Closed Silo
+        labelZh: 封闭专有协议与生态锁定
+        shortLabelZh: 封闭锁定
+        score: 0
+  - id: offline-autonomy
+    label: Offline & Privacy
+    shortLabel: Offline/Priv
+    labelZh: 离线与隐私
+    description: Zero-Wi-Fi venue reliability, local file ownership, no mandatory account, and telemetry hygiene.
+    descriptionZh: 无网会场可靠性、本地文件掌控权、免登录门槛及遥测纯净度。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Local, Zero Telemetry
+        shortLabel: Local & Clean
+        labelZh: 纯本地离线且零遥测
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-with-telemetry-or-db
+        label: Local-First w/ Telemetry or DB
+        shortLabel: Local+Telem
+        labelZh: 本地离线但含遥测或专有库
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: online-relay-required
+        label: Online Relay Required
+        shortLabel: Online Relay
+        labelZh: 需实时联网中继服务
+        shortLabelZh: 联网中继
+        score: 1
+      - value: cloud-locked-saas
+        label: Cloud-First Mandatory Account
+        shortLabel: Cloud-Locked
+        labelZh: 强绑定云端账号与专有托管
+        shortLabelZh: 云端强锁
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: 430.7 MB AGPL-3.0 crypto & DeFi accounting engine on local encrypted SQLite; strong privacy and tax
+    math, heavy Electron footprint.
+  summaryZh: 431 MB AGPL 开源本地加密 SQLite 加密资产与税务引擎，隐私极强；Electron 体积偏重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: focused-ledger
+    financial-depth: multi-asset-pro
+    workflow-automation: scriptable-auto
+    interoperability: open-std-extensible
+    data-sovereignty: local-open-offline

@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 912 MB AWS Electron VS Code fork centered on spec-driven cloud agents, gated behind account sign-in
+    and OpenVSX limits.
+  summaryZh: 912 MB 亚马逊 Electron 分支，主打规格驱动 AI 开发，但核心能力需账号登录并受限 OpenVSX。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    text-engine: electron-dom
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: scoped-lsp-ecosystem
+    autonomy-privacy: cloud-ai-tethered

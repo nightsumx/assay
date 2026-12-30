@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 424 MB closed Electron SSH/SFTP/Mosh client with polished cross-device vault sync, gated by cloud
+    lock-in and $10/mo pricing.
+  summaryZh: 424 MB 闭源 Electron SSH/SFTP 客户端，跨端同步体验好但强绑云端且订阅 $10/月。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: electron-xterm
+    perf-ceiling: heavy-sluggish
+    workflow-power: rich-multiplex-ops
+    protocol-standards: basic-vt
+    local-autonomy: cloud-walled

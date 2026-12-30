@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: German zero-knowledge E2EE drive with flexible sync modes and WebDAV/S3 bridge, weighed down by a
+    massive 1.07 GB Electron bundle.
+  summaryZh: 德国零知识加密网盘，同步模式灵活且零遥测，但 1.07 GB Electron 安装包过重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: constrained-overhead
+    power-controls: selective-gui
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: e2ee-or-byo-cloud

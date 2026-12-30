@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: 10.2 MB MIT SwiftUI menu bar monitor with widgets and zero telemetry, limited by read-only scope and
+    older Apple Silicon sensors.
+  summaryZh: 10.2 MB 开源 SwiftUI 状态栏监控，零遥测带小组件，但只读且新芯片传感器支持偏弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: basic-or-wrapper
+    sampling-efficiency: balanced-native
+    workflow-control: passive-viewer
+    interoperability: display-only-silo
+    privacy-autonomy: oss-zero-telemetry

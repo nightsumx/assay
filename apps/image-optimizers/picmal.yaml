@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Native offline converter with clipboard/folder watch, CLI, Raycast, and color-space tools; hefty
+    316.5 MB, uses Sentry.
+  summaryZh: 原生离线媒体转换优化器，支持剪贴板监听、CLI、Raycast 与色彩空间转换，体积 316MB 含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: icc-exif-pro-batch
+    automation-workflow: cli-watch-system-hooks
+    codec-breadth: core-web-and-heic
+    offline-privacy: local-crash-telemetry

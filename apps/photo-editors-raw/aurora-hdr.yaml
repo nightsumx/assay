@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 499 MB discontinued Skylum HDR bracket-merging editor with layers and LUTs; frozen camera RAW support
+    and legacy runtime.
+  summaryZh: 499MB已停更的Skylum HDR合成修图器，带图层与批处理但新相机RAW支持已冻结。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: solid-16bit-raw
+    workflow-batch: fast-focused-flow
+    standards-interop: standard-raster-raw
+    local-autonomy: local-with-caveat

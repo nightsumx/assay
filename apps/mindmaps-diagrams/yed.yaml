@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Powered by yFiles with unmatched 1k+ node auto-layout solvers and open GraphML XML, trading Swing UI
+    and no free CLI.
+  summaryZh: 依托 yFiles 提供顶级千节点自动布局与开放 GraphML，离线免费，仅 Swing 界面旧且无 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: semantic-graph-vector
+    scale-fluidity: high-density-fluid
+    power-workflow: fast-authoring-ui
+    format-interop: open-standards-rich
+    offline-ownership: local-first-open

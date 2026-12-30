@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 745 MB Electron no-code game engine exporting to web and mobile via visual events; open JSON files,
+    but mobile builds push cloud.
+  summaryZh: 745 MB Electron 无代码跨平台游戏引擎，本地 JSON 开放，但移动打包强推云服务且重度项目有上限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    target-architecture: hybrid-bridge-wrapper
+    debug-perf-ceiling: basic-consumer-tier
+    dev-workflow: point-and-click-basic
+    standards-interop: domain-standard
+    offline-autonomy: cloud-upsell-hybrid

@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: 30.5 MB native lossless editor for frame-accurate MP3/AAC/FLAC/WAV trimming and chapters; omits
+    multitrack mixing and AU/VST plugins.
+  summaryZh: 30.5 MB 原生无损音频剪辑器，免重编码切割 MP3/AAC/FLAC/WAV 并支持章节，无多轨与插件宿主。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-wave-engine
+    session-scale: fast-wave-or-modular
+    workflow-automation: batch-and-precision-edit
+    plugins-standards: format-only-no-plugins
+    ownership-autonomy: local-plain-offline

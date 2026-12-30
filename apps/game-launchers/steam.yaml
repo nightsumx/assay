@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Unmatched PC/Mac catalog, Workshop, and Steam Input, but lacks Proton on macOS and runs heavy
+    CEF/Rosetta background processes.
+  summaryZh: 游戏库、创意工坊与手柄生态无可替代，但 macOS 端无 Proton 且 CEF/Rosetta 常驻开销重。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: heavy-daemon-cef
+    power-workflow: full-instance-control
+    ecosystem-interop: broad-single-open
+    offline-ownership: local-account-or-tel

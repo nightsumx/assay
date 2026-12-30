@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: Default 11.9 MB MIT macOS window snapper with fast AX snapping, JSON config export, and URL schemes;
+    lacks full auto-tiling.
+  summaryZh: 11.9 MB MIT 开源窗口吸附标杆，响应极快且支持 JSON 导出与 URL 触发，但不支持自动平铺。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: ax-cgs-window-api
+    daemon-efficiency: ultra-lean-solid
+    power-ergonomics: rich-customizable
+    config-interop: portable-open-eco
+    privacy-auditability: oss-zero-telemetry

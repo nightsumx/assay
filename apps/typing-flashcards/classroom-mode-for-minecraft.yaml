@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: 63 MB native Microsoft companion app for teachers managing Minecraft Education worlds, locked to
+    school accounts and game sessions.
+  summaryZh: 微软出品的 63 MB 原生课堂伴侣，用于管理 Minecraft 教育版世界，强依赖学校账号且无法独立使用。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    learning-engine: auxiliary-study-tool
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: walled-garden
+    local-autonomy: cloud-account-locked

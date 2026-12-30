@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: 22.4 MB Tauri pre-call checker running clean local HTTP reachability probes and mic/camera tests; too
+    basic for deep diagnostics.
+  summaryZh: 22.4 MB Tauri 会前就绪检测工具，免登录零遥测，仅做基础 HTTP 连通性与音视频自检。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: probe-utility
+    diagnostic-depth: basic-status
+    pro-workflow: basic-or-heavy
+    standards-interop: minimal-interop
+    offline-privacy: local-external-probes

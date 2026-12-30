@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 19 MB native metadata extractor exporting EXIF, ID3, and Spotlight columns to CSV/Excel/HTML;
+    strictly read-only with zero tag writes.
+  summaryZh: 19 MB 原生元数据清单导出工具，可将 EXIF/ID3/Spotlight 属性导出表格，但只读审计不支持改写标签或改名。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: no-tag-write
+    batch-scale: small-batch
+    automation-craft: basic-bulk
+    format-standards: narrow-container
+    local-autonomy: paid-offline-clean

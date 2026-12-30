@@ -13,3 +13,18 @@ capabilities:
   dx_metal: true
   snapshots: true
   headless_cli: true
+expert:
+  summary: MIT-licensed native Swift/ObjC VM manager (283 MB) using local hardware virtualization with zero
+    telemetry, still early-stage.
+  summaryZh: MIT 开源原生 Swift 虚拟机管理工具（283 MB），本地硬件虚拟化且零遥测，生态尚处于早期阶段。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    virt-engine: hw-hypervisor
+    perf-gpu-fidelity: native-cpu-virtio
+    lifecycle-workflow: guided-gui-profiles
+    guest-interop: multi-os-open-std
+    ownership-autonomy: oss-local-zero-tel

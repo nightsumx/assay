@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: 25.9 MB native GPL-3.0 parametric constraint solver storing plain-text .slvs files with lossless
+    STEP/DXF export; unbeatable footprint but chokes on large assemblies.
+  summaryZh: 25.9 MB 极致轻量原生参数化约束 CAD，纯文本工程文件零遥测，但复杂装配体与布尔运算上限较低。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: lightweight-or-capped
+    parametric-scripting: parametric-or-batch
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

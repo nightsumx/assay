@@ -1,6 +1,7 @@
 id: audio-routing-eq
 name: Audio Routing & EQ
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Per-app volume mixers, system-wide EQ, and virtual audio drivers.
 capabilities:
   - id: per_app_vol
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: DSP pipeline buffer latency
+expertDimensions:
+  - id: capture-engine
+    label: Capture & Routing Core
+    shortLabel: Audio Core
+    labelZh: 音频捕获架构
+    description: How the app intercepts and routes macOS audio streams without fragile kernel hacks.
+    descriptionZh: 应用拦截并路由 macOS 系统音频流的底层机制。
+    options:
+      - value: user-space-per-app
+        label: Per-App Process Tap
+        shortLabel: Per-App Tap
+        labelZh: 用户态进程级音频捕获
+        shortLabelZh: 进程级捕获
+        score: 3
+      - value: system-hal-driver
+        label: System HAL Virtual Driver
+        shortLabel: HAL Driver
+        labelZh: 系统级虚拟声卡驱动
+        shortLabelZh: 虚拟声卡
+        score: 2
+      - value: app-scoped-coreaudio
+        label: App-Scoped or HW Audio Engine
+        shortLabel: App/HW Engine
+        labelZh: 单应用或硬件音频引擎
+        shortLabelZh: 应用/硬件
+        score: 1
+      - value: no-routing-engine
+        label: No System Routing Engine
+        shortLabel: No Routing
+        labelZh: 无系统音频路由引擎
+        shortLabelZh: 无路由能力
+        score: 0
+  - id: dsp-routing-depth
+    label: DSP & Routing Ceiling
+    shortLabel: DSP Ceiling
+    labelZh: 调音路由上限
+    description: Depth of parametric EQ, Audio Unit DSP chaining, and multi-channel routing precision.
+    descriptionZh: 参数均衡、AU 音效链挂载及多通道路由的处理上限。
+    options:
+      - value: pro-dsp-matrix
+        label: Pro Parametric / Multi-Bus DSP
+        shortLabel: Pro DSP/Bus
+        labelZh: 专业参数EQ/多总线矩阵
+        shortLabelZh: 专业总线
+        score: 3
+      - value: band-eq-single-bus
+        label: Multi-Band EQ / Single-Bus DSP
+        shortLabel: EQ / 1-Bus
+        labelZh: 多段EQ或单总线音频处理
+        shortLabelZh: 多段/单总线
+        score: 2
+      - value: basic-gain-control
+        label: Basic Gain / Single-Task Audio
+        shortLabel: Basic Audio
+        labelZh: 基础增益或单一音频控制
+        shortLabelZh: 基础控制
+        score: 1
+      - value: no-audio-dsp
+        label: No Audio EQ or Signal DSP
+        shortLabel: No Audio DSP
+        labelZh: 无音频均衡或信号处理
+        shortLabelZh: 无音频DSP
+        score: 0
+  - id: workflow-ergonomics
+    label: Control & Automation
+    shortLabel: Workflow
+    labelZh: 操控与自动化
+    description: Everyday speed via menu-bar access, global hotkeys, presets, and CLI/Shortcuts/scripting automation.
+    descriptionZh: 菜单栏响应效率、全局快捷键、预设切换与脚本/CLI自动化能力。
+    options:
+      - value: instant-automatable
+        label: Fast Hotkeys + CLI/Scripting
+        shortLabel: CLI/Scripted
+        labelZh: 快捷键与脚本/CLI自动化
+        shortLabelZh: 自动化操控
+        score: 3
+      - value: menubar-presets
+        label: Menu Bar / Visual Preset UI
+        shortLabel: Menu/Presets
+        labelZh: 菜单栏快捷控制与预设
+        shortLabelZh: 菜单栏预设
+        score: 2
+      - value: manual-windowed
+        label: Manual Windowed / Single-Toggle
+        shortLabel: Manual UI
+        labelZh: 手动窗口配置或单一开关
+        shortLabelZh: 手动配置
+        score: 1
+      - value: heavy-or-unrelated
+        label: Bloated Shell or No Audio UI
+        shortLabel: Heavy / None
+        labelZh: 臃肿壳界面或无音频交互
+        shortLabelZh: 臃肿/无交互
+        score: 0
+  - id: audio-interop
+    label: Plugins & Interop
+    shortLabel: Interop
+    labelZh: 插件与互通
+    description: Support for Audio Units/VST plugins, universal virtual CoreAudio devices, and open protocols.
+    descriptionZh: 对标准 AU/VST 插件、通用虚拟 CoreAudio 设备及开放音频协议的兼容度。
+    options:
+      - value: open-au-and-coreaudio
+        label: AU/VST Host or Virtual Bus
+        shortLabel: AU / Virtual
+        labelZh: 开放AU/VST插件或虚拟总线
+        shortLabelZh: AU/总线
+        score: 3
+      - value: standard-device-eq
+        label: Standard CoreAudio / Open EQ
+        shortLabel: CoreAudio Std
+        labelZh: 兼容标准声卡与通用EQ
+        shortLabelZh: 标准声卡兼容
+        score: 2
+      - value: closed-fx-or-single
+        label: Built-In FX / Narrow Scope
+        shortLabel: Closed FX
+        labelZh: 封闭内置音效或单一用途
+        shortLabelZh: 封闭/单一
+        score: 1
+      - value: vendor-hw-or-offdomain
+        label: Hardware-Locked or Non-Audio
+        shortLabel: HW-Locked/NA
+        labelZh: 绑定专属硬件或非音频生态
+        shortLabelZh: 硬件/无关
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Local-first execution, zero embedded telemetry SDKs, and freedom from mandatory vendor accounts.
+    descriptionZh: 纯本地离线运行、零遥测 SDK 植入及免厂商账号强制登录的自主性。
+    options:
+      - value: offline-open-clean
+        label: Offline Local, Zero Telemetry
+        shortLabel: Offline Clean
+        labelZh: 纯本地离线无账号零遥测
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-telemetry-or-upsell
+        label: Local + Telemetry or Paywall
+        shortLabel: Local+Tel/Sub
+        labelZh: 本地运行但含遥测或订阅墙
+        shortLabelZh: 含遥测/订阅
+        score: 2
+      - value: account-or-hw-auth
+        label: Account Auth or HW Tethered
+        shortLabel: Account / HW
+        labelZh: 需账号激活或强依赖专属硬件
+        shortLabelZh: 账号/硬件
+        score: 1
+      - value: account-sub-wall
+        label: Mandatory Account & Cloud Auth
+        shortLabel: Account Wall
+        labelZh: 强绑云端账号与订阅鉴权
+        shortLabelZh: 强绑云账号
+        score: 0

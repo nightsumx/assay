@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 16.5 MB native macOS SVG/icon library with fast search, drag-drop export, and zero telemetry; uses
+    proprietary .iconjar bundles.
+  summaryZh: 16.5MB 原生图标与 SVG 管理器，搜索拖拽流畅且零遥测，采用专有 .iconjar 库打包。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: solid-production
+    workflow-automation: streamlined-gui
+    format-interop: standard-interop
+    local-privacy: pure-local-zero-tel

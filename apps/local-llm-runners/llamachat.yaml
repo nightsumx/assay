@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: 17.4 MB MIT native Swift llama.cpp chat app with zero telemetry, but dated 2023-era single-chat scope
+    lacking OpenAI API or MCP.
+  summaryZh: 17.4 MB MIT 开源原生 llama.cpp 零遥测离线聊天工具，但停留在早期单聊形态，缺本地 API 与 MCP。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: legacy-local-engine
+    workload-scale: basic-or-heavy-local
+    workflow-craft: basic-local-or-quick
+    protocol-ecosystem: partial-local-interop
+    offline-privacy: airgap-zero-telemetry

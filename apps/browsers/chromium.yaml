@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: false
   profiles: true
   devtools: true
+expert:
+  summary: Clean 384 MB upstream Blink build without Google's updater bloat, but unsigned on macOS with no
+    built-in blocker or auto-updates.
+  summaryZh: 384MB纯净上游Blink构建，无Google后台冗余，但未签名且缺内置拦截与自动更新。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: chromium-blink
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: classic-tab-strip
+    web-ext-ecosystem: blink-mv3-store
+    privacy-telemetry: privacy-first

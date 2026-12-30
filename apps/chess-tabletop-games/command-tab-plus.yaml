@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Miscategorized 15.7 MB commercial macOS window switcher bundling Sentry telemetry—unrelated to
+    strategy or tabletop gaming.
+  summaryZh: 误入分类的 15.7 MB 商业窗口切换工具且内嵌 Sentry 遥测，与游戏完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: telemetry-bundled

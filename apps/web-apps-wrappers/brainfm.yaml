@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Single-service 428 MB Electron wrapper locked strictly to Brain.fm's paid audio streaming portal,
+    zero telemetry but zero SSB utility.
+  summaryZh: 428 MB Electron 单站点壳，仅用于播放 Brain.fm 付费云端音频流，零遥测但无多站点封装能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    wrapper-engine: single-site-wrapper
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: catalog-or-fixed
+    autonomy-privacy: cloud-locked-service

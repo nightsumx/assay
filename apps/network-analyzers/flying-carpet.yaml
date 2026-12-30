@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: true
   offline_local: true
+expert:
+  summary: Tiny 1.3 MB GPL-3.0 native app for offline ad-hoc Wi-Fi P2P file transfer across platforms; clean and
+    zero-cloud, not a scanner.
+  summaryZh: 仅 1.3 MB 的 GPL 开源原生工具，支持跨平台离线 Wi-Fi 点对点直传，极简洁净但仅限传文件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: netext-protocol-node
+    diagnostic-depth: basic-status
+    pro-workflow: solid-gui-automation
+    standards-interop: standard-exports-mounts
+    offline-privacy: offline-zero-telemetry

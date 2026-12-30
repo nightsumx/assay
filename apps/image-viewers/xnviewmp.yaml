@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Powerhouse 362.3 MB Qt viewer and batch converter supporting 500+ formats, full ICC, and XMP/IPTC on
+    plain folders, trading off heavy bundle size.
+  summaryZh: 362.3MB Qt 全能看图与批处理怪兽，500+格式、ICC 校色与 XMP 俱全且零遥测，唯独体态笨重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: cross-platform-imaging
+    color-and-scale: pro-icc-and-scale
+    culling-workflow: pro-cull-and-batch
+    format-interop: encyclopedic-open-meta
+    local-privacy: plain-folder-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Tiny 7.5 MB native Time Machine unified-log analyzer for diagnosing backupd errors; read-only tool
+    with no copy or restore.
+  summaryZh: 7.5 MB 原生 Time Machine 系统日志诊断器，精准排查报错，但仅只读分析不执行备份恢复。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-e2ee-clean

@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: true
   offline_local: true
+expert:
+  summary: MIT-licensed Hammerspoon/Lua automation powerhouse with deep MIDI, Stream Deck, and Final Cut Pro
+    control; unmeasured binary.
+  summaryZh: MIT开源Hammerspoon/Lua自动化引擎，深度打通MIDI、Stream Deck与FCP。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: multi-event-instant
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

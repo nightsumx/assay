@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Fast 108 MB Rust/WKWebView Minecraft launcher with isolated .mrpack instances and zero binary
+    telemetry, limited to Modrinth hub.
+  summaryZh: 108MB Rust 原生壳体 Minecraft 启动器，多实例隔离且零遥测，但仅直连 Modrinth 模组源。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: lean-clean-exit
+    power-workflow: full-instance-control
+    ecosystem-interop: broad-single-open
+    offline-ownership: local-account-or-tel

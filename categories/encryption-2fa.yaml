@@ -1,6 +1,7 @@
 id: encryption-2fa
 name: Encryption & 2FA
 domain: Security & Network
+deepBenchmarked: true
 tagline: Encrypted disk vaults, PGP/GPG suites, and desktop TOTP/2FA authenticators.
 capabilities:
   - id: open_crypto
@@ -21,3 +22,159 @@ metrics:
     unit: MB/s
     direction: higher-is-better
     description: Sequential encrypted read/write speed
+expertDimensions:
+  - id: crypto-engine
+    label: Crypto Architecture
+    shortLabel: Crypto Core
+    labelZh: 加密内核
+    description: Underlying cryptographic engine, key custody boundary, and audited primitive stack.
+    descriptionZh: 底层加密引擎、密钥托管边界与经过审计的密码学原语。
+    options:
+      - value: hw-enclave-audited
+        label: Hardware-backed / Audited Core
+        shortLabel: HW / Audited
+        labelZh: 硬件密钥或公开审计内核
+        shortLabelZh: 硬件/审计
+        score: 3
+      - value: std-software-crypto
+        label: Standard Software Crypto
+        shortLabel: Std Software
+        labelZh: 标准软件加密实现
+        shortLabelZh: 标准软加密
+        score: 2
+      - value: basic-utility-crypto
+        label: Basic / Unaudited Utility
+        shortLabel: Basic Utility
+        labelZh: 基础加密或单功能工具
+        shortLabelZh: 基础/单功能
+        score: 1
+      - value: transport-or-offdomain
+        label: Transport-Only / Off-Domain
+        shortLabel: Transport Only
+        labelZh: 仅传输加密或非本品类工具
+        shortLabelZh: 仅传输/偏题
+        score: 0
+  - id: scale-efficiency
+    label: Throughput & Footprint
+    shortLabel: Scale & Size
+    labelZh: 吞吐与体量
+    description: Cryptographic scale, streaming/multi-item throughput, and desktop memory/disk discipline.
+    descriptionZh: 加密处理规模、大文件/多密钥吞吐能力与桌面端体积资源开销。
+    options:
+      - value: lean-high-scale
+        label: Lean Footprint & High Scale
+        shortLabel: Lean & Fast
+        labelZh: 轻量低耗且高吞吐
+        shortLabelZh: 轻量高吞吐
+        score: 3
+      - value: capable-midweight
+        label: Solid Scale / Mid Footprint
+        shortLabel: Mid-Weight
+        labelZh: 规模可靠但体量中等
+        shortLabelZh: 中等开销
+        score: 2
+      - value: heavy-runtime
+        label: Heavy Runtime Overhead
+        shortLabel: Heavy Shell
+        labelZh: 重型套壳占用高
+        shortLabelZh: 重型套壳
+        score: 1
+      - value: bloated-narrow
+        label: Heavy Overhead / Narrow Scale
+        shortLabel: Heavy/Limited
+        labelZh: 高开销且能力受限
+        shortLabelZh: 臃肿受限
+        score: 0
+  - id: power-workflow
+    label: Workflow & Automation
+    shortLabel: Workflow
+    labelZh: 工作流效率
+    description: Daily ergonomics via Touch ID/hardware keys, system integration, hotkeys, and CLI/batch automation.
+    descriptionZh: Touch ID/硬件密钥解锁、系统级集成、快捷键与命令行/批量自动化能力。
+    options:
+      - value: system-cli-pro
+        label: System Agent / CLI / Hotkeys
+        shortLabel: Agent & CLI
+        labelZh: 系统代理与命令行自动化
+        shortLabelZh: 代理/命令行
+        score: 3
+      - value: fast-gui-ergonomics
+        label: Fast GUI / Shortcuts / Batch
+        shortLabel: Fast GUI
+        labelZh: 快捷交互与批量操作
+        shortLabelZh: 快捷高效
+        score: 2
+      - value: basic-gui-only
+        label: Basic GUI / Limited Automation
+        shortLabel: Basic GUI
+        labelZh: 基础界面少自动化
+        shortLabelZh: 基础界面
+        score: 1
+      - value: minimal-or-mismatch
+        label: Minimal Control / Off-Workflow
+        shortLabel: Off-Workflow
+        labelZh: 交互单一或非加密工作流
+        shortLabelZh: 非本类流程
+        score: 0
+  - id: crypto-standards
+    label: Open Crypto Standards
+    shortLabel: Standards
+    labelZh: 协议与互通
+    description: Adherence to open cryptographic standards, hardware tokens, and cross-tool decryptability.
+    descriptionZh: 对开放加密标准、硬件密钥协议与跨工具解密互通的支持程度。
+    options:
+      - value: open-rfc-interop
+        label: Open RFC / Cross-Tool Standard
+        shortLabel: Open RFC
+        labelZh: 开放标准跨工具互通
+        shortLabelZh: 开放标准
+        score: 3
+      - value: documented-open-spec
+        label: Documented Open Vault Format
+        shortLabel: Open Spec
+        labelZh: 文档化开源格式
+        shortLabelZh: 开源规范
+        score: 2
+      - value: custom-format-export
+        label: App-Specific Format + Export
+        shortLabel: Custom + Exp
+        labelZh: 专属格式支持导出
+        shortLabelZh: 专属可导出
+        score: 1
+      - value: walled-or-offdomain
+        label: Walled Ecosystem / Off-Domain
+        shortLabel: Walled / N/A
+        labelZh: 封闭生态或非本类协议
+        shortLabelZh: 封闭/偏题
+        score: 0
+  - id: privacy-autonomy
+    label: Offline & Telemetry
+    shortLabel: Offline/Priv
+    labelZh: 离线与零遥测
+    description: Air-gapped local operation, account independence, and absence of bundled analytics/crash SDKs.
+    descriptionZh: 纯本地断网可用性、无强制账号依赖以及安装包零遥测/分析 SDK 的纯净度。
+    options:
+      - value: airgap-zero-tel
+        label: Air-Gap Local & Zero Telemetry
+        shortLabel: Air-Gap Clean
+        labelZh: 纯离线且零遥测SDK
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: opt-cloud-zero-tel
+        label: Opt/Self-Host Sync, 0 Tel
+        shortLabel: Opt/Self 0-Tel
+        labelZh: 可选或自建同步零遥测
+        shortLabelZh: 自建/零遥测
+        score: 2
+      - value: telemetry-or-cloud-sync
+        label: Bundled Telemetry / Cloud Auth
+        shortLabel: Tel / Cloud
+        labelZh: 含遥测SDK或依赖云账号
+        shortLabelZh: 遥测/云依赖
+        score: 1
+      - value: cloud-locked-acct
+        label: Vendor Cloud / Account Locked
+        shortLabel: Cloud Locked
+        labelZh: 强绑定厂商云服务与账号
+        shortLabelZh: 强绑定云端
+        score: 0

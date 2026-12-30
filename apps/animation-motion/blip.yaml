@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Misclassified fast file-transfer app (67 MB native) requiring account sign-in; offers zero animation
+    or motion graphics tools.
+  summaryZh: 被误归类的跨端高速传文件工具，原生 67 MB 且需账号登录，完全不具备动画创作功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: account-or-cloud-gated

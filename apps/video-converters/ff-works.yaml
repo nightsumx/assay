@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: Deepest commercial FFmpeg GUI on macOS with VideoToolbox, ProRes/AV1, lossless passthrough, and watch
+    folders; 252.8 MB paid.
+  summaryZh: macOS最深商业FFmpeg前端，支持硬编、ProRes/AV1与无损封装，但付费且占252.8MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: universal-open
+    offline-autonomy: offline-paid-license

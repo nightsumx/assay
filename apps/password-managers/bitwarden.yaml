@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Audited open-source Argon2id vault with passkeys, bw CLI, SSH agent, and Vaultwarden self-hosting,
+    offset by a 797 MB Electron build.
+  summaryZh: 开源可审支持 Argon2id、自托管与 CLI/SSH 代理的全能方案，短板是 797 MB Electron 过于臃肿。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    crypto-vault-arch: oss-modern-e2ee
+    autofill-auth-fidelity: full-native-passkeys
+    dev-power-workflow: cli-agent-secrets
+    standards-interop: open-vault-standard
+    vault-sovereignty: self-host-or-byo-cloud

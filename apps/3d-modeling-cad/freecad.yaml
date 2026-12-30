@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: Flagship LGPL parametric B-Rep CAD on OpenCASCADE with deep Python scripting and open STEP/FCStd
+    files; trades off a hefty 2.34 GB Qt bundle and OCCT quirks.
+  summaryZh: 基于 OCCT 的开源参数化实体 CAD，Python 生态与 STEP 互通极强，代价是 2.34 GB 庞大包体与内核偶发缺陷。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: mid-production
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: full-open-interop
+    offline-sovereignty: pure-local-oss

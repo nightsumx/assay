@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Local WordPress stack with native PHP/nginx/MySQL, WP-CLI, and Live Links, offset by a massive 1.5 GB
+    Electron bundle and Sentry.
+  summaryZh: 免 Docker 本地 WordPress 环境，配 WP-CLI 与穿透，但体积达 1.5 GB 且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: code-auto-deploy
+    standards-interop: open-host-neutral
+    data-ownership: local-proprietary-proj

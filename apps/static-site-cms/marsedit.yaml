@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Featherweight 48 MB sandboxed native Mac blog client with offline drafting, AppleScript, and open
+    WordPress/Micro.blog/MetaWeblog APIs.
+  summaryZh: 仅 48 MB 的沙盒原生博客客户端，离线写作、本地预览与 AppleScript 俱全，兼容主流开放博客协议。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: lean-semantic-fast
+    power-workflow: code-auto-deploy
+    standards-interop: open-host-neutral
+    data-ownership: local-sovereign-clean

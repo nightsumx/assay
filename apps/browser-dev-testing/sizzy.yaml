@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 374 MB Electron responsive browser focused on synced device previews and screenshots; requires paid
+    login, lighter audits.
+  summaryZh: 374MB 商业多设备预览浏览器，擅长视口同步与录屏截图，需付费登录且审计深度不及 Polypane。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: interactive-power-workflow
+    standards-interop: limited-interop
+    local-autonomy: local-with-license-or-telemetry

@@ -15,3 +15,18 @@ capabilities:
   email: false
   e2ee: true
   native-notify: true
+expert:
+  summary: 406 MB Electron universal messenger unifying 10+ chat networks via Matrix bridges, trading native
+    lightness for a Beeper account.
+  summaryZh: 406MB Electron全能聊天聚合器，借Matrix桥接十余款工具，但强绑Beeper账号且体积偏大。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: electron-app
+    scale-speed: solid-scale
+    power-workflow: good-shortcuts
+    protocol-interop: bridged-api
+    privacy-ownership: cloud-exportable

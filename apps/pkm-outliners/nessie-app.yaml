@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: 130 MB native AI context aggregator indexing Apple Notes, Obsidian, and AI chats; requires Full Disk
+    Access and lacks native outlining.
+  summaryZh: 130 MB 原生 AI 上下文聚合器而非大纲写作工具，需完全磁盘访问权限抓取笔记且依赖云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: external-aggregator
+    scale-performance: heavy-graph-drag
+    power-workflow: passive-minimal-ui
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-locked-telemetry

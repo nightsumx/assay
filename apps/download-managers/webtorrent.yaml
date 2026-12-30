@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 205.6 MB MIT Electron app using a JS/WebRTC torrent engine for instant video streaming and casting;
+    poor scaling and minimal automation.
+  summaryZh: 205.6 MB 开源 Electron 采用 JS/WebRTC 引擎实现种子边下边播，高并发扩展弱且几乎无自动化。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: js-or-single-target
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: oss-zero-tel-local

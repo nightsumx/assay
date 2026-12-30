@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Offline colorimeter suite outputting standard ICC profiles, penalized by a huge 792.6 MB Electron
+    bundle and vendor probe lock.
+  summaryZh: 离线校色仪套件，输出标准ICC文件且零遥测，但792.6MB Electron极臃肿且锁死自家探头。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: hardware-ddc-hidpi
+    display-footprint: bloated-electron
+    workflow-automation: manual-gui-only
+    hardware-standards: vendor-or-narrow-hw
+    offline-privacy: closed-zero-telemetry

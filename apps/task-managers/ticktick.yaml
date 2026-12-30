@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Feature-packed native macOS GTD suite with calendar, Pomodoro, Eisenhower Matrix, and NLP; heavy
+    318.4 MB bundle with Bugsnag and cloud account.
+  summaryZh: 功能全能的原生 GTD 套件，内置日历、番茄钟与四象限，但 318.4 MB 偏重、含 Bugsnag 且强绑云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: keyboard-nlp-pro
+    interoperability: os-or-calendar-sync
+    ownership-privacy: cloud-or-telemetry

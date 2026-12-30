@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: MIT-licensed keyboard-first market research terminal with quotes, SEC filings, and options; not a
+    local double-entry household ledger.
+  summaryZh: MIT 开源键盘流金融行情与 SEC 研究终端，适合查盘；并非本地复式家庭记账本。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: core-finance
+    workflow-automation: scriptable-auto
+    interoperability: standard-io
+    data-sovereignty: gated-or-telemetry

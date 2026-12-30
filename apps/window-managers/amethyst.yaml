@@ -15,3 +15,18 @@ capabilities:
   menubar-util: false
   daemon-light: true
   offline-local: true
+expert:
+  summary: MIT-licensed xmonad-style auto-tiling manager with YAML dotfiles and custom JS layouts; macOS AX
+    throttling limits reflow speed.
+  summaryZh: MIT 开源自动平铺窗口管理器，支持 YAML 配置与 JS 自定义布局，受限于 macOS AX 偶有重排延迟。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: deep-subsystem-api
+    daemon-efficiency: moderate-capable
+    power-ergonomics: scriptable-pro
+    config-interop: portable-open-eco
+    privacy-auditability: oss-zero-telemetry

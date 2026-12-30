@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: Slick 2.64 GB Catalyst Parasolid CAD with history-based modeling and offline local compute, heavily
+    penalized by mandatory login, Sentry SDK, and paywalled STEP export.
+  summaryZh: 2.64 GB Catalyst 架构 Parasolid 实体 CAD，手感和内核顶级，但强制登录、含 Sentry 且 STEP 导出需高价订阅。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: heavy-production
+    parametric-scripting: parametric-or-batch
+    cad-interop: paywalled-or-narrow
+    offline-sovereignty: account-or-telemetry

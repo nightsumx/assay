@@ -15,3 +15,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: GPL-3.0 Electron mail client pairing a native C++ IMAP/SQLite sync engine with clean shortcuts,
+    paying a 457 MB Chromium tax.
+  summaryZh: GPL开源邮件客户端，C++本地SQLite检索快且快捷键多，但Electron壳仍占457MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: hybrid-core
+    scale-speed: solid-scale
+    power-workflow: good-shortcuts
+    protocol-interop: open-federated
+    privacy-ownership: partial-privacy

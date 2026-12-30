@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Native Swift Bootstrap 5 visual builder with clean HTML/CSS export and zero telemetry, but source
+    .bloc projects stay proprietary.
+  summaryZh: 原生 Swift 可视化 Bootstrap 建站工具，导出 HTML 干净无遥测，但 .bloc 工程私有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: lean-semantic-fast
+    power-workflow: visual-plus-code
+    standards-interop: partial-open-export
+    data-ownership: local-proprietary-proj

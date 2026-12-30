@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Compact 83 MB native Swift Markdown studio with built-in static site generator, image hosting
+    pipeline, and multi-CMS publishing.
+  summaryZh: 83 MB 原生 Swift Markdown 写作与静态建站工具，支持外置目录、图床管线与多平台博客直发。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: lean-semantic-fast
+    power-workflow: code-auto-deploy
+    standards-interop: open-host-neutral
+    data-ownership: local-sovereign-clean

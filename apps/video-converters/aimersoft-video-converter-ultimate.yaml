@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: 255.6 MB Wondershare-signed commercial FFmpeg wrapper weighed down by watermarked trial caps, account
+    nag, and heavy upsells.
+  summaryZh: 255.6MB万兴签名商业FFmpeg套壳，试用水印限长、账号激活与高频付费弹窗拖累体验。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: capped-or-limited
+    batch-automation: nagware-friction
+    format-breadth: domain-standard
+    offline-autonomy: trial-lock-upsell

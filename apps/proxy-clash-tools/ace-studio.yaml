@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Miscategorized 1.3 GB Qt AI vocal synthesis studio requiring a vendor account; unrelated to proxy or
+    Clash routing.
+  summaryZh: 被误归类的 1.3 GB Qt AI 歌声合成工具，需账号与云端音色库，并非代理客户端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: multi-tel-or-cloud-wall

@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: false
   no_login: false
+expert:
+  summary: Top-tier gRPC, REST, and WebSocket client with Git-friendly local project files and kreyac CLI,
+    offset by .NET size and Mixpanel SDK.
+  summaryZh: 顶尖 gRPC/REST 客户端，支持反射、流式调试与 Git 文本工程，但 267 MB .NET 体积偏大且内置 Mixpanel。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: managed-full-engine
+    traffic-scale: solid-managed-scale
+    debug-workflow: solid-script-workflow
+    protocol-interop: focused-http-or-grpc
+    local-autonomy: local-db-or-light-tel

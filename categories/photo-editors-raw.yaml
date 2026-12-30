@@ -1,6 +1,7 @@
 id: photo-editors-raw
 name: Photo & RAW Editors
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Raster photo editors, non-destructive RAW developers, and retouching suites.
 capabilities:
   - id: raw_support
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Export time from RAW to JPEG
+expertDimensions:
+  - id: imaging-pipeline
+    label: Imaging Pipeline
+    shortLabel: Engine
+    labelZh: 成像管线
+    description: RAW demosaicing, non-destructive adjustment graph, and GPU raster engine.
+    descriptionZh: 底层 RAW 解拜耳、无损调色节点图与 GPU 渲染架构。
+    options:
+      - value: custom-raw-gpu
+        label: Custom Float RAW / GPU Pipeline
+        shortLabel: Float RAW/GPU
+        labelZh: 自研浮点RAW/GPU无损管线
+        shortLabelZh: 自研浮点
+        score: 3
+      - value: raster-filter-engine
+        label: Layered Raster / Specialized RAW
+        shortLabel: Raster / Spec
+        labelZh: 图层光栅或专用RAW管线
+        shortLabelZh: 图层/专核
+        score: 2
+      - value: basic-viewer-sync
+        label: Gallery Sync / Basic Adjustments
+        shortLabel: Gallery/Basic
+        labelZh: 相册同步与基础调色引擎
+        shortLabelZh: 相册基础
+        score: 1
+      - value: non-photo-utility
+        label: Non-Editor Companion / Utility
+        shortLabel: Non-Editor
+        labelZh: 非修图辅助或跨品类工具
+        shortLabelZh: 非修图
+        score: 0
+  - id: color-scale
+    label: Color Depth & Scale
+    shortLabel: Color & Scale
+    labelZh: 色深与大图
+    description: Bit depth, color management accuracy, and high-MP RAW/layer throughput.
+    descriptionZh: 色深精度、色彩管理能力与高像素 RAW 及多图层吞吐性能。
+    options:
+      - value: pro-32bit-color
+        label: 16/32-bit Wide Gamut & 100MP+
+        shortLabel: 32-bit / 100MP
+        labelZh: 16/32位广色域与亿级像素
+        shortLabelZh: 32位广色域
+        score: 3
+      - value: solid-16bit-raw
+        label: 16-bit ICC / Fast RAW Throughput
+        shortLabel: 16-bit / Fast
+        labelZh: 16位ICC管理或高速RAW吞吐
+        shortLabelZh: 16位/高速
+        score: 2
+      - value: 8bit-basic-scale
+        label: 8-bit sRGB / Gallery Viewing
+        shortLabel: 8-bit / Basic
+        labelZh: 8位sRGB或普通相册预览级别
+        shortLabelZh: 8位基础
+        score: 1
+      - value: no-imaging-scale
+        label: No Photo Color / RAW Pipeline
+        shortLabel: None
+        labelZh: 无照片色彩管理与RAW处理能力
+        shortLabelZh: 无成像
+        score: 0
+  - id: workflow-batch
+    label: Workflow & Batching
+    shortLabel: Workflow
+    labelZh: 工作流批处理
+    description: Keyboard culling, non-destructive layers/masks, batch queues, and scripting.
+    descriptionZh: 快捷键选片、无损图层蒙版、批量队列与脚本自动化效率。
+    options:
+      - value: pro-batch-layers
+        label: Full Layers / Batch / Scripting
+        shortLabel: Batch & Layers
+        labelZh: 完整无损图层/批处理/脚本
+        shortLabelZh: 批处理/脚本
+        score: 3
+      - value: fast-focused-flow
+        label: Focused Pro Culling or Presets
+        shortLabel: Focused Pro
+        labelZh: 专注高效选片或无损预设工作流
+        shortLabelZh: 高效专精
+        score: 2
+      - value: basic-photo-util
+        label: Basic Photo Sync / Library Util
+        shortLabel: Basic Photo
+        labelZh: 基础相册同步或图库辅助流
+        shortLabelZh: 基础相册
+        score: 1
+      - value: minimal-or-offdomain
+        label: No Photo Editing Workflow
+        shortLabel: Off-Domain
+        labelZh: 封闭上传/下单或跨品类工具
+        shortLabelZh: 封闭/跨界
+        score: 0
+  - id: standards-interop
+    label: Format & Interop
+    shortLabel: Interop
+    labelZh: 格式与互通
+    description: Open RAW/XMP/PSD/EXR/ICC standards, camera breadth, and plugin ecosystem.
+    descriptionZh: RAW/XMP/PSD/EXR/ICC 开放标准兼容度、相机覆盖与插件生态。
+    options:
+      - value: open-pro-standards
+        label: Multi-RAW + XMP/PSD/EXR/Plugins
+        shortLabel: Open Pro Std
+        labelZh: 多RAW与开放标准及插件生态
+        shortLabelZh: 开放标准
+        score: 3
+      - value: standard-raster-raw
+        label: Standard RAW / Raster / LUTs
+        shortLabel: Std Formats
+        labelZh: 主流RAW或标准光栅/LUT格式
+        shortLabelZh: 主流格式
+        score: 2
+      - value: narrow-vendor-format
+        label: Single-Brand / Narrow Export
+        shortLabel: Narrow/Brand
+        labelZh: 单一品牌限制或窄格式导出
+        shortLabelZh: 品牌受限
+        score: 1
+      - value: walled-garden-only
+        label: Vendor Cloud / Closed Pipeline
+        shortLabel: Walled Garden
+        labelZh: 厂商云端或封闭生态专属管道
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: local-autonomy
+    label: Offline & Ownership
+    shortLabel: Ownership
+    labelZh: 离线与自主权
+    description: Offline execution, zero mandatory account, clean telemetry, and local files.
+    descriptionZh: 纯本地文件存储、免账号离线运行、零遥测与无锁死退出能力。
+    options:
+      - value: local-zero-telemetry
+        label: 100% Local, Offline & Zero SDKs
+        shortLabel: Local & Clean
+        labelZh: 纯本地文件、免账号且零遥测
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: local-with-caveat
+        label: Local Files w/ Hardware or SDK
+        shortLabel: Local w/ Limit
+        labelZh: 本地运行但有硬件/遥测限制
+        shortLabelZh: 本地有限制
+        score: 2
+      - value: account-or-e2ee-cloud
+        label: Account Gate or E2EE Cloud Vault
+        shortLabel: Account / E2EE
+        labelZh: 强制账号激活或端到端加密云库
+        shortLabelZh: 账号/加密云
+        score: 1
+      - value: cloud-locked-or-tracked
+        label: Cloud Lock-in / Tracked Client
+        shortLabel: Cloud/Tracked
+        labelZh: 强云端绑定、封闭下单或含埋点
+        shortLabelZh: 强绑定/埋点
+        score: 0

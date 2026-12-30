@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: Native German-Chinese dictionary with verb conjugations, offline MDX import, and zero telemetry,
+    weighed down by a 400.9 MB bundle.
+  summaryZh: 原生德汉词典，支持动词变位与离线 MDX 扩展且零遥测，但 400.9 MB 体积庞大且仅限德语。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: solid-everyday
+    capture-workflow: hotkey-focused
+    format-interop: open-standards-extensible
+    offline-privacy: offline-hybrid-tel

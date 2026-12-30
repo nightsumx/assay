@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: 143 MB Qt6/NodeGui terminal with command frames, inline images, and ligatures, limited by CPU
+    rendering and dormant maintenance.
+  summaryZh: 支持命令帧、连字与内联图像的 143 MB Qt 终端，但属 CPU 渲染且维护趋于停滞。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: cpu-modest
+    workflow-power: rich-multiplex-ops
+    protocol-standards: modern-vt-or-ext
+    local-autonomy: plain-zero-tel

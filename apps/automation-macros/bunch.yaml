@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 12.8 MB native runner turning plain-text .bunch files into scripted workspace switches with zero
+    telemetry or lock-in.
+  summaryZh: 12.8MB原生纯文本工作区批处理工具，支持脚本与URL调度，零遥测无锁死。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: focused-low-latency
+    scripting-power: full-code-and-flow
+    interop-standards: open-plain-ecosystem
+    local-autonomy: pure-local-clean

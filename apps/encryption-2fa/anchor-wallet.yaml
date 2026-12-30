@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Open-source Antelope/EOSIO signing wallet with local encrypted keys and Ledger support, weighed down
+    by a 321 MB Electron shell.
+  summaryZh: 开源 Antelope 链签名钱包，支持本地密钥与 Ledger 硬件，但 Electron 包体达 321 MB。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: heavy-runtime
+    power-workflow: basic-gui-only
+    crypto-standards: documented-open-spec
+    privacy-autonomy: airgap-zero-tel

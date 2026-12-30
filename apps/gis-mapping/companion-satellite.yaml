@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: Misclassified 658.5 MB Electron bridge for Bitfocus Companion Stream Deck surfaces; zero GIS,
+    mapping, or astronomy features.
+  summaryZh: 误分类的 658.5 MB Electron 播控桥接端，用于连接 Stream Deck，无任何地图或天文功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: no-geo-standards
+    offline-autonomy: local-online-tiles

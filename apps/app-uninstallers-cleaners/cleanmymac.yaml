@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Massive 521.3 MB all-in-one cleaner with Space Lens and uninstaller; heavy background suite, Sentry
+    telemetry, and steep paywall.
+  summaryZh: 521.3MB体量最重的全能清理套件，集空间透镜与卸载于一体；含Sentry遥测、常驻后台与高价订阅。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: preset-blackbox
+    power-workflow: wizard-checklist
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: telemetry-suite

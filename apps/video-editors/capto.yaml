@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: 151 MB native macOS screen capture utility with basic trim and annotation tools; lacks real
+    multi-track NLE depth.
+  summaryZh: 151 MB 原生录屏与轻量剪辑工具，适合基础裁剪标注且无遥测，但缺乏多轨非线性剪辑能力。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-pipeline: native-screen-pipeline
+    timeline-scale: basic-demo-export
+    editing-craft: template-or-basic-cut
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: local-paid-or-light-tel

@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: Frictionless infinite-zoom bullet outliner scaling smoothly to huge lists, limited by cloud-first
+    account requirement, 579 MB Electron, and thin scripting.
+  summaryZh: 无限层级缩放极简大纲在海量条目下依然流畅，但 579 MB Electron 壳强绑云端账号、镜像导出受损且生态薄弱。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: fast-large-vault
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: false
   offline_local: true
+expert:
+  summary: 197.5 MB native live video wallpaper engine across Spaces with local import, but bundles
+    Amplitude+Sentry and constant GPU load.
+  summaryZh: 197.5MB原生动态视频壁纸引擎，支持本地导入与多屏，但持续占GPU且含Amplitude与Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: gpu-video-overlay
+    display-footprint: heavy-gpu-or-runtime
+    workflow-automation: hotkeys-and-triggers
+    hardware-standards: macos-media-apis
+    offline-privacy: analytics-and-cloud

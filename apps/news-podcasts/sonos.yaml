@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 122 MB native Cocoa remote controller for Sonos Wi-Fi speakers with Sentry SDK; plays zero local Mac
+    audio and locks to Sonos gear.
+  summaryZh: 122 MB 原生 Sonos 音箱遥控器含 Sentry 遥测，仅控硬件无法在 Mac 本地发声，强绑定品牌生态。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: hybrid-rss-or-drm-free
+    offline-privacy: cloud-drm-lockin

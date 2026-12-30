@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 86 MB Catalyst Bitcoin/Lightning wallet with air-gapped QR PSBT and multisig vaults, trading desktop
+    polish and Bugsnag telemetry.
+  summaryZh: 86 MB Catalyst 比特币/闪电钱包，支持气隙扫码多签，但偏移动交互且含 Bugsnag 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: multisig-desktop
+    hw-standards: agnostic-airgap
+    privacy-autonomy: open-sdk-or-notor

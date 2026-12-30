@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Veteran native sandboxed converter (~200 formats, full ICC/EXIF/IPTC batch, 0 telemetry); dense UI
+    and 513 MB install.
+  summaryZh: 老牌原生沙盒图片瑞士军刀，支持约 200 种格式与完整色管批处理，零遥测但体积达 513MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: multi-codec-perceptual
+    fidelity-and-scale: icc-exif-pro-batch
+    automation-workflow: cli-watch-system-hooks
+    codec-breadth: pro-and-nextgen-codecs
+    offline-privacy: local-zero-telemetry

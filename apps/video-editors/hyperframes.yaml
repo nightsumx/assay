@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: HeyGen open-source Electron studio rendering HTML/CSS/JS to MP4 via CLI and agents; great for code
+    motion, not footage NLE.
+  summaryZh: HeyGen 开源的 HTML/CSS 转视频引擎，支持 CLI 与 Agent 精确控帧，适合代码动效而非实拍剪辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: local-paid-or-light-tel

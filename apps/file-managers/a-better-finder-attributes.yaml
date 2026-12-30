@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: false
   keyboard_nav: false
+expert:
+  summary: Native 40 MB batch EXIF, timestamp, and Finder-flag editor with droplets, scoped strictly to file
+    metadata rather than browsing.
+  summaryZh: 40 MB 原生批量 EXIF、时间戳与访达属性工具，支持拖拽批处理但不含文件浏览。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: solid-daily-scale
+    power-workflow: shortcuts-or-batch
+    interop-vfs: metadata-finder
+    privacy-ownership: closed-offline-zero-tel

@@ -1,6 +1,7 @@
 id: color-typography
 name: Color & Font Tools
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Screen color pickers, contrast checkers, and font managers.
 capabilities:
   - id: p3_srgb
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Hotkey to loupe/picker ready
+expertDimensions:
+  - id: color-type-engine
+    label: Color & Type Engine
+    shortLabel: Core Engine
+    labelZh: 色彩字体内核
+    description: Native macOS ColorSync/CoreText/OpenType rendering pipeline versus cross-platform or Electron shells.
+    descriptionZh: 评估是否基于 macOS 原生 ColorSync/CoreText/OpenType 引擎，而非跨平台重壳。
+    options:
+      - value: native-pro-engine
+        label: Native CoreText/ColorSync Pro
+        shortLabel: Native Pro
+        labelZh: 原生专业色彩或字体引擎
+        shortLabelZh: 原生专业核
+        score: 3
+      - value: cross-platform-pro
+        label: Cross-Platform / Scoped Native
+        shortLabel: X-Plat / Light
+        labelZh: 跨平台专业内核或轻量原生
+        shortLabelZh: 跨平台/轻量
+        score: 2
+      - value: heavy-web-shell
+        label: Electron / Flutter UI Wrapper
+        shortLabel: Web/Flutter
+        labelZh: 重型跨端框架封装渲染
+        shortLabelZh: 跨端外壳
+        score: 1
+      - value: off-domain-engine
+        label: Non-Color/Font Utility Engine
+        shortLabel: Off-Domain
+        labelZh: 非色彩与字体领域工具
+        shortLabelZh: 非本领域
+        score: 0
+  - id: precision-scale
+    label: Precision & Scale
+    shortLabel: Precision
+    labelZh: 精度与规模
+    description: Display P3/OKLCH/WCAG fidelity, variable/OpenType mastery, or smooth scale across 10k+ font libraries.
+    descriptionZh: 广色域与对比度精度、可变字体与 OpenType 深度，或上万字库下的流畅度。
+    options:
+      - value: pro-studio-grade
+        label: Pro P3/WCAG or Variable/10k+
+        shortLabel: Pro Ceiling
+        labelZh: 广色域精密或万级可变字库
+        shortLabelZh: 专业级上限
+        score: 3
+      - value: solid-production
+        label: Solid Daily Color/Asset Scale
+        shortLabel: Solid Scale
+        labelZh: 满足日常色彩或字库规模
+        shortLabelZh: 日常生产级
+        score: 2
+      - value: basic-utility
+        label: Basic Picker or Entry Editor
+        shortLabel: Basic Utility
+        labelZh: 基础拾色预览或入门编辑
+        shortLabelZh: 基础入门级
+        score: 1
+      - value: no-domain-capability
+        label: No Color/Typography Function
+        shortLabel: None (Other)
+        labelZh: 无色彩或字体专业能力
+        shortLabelZh: 无领域功能
+        score: 0
+  - id: workflow-automation
+    label: Workflow & Automation
+    shortLabel: Workflow
+    labelZh: 工作流效率
+    description: Keyboard-first speed, auto-activation in design apps, scripting hooks, and one-keystroke export craft.
+    descriptionZh: 快捷键操作、设计软件自动激活、脚本扩展与一键代码或素材导出效率。
+    options:
+      - value: scripted-auto-pro
+        label: Scriptable / Auto-Activate
+        shortLabel: Script/Auto
+        labelZh: 脚本扩展或设计软件自动激活
+        shortLabelZh: 高效自动化
+        score: 3
+      - value: streamlined-gui
+        label: Fast GUI & Drag-Drop Craft
+        shortLabel: Fast GUI
+        labelZh: 快捷界面拖拽与常用导出
+        shortLabelZh: 快捷图形流
+        score: 2
+      - value: manual-basic
+        label: Manual Click-Driven Utility
+        shortLabel: Manual GUI
+        labelZh: 手动点选基础交互体验
+        shortLabelZh: 基础手动
+        score: 1
+      - value: misaligned-workflow
+        label: Unrelated Non-Design Workflow
+        shortLabel: Off-Domain
+        labelZh: 非色彩字体场景工作流
+        shortLabelZh: 场景错位
+        score: 0
+  - id: format-interop
+    label: Formats & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Open-standard mastery (OTF/UFO/Variable, Display P3/OKLCH/WCAG, SVG) and design-tool integration.
+    descriptionZh: 对开放标准（OTF/UFO/可变字体、P3/OKLCH/WCAG、SVG）与主流设计工具生态的兼容度。
+    options:
+      - value: open-standards-rich
+        label: Open Standards & Rich Plugins
+        shortLabel: Full Standards
+        labelZh: 开放标准完备且生态丰富
+        shortLabelZh: 全标准生态
+        score: 3
+      - value: standard-interop
+        label: Standard Formats & Core Tools
+        shortLabel: Standard
+        labelZh: 支持主流标准格式与工具
+        shortLabelZh: 主流标准
+        score: 2
+      - value: narrow-format
+        label: Limited Format / Single Scope
+        shortLabel: Limited
+        labelZh: 格式覆盖窄或单一用途
+        shortLabelZh: 格式较窄
+        score: 1
+      - value: no-domain-standards
+        label: Not a Color/Font Format Tool
+        shortLabel: None
+        labelZh: 不涉及色彩或字体标准
+        shortLabelZh: 无领域标准
+        score: 0
+  - id: local-privacy
+    label: Local & Privacy
+    shortLabel: Local/Privacy
+    labelZh: 本地与隐私
+    description: Pure local offline execution on standard files with zero telemetry SDKs or mandatory cloud accounts.
+    descriptionZh: 纯本地标准文件离线运行、零遥测 SDK 且无强制云端账号绑定。
+    options:
+      - value: pure-local-zero-tel
+        label: 100% Offline, Zero Telemetry
+        shortLabel: Pure Local
+        labelZh: 纯本地离线且零遥测SDK
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-minor-compromise
+        label: Local Core + Crash/Account
+        shortLabel: Local + SDK
+        labelZh: 本地为主含遥测或账号限制
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: analytics-tracked-local
+        label: Local + Analytics/GA Tracking
+        shortLabel: GA/Analytics
+        labelZh: 本地运行但内置商业分析追踪
+        shortLabelZh: 含商业追踪
+        score: 1
+      - value: cloud-account-locked
+        label: Mandatory Account & Cloud Sync
+        shortLabel: Cloud Locked
+        labelZh: 强制登录账号与云端字库绑定
+        shortLabelZh: 账号云锁死
+        score: 0

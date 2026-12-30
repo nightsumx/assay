@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Air-gapped enterprise GitKraken with visual rebase and 3-way merge; bloated 686 MB Electron bundle
+    still ships Sentry SDK.
+  summaryZh: 内网离线版 GitKraken，可视化变基与三方合并齐全，但 686 MB Electron 臃肿且带 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    vcs-engine: electron-wrapper
+    scale-and-diff: mid-repo-accurate
+    git-workflow: full-power-git
+    interop-standards: standard-git-interop
+    local-autonomy: local-with-telemetry

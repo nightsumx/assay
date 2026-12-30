@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 887 MB JVM E2E automation IDE wrapping Selenium/Appium and API tests; strong QA coverage but heavy
+    and account-gated.
+  summaryZh: 887MB JVM 端到端测试 IDE，集成 Selenium/Appium 录制与脚本，但体量笨重且强制登录。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: cli-ci-and-scriptable
+    standards-interop: standard-import-export
+    local-autonomy: cloud-account-gated

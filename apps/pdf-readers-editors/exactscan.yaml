@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 9.3 MB native hardware-scanner driver and batch OCR-to-PDF/A capture app with zero telemetry, not a
+    general PDF reader/editor.
+  summaryZh: 9.3 MB 零遥测硬件扫描仪驱动与批量 OCR 转 PDF/A 采集软件，面向文档归档而非通用 PDF 阅读编辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: narrow-shim
+    fidelity-depth: minimal-util
+    batch-automation: fast-gui-batch
+    standards-interop: standard-pdf
+    privacy-autonomy: airgap-clean

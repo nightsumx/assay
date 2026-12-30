@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Compact 70 MB Tauri E2EE workspace using XChaCha20 and BIP-39 seeds with zero telemetry, still
+    unproven by major audits.
+  summaryZh: 70 MB Tauri 端到端加密笔记与保险库，用 BIP-39 助记词免邮箱且零遥测，但缺乏长期审计。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: capable-midweight
+    power-workflow: basic-gui-only
+    crypto-standards: custom-format-export
+    privacy-autonomy: opt-cloud-zero-tel

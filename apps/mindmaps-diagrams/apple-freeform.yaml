@@ -14,3 +14,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: true
+expert:
+  summary: Built-in 65 MB native macOS whiteboard with smooth iCloud sync, but lacks auto-layout, SVG export,
+    and large-board speed.
+  summaryZh: 系统内置 65 MB 原生白板且 iCloud 同步省心，但缺自动布局、无 SVG 导出且大图易卡顿。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    canvas-engine: freeform-whiteboard
+    scale-fluidity: small-board-lag
+    power-workflow: mouse-heavy-basic
+    format-interop: walled-raster-pdf
+    offline-ownership: offline-closed-nudge

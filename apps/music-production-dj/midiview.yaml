@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Clean 10.9 MB native CoreMIDI event viewer with zero telemetry; lacks MIDI Monitor's output spy or
+    OSC inspection.
+  summaryZh: 10.9 MB轻量原生MIDI事件查看器，界面清爽零遥测，但缺少输出劫持监听与多协议诊断。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: native-midi-osc
+    timing-scale: casual-ceiling
+    power-workflow: fixed-utility
+    protocol-interop: narrow-midi
+    offline-autonomy: closed-zero-tel

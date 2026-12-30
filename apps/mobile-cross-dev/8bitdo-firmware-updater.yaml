@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 12.2 MB native USB firmware flasher strictly for 8BitDo gamepads; lightweight and account-free, not a
+    general embedded dev tool.
+  summaryZh: 12.2 MB 原生 USB 固件刷写器，仅服务 8BitDo 手柄升级；轻量免登录但属单一外设工具，非通用开发件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    target-architecture: thin-utility-launcher
+    debug-perf-ceiling: basic-consumer-tier
+    dev-workflow: friction-heavy
+    standards-interop: siloed-or-niche
+    offline-autonomy: cloud-upsell-hybrid

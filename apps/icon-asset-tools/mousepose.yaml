@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: Off-domain 10.7 MB native presentation cursor spotlight and keystroke overlay; offline and clean, but
+    not an icon or mockup tool.
+  summaryZh: 跨类误入的 10.7 MB 原生演示光标聚光灯与按键提示工具，离线零遥测但非图标样机类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: pure-offline-zero-tel

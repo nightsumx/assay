@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 461 MB Qt wrapper around yt-dlp and FFmpeg for quick single-URL saves; bloated bundle with no
+    playlist batching or subtitle workflow.
+  summaryZh: 461MB Qt封装的yt-dlp简易下载器，无付费墙但体积臃肿且缺乏列表批量与字幕控制。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: ytdlp-hybrid
+    media-fidelity: hd-4k-basic
+    batch-workflow: single-url-manual
+    site-codec-breadth: multi-site-common
+    local-autonomy: plain-unsandboxed

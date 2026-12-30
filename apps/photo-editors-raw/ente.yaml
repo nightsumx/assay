@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: true
   no_sub: true
+expert:
+  summary: 695 MB AGPL Electron client for E2EE cloud photo backup with clean lossless export, but only basic
+    non-RAW gallery edits.
+  summaryZh: 695MB开源Electron端到端加密云相册，支持无损导出但仅提供基础裁切而非RAW修图。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: basic-viewer-sync
+    color-scale: 8bit-basic-scale
+    workflow-batch: basic-photo-util
+    standards-interop: narrow-vendor-format
+    local-autonomy: account-or-e2ee-cloud

@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: true
   low_overhead: true
+expert:
+  summary: Sandboxed MIT 12.1 MB daemon that cleanly turns Bluetooth off on Mac sleep to stop headphone
+    hijacking, doing one job well.
+  summaryZh: MIT开源12.1MB休眠自动断蓝牙工具，彻底解决合盖抢连耳机痛点，零遥测但仅此一项功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: focused-single-task
+    automation-ergonomics: power-utility-ux
+    hardware-breadth: universal-open-std
+    local-privacy: local-zero-telemetry

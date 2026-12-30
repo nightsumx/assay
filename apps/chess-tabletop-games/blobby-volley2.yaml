@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Tiny 7.6 MB open-source C++ 2D arcade volleyball game with Lua bots and LAN play, intentionally
+    minimal in depth and visual polish.
+  summaryZh: 仅 7.6 MB 的开源 C++ 2D 排球街机，支持 Lua AI 与局域网对战，玩法机制极为精简。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: minimal-scope
+    controls-craft: basic-controls
+    mod-standards: standard-formats
+    offline-ownership: foss-zero-tel

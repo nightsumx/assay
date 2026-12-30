@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: MIT-licensed audio-reactive music visualizer exporting MP4 via FFmpeg; heavy 334 MB Electron shell
+    lacks general keyframing.
+  summaryZh: 开源音频可视化动效工具，可导出 FFmpeg 视频，但 334 MB Electron 体积笨重且缺通用关键帧。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: playback-or-effect-canvas
+    render-fidelity: lightweight-raster-bound
+    timeline-workflow: basic-frame-or-review
+    format-interop: narrow-video-export
+    local-autonomy: open-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Off-domain 458.4 MB Electron AWS serverless monitoring client bundling Sentry; heavy cloud console
+    unrelated to macOS displays.
+  summaryZh: 非显示工具：458.4MB重型Electron AWS云函数监控客户端，含Sentry遥测且强依赖云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    display-pipeline: non-display-scope
+    display-footprint: bloated-electron
+    workflow-automation: web-cloud-console
+    hardware-standards: no-display-interop
+    offline-privacy: analytics-and-cloud

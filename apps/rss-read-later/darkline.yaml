@@ -13,3 +13,18 @@ capabilities:
   sync_feeds: true
   reader_view: true
   keyboard_nav: true
+expert:
+  summary: 283.9 MB Apache-2.0 native PDF reader/editor with CLI and MCP; strong PDF tool but miscategorized
+    under RSS.
+  summaryZh: 283.9 MB 开源原生 PDF 阅读编辑器（含 CLI/MCP），实力突出但误入 RSS 分类。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    feed-engine: no-feed-engine
+    article-fidelity: no-article-pipeline
+    triage-workflow: no-reading-triage
+    feed-standards: no-feed-standards
+    offline-autonomy: no-offline-reader-archive

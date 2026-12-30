@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 790.9 MB Electron DRM launcher solely for Antares Auto-Tune audio plugins with Sentry telemetry; zero
+    general download capability.
+  summaryZh: 790.9 MB Electron 闭源安装器，含 Sentry 遥测且仅限 Antares 音频插件，无通用下载功能。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    transfer-engine: vendor-stub-fetcher
+    throughput-scale: installer-only
+    workflow-automation: locked-launcher
+    protocol-breadth: walled-vendor-portal
+    privacy-autonomy: account-and-telemetry

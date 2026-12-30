@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: Top-tier cloud neural MT with Cmd+C+C capture and inline write-back, but a heavy 339 MB bundle with
+    Sentry and zero offline mode.
+  summaryZh: 云端神经翻译质量标杆，支持双击 Cmd+C 极速回填，但 339 MB 偏重、含 Sentry 且无离线模式。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: hotkey-focused
+    format-interop: closed-ecosystem
+    offline-privacy: cloud-dependent

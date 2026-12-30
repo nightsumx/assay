@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: true
   offline_local: true
+expert:
+  summary: "Off-domain: 256.9 MB GPL-3.0 Qt BrickLink LEGO inventory tool with Sentry crash reporting; unrelated
+    to bookmarks or tab routing."
+  summaryZh: 非本领域：256.9 MB GPL Qt 乐高零件库存管理工具，内置 Sentry 报错上报，与书签无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-minor-compromise

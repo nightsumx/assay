@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Full 475 MB JVM C/C++ IDE with deep CDT/GDB plugins and zero telemetry; far too heavy for a quick dev
+    utility.
+  summaryZh: 475MB重型JVM C/C++全功能IDE，CDT/GDB插件生态深厚且零遥测，但作为日常工具过于笨重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: heavy-offdomain-shell
+    scale-fidelity: heavy-runtime-bloat
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: 6.3 MB native BSD-2 tool that inspects Apple .car asset catalogs and batch-exports lossless assets
+    offline with zero telemetry.
+  summaryZh: 6.3 MB 原生开源工具，纯离线解析苹果 .car 资产包并无损批量导出，零遥测但仅限只读提取。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: native-graphics-pipeline
+    output-fidelity: pro-vector-3d
+    asset-workflow: pro-batch-pipeline
+    format-interop: apple-or-cloud-std
+    offline-privacy: pure-offline-zero-tel

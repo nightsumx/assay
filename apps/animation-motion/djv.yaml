@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: BSD-3 studio playback viewer for EXR/DPX image sequences with OpenColorIO and OTIO; review-only, not
+    an authoring editor.
+  summaryZh: 开源影视动画审片播放器，原生支持 EXR/DPX 与 OCIO/OTIO，仅限回放不可创作编辑。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    motion-engine: playback-or-effect-canvas
+    render-fidelity: studio-realtime-hdr
+    timeline-workflow: basic-frame-or-review
+    format-interop: broad-open-pipeline
+    local-autonomy: open-local-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: true
   no_sub: true
+expert:
+  summary: 571 MB open-source GEGL 32-bit raster editor with deep scripting and plugins, but clunky macOS UI and
+    external-plugin RAW flow.
+  summaryZh: 571MB开源GEGL 32位光栅修图软件，脚本与插件极强，但macOS交互生硬且需外挂RAW工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: solid-16bit-raw
+    workflow-batch: pro-batch-layers
+    standards-interop: open-pro-standards
+    local-autonomy: local-zero-telemetry

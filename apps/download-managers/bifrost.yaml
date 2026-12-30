@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 172.9 MB open-source Kotlin/JVM utility built solely to fetch and decrypt official Samsung FUS
+    firmware images; not a general manager.
+  summaryZh: 172.9 MB 开源 JVM 专用工具，仅用于拉取并解密三星官方 FUS 固件，非通用下载管理器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: js-or-single-target
+    throughput-scale: basic-single-or-stream
+    workflow-automation: basic-gui-flow
+    protocol-breadth: niche-or-proprietary-net
+    privacy-autonomy: oss-zero-tel-local

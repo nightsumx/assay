@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Alibaba-backed cloud Kanban and sprint suite in a 447 MB Electron binary; solid team workflows and
+    clean of 3rd-party SDKs, but cloud-locked.
+  summaryZh: 阿里系云端敏捷看板与项目协作套件，447 MB Electron 包内无第三方追踪，但强依赖云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-partial-offline

@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 26.7 MB zero-telemetry native hot-folder print queue automator for prepress shops; offers no PDF
+    viewing, markup, or editing.
+  summaryZh: 26.7 MB 原生热文件夹批量打印工具，零遥测适合印前队列，但不具备 PDF 阅读、批注或编辑功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    pdf-engine: narrow-shim
+    fidelity-depth: minimal-util
+    batch-automation: scriptable-batch
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

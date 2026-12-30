@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Flutter-hosted custom GPU vector and state-machine animation editor shipping tiny cross-platform .riv
+    runtimes, cloud-first with Sentry.
+  summaryZh: 自研 GPU 矢量与状态机动画工具，跨端 .riv 运行时极强，但云端优先需登录且非整页排版工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: solid-gui-shortcuts
+    format-interop: rich-ecosystem-prop
+    data-autonomy: cloud-first-export

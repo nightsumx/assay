@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 175.6 MB Qt background relay pushing flight-sim GPS to Navigraph cloud; oversized single-purpose
+    daemon with mandatory login.
+  summaryZh: 175.6 MB Qt 后台桥接程序，仅将模拟飞行位置上传 Navigraph 云端，无地图界面且强制账号登录。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: proprietary-walled
+    offline-autonomy: cloud-account-gated

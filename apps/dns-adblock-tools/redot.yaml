@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 352.1 MB MIT-licensed 2D/3D game engine forked from Godot with zero telemetry; completely off-domain
+    for DNS or ad blocking.
+  summaryZh: 352.1MB基于Godot分支的MIT开源2D/3D游戏引擎，零遥测；与DNS及广告拦截完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: oss-offline-zero-tel

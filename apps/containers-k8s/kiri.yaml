@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Rust container daemon on Apple VZ with auto-sleep, drop-in Docker API, and k3s; very new ecosystem
+    (2026) despite massive adoption.
+  summaryZh: 基于 Rust 与 Apple VZ 的轻量容器引擎，支持自动休眠、Docker API 与 k3s，但项目极新。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: lean-high-scale
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

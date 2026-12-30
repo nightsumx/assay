@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: 255 MB Rust open-source NLE with clean-room ProRes/HEVC codecs, scopes, and color grading;
+    zero-telemetry with a young ecosystem.
+  summaryZh: 255 MB Rust 自研开源剪辑器，内置净室 ProRes/HEVC 编解码与示波器调色，生态尚新但底子扎实。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: pro-multi-track-4k
+    editing-craft: precision-and-scriptable
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

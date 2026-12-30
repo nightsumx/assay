@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 482 MB Electron web wrapper with great Trim Silence, Up Next queue, and OPML support, but desktop
+    access requires paid Plus login.
+  summaryZh: 482 MB Electron 网页壳播客客户端，静音跳过、队列和 OPML 体验出色，但桌面版强制付费 Plus 登录。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: open-rss-opml-standard
+    offline-privacy: account-cloud-sync

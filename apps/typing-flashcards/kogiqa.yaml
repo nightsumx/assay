@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Off-domain 503 MB Electron UI test automation tool with MCP browser control and JS export, unrelated
+    to flashcards or study.
+  summaryZh: 503 MB Electron 网页自动化测试与 MCP 控制工具，可导出 JS 脚本，属被误归类的非学习软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: non-learning-tool
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-sdk-or-gated

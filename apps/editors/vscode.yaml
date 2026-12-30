@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 601 MB industry-standard Electron editor with unmatched LSP/extension breadth, trading native speed
+    for Chromium RAM and MS telemetry.
+  summaryZh: 601 MB 行业标准 Electron 编辑器，LSP 与插件生态无敌，但吃内存且含微软第一方遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    text-engine: electron-dom
+    scale-latency: fast-daily
+    keyboard-craft: palette-pro
+    lsp-ecosystem: full-lsp-ecosystem
+    autonomy-privacy: local-with-telemetry

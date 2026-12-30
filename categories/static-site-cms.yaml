@@ -1,6 +1,7 @@
 id: static-site-cms
 name: Blogging & Site Builders
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Desktop static site generators, blog editors, and visual web builders.
 capabilities:
   - id: static_export
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Full site export duration
+expertDimensions:
+  - id: authoring-engine
+    label: Authoring Engine
+    shortLabel: Engine
+    labelZh: 站点构建引擎
+    description: How the app compiles, previews, and renders web pages or blog content.
+    descriptionZh: 应用如何编译、预览并渲染静态网页或博客内容。
+    options:
+      - value: clean-local-engine
+        label: Clean Local Static / Blog Engine
+        shortLabel: Clean Engine
+        labelZh: 纯净本地静态/博客引擎
+        shortLabelZh: 纯净引擎
+        score: 3
+      - value: local-stack-or-canvas
+        label: Local CMS Stack / Visual Canvas
+        shortLabel: Stack / Canvas
+        labelZh: 本地动态栈或可视化画布
+        shortLabelZh: 动态栈/画布
+        score: 2
+      - value: basic-wrapper-helper
+        label: Basic Builder / Wrapper / Helper
+        shortLabel: Basic / Helper
+        labelZh: 模板套壳或单一辅助工具
+        shortLabelZh: 套壳/辅助
+        score: 1
+      - value: not-site-engine
+        label: Not a Site Builder / Unrelated
+        shortLabel: Off-Domain
+        labelZh: 非建站或博客创作引擎
+        shortLabelZh: 非建站工具
+        score: 0
+  - id: output-fidelity
+    label: Output & Scale Quality
+    shortLabel: Output/Scale
+    labelZh: 产物与规模
+    description: Cleanliness of emitted HTML/CSS/assets and desktop fluidity on multi-page sites.
+    descriptionZh: 导出 HTML/CSS 与资源优化质量，及多页面大站点的桌面流畅度。
+    options:
+      - value: lean-semantic-fast
+        label: Lean Semantic HTML + Fast Scale
+        shortLabel: Lean & Fast
+        labelZh: 精简语义代码且大站流畅
+        shortLabelZh: 精简流畅
+        score: 3
+      - value: solid-with-overhead
+        label: Solid Output, Heavy Runtime
+        shortLabel: Solid / Heavy
+        labelZh: 产出可靠但运行时偏重
+        shortLabelZh: 可靠偏重
+        score: 2
+      - value: bloated-or-narrow
+        label: Bloated Markup / Asset-Only
+        shortLabel: Bloated/Niche
+        labelZh: 代码冗余或仅限单一资源
+        shortLabelZh: 冗余/单一
+        score: 1
+      - value: no-web-output
+        label: No Web Publishing Output
+        shortLabel: No Web Output
+        labelZh: 无网页或博客产出能力
+        shortLabelZh: 无建站产出
+        score: 0
+  - id: power-workflow
+    label: Workflow & Code Craft
+    shortLabel: Workflow
+    labelZh: 进阶工作流
+    description: Direct Markdown/code control, automation or CLI hooks, and one-click direct deploy.
+    descriptionZh: 代码与 Markdown 控制力、脚本自动化及一键直发部署效率。
+    options:
+      - value: code-auto-deploy
+        label: Code/MD + Auto-Deploy / CLI
+        shortLabel: Code + Deploy
+        labelZh: 代码与MD控制且自动直发
+        shortLabelZh: 代码+直发
+        score: 3
+      - value: visual-plus-code
+        label: Visual Craft + Partial Code
+        shortLabel: Visual + Code
+        labelZh: 可视化为主辅以代码扩展
+        shortLabelZh: 可视+代码
+        score: 2
+      - value: basic-or-single-step
+        label: Limited Control / Utility Only
+        shortLabel: Limited / Util
+        labelZh: 代码受限或单一环节工具
+        shortLabelZh: 受限/单环节
+        score: 1
+      - value: no-publishing-flow
+        label: No Publishing Workflow
+        shortLabel: No Workflow
+        labelZh: 无建站或博客发布工作流
+        shortLabelZh: 无发布流
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 标准与生态
+    description: Open web/publishing standards, host neutrality, and plugin or theme extensibility.
+    descriptionZh: 开放 Web 与发布协议兼容度、宿主中立性及插件主题生态。
+    options:
+      - value: open-host-neutral
+        label: Open Standards + Any Host
+        shortLabel: Open Standards
+        labelZh: 开放标准且任意主机部署
+        shortLabelZh: 开放标准
+        score: 3
+      - value: partial-open-export
+        label: Standard Export, Niche Add-ons
+        shortLabel: Partial Open
+        labelZh: 标准导出但依赖特定生态
+        shortLabelZh: 部分开放
+        score: 2
+      - value: walled-or-proprietary
+        label: Proprietary Add-ons / Platform
+        shortLabel: Proprietary
+        labelZh: 私有插件格式或绑定平台
+        shortLabelZh: 私有绑定
+        score: 1
+      - value: hosted-lockin-or-na
+        label: Closed Cloud Hosting / N/A
+        shortLabel: Locked / N/A
+        labelZh: 封闭云托管锁死或无关
+        shortLabelZh: 封闭/无关
+        score: 0
+  - id: data-ownership
+    label: Ownership & Offline
+    shortLabel: Ownership
+    labelZh: 离线与主权
+    description: Local-first offline authoring, zero account wall, telemetry hygiene, and clean exit.
+    descriptionZh: 纯本地离线创作、免账号限制、无遥测追踪及无损迁移能力。
+    options:
+      - value: local-sovereign-clean
+        label: Local-First, Zero Account/Tel
+        shortLabel: Local & Clean
+        labelZh: 纯本地离线且无账号遥测
+        shortLabelZh: 纯本地无损
+        score: 3
+      - value: local-proprietary-proj
+        label: Offline Local, Minor Caveats
+        shortLabel: Local / Caveat
+        labelZh: 本地离线但含私有工程或遥测
+        shortLabelZh: 本地有妥协
+        score: 2
+      - value: account-or-cloud-tied
+        label: Account Wall / Cloud-Tied
+        shortLabel: Account-Tied
+        labelZh: 强制账号或强依赖云端
+        shortLabelZh: 账号/云绑定
+        score: 1
+      - value: cloud-locked-or-na
+        label: Cloud-Locked / Not Applicable
+        shortLabel: Locked / N/A
+        labelZh: 云端锁死或非建站类
+        shortLabelZh: 锁死/无关
+        score: 0

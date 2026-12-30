@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized Rio-family native terminal emulator (21.8 MB, open source, zero telemetry); not a
+    proxy client.
+  summaryZh: 被误归类的 Rio 系原生终端模拟器（21.8 MB，开源零遥测），并非网络代理客户端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

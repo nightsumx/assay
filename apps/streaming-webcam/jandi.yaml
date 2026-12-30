@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Off-domain 224 MB Electron enterprise team chat SaaS requiring a JANDI workspace account, with no
+    webcam or streaming studio tools.
+  summaryZh: 跨类误入的 224 MB Electron 云端企业协作聊天软件，强绑定账号且无直播能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: cloud-walled-locked

@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 28.9 MB all-in-one mouse, trackpad, corner, and hotkey suite with deep per-app rules, trading lean
+    footprint for closed-source breadth.
+  summaryZh: 28.9MB全能键鼠触控手势套件，分应用规则极丰富且零遥测，但闭源常驻较重且配置专有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: heavy-native-suite
+    workflow-control: deep-programmable-rules
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-closed-local

@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Off-domain 1.18 GB Electron enterprise sales dialer tethered to Groove/Clari SaaS; zero firewall or
+    privacy capability.
+  summaryZh: 错配分类的 1.18 GB Electron 企业销售拨号软件，强绑定云端 SaaS，与安全隐私无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: off-domain
+    enforcement-depth: no-defense
+    ops-workflow: rigid-bloat
+    open-standards: walled-or-none
+    local-autonomy: cloud-surveillance

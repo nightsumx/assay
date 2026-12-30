@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: 105 MB AGPL-3.0 native shell with pure-Rust indexer reading Logseq plain Markdown/Org folders
+    natively; blazing fast, young plugin ecosystem.
+  summaryZh: 105 MB 原生壳加纯 Rust 索引器直接兼容 Logseq 本地 MD/Org 目录，速度飞快但插件生态尚处早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: native-100k-scale
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: open-fmt-modest-eco
+    data-ownership: local-plain-sovereign

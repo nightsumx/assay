@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: 15.3 MB MIT native macOS still-image layer compositor (Photoshop alternative); miscategorized here
+    with no video timeline.
+  summaryZh: 15.3 MB MIT 开源原生静态图像合成器（类 PS），误归入本类，本身不含视频时间线。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: non-video-pipeline
+    timeline-scale: no-video-timeline
+    editing-craft: not-video-workflow
+    interchange-ecosystem: walled-or-gated-export
+    offline-autonomy: oss-local-zero-tel

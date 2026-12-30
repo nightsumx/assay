@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Top-tier 517 MB JVM DBeaver edition adding AWS/Azure/GCP cloud explorer and enterprise security atop
+    full SQL/NoSQL IDE.
+  summaryZh: 517 MB JVM 旗舰版，在全栈 SQL/NoSQL IDE 之上加入多云浏览器与企业安全特性。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: jvm-jdbc
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: polyglot-pro
+    local-autonomy: local-commercial-gate

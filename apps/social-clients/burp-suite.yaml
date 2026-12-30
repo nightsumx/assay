@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: Miscategorized web security proxy (710 MB JVM) for HTTP traffic interception and scanning, not a
+    social or community client.
+  summaryZh: 归类错位：实为 710 MB JVM Web 安全抓包与渗透代理工具，并非社交客户端。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

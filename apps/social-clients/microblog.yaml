@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: 54.3 MB native Swift/AppKit client with chronological feeds, ActivityPub/RSS/Micropub, cross-posting,
+    lossless export, and zero telemetry.
+  summaryZh: 54.3 MB 纯原生 Swift 客户端，支持无算法时间线、ActivityPub/RSS/无损导出且零遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    client-engine: native-api-engine
+    feed-throughput: high-velocity-lean
+    power-workflow: shortcuts-multi-acct
+    protocol-openness: open-federated-multi
+    data-sovereignty: sovereign-zero-tel

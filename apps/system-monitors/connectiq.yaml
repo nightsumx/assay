@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: Off-domain 55.8 MB Garmin wearable SDK manager requiring a Garmin account; provides zero macOS
+    system, thermal, or battery monitoring.
+  summaryZh: 跨品类 55.8 MB 佳明手表 SDK 管理器，需登录佳明账号，不提供任何 macOS 系统或电池监控。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sensor-engine: non-system-tool
+    sampling-efficiency: bloated-or-offdomain
+    workflow-control: novelty-or-unrelated
+    interoperability: vendor-locked-ecosystem
+    privacy-autonomy: analytics-or-account

@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: 441 MB JVM DBeaver client paired with Team Edition server for RBAC and shared workspaces; requires
+    server/account infrastructure.
+  summaryZh: 441 MB JVM 团队协作版，提供 RBAC 与共享连接脚本，需配合团队服务端与账号使用。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    driver-arch: jvm-jdbc
+    grid-scale: paged-heavy
+    sql-workflow: pro-craft
+    engine-breadth: polyglot-pro
+    local-autonomy: telemetry-or-cloud-acct

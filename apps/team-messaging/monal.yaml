@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Open-source 138 MB Mac Catalyst XMPP client with solid OMEMO E2EE and MAM history sync, though
+    iPad-port UX feels less desktop-native.
+  summaryZh: 138MB Catalyst 开源 XMPP 客户端，支持 OMEMO 加密与开放联邦服务器，但桌面交互略带 iPad 移植感。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: standard-e2ee
+    client-scale: balanced-scale
+    workflow-craft: functional-chat
+    open-protocol: open-federated
+    data-autonomy: self-host-anon

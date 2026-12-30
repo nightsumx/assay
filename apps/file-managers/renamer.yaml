@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: true
   keyboard_nav: true
+expert:
+  summary: Commercial GUI batch renamer with Renamerlets, metadata rules, and AI assist, burdened by a massive
+    650 MB Electron footprint.
+  summaryZh: 带预设流与 AI 辅助的图形批量重命名工具，但 Electron 包体高达 650 MB 极度臃肿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    fs-engine: electron-wrapper
+    scale-ceiling: heavy-electron-lag
+    power-workflow: basic-gui-helper
+    interop-vfs: metadata-finder
+    privacy-ownership: closed-offline-zero-tel

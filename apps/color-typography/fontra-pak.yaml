@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: true
   offline_local: true
+expert:
+  summary: GPL-3.0 desktop variable-font editor built around open UFO/DesignSpace specs with zero telemetry;
+    plugin ecosystem is young.
+  summaryZh: GPL-3.0 开源可变字体编辑器，原生支持 UFO/DesignSpace 标准且零遥测，插件生态较新。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: pro-studio-grade
+    workflow-automation: streamlined-gui
+    format-interop: open-standards-rich
+    local-privacy: pure-local-zero-tel

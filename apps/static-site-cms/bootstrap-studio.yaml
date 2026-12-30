@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Electron Bootstrap 5 visual builder with live HTML/SCSS/JS editing and CLI export hooks, offset by
+    482 MB size and .bsdesign files.
+  summaryZh: Electron Bootstrap 5 建站工具，支持实时 HTML/SCSS 编辑与导出脚本，但体积 482 MB 且工程私有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: clean-local-engine
+    output-fidelity: solid-with-overhead
+    power-workflow: code-auto-deploy
+    standards-interop: open-host-neutral
+    data-ownership: local-proprietary-proj

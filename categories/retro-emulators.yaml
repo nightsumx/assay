@@ -1,6 +1,7 @@
 id: retro-emulators
 name: Retro Emulators
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Console, handheld, and arcade emulators tuned for Apple Silicon.
 capabilities:
   - id: metal_vulkan
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: 1% low frame rate in 3D titles
+expertDimensions:
+  - id: emulation-engine
+    label: Emulation Core & GPU
+    shortLabel: Core & GPU
+    labelZh: 核心与渲染
+    description: Hardware core architecture, JIT/LLE accuracy, and Apple Silicon Metal or MoltenVK graphics pipeline.
+    descriptionZh: 底层硬件模拟架构、动态编译与 Apple Silicon Metal/MoltenVK 图形渲染管线。
+    options:
+      - value: modern-metal-vulkan
+        label: Modern Core + Metal/MoltenVK
+        shortLabel: Metal/Vulkan
+        labelZh: 现代核心与Metal加速
+        shortLabelZh: 现代加速
+        score: 3
+      - value: mature-opengl-core
+        label: Mature Core (OpenGL/Software)
+        shortLabel: Mature OpenGL
+        labelZh: 成熟模拟核心配OpenGL
+        shortLabelZh: 成熟核心
+        score: 2
+      - value: hle-or-legacy-port
+        label: Experimental HLE / Legacy Port
+        shortLabel: Legacy / HLE
+        labelZh: 实验HLE或旧版移植封装
+        shortLabelZh: 旧版实验
+        score: 1
+      - value: off-domain-app
+        label: Not a Retro System Emulator
+        shortLabel: Off-Domain
+        labelZh: 非复古主机或街机模拟器
+        shortLabelZh: 非模拟器
+        score: 0
+  - id: fidelity-latency
+    label: Accuracy & Latency
+    shortLabel: Fidelity
+    labelZh: 精度与延迟
+    description: Cycle-level hardware fidelity, game library compatibility, frame pacing, and upscaling headroom.
+    descriptionZh: 硬件周期精度、游戏库兼容性、输入延迟控制与高分缩放余量。
+    options:
+      - value: reference-fidelity
+        label: Reference Fidelity & Low Lag
+        shortLabel: Reference
+        labelZh: 标杆级硬件精度与低延迟
+        shortLabelZh: 标杆精度
+        score: 3
+      - value: high-compat
+        label: High Compatibility & Speed
+        shortLabel: High Compat
+        labelZh: 高游戏兼容与稳定帧率表现
+        shortLabelZh: 高兼容
+        score: 2
+      - value: partial-or-frontend
+        label: Partial Compat / Frontend Only
+        shortLabel: Partial
+        labelZh: 兼容受限或仅作外部前端
+        shortLabelZh: 兼容受限
+        score: 1
+      - value: no-emulation-target
+        label: No Emulation Target
+        shortLabel: N/A
+        labelZh: 无复古平台硬件模拟能力
+        shortLabelZh: 不适用
+        score: 0
+  - id: power-workflow
+    label: Save, Shaders & Debug
+    shortLabel: Workflow
+    labelZh: 操控与进阶流
+    description: Save states, rewind, per-game profiles, plug-and-play gamepads, CRT shaders, and debug tools.
+    descriptionZh: 即时存档、倒带、单游戏配置、手柄支持、CRT 着色器与调试工具。
+    options:
+      - value: pro-workbench
+        label: Per-Game, Shaders & Debug/Net
+        shortLabel: Full Pro
+        labelZh: 单游戏配置着色器与调试联机
+        shortLabelZh: 全能进阶
+        score: 3
+      - value: solid-tools
+        label: Save States, Pads & Debugger
+        shortLabel: Solid Tools
+        labelZh: 即时存档手柄与实用调试工具
+        shortLabelZh: 实用完备
+        score: 2
+      - value: minimal-or-gated
+        label: Minimal UI or Paid Pad Add-on
+        shortLabel: Minimal/Gated
+        labelZh: 极简界面或手柄需付费插件
+        shortLabelZh: 极简受限
+        score: 1
+      - value: no-emu-workflow
+        label: No Emulator Workflow
+        shortLabel: None
+        labelZh: 无复古游戏存档与手柄工作流
+        shortLabelZh: 无此能力
+        score: 0
+  - id: standards-ecosystem
+    label: Formats & Ecosystem
+    shortLabel: Ecosystem
+    labelZh: 标准与生态
+    description: Open ROM/disc containers (CHD/RVZ/SRAM), RetroAchievements, Netplay, and multi-core interoperability.
+    descriptionZh: 开放镜像与存档格式、成就与联机生态及跨前端核心互通能力。
+    options:
+      - value: full-open-ecosystem
+        label: Standard Formats + RA/Netplay
+        shortLabel: Std + RA/Net
+        labelZh: 标准镜像兼成就联机生态
+        shortLabelZh: 全生态互通
+        score: 3
+      - value: open-media-standards
+        label: Open ROM/Disk & Save Standards
+        shortLabel: Open Formats
+        labelZh: 兼容标准镜像与通用存档
+        shortLabelZh: 标准格式
+        score: 2
+      - value: legacy-plugin-ecosystem
+        label: Dated Port / Proprietary Add-on
+        shortLabel: Legacy Add-on
+        labelZh: 依赖旧版专有插件扩展功能
+        shortLabelZh: 专有插件
+        score: 1
+      - value: unrelated-ecosystem
+        label: Unrelated Domain Formats
+        shortLabel: Off-Domain
+        labelZh: 非复古游戏镜像与外设生态
+        shortLabelZh: 生态无关
+        score: 0
+  - id: offline-sovereignty
+    label: OSS & Offline Privacy
+    shortLabel: Privacy/OSS
+    labelZh: 开源与离线
+    description: Open-source auditability, zero mandatory accounts or telemetry, and lossless local save files.
+    descriptionZh: 开源可审计性、零强制登录与零遥测及纯本地无损存档迁移性。
+    options:
+      - value: pure-oss-offline
+        label: 100% OSS, Offline & Zero Lock
+        shortLabel: Pure OSS
+        labelZh: 完全开源纯离线零遥测零锁
+        shortLabelZh: 开源纯离线
+        score: 3
+      - value: local-source-avail
+        label: Local Offline (Non-OSI/Closed)
+        shortLabel: Local / Src
+        labelZh: 纯本地离线但非OSI开源协议
+        shortLabelZh: 本地自主
+        score: 2
+      - value: closed-upsell-wrapper
+        label: Closed Wrapper + Paid Add-on
+        shortLabel: Closed Add-on
+        labelZh: 闭源封装并引导购买付费插件
+        shortLabelZh: 闭源插件
+        score: 1
+      - value: cloud-account-locked
+        label: Account-Gated / Cloud Lock-in
+        shortLabel: Cloud Locked
+        labelZh: 强制登录账号或云端锁存档
+        shortLabelZh: 账号锁定
+        score: 0

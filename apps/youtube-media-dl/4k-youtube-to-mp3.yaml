@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 653.2 MB Qt+WebEngine audio extractor supporting playlists and MP3/M4A/OGG; massive disk bloat for
+    audio-only with daily free limits.
+  summaryZh: 653.2MB巨型Qt音频提取器，支持列表转MP3/M4A，但纯音频体积臃肿且有每日限额。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: audio-or-sd-only
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: yt-or-audio-narrow
+    local-autonomy: plain-unsandboxed

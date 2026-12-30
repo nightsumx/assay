@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: Open-source Qt 3D molecular editor for chemistry (CML/PDB/XYZ); miscategorized here with zero
+    electronics CAD scope.
+  summaryZh: 开源Qt三维分子结构编辑与计算化学软件（CML/PDB/XYZ），属跨类误归，无任何电子CAD功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: rpc-macro-control
+    standards-interop: non-eda-open-fmt
+    offline-sovereignty: airgapped-plain-clean

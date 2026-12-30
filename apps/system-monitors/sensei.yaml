@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 105.7 MB native Mac suite combining fan control, SMART/TRIM, and cleanup tools, weighed down by bloat
+    plus Amplitude and Sentry.
+  summaryZh: 105.7 MB 综合性能套件，含风扇与 SSD 工具，但体积臃肿且内置 Amplitude 和 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-control
+    sampling-efficiency: narrow-or-heavy
+    workflow-control: rich-live-hud
+    interoperability: display-only-silo
+    privacy-autonomy: analytics-or-account

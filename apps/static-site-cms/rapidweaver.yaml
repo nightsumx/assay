@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Veteran native macOS visual site builder exporting static HTML/PHP via FTP, but relies heavily on
+    paid Stacks add-ons and .rw projects.
+  summaryZh: 老牌原生 macOS 可视化建站工具，支持 HTML/PHP 导出，但深度依赖付费 Stacks 插件与私有 .rw 工程。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: visual-plus-code
+    standards-interop: walled-or-proprietary
+    data-ownership: local-proprietary-proj

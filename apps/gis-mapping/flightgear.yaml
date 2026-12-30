@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 235.5 MB GPL-2.0 OpenSceneGraph flight simulator with WGS84 global terrain and Nasal scripting; built
+    for flying, not GIS.
+  summaryZh: 235.5 MB 开源三维飞行模拟器，含全球 WGS84 地形与 Nasal 脚本，偏重航空模拟而非专业 GIS 分析。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: dedicated-geo-viewer
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: rich-interactive-tools
+    open-standards: focused-open-formats
+    offline-autonomy: full-offline-local

@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Lightweight 38 MB native macOS text expander with shell/AppleScript macros, great for typing speed
+    but not a flashcard SRS.
+  summaryZh: 38 MB 原生短语展开与打字加速工具，支持脚本宏且纯本地无遥测，但不具备间隔重复记忆功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: auxiliary-study-tool
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-minor-tradeoff

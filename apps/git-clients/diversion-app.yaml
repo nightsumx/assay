@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Cloud-native 439 MB Electron VCS built for Unreal/Unity binary game assets; requires Diversion
+    account and is incompatible with Git.
+  summaryZh: 面向虚幻/Unity 游戏大资产的 439 MB Electron 云端 VCS，强绑定账号与云存储且不兼容 Git。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    vcs-engine: non-git-vcs
+    scale-and-diff: mid-repo-accurate
+    git-workflow: non-git-workflow
+    interop-standards: proprietary-silo
+    local-autonomy: cloud-mandatory-lockin

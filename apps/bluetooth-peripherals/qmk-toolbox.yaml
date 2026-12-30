@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: true
   low_overhead: true
+expert:
+  summary: MIT-licensed native flasher for AVR, STM32, and RP2040 QMK keyboards with Auto-Flash and HID console,
+    carrying 63.9 MB of CLI tools.
+  summaryZh: MIT开源QMK键盘刷机工具，支持多芯片引导自动刷写与HID调试台，零遥测但内置工具链占63.9MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    hardware-bus: system-hal-bus
+    control-depth: pro-realtime-control
+    automation-ergonomics: power-utility-ux
+    hardware-breadth: universal-open-std
+    local-privacy: local-zero-telemetry

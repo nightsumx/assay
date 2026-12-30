@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Heavy 397 MB Qt desktop reader for decrypting Synology .hbk archives off-NAS; read-only and locked to
+    Synology's format.
+  summaryZh: 397 MB Qt 跨平台群晖 .hbk 归档解密浏览器，脱离 NAS 可恢复，但仅只读且锁定私有格式。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: proprietary-locked
+    ownership-privacy: vendor-vault-acct

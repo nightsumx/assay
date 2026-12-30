@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: 45 MB sandboxed WKWebView workspace browser with fast single-key ergonomics, gated by a mandatory
+    account and AppCenter SDK.
+  summaryZh: 45MB沙盒WKWebView单键工作流浏览器，但强制云端账号登录且静态检出AppCenter。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: wrapped-shell
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: power-workspace
+    web-ext-ecosystem: limited-ext-shim
+    privacy-telemetry: heavy-tel-or-gated

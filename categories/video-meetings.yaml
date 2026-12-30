@@ -1,6 +1,7 @@
 id: video-meetings
 name: Video Meetings & VoIP
 domain: Communication & Work
+deepBenchmarked: true
 tagline: Video conferencing, team calls, SIP phones, and meeting helpers.
 capabilities:
   - id: hw_video
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU usage during 1080p video call
+expertDimensions:
+  - id: media-pipeline
+    label: Media & Audio Pipeline
+    shortLabel: Media Engine
+    labelZh: 音视频管线
+    description: Underlying real-time AV transport, codec, or system audio capture engine.
+    descriptionZh: 底层实时音视频传输、编解码或系统音频采集引擎架构。
+    options:
+      - value: native-rt-av
+        label: Native Real-Time AV / SIP Stack
+        shortLabel: Native AV/SIP
+        labelZh: 原生实时音视频或SIP引擎
+        shortLabelZh: 原生音视频
+        score: 3
+      - value: native-audio-cap
+        label: Native Audio Capture / JNI Stack
+        shortLabel: Native Capture
+        labelZh: 原生系统音频采集或JNI栈
+        shortLabelZh: 原生采集
+        score: 2
+      - value: web-runtime-shell
+        label: Electron / Cross-Platform Shell
+        shortLabel: Web/Hybrid
+        labelZh: 跨端壳封装媒体引擎
+        shortLabelZh: 跨端壳封装
+        score: 1
+      - value: launcher-only
+        label: Meeting Launcher (No AV Engine)
+        shortLabel: Launcher Only
+        labelZh: 仅会议入口无实时媒体引擎
+        shortLabelZh: 无媒体引擎
+        score: 0
+  - id: av-fidelity-load
+    label: AV Fidelity & Load
+    shortLabel: AV & Load
+    labelZh: 画质与负载
+    description: Screen-share crispness, audio clarity, weak-network resilience, and thermal/RAM efficiency.
+    descriptionZh: 高分屏共享清晰度、弱网抗丢包降噪能力及长会内存功耗控制。
+    options:
+      - value: hidpi-lean
+        label: HiDPI 60fps / Lean Footprint
+        shortLabel: HiDPI+Lean
+        labelZh: 高分60帧或超低资源占用
+        shortLabelZh: 高分低负载
+        score: 3
+      - value: solid-hd
+        label: Solid HD / Reliable Audio
+        shortLabel: Solid HD
+        labelZh: 高清稳定与弱网降噪达标
+        shortLabelZh: 高清稳定
+        score: 2
+      - value: heavy-or-basic
+        label: Heavy Footprint or Basic AV
+        shortLabel: Heavy/Basic
+        labelZh: 体积偏重或音画能力基础
+        shortLabelZh: 偏重/基础
+        score: 1
+      - value: severe-bloat
+        label: Severe Bloat (>600 MB Shell)
+        shortLabel: Severe Bloat
+        labelZh: 超600MB重壳严重臃肿
+        shortLabelZh: 严重臃肿
+        score: 0
+  - id: meeting-workflow
+    label: Call & Meeting Craft
+    shortLabel: Workflow
+    labelZh: 会议操控效率
+    description: "Daily ergonomics: zero-friction join, remote control, bot-free capture, keyboard and MCP workflows."
+    descriptionZh: 日常会议效率：无感入会、远程协同控制、无Bot纪要/MCP自动化及快捷键操控。
+    options:
+      - value: power-craft
+        label: Remote Control / Bot-Free MCP
+        shortLabel: Power/MCP
+        labelZh: 远程协同或无Bot本地MCP
+        shortLabelZh: 极客操控
+        score: 3
+      - value: pro-team-flow
+        label: Strong Team / Call Workflows
+        shortLabel: Team Pro
+        labelZh: 成熟团队会议与通话流
+        shortLabelZh: 团队高效
+        score: 2
+      - value: standard-ui
+        label: Standard Call / Companion UI
+        shortLabel: Standard
+        labelZh: 常规通话或会议辅助界面
+        shortLabelZh: 常规交互
+        score: 1
+      - value: dated-friction
+        label: Dated / High-Friction UX
+        shortLabel: Dated UX
+        labelZh: 界面老旧或入会流程繁琐
+        shortLabelZh: 老旧繁琐
+        score: 0
+  - id: protocol-interop
+    label: Protocol & Ecosystem
+    shortLabel: Interop
+    labelZh: 协议与生态
+    description: Open VoIP/RTC standards (SIP, WebRTC, MCP), BYO server/AI support, and cross-platform reach.
+    descriptionZh: 对SIP/WebRTC/MCP等开放协议、自建服务及跨平台互通的支持程度。
+    options:
+      - value: open-standards
+        label: Open SIP / WebRTC / MCP
+        shortLabel: Open Std
+        labelZh: 开放通信与MCP标准
+        shortLabelZh: 开放标准
+        score: 3
+      - value: enterprise-bridges
+        label: SIP / Hardware / CRM Bridges
+        shortLabel: Bridges
+        labelZh: 支持SIP/硬件或CRM桥接
+        shortLabelZh: 企业桥接
+        score: 2
+      - value: closed-cross-os
+        label: Closed Protocol, Cross-OS
+        shortLabel: Closed Cross
+        labelZh: 私有协议但支持多端互通
+        shortLabelZh: 私有跨端
+        score: 1
+      - value: walled-garden
+        label: Single-Vendor Walled Garden
+        shortLabel: Walled Garden
+        labelZh: 单一厂商强绑定封闭生态
+        shortLabelZh: 封闭生态
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 隐私与主权
+    description: Local-first or self-hosted control, zero mandatory vendor account, E2EE/ZRTP, and telemetry hygiene.
+    descriptionZh: 本地优先或自托管能力、免厂商账号、端到端加密及遥测SDK洁净度。
+    options:
+      - value: local-selfhost
+        label: Local-First / Self-Host, Clean
+        shortLabel: Local/SelfHost
+        labelZh: 本地优先或自托管且零遥测
+        shortLabelZh: 本地/自托管
+        score: 3
+      - value: e2ee-or-local-plus
+        label: E2EE / Local w/ Account or SDK
+        shortLabel: E2EE/Local+
+        labelZh: 端到端或本地但含账号/遥测
+        shortLabelZh: 加密/准本地
+        score: 2
+      - value: cloud-account
+        label: Cloud-First Vendor Account
+        shortLabel: Cloud Account
+        labelZh: 强制云端账号与厂商托管
+        shortLabelZh: 云端托管
+        score: 1
+      - value: cloud-telemetry
+        label: Cloud Lock + Telemetry SDKs
+        shortLabel: Cloud+SDKs
+        labelZh: 云端锁定且内置遥测SDK
+        shortLabelZh: 云端+遥测
+        score: 0

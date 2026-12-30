@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: GPL-3.0 local-Markdown dev knowledge base in a 435 MB Electron shell with Sentry; off-domain for
+    hex/utilities.
+  summaryZh: 基于本地Markdown的GPL开发知识库，435MB Electron壳含Sentry且偏离工具箱主线。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: heavy-offdomain-shell
+    scale-fidelity: heavy-runtime-bloat
+    automation-workflow: manual-tray-walled
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: telemetry-or-cloud-api

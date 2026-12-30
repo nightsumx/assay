@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 12.9 MB native Cocoa RTF word processor with zero telemetry; instant launch and clean prose focus,
+    but minimal DOCX fidelity.
+  summaryZh: 12.9MB 原生 Cocoa 轻量 RTF 写作器，零遥测且启动极快，但复杂 DOCX 排版与样式支持极弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: basic-wrapper
+    scale-fidelity: light-doc-only
+    power-workflow: minimal-gui
+    format-interop: partial-or-proprietary
+    offline-privacy: offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: MIT subtitle powerhouse with 300+ formats, waveform sync, OCR, Whisper STT, and batch CLI, trading
+    off a bulky 343 MB bundle.
+  summaryZh: MIT开源全能字幕工坊，支持300+格式、波形对轴、OCR与Whisper语音转字幕，但打包重达343MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: universal-open
+    offline-autonomy: pure-offline-local

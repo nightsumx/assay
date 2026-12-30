@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Lean 76 MB native SwiftUI GUI for Apple's per-container VM daemon with file browser and Compose
+    import; no K8s or Docker socket.
+  summaryZh: 76 MB 原生界面驱动 Apple 容器引擎，无常驻虚拟机且零遥测，但不含 K8s 与 Docker 套接字。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: lean-high-scale
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: partial-or-vendor-scoped
+    autonomy-privacy: oss-local-clean

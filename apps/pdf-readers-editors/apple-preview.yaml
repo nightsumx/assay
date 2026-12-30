@@ -14,3 +14,18 @@ capabilities:
   annotate_sign: true
   merge_split: true
   ocr_text: true
+expert:
+  summary: 10.6 MB sandboxed Quartz/PDFKit baseline with instant launch and Live Text OCR, but no in-place text
+    editing or XFA forms.
+  summaryZh: 10.6 MB 沙盒原生基准，打开极快且自带实况文本与零遥测，但无正文原地编辑且易破坏复杂表单。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    pdf-engine: apple-pdfkit
+    fidelity-depth: view-annotate-org
+    batch-automation: fast-gui-batch
+    standards-interop: standard-pdf
+    privacy-autonomy: airgap-clean

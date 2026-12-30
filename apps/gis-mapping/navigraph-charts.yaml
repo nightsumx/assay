@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 537.6 MB Electron flight-sim viewer for Jeppesen IFR/VFR charts and SimBrief routes; heavy wrapper
+    locked behind paid account.
+  summaryZh: 537.6 MB Electron 模拟飞行航图端，提供 Jeppesen 航图与路线，体量臃肿且强制付费云订阅。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: light-track-chart
+    scale-fidelity: single-track-basic
+    pro-workflow: basic-gui-viewer
+    open-standards: proprietary-walled
+    offline-autonomy: cloud-account-gated

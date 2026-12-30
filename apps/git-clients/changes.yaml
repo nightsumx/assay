@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: true
   large_repo: true
+expert:
+  summary: Featherweight 5.5 MB SwiftUI/AppKit MIT Git client with hunk staging and zero telemetry; lacks 3-way
+    merge and interactive rebase.
+  summaryZh: 仅 5.5 MB 的纯 SwiftUI 开源轻量 Git 客户端，支持块级暂存且零遥测，但缺三方合并与交互式变基。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    vcs-engine: native-git-core
+    scale-and-diff: small-repo-basic
+    git-workflow: diff-merge-specialist
+    interop-standards: standard-git-interop
+    local-autonomy: local-zero-telemetry

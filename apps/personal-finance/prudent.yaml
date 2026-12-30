@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: MIT plain-text accounting GUI over standard Ledger journals for total Git ownership; heavy 323.2 MB
+    CEF shell and tiny community.
+  summaryZh: 基于标准 Ledger 纯文本日志的开源可视化账本，天然兼容 Git；323 MB CEF 偏重且社区小。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: full-ledger
+    financial-depth: core-finance
+    workflow-automation: scriptable-auto
+    interoperability: open-std-extensible
+    data-sovereignty: local-open-offline

@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: Conservative branch of LibreOffice's 766 MB C++ suite; ODF gold standard, headless CLI, zero
+    telemetry, and dated UI.
+  summaryZh: 766MB 开源 C++ 办公套件保守稳定版，支持全格式与无头 CLI 批处理且零遥测，界面偏传统。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    document-engine: native-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: script-cli-power
+    format-interop: multi-std-suite
+    offline-privacy: offline-zero-tel

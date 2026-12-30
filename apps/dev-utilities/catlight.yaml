@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: 364 MB Electron menubar CI/PR build notifier requiring online services and account login; heavy for a
+    tray app.
+  summaryZh: 364MB Electron构建状态托盘监控，强依赖在线CI与账号登录，体积与功能严重倒挂。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: heavy-offdomain-shell
+    scale-fidelity: heavy-runtime-bloat
+    automation-workflow: manual-tray-walled
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: account-cloud-locked

@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 8.38 GB flagship symbolic/numerical Wolfram Language kernel with wolframscript CLI, but proprietary
+    and gated by Wolfram ID login.
+  summaryZh: 8.38 GB 顶级符号与数值计算内核，支持 CLI 与海量数学库，但包体庞大且需 Wolfram ID 激活。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: cas-numerical-kernel
+    precision-scale: exact-arbitrary-scale
+    power-workflow: full-lang-cli-batch
+    standards-interop: portable-math-plugins
+    offline-autonomy: account-or-tether-gate

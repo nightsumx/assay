@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Reference GBA/GB/GBC emulator (72.6 MB, MPL-2.0) with GDB/Lua debugging, link cable, and rewind;
+    renders via OpenGL.
+  summaryZh: 标杆级GBA/GBC开源模拟器（72.6MB），支持联机、倒带与GDB/Lua调试，渲染用OpenGL。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: reference-fidelity
+    power-workflow: pro-workbench
+    standards-ecosystem: full-open-ecosystem
+    offline-sovereignty: pure-oss-offline

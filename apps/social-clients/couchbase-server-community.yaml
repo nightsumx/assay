@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: Miscategorized 1.32 GB distributed NoSQL database server bundle; unrelated to social timelines or
+    community clients.
+  summaryZh: 归类错位：实为 1.32 GB 分布式 NoSQL 数据库服务端，与社交客户端无关。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

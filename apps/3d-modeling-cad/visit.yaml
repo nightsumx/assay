@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: LLNL BSD-3-Clause 1.53 GB Qt/VTK scientific visualizer built for massive parallel HPC meshes with
+    full Python scripting, zero telemetry, and no mechanical CAD authoring.
+  summaryZh: 1.53 GB 劳伦斯利弗莫尔国家实验室 VTK 科研可视化平台，强于超大规模仿真渲染与 Python 脚本，非交互建模器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: heavy-production
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

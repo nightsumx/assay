@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Sandboxed 244 MB native File Provider client for enterprise hybrid cloud with file locking and Sentry
+    telemetry, locked to Egnyte.
+  summaryZh: 244 MB 原生沙盒企业混合云客户端，带文件锁与虚拟盘，但强绑定 Egnyte 且含 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: steady-mainstream
+    power-controls: selective-gui
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: standard-cloud

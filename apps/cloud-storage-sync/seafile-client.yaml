@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Git-like block sync for self-hosted Seafile servers with per-library E2EE and zero telemetry, packed
+    in a heavy 709 MB Qt bundle.
+  summaryZh: 类 Git 块级差分自托管同步，支持库级端到端加密与零遥测，但 Qt 客户端达 709 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: block-delta
+    scale-throughput: line-rate-scale
+    power-controls: selective-gui
+    protocol-interop: multi-or-selfhost
+    privacy-sovereignty: local-p2p-zero-cloud

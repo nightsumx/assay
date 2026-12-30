@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 504.9 MB Electron wrapper around Canva's cloud canvas with vast templates, but mandatory login, cloud
+    lock-in, and lossy PPTX export.
+  summaryZh: 504.9 MB Electron 套壳云端设计画布，模板海量但强制登录、云端强锁且导出 PPTX 易错位。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    presentation-engine: canvas-web-suite
+    stage-fidelity: heavy-or-basic-output
+    workflow-craft: mouse-template-heavy
+    format-interop: partial-export-walled
+    offline-autonomy: cloud-locked-saas

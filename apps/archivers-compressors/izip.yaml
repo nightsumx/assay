@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 12.9 MB lightweight native ZIP/RAR/7z browser with zero telemetry, but gates pro features and lacks
+    ZSTD or CLI support.
+  summaryZh: 12.9 MB 轻量原生 ZIP/RAR/7z 浏览器，零遥测但进阶功能付费锁死，缺少 ZSTD 与 CLI 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: basic-or-heavy
+    workflow-ergonomics: basic-gui-only
+    format-standards: common-or-read-only
+    offline-privacy: closed-zero-telemetry

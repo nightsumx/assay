@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: false
   low_overhead: false
+expert:
+  summary: 14.7 MB native IOKit battery health analyzer for macOS and iOS with zero telemetry, though read-only
+    with paid Plus CSV export.
+  summaryZh: 14.7 MB 原生零遥测电池健康检测器，支持 Mac 与 iOS 电池诊断，但仅只读且 CSV 导出需 Plus。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sensor-engine: deep-hw-readonly
+    sampling-efficiency: ultra-lean-pro
+    workflow-control: passive-viewer
+    interoperability: open-export-ecosystem
+    privacy-autonomy: local-zero-telemetry

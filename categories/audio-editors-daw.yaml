@@ -1,6 +1,7 @@
 id: audio-editors-daw
 name: DAWs & Audio Editors
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Digital audio workstations, waveform editors, and synthesizers.
 capabilities:
   - id: au_vst3
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open empty session
+expertDimensions:
+  - id: audio-engine
+    label: Audio DSP Engine
+    shortLabel: DSP Engine
+    labelZh: 音频引擎
+    description: Real-time CoreAudio DSP architecture, mixing depth, and plugin process isolation.
+    descriptionZh: 实时 CoreAudio DSP 架构、多轨混音引擎深度与插件沙箱隔离能力。
+    options:
+      - value: realtime-multitrack-dsp
+        label: Real-Time Multitrack DAW Engine
+        shortLabel: Realtime DAW
+        labelZh: 实时多轨DAW音频引擎
+        shortLabelZh: 实时多轨引擎
+        score: 3
+      - value: native-wave-engine
+        label: Native Waveform / Lossless DSP
+        shortLabel: Waveform DSP
+        labelZh: 原生波形与无损音频引擎
+        shortLabelZh: 原生波形引擎
+        score: 2
+      - value: specialized-playback
+        label: Electron Mix / Media Playback
+        shortLabel: Mix / Playback
+        labelZh: 混音排布或媒体标注引擎
+        shortLabelZh: 混音/标注
+        score: 1
+      - value: no-audio-dsp
+        label: No Dedicated Audio DSP Engine
+        shortLabel: No Audio DSP
+        labelZh: 无专业音频编辑与DSP引擎
+        shortLabelZh: 非音频引擎
+        score: 0
+  - id: session-scale
+    label: Scale & Fidelity
+    shortLabel: Scale & DSP
+    labelZh: 工程规模
+    description: Track ceiling, large-file memory discipline, lossless precision, and real-time latency.
+    descriptionZh: 轨道上限、超大音频流式处理、无损精度与实时低延迟表现。
+    options:
+      - value: uncapped-pro-scale
+        label: Uncapped Pro Multitrack & Stream
+        shortLabel: Uncapped Pro
+        labelZh: 无轨数上限与极速低延迟
+        shortLabelZh: 无上限专业级
+        score: 3
+      - value: fast-wave-or-modular
+        label: Multi-GB Wave / Modular Live
+        shortLabel: Large Wave/Mod
+        labelZh: 大文件流式波形或实时模块化
+        shortLabelZh: 大文件/模块
+        score: 2
+      - value: capped-or-heavy
+        label: Track-Capped or Heavy Runtime
+        shortLabel: Capped / Heavy
+        labelZh: 轨数受限或高开销运行时
+        shortLabelZh: 受限/高开销
+        score: 1
+      - value: non-audio-scope
+        label: Not Built for Audio Production
+        shortLabel: Off-Domain
+        labelZh: 不具备音频工程处理能力
+        shortLabelZh: 非音频范畴
+        score: 0
+  - id: workflow-automation
+    label: Workflow & Automation
+    shortLabel: Workflow
+    labelZh: 工作流定制
+    description: Keyboard-driven editing, scripting/macros, batch pipelines, and modular control.
+    descriptionZh: 快捷键编辑效率、脚本宏扩展、批量处理管线与模块化操控深度。
+    options:
+      - value: scriptable-pro-workflow
+        label: Scriptable Macros & Deep Control
+        shortLabel: Scriptable Pro
+        labelZh: 支持脚本宏与深度工作流定制
+        shortLabelZh: 可编程工作流
+        score: 3
+      - value: batch-and-precision-edit
+        label: Batch, Spectral & Fast Editing
+        shortLabel: Batch & Fast
+        labelZh: 批量处理、频谱与高效剪辑
+        shortLabelZh: 批处理/高效
+        score: 2
+      - value: guided-single-purpose
+        label: Guided / Single-Purpose Timeline
+        shortLabel: Single-Purpose
+        labelZh: 单一场景时间线或标注流
+        shortLabelZh: 单一场景流
+        score: 1
+      - value: no-audio-workflow
+        label: No Audio Editing Workflow
+        shortLabel: No Audio UI
+        labelZh: 无音频剪辑与混音工作流
+        shortLabelZh: 无音频流
+        score: 0
+  - id: plugins-standards
+    label: Plugins & Standards
+    shortLabel: Plugins/Fmt
+    labelZh: 插件与标准
+    description: Support for AU, VST3, and CLAP plugins plus open project and lossless audio formats.
+    descriptionZh: 对 AU/VST3/CLAP 插件标准及开放工程、无损音频格式的兼容广度。
+    options:
+      - value: open-pro-ecosystem
+        label: Open Plugin (CLAP/VST3) & I/O
+        shortLabel: CLAP/VST3+Open
+        labelZh: 开放插件与工程互通标准
+        shortLabelZh: 开放插件互通
+        score: 3
+      - value: au-vst-hosting
+        label: AU / VST Hosting & Standard I/O
+        shortLabel: AU/VST Host
+        labelZh: 支持AU/VST插件与标准格式
+        shortLabelZh: 主流插件宿主
+        score: 2
+      - value: format-only-no-plugins
+        label: Standard Audio I/O (No Plugins)
+        shortLabel: Audio I/O Only
+        labelZh: 仅标准音频格式无插件宿主
+        shortLabelZh: 无插件仅格式
+        score: 1
+      - value: no-audio-standards
+        label: No Pro Audio Plugin/Format I/O
+        shortLabel: No Audio I/O
+        labelZh: 无专业音频插件与格式支持
+        shortLabelZh: 无音频标准
+        score: 0
+  - id: ownership-autonomy
+    label: Ownership & Offline
+    shortLabel: Ownership
+    labelZh: 本地自主
+    description: Local plain-file portability, offline licensing without accounts, and zero telemetry.
+    descriptionZh: 本地开放文件可迁移性、免账号离线运行能力与零遥测隐私表现。
+    options:
+      - value: local-plain-offline
+        label: Local Open Files, Zero Account
+        shortLabel: Open & Offline
+        labelZh: 本地开放文件免账号零遥测
+        shortLabelZh: 开放纯本地
+        score: 3
+      - value: local-proprietary-or-auth
+        label: Local Storage, Closed/Auth Gate
+        shortLabel: Local + Gate
+        labelZh: 本地存储但含私有格式或激活
+        shortLabelZh: 本地含限制
+        score: 2
+      - value: account-or-telemetry
+        label: Account Wall or Telemetry SDK
+        shortLabel: Account / Tel
+        labelZh: 强制账号授权或含遥测SDK
+        shortLabelZh: 账号或遥测
+        score: 1
+      - value: cloud-first-lockin
+        label: Cloud-First / Mandatory Account
+        shortLabel: Cloud Locked
+        labelZh: 强绑定云端服务与账号体系
+        shortLabelZh: 云端强绑定
+        score: 0

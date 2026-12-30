@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: 13.4 MB native macOS menu-bar system load monitor bundling PostHog telemetry; off-domain for
+    electronics CAD work.
+  summaryZh: 13.4MB原生macOS菜单栏硬件负载监控，虽开源却打包了PostHog遥测，非电子CAD工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: gui-only-workflow
+    standards-interop: non-eda-open-fmt
+    offline-sovereignty: offline-proprietary-or-tel

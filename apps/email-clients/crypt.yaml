@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 15 MB native local-first mail engine with a custom sub-ms HTML renderer, Vim keyboard triage, and
+    zero built-in AI bloat.
+  summaryZh: 仅 15 MB 的原生本地优先客户端，自研极速 HTML 渲染引擎与 Vim 全键盘流，彻底零内置 AI。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    sync-engine: direct-local-engine
+    mailbox-scale: fast-local-index
+    triage-workflow: keyboard-power-triage
+    protocol-interop: universal-open-std
+    privacy-ownership: local-first-private

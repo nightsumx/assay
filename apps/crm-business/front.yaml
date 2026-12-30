@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Fast keyboard-driven customer-ops inbox with SLA rules and CRM bridges, locked to a cloud SaaS
+    account (296 MB Electron, Bugsnag).
+  summaryZh: 键盘流与 SLA 自动化极强的客服协作收件箱，但 296 MB Electron 含 Bugsnag 且纯云端绑定、无开票。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: team-pipeline-only
+    workflow-automation: scriptable-batch-craft
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: cloud-first-wall

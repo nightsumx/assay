@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Tiny 2.5 MB legacy Mac Game Boy port; outdated core and closed wrapper gate gamepad conveniences
+    behind paid Enhancer.
+  summaryZh: 2.5MB陈旧Mac GB移植版，核心已落后且闭源封装将手柄等功能绑定付费插件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    emulation-engine: hle-or-legacy-port
+    fidelity-latency: partial-or-frontend
+    power-workflow: minimal-or-gated
+    standards-ecosystem: legacy-plugin-ecosystem
+    offline-sovereignty: closed-upsell-wrapper

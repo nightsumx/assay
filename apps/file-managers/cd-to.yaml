@@ -13,3 +13,18 @@ capabilities:
   batch_ops: true
   remote_fs: true
   keyboard_nav: true
+expert:
+  summary: Tiny 0.6 MB MIT open-source Finder toolbar bridge that opens a shell in the active folder, with no
+    in-app file management.
+  summaryZh: 0.6 MB MIT 开源访达工具栏小工具，一键在当前目录打开终端，不含浏览管理功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    fs-engine: native-utility
+    scale-ceiling: light-or-sluggish
+    power-workflow: basic-gui-helper
+    interop-vfs: metadata-finder
+    privacy-ownership: oss-plain-zero-tel

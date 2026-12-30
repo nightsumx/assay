@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: "Off-domain miscategorization: open-source Objective-C macOS game memory debugger (73.9 MB), not a 3D
+    printing or CNC slicer."
+  summaryZh: 错配条目：开源原生 Objective-C macOS 游戏内存修改器（73.9 MB），与 3D 打印或 CNC 无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    slicing-engine: non-fabrication-tool
+    toolpath-fidelity: no-toolpath-gen
+    pro-workflow: non-fab-workflow
+    hardware-ecosystem: walled-or-non-fab
+    offline-autonomy: pure-local-clean

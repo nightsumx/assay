@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 7.7 MB MIT-licensed Swift screen-drawing overlay driven by hotkeys; zero telemetry, though strictly
+    annotation rather than HID remapping.
+  summaryZh: 7.7MB开源Swift屏幕批注覆层，零遥测纯快捷键驱动，但仅做画图批注而非键鼠重映射。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: overlay-or-bridge
+    latency-footprint: moderate-native
+    workflow-control: single-purpose-utility
+    hardware-standards: apple-touch-or-narrow
+    privacy-config-ownership: zero-tel-auditable

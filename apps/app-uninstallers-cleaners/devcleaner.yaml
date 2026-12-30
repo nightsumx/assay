@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: true
   offline_local: true
+expert:
+  summary: 8.2 MB GPL-3.0 sandboxed cleaner targeting bloated Xcode DerivedData, DeviceSupport, and Archives
+    with itemized size selection.
+  summaryZh: 8.2MB GPL开源Xcode专项清理器，精准列出DerivedData与设备支持包体积供勾删；仅限Xcode。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cleanup-engine: scoped-pkg-cache
+    accuracy-safety: exact-transparent
+    power-workflow: structured-batch
+    ecosystem-scope: single-stack-silo
+    privacy-autonomy: zero-tel-free

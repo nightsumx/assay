@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Power-user 568 MB Chromium workspace browser with elite tab sleep, link routing, and full Chrome
+    extensions, gated by a mandatory Wavebox login.
+  summaryZh: 568 MB 极客向 Chromium 多账号浏览器，休眠、链接路由与完整扩展均属顶级，但强绑 Wavebox 账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: native-ssb-chromium
+    resource-discipline: lean-hibernating
+    workspace-workflow: pro-workspace-craft
+    web-extensibility: full-chrome-ext
+    autonomy-privacy: wrapper-account-wall

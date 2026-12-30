@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: Off-domain 1.42 GB JVM Eclipse-based Korean e-Government Java IDE; completely unrelated to macOS icon
+    or mockup workflows.
+  summaryZh: 跨类误入的 1.42 GB JVM 版韩国电子政务 Eclipse IDE，与图标和样机场景完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: pure-offline-zero-tel

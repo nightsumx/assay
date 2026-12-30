@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Modular 21.5 MB MIT menu bar monitor reading IOKit/SMC/Mach sensors with plist export; zero
+    telemetry, no CLI scripting.
+  summaryZh: 21.5 MB MIT 开源菜单栏监控器，直读 IOKit/SMC 硬件传感器并支持配置导出，零遥测但无 CLI。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    system-api-depth: deep-subsystem-api
+    daemon-efficiency: moderate-capable
+    power-ergonomics: rich-customizable
+    config-interop: standard-plist-export
+    privacy-auditability: oss-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: Off-domain 15.5 MB GPL-3.0 virtual workspace switcher for macOS; clean native open-source tool
+    misclassified here by name, not a disk flasher.
+  summaryZh: 非存储类工具：15.5MB开源虚拟桌面切换器，因名称含Flash被误归类，与磁盘刷写毫无关系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: oss-or-builtin-clean

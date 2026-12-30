@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: Off-domain 89.2 MB MIT native Swift menu bar GitHub PR, issue, and CI monitor; unrelated to personal
+    journaling or habit tracking.
+  summaryZh: 错配分类的 89.2 MB MIT 开源原生 GitHub 仓库与 CI 菜单栏监控工具，非日记软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: telemetry-or-hybrid-sync

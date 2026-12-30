@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Gold-standard 15.5 MB native CoreWLAN 802.11 analyzer with deep 2.4/5/6 GHz spectrum, SNR, filters,
+    open exports, and zero telemetry.
+  summaryZh: 15.5 MB 原生 Wi-Fi 射频分析标杆，精准解析三频信道/SNR/信标帧，支持标准导出且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: bpf-corewlan-deep
+    diagnostic-depth: deep-telemetry
+    pro-workflow: filters-profiles-fast
+    standards-interop: open-pcap-protocols
+    offline-privacy: offline-zero-telemetry

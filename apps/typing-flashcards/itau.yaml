@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Off-domain 251 MB Chromium-CEF desktop banking client for Brazil's Banco Itau, completely unrelated
+    to flashcards or learning.
+  summaryZh: 巴西伊塔乌银行 251 MB Chromium 桌面网银客户端，强账号云端锁定，与学习或闪卡完全无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    learning-engine: non-learning-tool
+    scale-fidelity: heavy-constrained
+    workflow-ergonomics: rigid-single-purpose
+    standards-ecosystem: walled-garden
+    local-autonomy: cloud-account-locked

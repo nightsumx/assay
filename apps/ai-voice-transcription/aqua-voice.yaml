@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: 342 MB Electron cloud dictation with fast selection editing and bot-free notes, locked to proprietary
+    servers and an account.
+  summaryZh: 342 MB Electron 云端听写，选区编辑和无 Bot 笔记顺手，但强制联网登录且模型全封闭。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: cloud-bot-only
+    capture-scale: heavy-or-basic-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: closed-walled-garden
+    privacy-autonomy: account-hybrid-cloud

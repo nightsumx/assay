@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 68.2 MB native macOS gold-standard SFTP/S3/WebDAV dual-pane client with SSH keys and speed; embeds
+    Sentry and TelemetryDeck.
+  summaryZh: 68.2 MB macOS 原生 SFTP/S3/WebDAV 标杆，双栏高速且支持密钥同步，内置 2 个遥测 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: high-throughput-low-lat
+    ops-workflow: pro-ops-automation
+    protocol-standards: multi-open-standards
+    autonomy-privacy: direct-opt-cloud-or-sdk

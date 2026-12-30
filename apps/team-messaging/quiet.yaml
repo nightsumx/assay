@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Serverless Slack-like team chat syncing over Tor onion services and OrbitDB without accounts,
+    burdened by 751 MB Electron bloat and slow sync.
+  summaryZh: 基于 Tor 洋葱路由与 OrbitDB 的无服务器加密团队聊天，免账号隐私极高，但 751MB 臃肿且同步偏慢。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: zero-meta-e2ee
+    client-scale: bloated-or-slow
+    workflow-craft: basic-mobile-port
+    open-protocol: self-hostable-open
+    data-autonomy: self-host-anon

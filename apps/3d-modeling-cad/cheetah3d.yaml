@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: Lean 62 MB native macOS polygon/SubD modeler and Metal raytracer with perpetual indie license and
+    zero telemetry, lacking B-Rep CAD precision and active growth.
+  summaryZh: 62 MB 原生 Mac 多边形建模与渲染器，买断制零遥测，但无工业 B-Rep 内核且生态迭代缓慢。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: mid-production
+    parametric-scripting: manual-gui-basic
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

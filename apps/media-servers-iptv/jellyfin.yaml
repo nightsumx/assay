@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Free OSS .NET+FFmpeg media server with unrestricted VideoToolbox 4K HDR transcoding, open APIs, zero
+    accounts, and zero telemetry.
+  summaryZh: 开源.NET+FFmpeg媒体服务器，免费解锁VideoToolbox 4K硬转、开放API、纯局域网免账号且零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: pro-theater-admin
+    protocol-interop: open-multi-protocol
+    local-sovereignty: pure-local-clean

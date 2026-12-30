@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: Open-source Electron AI client pairing Ollama with local RAG and MCP tools, but ships no built-in
+    inference engine (410 MB).
+  summaryZh: 开源 Electron 客户端，支持 Ollama、本地 RAG 与 MCP 工具调用，零遥测但无内置推理引擎（410 MB）。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: pro-local-workloads
+    workflow-craft: multi-model-mcp
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: true
   menubar_agent: true
+expert:
+  summary: GPL-3.0 native popup translator uniting Apple Dict, Vision OCR, and BYOK LLMs, but embeds Firebase,
+    Segment, and Sentry SDKs.
+  summaryZh: 开源原生聚合翻译标杆，集成系统词典、Vision OCR 与 BYOK 大模型，但内置三款遥测 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    lookup-engine: multi-hybrid-engine
+    linguistic-fidelity: pro-grade-fidelity
+    capture-workflow: instant-system-wide
+    format-interop: open-standards-extensible
+    offline-privacy: offline-hybrid-tel

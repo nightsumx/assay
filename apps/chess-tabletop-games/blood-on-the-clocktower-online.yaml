@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 42.7 MB Tauri wrapper for Blood on the Clocktower's cloud VTT; supports custom JSON scripts but
+    requires an online account to play.
+  summaryZh: 42.7 MB Tauri 网页封装版染钟楼桌游端，支持自定义剧本，但必须联网登录官方云端房间。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: web-vtt-shell
+    sim-scale: minimal-scope
+    controls-craft: basic-controls
+    mod-standards: closed-or-fixed
+    offline-ownership: cloud-account-wall

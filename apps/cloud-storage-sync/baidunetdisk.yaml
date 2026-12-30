@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Bloated 929 MB Electron client with Sentry telemetry, severe free-tier bandwidth throttling, and
+    server-side hash moderation.
+  summaryZh: 929 MB Electron 巨兽且含 Sentry 遥测，免费下载严重限速并带云端审查。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: basic-wrapper
+    scale-throughput: throttled-or-na
+    power-controls: basic-gui
+    protocol-interop: walled-garden
+    privacy-sovereignty: scanned-walled-cloud

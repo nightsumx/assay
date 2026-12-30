@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: Mature 196 MB native macOS screen recorder and multi-track editor with ProRes export; proprietary
+    bundles and Snowplow telemetry.
+  summaryZh: 成熟原生 macOS 多轨录屏剪辑器，支持 ProRes 导出，但采用私有工程且内嵌 Snowplow 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: native-screen-pipeline
+    timeline-scale: mid-timeline-hw
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: local-paid-or-light-tel

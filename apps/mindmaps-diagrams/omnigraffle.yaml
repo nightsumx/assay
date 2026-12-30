@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Flagship 117.1 MB native Mac vector diagrammer with auto-layout, Visio/SVG, and JS automation; pricey
+    and Apple-only.
+  summaryZh: 117.1 MB 原生 Mac 矢量制图旗舰，自动布局、Visio 与 JS 自动化齐备，但售价高且仅限苹果。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: semantic-graph-vector
+    scale-fluidity: high-density-fluid
+    power-workflow: keyboard-cli-script
+    format-interop: open-standards-rich
+    offline-ownership: local-first-open

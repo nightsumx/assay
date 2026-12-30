@@ -1,6 +1,7 @@
 id: video-converters
 name: Video Transcoders & Subs
 domain: Media & Audio
+deepBenchmarked: true
 tagline: Batch video encoders, GIF makers, DVD rippers, and subtitle editors.
 capabilities:
   - id: hw_vt
@@ -21,3 +22,159 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Average H.265 transcode speed
+expertDimensions:
+  - id: media-engine
+    label: Media Core Engine
+    shortLabel: Media Engine
+    labelZh: 媒体处理内核
+    description: Underlying codec, container muxing, or subtitle rendering architecture and low-level control.
+    descriptionZh: 底层编解码、封装复用或字幕渲染内核及参数控制深度。
+    options:
+      - value: full-pro-core
+        label: Low-Level Codec/Mux/Sub Core
+        shortLabel: Pro Low-Level
+        labelZh: 专业底层编解码/复用/字幕内核
+        shortLabelZh: 专业底层内核
+        score: 3
+      - value: preset-pipeline
+        label: Preset or Distributed Node Core
+        shortLabel: Preset / Node
+        labelZh: 预设封装或分布式队列内核
+        shortLabelZh: 预设/节点
+        score: 2
+      - value: narrow-or-bloated
+        label: Narrow Utility or Heavy Wrapper
+        shortLabel: Narrow / Wrap
+        labelZh: 单一辅助工具或重型商业壳
+        shortLabelZh: 单功能/重壳
+        score: 1
+      - value: off-domain-engine
+        label: Non-Video / Off-Domain Engine
+        shortLabel: Off-Domain
+        labelZh: 非视频/跨品类处理内核
+        shortLabelZh: 非视频内核
+        score: 0
+  - id: fidelity-throughput
+    label: Fidelity & Throughput
+    shortLabel: Fidelity/Perf
+    labelZh: 画质与吞吐
+    description: Hardware acceleration, 10-bit/HDR/color fidelity, lossless remuxing, and multi-GB 4K scale.
+    descriptionZh: 硬件加速、10-bit/HDR色彩保真、无损封装及大体积4K吞吐上限。
+    options:
+      - value: reference-grade
+        label: 10-bit/HDR, HW or Bit-Exact
+        shortLabel: Reference
+        labelZh: 10-bit硬编或比特级无损
+        shortLabelZh: 参考级保真
+        score: 3
+      - value: solid-hd-4k
+        label: Solid HD/4K or Fast Metadata I/O
+        shortLabel: Solid 4K/Fast
+        labelZh: 稳定4K处理或高速元信息解析
+        shortLabelZh: 稳定高效
+        score: 2
+      - value: basic-throughput
+        label: Basic Presets or Slower Pipeline
+        shortLabel: Basic Speed
+        labelZh: 基础预设或较慢处理管线
+        shortLabelZh: 基础吞吐
+        score: 1
+      - value: capped-or-limited
+        label: Trial-Capped or Network-Bound
+        shortLabel: Capped / Slow
+        labelZh: 试用受限或强依赖网络查询
+        shortLabelZh: 受限/低上限
+        score: 0
+  - id: batch-automation
+    label: Batch & Automation
+    shortLabel: Batch / CLI
+    labelZh: 批量与自动化
+    description: Batch queues, watch folders, CLI/scripting hooks, reusable presets, and power-user ergonomics.
+    descriptionZh: 批量队列、监视文件夹、CLI/脚本自动化与高手操作效率。
+    options:
+      - value: cli-and-batch-pro
+        label: Batch Queue + CLI / Scripting
+        shortLabel: Batch + CLI
+        labelZh: 批量队列加CLI或脚本自动化
+        shortLabelZh: 批量+CLI
+        score: 3
+      - value: gui-batch-queue
+        label: GUI Batch Queue & Saved Presets
+        shortLabel: GUI Batch
+        labelZh: 图形批量队列与预设模板
+        shortLabelZh: 图形批处理
+        score: 2
+      - value: manual-single-task
+        label: Manual / Single-Purpose Workflow
+        shortLabel: Single-Task
+        labelZh: 手动单任务或专职辅助流
+        shortLabelZh: 单任务操作
+        score: 1
+      - value: nagware-friction
+        label: Upsell Prompts & Trial Friction
+        shortLabel: Upsell Nag
+        labelZh: 高频付费弹窗与试用阻碍
+        shortLabelZh: 弹窗阻碍
+        score: 0
+  - id: format-breadth
+    label: Format & Codec Breadth
+    shortLabel: Format Scope
+    labelZh: 格式与编码
+    description: Breadth of open video containers, modern codecs (AV1/HEVC/ProRes), and subtitle standards.
+    descriptionZh: 对开放封装容器、现代视频编码（AV1/HEVC/ProRes）及字幕标准的支持广度。
+    options:
+      - value: universal-open
+        label: Broad Open Codecs, Mux & Subs
+        shortLabel: Universal
+        labelZh: 广泛开放编码/封装/字幕支持
+        shortLabelZh: 全能开放
+        score: 3
+      - value: domain-standard
+        label: Deep Standard for Key Format
+        shortLabel: Format Master
+        labelZh: 主流开放标准深度专精
+        shortLabelZh: 单标准专精
+        score: 2
+      - value: narrow-format
+        label: Single Ecosystem or Niche Spec
+        shortLabel: Niche Spec
+        labelZh: 单一生态或小众专有规格
+        shortLabelZh: 窄格式生态
+        score: 1
+      - value: audio-only-mismatch
+        label: Audio-Only / No Video Standards
+        shortLabel: Audio-Only
+        labelZh: 仅音频格式/无视频支持
+        shortLabelZh: 仅支持音频
+        score: 0
+  - id: offline-autonomy
+    label: Offline Autonomy
+    shortLabel: Offline/Own
+    labelZh: 离线与自主
+    description: Local-first offline execution, freedom from mandatory accounts, watermarks, or cloud walls.
+    descriptionZh: 纯本地离线执行能力，免受强制账号、试用水印或外网服务依赖束缚。
+    options:
+      - value: pure-offline-local
+        label: 100% Offline, No Account/Nag
+        shortLabel: Pure Offline
+        labelZh: 纯本地离线无账号无弹窗
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: offline-paid-license
+        label: Offline Local + Paid License
+        shortLabel: Local Licensed
+        labelZh: 本地离线执行但需商业授权
+        shortLabelZh: 本地商业授权
+        score: 2
+      - value: online-service-tied
+        label: Core Value Relies on Web API
+        shortLabel: Web API Tied
+        labelZh: 核心功能强依赖外部网络服务
+        shortLabelZh: 依赖外网API
+        score: 1
+      - value: trial-lock-upsell
+        label: Watermarked Trial & Account Nag
+        shortLabel: Trial / Nag
+        labelZh: 试用水印账号捆绑与重度推销
+        shortLabelZh: 水印/捆绑
+        score: 0

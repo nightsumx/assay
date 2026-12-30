@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: 19.9 MB native equation-snippet typesetter dragging PDF/SVG math with embedded LaTeX source; not a
+    full document editor.
+  summaryZh: 19.9 MB 原生公式排版小工具，拖拽生成含源码元数据的 PDF/SVG 公式，非完整论文编辑器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: snippet-or-throttled
+    academic-workflow: basic-manual-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

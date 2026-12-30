@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: Apache-2.0 pure-Rust parametric B-Rep CAD (1.09 GB, 0 tel SDKs) with assemblies, sheet metal, open
+    STEP/IGES I/O, and MCP automation; kernel is still young.
+  summaryZh: 1.09 GB 纯 Rust 开源参数化实体 CAD，自带装配、钣金、全格式互通与 MCP 自动化，仅内核尚处成长期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: pro-brep-nurbs
+    modeling-scale: mid-production
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: full-open-interop
+    offline-sovereignty: pure-local-oss

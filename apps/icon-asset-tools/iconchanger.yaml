@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: 11 MB MIT OSS native macOS app icon replacer with macOSicons.com lookup and cached batch restore;
+    zero telemetry, swap-only scope.
+  summaryZh: 11 MB MIT 开源原生应用图标替换器，支持 macOSicons 检索与缓存批量恢复，零遥测但仅限换标。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: os-icon-wrapper
+    output-fidelity: bitmap-slot-basic
+    asset-workflow: fast-drag-auto
+    format-interop: macos-icon-only
+    offline-privacy: pure-offline-zero-tel

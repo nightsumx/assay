@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: 79.6 MB sandboxed GPL-3.0 multi-column Fediverse client (Mastodon/Pleroma/Misskey/Friendica) with
+    real-time streaming and zero telemetry.
+  summaryZh: 79.6 MB 沙盒化 GPL 开源多列联邦宇宙客户端，实时流支持多协议与键盘操作，零遥测标杆。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: native-api-engine
+    feed-throughput: high-velocity-lean
+    power-workflow: deck-keys-automation
+    protocol-openness: open-federated-multi
+    data-sovereignty: sovereign-zero-tel

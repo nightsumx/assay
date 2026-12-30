@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Native 25 MB viewer/extractor for local Finder/iTunes iOS backups; manual GUI only and paywalls
+    encrypted backup access.
+  summaryZh: 25 MB 本地 iOS 备份解析与导出工具，适合提取短信照片，但仅手动操作且加密备份需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: inspector-restorer
+    integrity-recovery: extract-or-audit
+    automation-cli: manual-gui
+    destinations-format: single-target-std
+    ownership-privacy: local-tel-or-paywall

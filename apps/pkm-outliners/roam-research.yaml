@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: false
   offline_first: true
+expert:
+  summary: Bidirectional block-outliner pioneer with Datalog queries and block transclusion, hamstrung by
+    cloud-only pricing and heavy DataScript graph stalls.
+  summaryZh: 双向块级引用与 Datalog 查询的开创者，但高价强制云端、大图谱加载卡顿且导出难以无损迁移。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    knowledge-model: typed-block-graph
+    scale-performance: cloud-choke-lag
+    power-workflow: fast-kbd-outliner
+    standards-ecosystem: proprietary-partial-export
+    data-ownership: cloud-cached-account

@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: false
   keyboard_nav: false
+expert:
+  summary: 826 MB Electron browser-automation tool to locally archive (SQLite/HTML/JSON) and wipe X, Bluesky,
+    and Facebook history; not a reader.
+  summaryZh: 826 MB Electron 社交数据退场工具，自动本地归档并批量清理 X/Bluesky/FB 历史，非日常阅读器。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    client-engine: web-wrapper-scraper
+    feed-throughput: single-stream-basic
+    power-workflow: basic-manual-utility
+    protocol-openness: multi-platform-bridge
+    data-sovereignty: sovereign-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: AGPL-3.0 297 MB Electron launcher for Open WebUI's full RAG, Pipelines, and MCP workbench, but
+    delegates Metal inference to Ollama.
+  summaryZh: 297 MB AGPL-3.0 开源工作台，具备完整 RAG、Pipelines 与 MCP 生态且零遥测，但需外接 Ollama 推理。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: pro-local-workloads
+    workflow-craft: daemon-or-mcp-suite
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

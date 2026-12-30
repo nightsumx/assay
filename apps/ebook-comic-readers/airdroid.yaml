@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Off-domain Android remote-control and file-transfer client (219.8 MB native) requiring an AirDroid
+    cloud account; not a book reader.
+  summaryZh: 跨类误入的安卓远程控制与传文件客户端（219.8 MB 原生），强依赖云账号，并非阅读器。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: account-cloud-gated

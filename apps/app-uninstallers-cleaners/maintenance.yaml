@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Streamlined 5.6 MB freeware sibling of OnyX running system cache, Spotlight, and LaunchServices
+    maintenance without deep tweak tabs.
+  summaryZh: 5.6MB免费精简版OnyX，专注系统缓存、聚焦搜索与启动服务一键维护，省去复杂隐藏参数设置。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: verifiable-preview
+    power-workflow: wizard-checklist
+    ecosystem-scope: broad-volumes-export
+    privacy-autonomy: zero-tel-free

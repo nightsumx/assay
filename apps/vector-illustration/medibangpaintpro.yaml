@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Compact 85 MB Qt manga painting studio with solid stylus feel and comic tones, marred by ad banners
+    and aggressive cloud account nags.
+  summaryZh: 85MB轻量Qt漫画绘画工作室，笔刷与网点顺手，但广告弹窗密集且强推云端素材账号体系。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: cross-plat-canvas
+    precision-scale: solid-with-ceiling
+    pro-workflow: solid-artist-craft
+    format-interop: partial-or-siloed-io
+    local-autonomy: account-or-cloud-push

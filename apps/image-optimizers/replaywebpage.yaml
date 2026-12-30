@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: true
   offline_local: true
+expert:
+  summary: 517 MB AGPL Electron player for local WACZ/WARC web archives with zero telemetry; off-domain for
+    image optimization.
+  summaryZh: 517MB 开源 Electron 网页归档回放器，零遥测纯本地，但属于网页归档而非图片优化工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: local-zero-telemetry

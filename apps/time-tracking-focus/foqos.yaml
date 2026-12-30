@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: true
+expert:
+  summary: Lean 11 MB MIT zero-telemetry Mac companion syncing iOS website blocks via NetworkExtension; cannot
+    block Mac apps standalone.
+  summaryZh: 11MB开源零遥测Mac伴侣，经iCloud同步iOS网站屏蔽，但无法独立运行也不能屏蔽Mac应用。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tracking-engine: app-level-tracker
+    precision-efficiency: mid-overhead-or-scope
+    workflow-automation: basic-controls
+    interoperability: limited-interop
+    data-sovereignty: local-zero-telemetry

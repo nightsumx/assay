@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: true
   export_csv: true
+expert:
+  summary: Lightweight-UI MIT SQL query and chart notebook bloated by a 635 MB Electron shell; no inline table
+    or schema editor.
+  summaryZh: 开源 SQL 查询与轻量图表工具，被 635 MB Electron 拖累，不支持表内编辑与结构管理。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: basic-buffer
+    sql-workflow: basic-browser
+    engine-breadth: multi-capped
+    local-autonomy: pure-local

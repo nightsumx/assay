@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Native macOS commercial SIP softphone with broad PBX interop, marred by mandatory cloud licensing
+    plus AppCenter and Sentry.
+  summaryZh: 兼容主流PBX的原生商业SIP软电话，但强制云端账号授权且内置AppCenter与Sentry遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-pipeline: native-rt-av
+    av-fidelity-load: solid-hd
+    meeting-workflow: pro-team-flow
+    protocol-interop: enterprise-bridges
+    privacy-autonomy: cloud-telemetry

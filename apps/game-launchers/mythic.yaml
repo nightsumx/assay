@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Lean 64 MB native SwiftUI launcher running Epic and local Windows games via GPTK/Wine, but embeds
+    Firebase and Segment telemetry.
+  summaryZh: 64MB 原生 SwiftUI 转译启动器，用 GPTK/Wine 跑 Epic 与本地游戏，但内置两款遥测 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: lean-clean-exit
+    power-workflow: guided-presets
+    ecosystem-interop: broad-single-open
+    offline-ownership: local-account-or-tel

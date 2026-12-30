@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: true
   subs_burn: true
+expert:
+  summary: 87.8 MB AGPL text subtitle editor with cross-platform format conversion, outclassed by modern
+    waveform OCR and Lua-scripted rivals.
+  summaryZh: 87.8MB AGPL开源文本字幕编辑器，支持基础时间轴与格式转换，但界面老旧缺波形OCR能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: preset-pipeline
+    fidelity-throughput: basic-throughput
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: pure-offline-local

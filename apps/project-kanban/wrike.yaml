@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Enterprise cloud PM with real critical-path Gantt, resource workloads, and clean 306 MB Electron
+    bundle, still gated by cloud account lock-in.
+  summaryZh: 具备关键路径甘特与资源负载的企业级云端 PM，306 MB Electron 包无第三方追踪但强绑定云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    scheduling-engine: cpm-resource
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-partial-offline

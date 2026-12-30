@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: 509 MB Electron code-first KCL parametric CAD with clean local .kcl files, but streams its geometry
+    kernel over WebRTC from Zoo cloud with mandatory sign-in.
+  summaryZh: 509 MB Electron 代码优先 KCL 参数化 CAD，代码文件放本地，但几何内核强制经 WebRTC 依赖云端与账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    geometry-kernel: specialized-or-cloud
+    modeling-scale: lightweight-or-capped
+    parametric-scripting: full-parametric-scriptable
+    cad-interop: domain-standard-io
+    offline-sovereignty: cloud-dependent

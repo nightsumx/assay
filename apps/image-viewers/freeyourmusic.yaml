@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Off-domain 314.5 MB Electron music playlist transfer client shipping Sentry telemetry and cloud
+    account login; unrelated to image viewing.
+  summaryZh: 314.5MB Electron 跨平台歌单迁移工具，含 Sentry 且强依赖流媒体账号，与看图完全无关。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: analytics-or-account-lock

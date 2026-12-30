@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: Compact 31.2 MB sandboxed commercial VPN client, undermined by embedded Mixpanel and AppCenter
+    tracking SDKs and vendor lock-in.
+  summaryZh: 31.2 MB 沙盒化商业 VPN，但内嵌 Mixpanel 与 AppCenter 追踪 SDK，且完全锁定服务商。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: standard-wg-multi
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: consumer-toggles
+    open-standards: vendor-walled-vpn
+    privacy-autonomy: closed-account-tel

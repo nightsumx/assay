@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 124 MB native Swift benchmark with direct CalDAV/Exchange/EventKit sync and unmatched NLP parsing,
+    gated by subscription account and Sentry.
+  summaryZh: 124MB原生Swift标杆，直连CalDAV/Exchange且自然语言解析最强，代价是高价订阅账号与Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    cal-engine: direct-native-protocol
+    scheduling-depth: full-pro-scheduler
+    power-workflow: keyboard-nlp-mastery
+    protocol-interop: open-caldav-multi
+    data-privacy: direct-local-telem

@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: 145 MB commercial native VPN offering a 10 GB free tier and WireGuard, marred by Sentry + Snowplow
+    analytics and closed vendor lock-in.
+  summaryZh: 145 MB 商业原生 VPN，含免费 WireGuard 额度，但内嵌 Sentry 与 Snowplow 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    tunnel-engine: standard-wg-multi
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: consumer-toggles
+    open-standards: vendor-walled-vpn
+    privacy-autonomy: closed-account-tel

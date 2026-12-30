@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Python/Qt visual data mining canvas (1.28 GB) ideal for exploratory ML and teaching, constrained by
+    in-memory tables and ows files.
+  summaryZh: Python/Qt 可视化数据挖掘画布（1.28 GB），教学与探索性建模极佳，但受限于内存表与 ows 工程格式。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: visual-stats-engine
+    data-scale: in-memory-hundreds-k
+    repro-automation: hybrid-script-gui
+    standards-interop: open-formats-focused
+    local-sovereignty: offline-local-limited

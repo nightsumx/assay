@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: true
+expert:
+  summary: MIT open-source Electron app (298 MB) with fast butler delta patching and DRM-free offline indie
+    games, limited to itch.io.
+  summaryZh: MIT 开源 298MB 客户端，支持差量更新与无 DRM 离线独立游戏，但仅限 itch.io 商店。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: moderate-electron
+    power-workflow: guided-presets
+    ecosystem-interop: broad-single-open
+    offline-ownership: local-offline-clean

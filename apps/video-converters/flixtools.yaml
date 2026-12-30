@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: 230.3 MB OpenSubtitles matcher and basic MP4 muxer hampered by Lite restrictions, API dependency, and
+    oversized bundle weight.
+  summaryZh: 230.3MB OpenSubtitles字幕下载匹配器，体积偏大、Lite版受限且强依赖外网API。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: narrow-or-bloated
+    fidelity-throughput: capped-or-limited
+    batch-automation: manual-single-task
+    format-breadth: narrow-format
+    offline-autonomy: online-service-tied

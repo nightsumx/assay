@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: false
   offline_local: true
+expert:
+  summary: Indispensable 10 MB macOS utility for paced .syx patch backups to hardware synths with zero
+    telemetry; SysEx-only.
+  summaryZh: 10 MB硬件合成器.syx音色备份神器，支持传输限速防溢出且零遥测，专精SysEx单一任务。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-midi-engine: native-midi-osc
+    timing-scale: studio-solid
+    power-workflow: pro-ergonomic
+    protocol-interop: open-midi-std
+    offline-autonomy: open-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 526 MB Electron calendar/task workspace syncing Google, iCloud, and Outlook with clean UI, but heavy
+    RAM footprint and mandatory cloud account.
+  summaryZh: 526MB Electron日历任务一体端，支持谷歌/iCloud/Outlook与快捷键，但体积臃肿且强绑定云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: focused-planner
+    power-workflow: fast-capture-command
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: cloud-account-clean

@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Open-source C++ Master System/Game Gear/SG-1000 emulator with ImGui VDP debugger; lacks Metal
+    pipeline and netplay.
+  summaryZh: 开源世嘉SMS/GG/SG-1000模拟器，自带ImGui VDP调试器，缺Metal与联机。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

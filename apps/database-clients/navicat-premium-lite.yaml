@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Native Cocoa multi-DB client bundling C++ drivers across 9+ engines, but balloons to 1.13 GB and
+    strips sync/modeler in Lite.
+  summaryZh: 原生 Cocoa 多库客户端，支持九大引擎，但包体膨胀至 1.13 GB 且 Lite 版阉割同步与建模。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    driver-arch: native-wire
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: multi-capped
+    local-autonomy: local-commercial-gate

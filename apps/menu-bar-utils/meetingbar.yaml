@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 11.8 MB Apache-2.0 sandboxed meeting bar with 1-key join for 20+ video platforms, AppleScript hooks,
+    and zero telemetry.
+  summaryZh: 11.8 MB 开源沙盒会议栏，支持 20+ 会议平台一键入会与 AppleScript 钩子，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: lean-native
+    workflow-control: scriptable-cli
+    ecosystem-interop: open-interop
+    privacy-autonomy: oss-zero-telemetry

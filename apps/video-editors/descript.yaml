@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: Cloud-first 529 MB Electron transcript editor for podcasts and talking heads; mandatory account and
+    weak manual timeline control.
+  summaryZh: 云端优先的 Electron 文稿剪辑器，播客与口播粗剪高效，但强绑账号且精细时间线偏弱。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: template-or-basic-cut
+    interchange-ecosystem: walled-or-gated-export
+    offline-autonomy: cloud-locked-or-walled

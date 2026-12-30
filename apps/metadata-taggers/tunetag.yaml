@@ -13,3 +13,18 @@ capabilities:
   online_lookup: true
   exif_strip: false
   lossless_meta: false
+expert:
+  summary: 8.3 MB native Swift sandboxed drag-and-drop audio tagger for MP3/M4A/FLAC/WAV; fast and clean, but
+    lacks online lookups and scripting.
+  summaryZh: 8.3 MB 极简原生 Swift 拖拽式音频标签器，启动快且零遥测，但缺少在线刮削、正则与复杂批量脚本能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    tag-engine: in-place-parser
+    batch-scale: small-batch
+    automation-craft: basic-bulk
+    format-standards: domain-standard
+    local-autonomy: paid-offline-clean

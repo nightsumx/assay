@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: Native 25.1 MB bidirectional deep-linker connecting URLs, files, and emails via AppleScript; bundles
+    Firebase/GA analytics SDK.
+  summaryZh: 25.1 MB 原生双向深链神器，用 hook:// 打通网页文件与邮件，但内置 Firebase 统计。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    link-engine: system-url-hook-engine
+    routing-scale: fast-lookup-mid-scale
+    workflow-automation: scriptable-system-workflow
+    browser-interop: multi-browser-open-std
+    ownership-privacy: local-minor-compromise

@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: false
   batch_playlist: false
+expert:
+  summary: 442.2 MB Qt audio-only converter with clipboard watch, tag editing, and Music import; heavy Qt
+    footprint with paywalled turbo mode.
+  summaryZh: 442.2MB Qt纯音频提取工具，带剪贴板监听与标签编辑；体积沉重且加速模式需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    extractor-engine: proprietary-multi
+    media-fidelity: audio-or-sd-only
+    batch-workflow: gui-batch-capped
+    site-codec-breadth: yt-or-audio-narrow
+    local-autonomy: plain-unsandboxed

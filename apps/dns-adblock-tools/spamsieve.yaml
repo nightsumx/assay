@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: false
   low_overhead: false
+expert:
+  summary: 96.3 MB native Bayesian email spam filter with zero telemetry; strong local mail protection, but
+    off-domain for DNS or web ad blocking.
+  summaryZh: 96.3MB原生零遥测贝叶斯邮件反垃圾工具；本地过滤极佳，但并非DNS、Hosts或网页广告拦截器。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: niche-dns-or-mail-filter
+    filtering-scale: heavy-or-adjacent
+    power-workflow: cli-or-single-purpose
+    standards-interop: non-dns-ecosystem
+    privacy-autonomy: local-zero-tel

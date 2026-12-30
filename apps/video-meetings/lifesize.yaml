@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: false
   no_daemon: false
+expert:
+  summary: Legacy enterprise conferencing client paired with hardware room systems, offering dated Electron UX
+    and proprietary cloud.
+  summaryZh: 配合会议室硬件使用的传统商用视频会议客户端，258 MB Electron交互老化且强依赖私有云。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    media-pipeline: web-runtime-shell
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: dated-friction
+    protocol-interop: closed-cross-os
+    privacy-autonomy: cloud-account

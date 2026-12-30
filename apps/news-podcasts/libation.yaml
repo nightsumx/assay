@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: true
   menubar_ctrl: true
+expert:
+  summary: 225 MB GPL-3.0 .NET Audible liberator with full CLI and SQLite library, outputting lossless chaptered
+    M4B/MP3 after Audible auth.
+  summaryZh: 225 MB 开源 .NET Audible 去锁神器，自带 CLI 与 SQLite 书库，可无损导出带章节 M4B/MP3。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: pro-dsp-or-hires
+    workflow-ergonomics: menubar-cli-or-pro
+    open-standards: open-rss-opml-standard
+    offline-privacy: local-files-auth

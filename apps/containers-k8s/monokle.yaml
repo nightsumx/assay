@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: MIT-licensed K8s YAML, Kustomize, and Helm validation IDE with cluster diff; bloated 824 MB Electron
+    shell bundling Sentry.
+  summaryZh: 专注 K8s YAML、Kustomize 与 Helm 校验的 MIT 工具，但 824 MB Electron 极其臃肿且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: heavy-footprint
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: local-proprietary-or-tel

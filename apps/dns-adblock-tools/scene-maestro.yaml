@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: false
   low_overhead: false
+expert:
+  summary: 38.2 MB native multi-screen AV and NDI live-event controller with zero telemetry; off-domain for DNS,
+    hosts, or ad blocking.
+  summaryZh: 38.2MB原生零遥测多屏音视频与NDI现场播控工具；与DNS、Hosts及广告拦截完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: local-zero-tel

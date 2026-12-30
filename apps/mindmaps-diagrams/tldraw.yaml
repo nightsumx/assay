@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: true
+expert:
+  summary: Open-source local whiteboard saving plain .tldr JSON with clean SVG export and zero account, inside a
+    561.7 MB Electron app.
+  summaryZh: 开源本地白板，纯本地 .tldr JSON 与干净 SVG 导出且免账号，但 Electron 外壳重达 561.7 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: freeform-whiteboard
+    scale-fluidity: solid-mid-scale
+    power-workflow: fast-authoring-ui
+    format-interop: good-export-niche
+    offline-ownership: local-first-open

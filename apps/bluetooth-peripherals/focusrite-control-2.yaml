@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Deep preamp, Auto Gain, and routing console for Focusrite 4th-Gen interfaces without telemetry, but
+    weighs 192.8 MB with GUI-only UX.
+  summaryZh: Focusrite四代声卡专属控制与路由台，零遥测离线可用，但体积高达192.8MB且无自动化接口。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: pro-realtime-control
+    automation-ergonomics: gui-click-manual
+    hardware-breadth: single-vendor-line
+    local-privacy: local-vendor-offline

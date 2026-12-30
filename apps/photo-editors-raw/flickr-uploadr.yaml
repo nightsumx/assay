@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: 12 MB native Flickr cloud auto-uploader bundling Mixpanel telemetry; strictly a hosted-gallery
+    uploader, not a photo editor.
+  summaryZh: 12MB原生Flickr云端上传工具，内置Mixpanel埋点且强绑定账号，无本地修图能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    imaging-pipeline: non-photo-utility
+    color-scale: no-imaging-scale
+    workflow-batch: minimal-or-offdomain
+    standards-interop: walled-garden-only
+    local-autonomy: cloud-locked-or-tracked

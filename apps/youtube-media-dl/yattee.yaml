@@ -13,3 +13,18 @@ capabilities:
   hd_4k: true
   subtitles: true
   batch_playlist: true
+expert:
+  summary: 56.6 MB sandboxed AGPL Swift player for Invidious and Piped with SponsorBlock; privacy-first
+    streamer, not a local media downloader.
+  summaryZh: 56.6MB开源沙盒Swift播放器，走Invidious/Piped防追踪，但属流媒体播放非下载器。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    extractor-engine: player-non-dl
+    media-fidelity: stream-only-none
+    batch-workflow: no-dl-workflow
+    site-codec-breadth: yt-or-audio-narrow
+    local-autonomy: stream-no-archive

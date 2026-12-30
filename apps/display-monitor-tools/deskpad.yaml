@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Ultra-lean 1.1 MB MIT Swift virtual monitor (CGVirtualDisplay) in a resizable window for ultrawide
+    screen-sharing; minimal settings.
+  summaryZh: 极致轻量的1.1MB开源Swift虚拟屏窗口，专为超宽屏共享打造且零遥测，配置项较简。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: hardware-ddc-hidpi
+    display-footprint: lean-native-daemon
+    workflow-automation: manual-gui-only
+    hardware-standards: open-display-standards
+    offline-privacy: oss-zero-telemetry

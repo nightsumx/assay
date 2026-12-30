@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: false
   no_sub: false
+expert:
+  summary: Free 2.7 GB unified Metal 32-bit photo/vector/layout suite with PSD/RAW power, gated by mandatory
+    Canva account login.
+  summaryZh: 2.7GB三合一Metal 32位专业修图与矢量套件，核心免费但强制登录Canva账号激活。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    imaging-pipeline: custom-raw-gpu
+    color-scale: pro-32bit-color
+    workflow-batch: pro-batch-layers
+    standards-interop: open-pro-standards
+    local-autonomy: account-or-e2ee-cloud

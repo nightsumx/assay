@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 142.9 MB join-only TeamViewer client for viewing remote meetings over proprietary relays; cannot
+    create, store, or host presentations.
+  summaryZh: 142.9 MB 仅限观看的 TeamViewer 远程参会客户端，依赖专有中继且无法创作或本地放映幻灯片。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    presentation-engine: non-deck-utility
+    stage-fidelity: no-stage-output
+    workflow-craft: unrelated-workflow
+    format-interop: closed-proprietary-silo
+    offline-autonomy: online-relay-required

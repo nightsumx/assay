@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: true
   multi_dest: true
+expert:
+  summary: GPL-3.0 native scheduler for automated wireless encrypted iOS backups via Apple's protocol; scoped
+    strictly to iOS devices.
+  summaryZh: GPL-3.0 原生无线加密 iOS 自动备份工具，支持定时与通知，但仅限苹果移动设备。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    backup-engine: device-raw-imager
+    integrity-recovery: clone-or-restore
+    automation-cli: scheduled-gui
+    destinations-format: local-nas-standard
+    ownership-privacy: local-e2ee-clean

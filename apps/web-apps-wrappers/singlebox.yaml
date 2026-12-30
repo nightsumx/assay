@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Zero-telemetry 506 MB Electron multi-account sidebar workspace with isolated spaces, hibernation, and
+    CSS/JS inject, lacking Chrome extensions.
+  summaryZh: 506 MB 零遥测 Electron 侧边栏多账号容器，支持隔离、休眠与脚本注入，但体积重且无 Chrome 扩展。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: electron-multi-app
+    resource-discipline: heavy-isolated
+    workspace-workflow: solid-workspace
+    web-extensibility: custom-url-scripts
+    autonomy-privacy: local-with-telemetry

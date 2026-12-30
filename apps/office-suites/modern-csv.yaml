@@ -13,3 +13,18 @@ capabilities:
   formulas: true
   offline_local: true
   pdf_export: false
+expert:
+  summary: 94 MB C++/Qt tabular specialist streaming multi-million-row CSVs with multi-cursor keyboard power and
+    zero telemetry; CSV/TSV only.
+  summaryZh: 94MB C++/Qt 专业大表格神器，流式秒开百万行 CSV 且键盘操控极强、零遥测，仅限纯文本表格。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    document-engine: native-core
+    scale-fidelity: heavy-scale-pro
+    power-workflow: script-cli-power
+    format-interop: single-std-focused
+    offline-privacy: offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: false
   offline_local: true
+expert:
+  summary: 129 MB Qt 2.5D/3D CNC vector CAM app for routers; runs locally with zero telemetry, but uses
+    proprietary .c2d files and paywalls 3D/raw G-code Pro features.
+  summaryZh: 129 MB Qt 雕刻机 2.5D/3D CAM 工具，本地无遥测但工程格式私有，3D 与 G-code 导出需付费 Pro。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: lightweight-or-capped
+    parametric-scripting: manual-gui-basic
+    cad-interop: paywalled-or-narrow
+    offline-sovereignty: local-with-caveats

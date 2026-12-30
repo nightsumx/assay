@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 868 MB Electron cloud multi-model AI image, video, and upscaling hub with side-by-side compare;
+    locked to Picsart account and credits.
+  summaryZh: 868 MB Electron 云端多模型生图与超分对比台，强绑定 Picsart 账号与积分墙，无法导入本地权重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-api-only
+    fidelity-scale: focused-image-ai
+    batch-workflow: gui-batch-presets
+    model-ecosystem: fixed-vendor-models
+    offline-privacy: cloud-account-walled

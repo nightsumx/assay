@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Lean 57 MB native macOS HTML5 keyframe and physics animator with clean web/video export; proprietary
+    .hype source, no CLI.
+  summaryZh: 轻量 57 MB 原生 HTML5 关键帧与物理动效工具，离线零遥测，但源工程闭源且缺 CLI。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: frame-or-dom-engine
+    render-fidelity: smooth-2d-production
+    timeline-workflow: keyframe-curves-ui
+    format-interop: web-or-video-standard
+    local-autonomy: closed-local-offline

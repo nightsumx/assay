@@ -13,3 +13,18 @@ capabilities:
   simulation: true
   gerber_3d: false
   offline_local: true
+expert:
+  summary: Pro USB logic & analog analyzer with Python HLA plugins and gRPC API; 492 MB Electron UI ships Sentry
+    and needs Saleae HW.
+  summaryZh: 专业USB逻辑分析仪套件，支持Python解析插件与gRPC自动化；492MB Electron含Sentry且限自家硬件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    eda-engine: web-eda-or-dsp
+    design-signal-depth: deep-hw-capture
+    automation-workflow: cli-sdk-scriptable
+    standards-interop: partial-vendor-std
+    offline-sovereignty: offline-proprietary-or-tel

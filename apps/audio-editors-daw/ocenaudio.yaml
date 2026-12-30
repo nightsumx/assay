@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: 237 MB Qt C++ waveform editor with memory-mapped multi-GB file speed, real-time AU/VST preview, and
+    multi-selection; single-track only.
+  summaryZh: 237 MB Qt C++ 单轨波形编辑器，内存映射秒开超大音频并支持实时 AU/VST 预览，但不支持多轨混音。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: native-wave-engine
+    session-scale: fast-wave-or-modular
+    workflow-automation: batch-and-precision-edit
+    plugins-standards: au-vst-hosting
+    ownership-autonomy: local-plain-offline

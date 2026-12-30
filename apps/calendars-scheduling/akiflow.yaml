@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 523 MB Electron time-blocker with a fast global Command Bar and deep SaaS task sync, but cloud-first,
+    no CalDAV, and Sentry-tracked.
+  summaryZh: 523MB Electron时间块规划器，全局指令栏与多SaaS聚合高效，但无CalDAV、强云端且含Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: focused-planner
+    power-workflow: fast-capture-command
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: cloud-walled-tracked

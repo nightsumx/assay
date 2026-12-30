@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: GPL-3.0 Mihomo client with Network Extension TUN and zero telemetry, trading 240.3 MB Flutter weight
+    and simpler scripting.
+  summaryZh: GPL-3.0 开源 Mihomo 客户端，支持 NE TUN 且零遥测，但 240 MB Flutter 偏重且脚本弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: full-tun-kernel
+    routing-ceiling: ruleset-engine
+    automation-craft: gui-rules-chains
+    protocol-interop: open-multi-proto
+    privacy-auditability: oss-zero-telemetry

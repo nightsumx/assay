@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: true
   speed_limit: true
+expert:
+  summary: 22.5 MB native C++ libtransmission gold standard for high-scale BitTorrent with JSON-RPC, CLI, and
+    watch folders; no HTTP/FTP downloads.
+  summaryZh: 22.5 MB 原生 C++ BT 标杆，支持高并发做种、JSON-RPC 与 CLI 监控目录，仅限 BT 无 HTTP 下载。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: gigabit-high-scale
+    workflow-automation: full-rpc-cli-browser
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: oss-zero-tel-local

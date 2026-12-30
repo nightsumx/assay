@@ -1,6 +1,7 @@
 id: ai-voice-transcription
 name: Voice & Transcription
 domain: AI & Data
+deepBenchmarked: true
 tagline: Local Whisper speech-to-text, voice dictation, and meeting transcribers.
 capabilities:
   - id: local_whisper
@@ -21,3 +22,163 @@ metrics:
     unit: x
     direction: higher-is-better
     description: Real-time speed factor on 10 min audio
+expertDimensions:
+  - id: asr-engine
+    label: ASR Engine
+    shortLabel: ASR Engine
+    labelZh: 语音引擎
+    description: "Underlying speech-to-text inference pipeline: on-device Apple Silicon ANE/Metal vs local Whisper
+      vs cloud/bot."
+    descriptionZh: 底层语音识别推理架构：本地苹果芯片多引擎加速、单引擎本地 Whisper，还是依赖云端或会议机器人。
+    options:
+      - value: apple-silicon-multi
+        label: Multi-Engine ANE/Metal
+        shortLabel: Multi-ANE
+        labelZh: 多引擎本地核心加速
+        shortLabelZh: 多引擎本地
+        score: 3
+      - value: local-whisper-cpp
+        label: Local Whisper On-Device
+        shortLabel: Local Whisper
+        labelZh: 单引擎本地Whisper离线
+        shortLabelZh: 本地单引擎
+        score: 2
+      - value: hybrid-cloud-capture
+        label: Local Capture + Cloud ASR
+        shortLabel: Hybrid Cloud
+        labelZh: 本地拾音加云端转写处理
+        shortLabelZh: 端云混合
+        score: 1
+      - value: cloud-bot-only
+        label: Cloud-Only / Meeting Bot
+        shortLabel: Cloud / Bot
+        labelZh: 纯云端推理或会议机器人
+        shortLabelZh: 纯云端
+        score: 0
+  - id: capture-scale
+    label: Capture & Scale
+    shortLabel: Scale
+    labelZh: 采集规模
+    description: Throughput ceiling across sub-second dictation, bot-free system audio meetings, diarization, and
+      runtime weight.
+    descriptionZh: 覆盖低延迟听写、无机器人系统音频会议录制、说话人区分与客户端运行开销的上限。
+    options:
+      - value: dictation-meetings-diarize
+        label: Fast Dictation + Meetings
+        shortLabel: Full Audio
+        labelZh: 低延迟听写兼会议多轨转写
+        shortLabelZh: 听写+会议
+        score: 3
+      - value: fast-native-dictation
+        label: Fast Dictation or Long Files
+        shortLabel: Single-Lane
+        labelZh: 高速听写或长音频专精单轨
+        shortLabelZh: 单轨专精
+        score: 2
+      - value: heavy-or-basic-dictation
+        label: Heavy Runtime or Basic Scope
+        shortLabel: Heavy/Basic
+        labelZh: 高开销壳层或基础短句听写
+        shortLabelZh: 高开销/基础
+        score: 1
+      - value: bot-or-side-feature
+        label: Call Bot / Side-Feature Only
+        shortLabel: Bot/Limited
+        labelZh: 依赖会议Bot或附属听写功能
+        shortLabelZh: Bot/附属
+        score: 0
+  - id: workflow-craft
+    label: Workflow & Craft
+    shortLabel: Workflow
+    labelZh: 效率工作流
+    description: "Daily ergonomics: push-to-talk speed, per-app context modes, custom vocabulary, and CLI/API/MCP
+      automation."
+    descriptionZh: 日常高频效率：全局热键听写、分应用润色模式、自定义词库以及 CLI/API/MCP 自动化。
+    options:
+      - value: programmable-power
+        label: Modes + Vocab + CLI/API/MCP
+        shortLabel: CLI/API+Modes
+        labelZh: 分应用模式词库与接口自动化
+        shortLabelZh: 可编程工作流
+        score: 3
+      - value: context-modes-vocab
+        label: Push-to-Talk + Modes & Vocab
+        shortLabel: Modes & Vocab
+        labelZh: 全局听写与上下文润色词库
+        shortLabelZh: 润色+词库
+        score: 2
+      - value: simple-ptt-or-notes
+        label: Simple Paste or Meeting Pad
+        shortLabel: Basic PTT/Pad
+        labelZh: 基础热键直出或会议笔记
+        shortLabelZh: 基础直出
+        score: 1
+      - value: rigid-workflow
+        label: Rigid / Non-Dedicated UX
+        shortLabel: Rigid / Side
+        labelZh: 流程僵化或非专用听写交互
+        shortLabelZh: 交互受限
+        score: 0
+  - id: open-interop
+    label: Standards & Interop
+    shortLabel: Interop
+    labelZh: 开放生态
+    description: Support for open local weights, BYOK/Ollama LLM providers, standard transcript exports (SRT/MD),
+      and open APIs.
+    descriptionZh: 对开放本地模型权重、自定义 API/Ollama 后处理、SRT/MD 标准导出及开放接口的支持度。
+    options:
+      - value: open-models-byok-export
+        label: Open Models + BYOK/Exports
+        shortLabel: Open + BYOK
+        labelZh: 开放模型与自定义接口导出
+        shortLabelZh: 开放标准
+        score: 3
+      - value: open-models-basic-io
+        label: Open Local Models / Plain IO
+        shortLabel: Open Models
+        labelZh: 开放本地模型加纯文本输出
+        shortLabelZh: 开放模型
+        score: 2
+      - value: hybrid-saas-integrations
+        label: SaaS Integrations / Partial
+        shortLabel: SaaS Export
+        labelZh: 云端集成与有限文本导出
+        shortLabelZh: 云端集成
+        score: 1
+      - value: closed-walled-garden
+        label: Proprietary Walled Pipeline
+        shortLabel: Walled
+        labelZh: 封闭专有管线且无自定义模型
+        shortLabelZh: 封闭专有
+        score: 0
+  - id: privacy-autonomy
+    label: Privacy & Offline
+    shortLabel: Privacy
+    labelZh: 离线隐私
+    description: True air-gapped offline execution, zero mandatory account wall, and absence of bundled telemetry SDKs.
+    descriptionZh: 是否支持真正断网离线运行、免登录账号，以及安装包内不含商业遥测 SDK。
+    options:
+      - value: airgapped-zero-telemetry
+        label: 100% Offline & Zero Telemetry
+        shortLabel: Zero-Tel Local
+        labelZh: 纯离线零遥测且免账号
+        shortLabelZh: 零遥测离线
+        score: 3
+      - value: local-with-telemetry-or-opt-cloud
+        label: Local ASR w/ Telemetry/Cloud
+        shortLabel: Local + Tel
+        labelZh: 本地离线但含遥测或可选云端
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: account-hybrid-cloud
+        label: Account + Cloud Audio Stream
+        shortLabel: Cloud Stream
+        labelZh: 需账号且音频上传云端处理
+        shortLabelZh: 需账号上传
+        score: 1
+      - value: cloud-locked-audio
+        label: Cloud-Locked / Bot Recording
+        shortLabel: Cloud Locked
+        labelZh: 强云端锁死或机器人托管录音
+        shortLabelZh: 云端锁死
+        score: 0

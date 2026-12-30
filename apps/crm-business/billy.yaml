@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Lean 35.7 MB sandboxed native invoicer with plain JSON storage, EN 16931/XRechnung, and custom CSS;
+    no ledger and bundles TelemetryDeck.
+  summaryZh: 35.7 MB 沙盒原生开票器，纯本地 JSON 且支持欧盟 EN 16931 电子发票，无总账且含 TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: audit-grade-compliance
+    workflow-automation: scriptable-batch-craft
+    accounting-interop: open-e-invoice-ledger-std
+    data-sovereignty: local-first-caveat

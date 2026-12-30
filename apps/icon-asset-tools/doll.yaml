@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: Off-domain 3.1 MB sandboxed OSS utility mirroring app notification badges in the menu bar; zero
+    telemetry, no asset creation.
+  summaryZh: 跨类误入的 3.1 MB 菜单栏角标监控开源小工具，沙盒零遥测，但无图标编辑或导出能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: pure-offline-zero-tel

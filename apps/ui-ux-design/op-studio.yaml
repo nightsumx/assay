@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: true
   offline_edit: true
+expert:
+  summary: MIT open-source Rust desktop editor with Git-friendly .op JSON, built-in MCP, and .fig/code export,
+    still maturing as a 2026 release.
+  summaryZh: MIT 开源 Rust 矢量设计工具，Git 友好 .op JSON 与原生 MCP 亮眼，2026 新秀成熟度待验。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: pro-proto-or-emerging
+    workflow-automation: cli-mcp-programmable
+    format-interop: open-standard-multi
+    data-autonomy: local-clean-offline

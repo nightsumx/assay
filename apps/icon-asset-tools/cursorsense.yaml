@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: Off-domain 4.2 MB native mouse sensitivity and acceleration preference pane; offline and
+    telemetry-free, but not an asset tool.
+  summaryZh: 跨类误入的 4.2 MB 鼠标灵敏度与加速度调节工具，纯本地零遥测，与图标样机无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: non-asset-utility
+    output-fidelity: no-asset-output
+    asset-workflow: unrelated-workflow
+    format-interop: no-asset-formats
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: 47.5 MB menu bar 4K/5K wallpaper browser bundling Firebase and Segment analytics; cloud-fed wallpaper
+    picker rather than a local image viewer.
+  summaryZh: 47.5MB 菜单栏在线 4K 壁纸下载器，内嵌 Firebase 与 Segment 双重追踪，不支持本地看图。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: webview-or-niche
+    color-and-scale: niche-visual-scope
+    culling-workflow: basic-single-task
+    format-interop: narrow-format-set
+    local-privacy: analytics-or-account-lock

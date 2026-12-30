@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Gold-standard 68 MB native macOS APFS snapshot & volume cloner with checksum verify, hooks, and CLI;
+    lacks native S3/B2.
+  summaryZh: macOS 标杆级原生 APFS 快照与卷克隆引擎，带校验、钩子与 CLI，但无原生 S3/B2 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: dedup-or-apfs
+    integrity-recovery: crypto-verified
+    automation-cli: full-auto-cli
+    destinations-format: local-nas-standard
+    ownership-privacy: local-e2ee-clean

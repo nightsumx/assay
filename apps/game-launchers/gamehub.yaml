@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Native 152 MB Apple Silicon launcher bridging Windows Steam games via Wine/GPTK, though closed-source
+    and account-bound.
+  summaryZh: 152MB 原生 Apple Silicon 转译启动器，借 Wine/GPTK 跑 Steam 游戏，但闭源需登录。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: multi-runtime-bridge
+    memory-launch-perf: lean-clean-exit
+    power-workflow: guided-presets
+    ecosystem-interop: broad-single-open
+    offline-ownership: local-account-or-tel

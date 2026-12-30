@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: true
   offline_local: true
+expert:
+  summary: 38 MB MIT Tauri notes app with per-note passcode locks, Markdown export, and zero telemetry, though
+    lacking habit tracking.
+  summaryZh: 38 MB 开源 Tauri 笔记，支持单篇密码锁、Markdown 导出与零遥测，但无专用习惯追踪。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    journal-engine: general-notes-pkm
+    archive-scale: solid-mainstream-scale
+    capture-workflow: structured-daily-flow
+    format-interop: rich-export-ecosystem
+    privacy-autonomy: local-e2ee-zero-tel

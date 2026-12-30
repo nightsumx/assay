@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Personal CRM desktop wrapper (261 MB Electron) adding local iMessage/call sync to a cloud-first
+    account, with no billing or ledger.
+  summaryZh: 261 MB Electron 个人人脉 CRM，主打本地同步 iMessage/通话记录，云端强绑定且无开票账务。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    ledger-engine: narrow-biz-utility
+    financial-fidelity: team-pipeline-only
+    workflow-automation: manual-narrow-flow
+    accounting-interop: api-csv-ecosystem
+    data-sovereignty: cloud-first-wall

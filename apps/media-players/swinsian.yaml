@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: true
+expert:
+  summary: 58.9 MB sandboxed Cocoa/SQLite player indexing 100k+ FLAC/ALAC tracks with AppleScript and batch
+    tagging; closed-source $25 buyout.
+  summaryZh: 58.9 MB原生沙盒音乐库播放器，十万级FLAC秒级检索并支持AppleScript，25美元闭源买断。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: native-hw-core
+    fidelity-ceiling: pro-hdr-lossless
+    power-workflow: scriptable-power
+    format-interop: broad-domain-std
+    offline-autonomy: pure-local-zero-tel

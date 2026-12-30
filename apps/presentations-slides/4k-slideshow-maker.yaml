@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Qt photo-to-video maker (95.2 MB, zero telemetry) with Ken Burns effects, but no live presenter stage
+    or editable slide decks.
+  summaryZh: 95.2 MB 零遥测 Qt 照片转视频工具，支持肯伯恩斯特效，但不支持现场双屏演讲与可编辑幻灯片。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: delivery-media-helper
+    stage-fidelity: heavy-or-basic-output
+    workflow-craft: mouse-template-heavy
+    format-interop: standard-media-interop
+    offline-autonomy: local-zero-telemetry

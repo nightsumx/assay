@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: false
   selective_sync: false
+expert:
+  summary: Norwegian GDPR cloud backup and sync client (402 MB with Sentry) offering CLI/rclone interop, but no
+    E2EE and throttling past 5 TB.
+  summaryZh: 挪威 GDPR 网盘与备份工具（402 MB 含 Sentry），支持 CLI 但无零知识且超 5TB 限速。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-fp-sync
+    scale-throughput: constrained-overhead
+    power-controls: selective-gui
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: standard-cloud

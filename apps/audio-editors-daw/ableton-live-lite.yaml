@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Real-time CoreAudio DAW with AU/VST3 and Session View, but Lite caps at 8 tracks, ships a 6 GB CEF
+    bundle, and requires account auth.
+  summaryZh: 原生实时 CoreAudio 引擎配 Session 视图，但 Lite 版限 8 轨、含 6 GB CEF 包且需账号授权。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: realtime-multitrack-dsp
+    session-scale: capped-or-heavy
+    workflow-automation: batch-and-precision-edit
+    plugins-standards: au-vst-hosting
+    ownership-autonomy: account-or-telemetry

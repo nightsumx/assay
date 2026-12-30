@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: 761 MB AGPL-3.0 Electron batch image upscaler using Vulkan/NCNN Real-ESRGAN; offline-capable, but
+    still-image only and bundles PostHog.
+  summaryZh: 761 MB 开源 Electron 批量静图超分工具，基于 Vulkan NCNN 离线运行，但仅限静图且内置 PostHog 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: cross-gpu-runtime
+    fidelity-scale: focused-image-ai
+    batch-workflow: gui-batch-presets
+    model-ecosystem: single-format-custom
+    offline-privacy: offline-with-telemetry

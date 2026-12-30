@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: Native 63.1 MB remote desktop powered by its fast closed DeskRT codec, hampered by vendor relay
+    lock-in and commercial-use nags.
+  summaryZh: 63.1 MB 原生桌面端与闭源 DeskRT 低延迟编码，但依赖厂商中继且商业检测弹窗频繁。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    protocol-engine: managed-or-proprietary
+    throughput-latency: solid-daily-perf
+    ops-workflow: pro-remote-control
+    protocol-standards: proprietary-ecosystem
+    autonomy-privacy: vendor-relay-no-acct

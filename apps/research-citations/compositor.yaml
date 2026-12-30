@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: Native WYSIWYG LaTeX editor with an embedded TeX Live engine for live keystroke typesetting;
+    struggles with exotic TeX packages.
+  summaryZh: 内置精简 TeX Live 的原生所见即所得 LaTeX 编辑器，打字即渲染，但复杂宏包兼容性有限。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: medium-project-scale
+    academic-workflow: focused-daily-flow
+    standards-interop: good-format-interop
+    local-ownership: plain-offline-zero-tel

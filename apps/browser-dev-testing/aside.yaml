@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 631 MB Chromium AI-agent browser with CLI, MCP server, and local vault; automates web chores but
+    lacks deterministic QA.
+  summaryZh: 631MB Chromium AI 代理浏览器，带 CLI 与 MCP 接口，适合任务自动化但非确定性 QA 工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: lightweight-client-or-adjacent
+    scale-and-fidelity: light-or-constrained
+    automation-workflow: interactive-power-workflow
+    standards-interop: standard-import-export
+    local-autonomy: cloud-account-gated

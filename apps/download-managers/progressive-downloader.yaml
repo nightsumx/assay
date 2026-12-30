@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 56.4 MB native macOS multi-thread HTTP/FTP/SFTP downloader with mirror search and AppleScript
+    support, but closed-source with no BT.
+  summaryZh: 56.4 MB 原生 HTTP/FTP/SFTP 多线程与镜像加速工具，支持 AppleScript，闭源且无 BT 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: compiled-multi-core
+    throughput-scale: solid-multi-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: closed-local-clean

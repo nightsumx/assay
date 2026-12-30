@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: true
   offline_local: true
+expert:
+  summary: MIT OSS offline SVG vault with SVGO optimization and 1-click React/Vue code copy; zero telemetry, but
+    heavy 263.7 MB Electron bundle.
+  summaryZh: MIT 开源纯本地 SVG 图标库，支持 SVGO 压缩与一键复制 React/Vue，零遥测但 Electron 包重 263.7 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    asset-engine: vector-catalog-engine
+    output-fidelity: fast-svg-multi-res
+    asset-workflow: pro-batch-pipeline
+    format-interop: open-multi-format
+    offline-privacy: pure-offline-zero-tel

@@ -1,7 +1,8 @@
 id: editors
 name: Code Editors
-tagline: Native vs Electron vs JVM code editors and IDEs measured on real disk
-  weight and RAM.
+domain: Dev & Code
+deepBenchmarked: true
+tagline: Native vs Electron vs JVM code editors and IDEs measured on real disk weight and RAM.
 capabilities:
   - id: lsp
     label: LSP / IntelliSense
@@ -24,4 +25,153 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to open and render a 100MB minified file.
-domain: Dev & Code
+expertDimensions:
+  - id: text-engine
+    label: Text & Render Engine
+    shortLabel: Render Engine
+    labelZh: 文本渲染内核
+    description: Underlying text buffer structure and rendering pipeline driving responsiveness and weight.
+    descriptionZh: 决定响应延迟与内存占用的底层文本缓冲结构与图形渲染管线。
+    options:
+      - value: gpu-native-rope
+        label: GPU-accelerated native engine
+        shortLabel: GPU Native
+        labelZh: 原生GPU加速文本引擎
+        shortLabelZh: 原生GPU
+        score: 3
+      - value: native-textkit-c
+        label: Native OS / C text engine
+        shortLabel: Native Core
+        labelZh: 原生系统或C文本引擎
+        shortLabelZh: 原生文本引擎
+        score: 2
+      - value: jvm-psi-ide
+        label: JVM runtime + deep PSI AST
+        shortLabel: JVM + PSI
+        labelZh: JVM重型语法树引擎
+        shortLabelZh: JVM语法树
+        score: 2
+      - value: electron-dom
+        label: Electron / Chromium DOM engine
+        shortLabel: Electron DOM
+        labelZh: Electron网页内核
+        shortLabelZh: 浏览器内核
+        score: 1
+  - id: scale-latency
+    label: Large-File & Speed
+    shortLabel: Scale & Speed
+    labelZh: 大文件与速度
+    description: Cold-start speed, typing latency, and stability on 100MB+ files or large repos.
+    descriptionZh: 冷启动速度、输入渲染延迟，以及打开百兆大文件或大型仓库的稳定性。
+    options:
+      - value: instant-huge
+        label: Instant launch & 100MB+ smooth
+        shortLabel: Instant 100MB+
+        labelZh: 瞬开且百兆文件丝滑
+        shortLabelZh: 百兆丝滑
+        score: 3
+      - value: fast-daily
+        label: Fast daily; throttles huge files
+        shortLabel: Fast Daily
+        labelZh: 常规流畅，超大文件降级
+        shortLabelZh: 常规流畅
+        score: 2
+      - value: heavy-ram-indexing
+        label: Heavy RAM, indexing, or stalls
+        shortLabel: Heavy / Stalls
+        labelZh: 高内存冷启慢或易卡顿
+        shortLabelZh: 重占易卡
+        score: 1
+      - value: sluggish-ceiling
+        label: Sluggish launch & low file cap
+        shortLabel: Sluggish
+        labelZh: 启动慢且大文件极易卡死
+        shortLabelZh: 慢启易卡
+        score: 0
+  - id: keyboard-craft
+    label: Keyboard & Automation
+    shortLabel: Power Craft
+    labelZh: 键盘与自动化
+    description: Modal editing, command palette speed, multi-cursor ergonomics, and CLI scripting.
+    descriptionZh: 模态编辑、命令面板速度、多光标操控以及命令行与脚本自动化深度。
+    options:
+      - value: modal-scriptable
+        label: First-class modal/script & CLI
+        shortLabel: Modal & Script
+        labelZh: 原生模态、深度脚本与CLI
+        shortLabelZh: 模态脚本
+        score: 3
+      - value: palette-pro
+        label: Strong palette, multi-cursor
+        shortLabel: Palette + Pro
+        labelZh: 强命令面板与多光标操控
+        shortLabelZh: 面板多光标
+        score: 2
+      - value: gui-centric
+        label: GUI-first; lighter CLI/modal
+        shortLabel: GUI-First
+        labelZh: 偏图形交互，深度定制较弱
+        shortLabelZh: 偏图形交互
+        score: 1
+  - id: lsp-ecosystem
+    label: LSP & Plugin Ecosystem
+    shortLabel: LSP & Plugins
+    labelZh: 语义与生态
+    description: Language Server / AST depth and breadth of third-party plugin interoperability.
+    descriptionZh: 语言服务器/语法分析深度以及第三方插件生态的广度与开放性。
+    options:
+      - value: full-lsp-ecosystem
+        label: Full LSP/AST + vast ecosystem
+        shortLabel: Full LSP + Eco
+        labelZh: 完整语义引擎与海量插件
+        shortLabelZh: 全生态强语义
+        score: 3
+      - value: scoped-lsp-ecosystem
+        label: LSP + OpenVSX / scoped plugins
+        shortLabel: Scoped LSP
+        labelZh: 含LSP但插件生态受限
+        shortLabelZh: 含LSP生态
+        score: 2
+      - value: partial-or-legacy
+        label: Basic LSP or legacy plugins
+        shortLabel: Basic / Legacy
+        labelZh: 基础LSP或无LSP旧插件
+        shortLabelZh: 基础或旧插件
+        score: 1
+      - value: syntax-only
+        label: Syntax highlight only; no LSP
+        shortLabel: Syntax Only
+        labelZh: 仅语法高亮，无LSP与插件
+        shortLabelZh: 仅语法高亮
+        score: 0
+  - id: autonomy-privacy
+    label: Offline & Privacy
+    shortLabel: Autonomy
+    labelZh: 离线与隐私
+    description: Offline independence, telemetry hygiene, and freedom from vendor account walls.
+    descriptionZh: 完全离线可用性、遥测洁净度，以及是否受限于厂商账号与云端绑定。
+    options:
+      - value: local-zero-telemetry
+        label: 100% offline, zero telemetry
+        shortLabel: Local + Clean
+        labelZh: 纯本地离线且零遥测免账号
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-with-telemetry
+        label: Offline editor; ships telemetry
+        shortLabel: Local + Tel.
+        labelZh: 可离线使用，含遥测或可选云
+        shortLabelZh: 离线含遥测
+        score: 2
+      - value: account-license-gated
+        label: Local edit; account license gate
+        shortLabel: Account Gate
+        labelZh: 本地编辑但需账号激活授权
+        shortLabelZh: 账号授权制
+        score: 1
+      - value: cloud-ai-tethered
+        label: Core AI tethered to vendor cloud
+        shortLabel: Cloud-Tethered
+        labelZh: 核心AI能力强绑定云端账号
+        shortLabelZh: 云端强绑定
+        score: 0

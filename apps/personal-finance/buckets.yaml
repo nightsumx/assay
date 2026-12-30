@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: Offline-first envelope budgeting on an open SQLite schema with zero telemetry; 281.3 MB Electron
+    footprint and no investment tracking.
+  summaryZh: 基于开放 SQLite 的离线信封预算工具，免账号零遥测；281 MB Electron 较重且无投资追踪。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: focused-ledger
+    financial-depth: core-finance
+    workflow-automation: rules-guided
+    interoperability: open-std-extensible
+    data-sovereignty: local-open-offline

@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Off-domain 3 MB native Sega Genesis/Mega Drive console emulator; completely unrelated to macOS disk
+    utilities, filesystems, or USB flashing.
+  summaryZh: 非存储类工具：3MB原生世嘉MD复古游戏模拟器，纯离线零遥测但完全不属于磁盘与USB类别。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: closed-local-clean

@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 293 MB Electron Hi-Res 24-bit/192kHz FLAC music streamer with CoreAudio exclusive mode and DRM-free
+    store; zero podcast RSS support.
+  summaryZh: 293 MB Electron 高解析 FLAC 音乐客户端，支持独占音频与无锁购买，但完全不面向播客电台。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: pro-dsp-or-hires
+    workflow-ergonomics: basic-or-cluttered
+    open-standards: hybrid-rss-or-drm-free
+    offline-privacy: account-cloud-sync

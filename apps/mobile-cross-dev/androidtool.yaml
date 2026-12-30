@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 33.4 MB Apache-2.0 native Swift ADB helper for one-click Android screenshots, screen recording, and
+    APK drops; aging basic scope.
+  summaryZh: 33.4 MB 原生 Swift 轻量 ADB 助手，一键截屏录屏与装包，纯离线零遥测但功能单一且更新稀少。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: thin-utility-launcher
+    debug-perf-ceiling: basic-consumer-tier
+    dev-workflow: point-and-click-basic
+    standards-interop: domain-standard
+    offline-autonomy: clean-local-oss

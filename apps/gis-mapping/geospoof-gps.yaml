@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 44.7 MB native menu-bar utility spoofing iOS GPS via local developer tools; requires paid iOS
+    companion and has no map engine.
+  summaryZh: 44.7 MB 原生菜单栏工具，通过本地开发通道模拟 iOS 定位，需配付费 iOS 端且无地图或 GIS 引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    spatial-engine: no-spatial-engine
+    scale-fidelity: minimal-spatial-scope
+    pro-workflow: no-geo-workflow
+    open-standards: proprietary-walled
+    offline-autonomy: vendor-walled-offline

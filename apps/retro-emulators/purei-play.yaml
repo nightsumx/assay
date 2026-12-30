@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Open-source BIOS-free HLE PS2 emulator (72.8 MB Qt); easy setup, but far behind PCSX2 in
+    compatibility and polish.
+  summaryZh: 免BIOS的开源HLE PS2模拟器（72.8MB Qt），上手门槛低但兼容与画质远逊PCSX2。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: hle-or-legacy-port
+    fidelity-latency: partial-or-frontend
+    power-workflow: minimal-or-gated
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

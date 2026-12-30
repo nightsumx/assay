@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Paid de-bloated Chromium browser (470 MB) removing Brave AI/crypto/telemetry, but browser-only and
+    requires a Brave account.
+  summaryZh: 付费精简版 Brave 浏览器（470 MB），去除了 AI、加密钱包与遥测，但仅限网页端且需账号激活。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: app-scope-tool
+    enforcement-depth: narrow-surface
+    ops-workflow: manual-or-heavy
+    open-standards: structured-export
+    local-autonomy: account-or-proxy

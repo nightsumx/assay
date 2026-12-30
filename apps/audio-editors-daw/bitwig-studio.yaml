@@ -13,3 +13,18 @@ capabilities:
   multitrack: true
   low_latency: false
   offline_local: true
+expert:
+  summary: Pro DAW pairing a sandboxed C++ audio engine, CLAP, The Grid, and open DAWproject with a 771 MB JVM
+    UI; lacks Audio Units (AU) support.
+  summaryZh: C++ 插件沙箱引擎加模块化 Grid，支持 CLAP 与开放 DAWproject，但采用 JVM 界面且不支持 AU。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    audio-engine: realtime-multitrack-dsp
+    session-scale: uncapped-pro-scale
+    workflow-automation: scriptable-pro-workflow
+    plugins-standards: open-pro-ecosystem
+    ownership-autonomy: local-proprietary-or-auth

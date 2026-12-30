@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Swiss NaCl-encrypted enterprise messenger in a 483 MB Electron client; zero telemetry but locked to
+    paid Threema Work MDM.
+  summaryZh: 瑞士 NaCl 端到端加密企业通讯客户端，483 MB Electron 且强绑定付费企业网关，偏离本类核心。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    crypto-engine: std-software-crypto
+    scale-efficiency: heavy-runtime
+    power-workflow: minimal-or-mismatch
+    crypto-standards: walled-or-offdomain
+    privacy-autonomy: cloud-locked-acct

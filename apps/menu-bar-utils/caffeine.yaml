@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 0.7 MB MIT-licensed classic sleep inhibitor with negligible footprint and zero telemetry, but lacks
+    hotkeys, scripts, or battery rules.
+  summaryZh: 仅 0.7 MB 的经典开源防休眠开关，轻量零遥测，但缺少快捷键、脚本与低电量自动退出。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: single-click-only
+    ecosystem-interop: narrow-scope
+    privacy-autonomy: oss-zero-telemetry

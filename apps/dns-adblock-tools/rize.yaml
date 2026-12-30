@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 322.7 MB Electron cloud-first AI time-tracking SaaS requiring an account; off-domain here with no
+    DNS, hosts, or ad-block engine.
+  summaryZh: 322.7MB Electron云端AI时间追踪SaaS，需注册账号；非DNS、Hosts或广告拦截软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: cloud-account-walled

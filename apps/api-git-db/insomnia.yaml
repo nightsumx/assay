@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: false
   offline-local: true
+expert:
+  summary: Capable REST/GraphQL/gRPC client with offline Scratch Pad mode, still weighed down by a 657 MB
+    Electron shell and Kong cloud push.
+  summaryZh: 支持 REST/GraphQL/gRPC 与本地草稿模式，但 657 MB Electron 偏重且持续强推 Kong 云账号。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    engine-architecture: electron-node-wrapper
+    scale-performance: medium-workload-lag
+    power-workflow: strong-gui-craft
+    protocol-interop: standard-core-interop
+    local-autonomy: local-account-push

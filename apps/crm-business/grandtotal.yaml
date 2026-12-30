@@ -13,3 +13,18 @@ capabilities:
   multi_currency: true
   offline_data: true
   csv_export: false
+expert:
+  summary: Flagship 103 MB native macOS invoicer with ZUGFeRD/XRechnung, deep layout control, and time-tracker
+    bridges; closed local DB and Sentry.
+  summaryZh: 103 MB 原生 macOS 开票标杆，支持 ZUGFeRD 电子发票与深度排版及计时联动，含 Sentry 且库专有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: dedicated-billing-crm
+    financial-fidelity: audit-grade-compliance
+    workflow-automation: scriptable-batch-craft
+    accounting-interop: open-e-invoice-ledger-std
+    data-sovereignty: local-first-caveat

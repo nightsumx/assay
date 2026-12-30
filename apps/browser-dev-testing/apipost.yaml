@@ -13,3 +13,18 @@ capabilities:
   inspect_http: true
   a11y_audit: false
   headless_ci: false
+expert:
+  summary: 326 MB Electron API debugger and doc generator with an offline local mode; leaner than Apifox but
+    weaker CI ecosystem.
+  summaryZh: 326MB Electron 接口调试与文档工具，支持离线模式且体量较轻，但 CI 生态弱于 Apifox。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inspection-engine: dev-browser-or-api-suite
+    scale-and-fidelity: solid-project-scale
+    automation-workflow: interactive-power-workflow
+    standards-interop: standard-import-export
+    local-autonomy: local-with-license-or-telemetry

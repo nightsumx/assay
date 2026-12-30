@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: Open-source 38.2 MB 3D MIDI piano-roll player for SMF files and live input; visualization-only with
+    no score editing.
+  summaryZh: 38.2 MB开源3D MIDI可视化播放器，支持标准SMF与实时输入，纯回放展示无编辑能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: basic-utility
+    timing-scale: casual-ceiling
+    power-workflow: fixed-utility
+    protocol-interop: narrow-midi
+    offline-autonomy: open-zero-tel

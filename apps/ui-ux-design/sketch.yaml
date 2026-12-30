@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Native macOS Metal/AppKit vector pioneer with open JSON-in-ZIP .sketch files, CLI, and offline
+    editing, bundling Bugsnag and Mac-only.
+  summaryZh: 187MB 原生 macOS 矢量设计标杆，开放 .sketch 格式且支持离线与 CLI，仅限 Mac 且含 Bugsnag。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    canvas-engine: gpu-vector-engine
+    design-system-scale: full-system-proto
+    workflow-automation: cli-mcp-programmable
+    format-interop: open-standard-multi
+    data-autonomy: local-tel-or-auth

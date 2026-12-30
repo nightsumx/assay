@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Serverless GNU OpenDHT P2P E2EE chat and VoIP with zero accounts, penalized by a massive 946 MB Qt
+    bundle and weak offline sync.
+  summaryZh: 无中心服务器的 GNU OpenDHT P2P 加密通信，免账号纯本地，但 946MB Qt 包极臃肿且离线同步弱。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: zero-meta-e2ee
+    client-scale: bloated-or-slow
+    workflow-craft: basic-mobile-port
+    open-protocol: self-hostable-open
+    data-autonomy: local-sovereign

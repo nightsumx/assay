@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Native macOS multi-GB hex editor powered by XML binary grammars and Lua/Python hooks; hefty 301 MB
+    commercial bundle.
+  summaryZh: 基于XML语法与Lua/Python脚本的多GB原生十六进制解析器，零遥测但301MB且为商业收费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: multi-gb-streaming
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

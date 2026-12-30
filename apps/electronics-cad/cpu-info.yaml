@@ -13,3 +13,17 @@ capabilities:
   simulation: true
   gerber_3d: true
   offline_local: true
+expert:
+  summary: Open-source 117 MB JVM host CPU/GPU/RAM spec viewer; read-only system utility, not electronics CAD/lab.
+  summaryZh: 117MB开源JVM本机CPU/GPU/内存参数查看器，纯只读系统信息工具，非电子CAD。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    eda-engine: non-eda-app
+    design-signal-depth: no-circuit-scope
+    automation-workflow: gui-only-workflow
+    standards-interop: non-eda-open-fmt
+    offline-sovereignty: airgapped-plain-clean

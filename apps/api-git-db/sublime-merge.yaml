@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: true
+expert:
+  summary: Custom C++ Git client with instant monorepo diffing, command palette, 3-way merge, and zero telemetry
+    under a $99 buyout.
+  summaryZh: 自研 C++ 引擎的极致速度 Git 客户端，巨型仓库秒开、三方合并强悍，买断制且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: high-throughput-lean
+    power-workflow: pro-keyboard-scriptable
+    protocol-interop: standard-core-interop
+    local-autonomy: pure-local-clean

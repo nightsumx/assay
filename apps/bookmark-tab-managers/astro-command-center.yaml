@@ -13,3 +13,18 @@ capabilities:
   tagging: true
   browser_ext: false
   offline_local: true
+expert:
+  summary: "Off-domain: 29 MB Qt utility from Logitech for ASTRO gaming headset EQ and firmware; provides zero
+    bookmark or browser routing."
+  summaryZh: 非本领域：29 MB 罗技 Qt 游戏耳机调音与固件工具，零遥测，与浏览器书签或路由无关。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    link-engine: no-link-engine
+    routing-scale: no-domain-scale
+    workflow-automation: no-link-workflow
+    browser-interop: no-browser-interop
+    ownership-privacy: local-minor-compromise

@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Featherweight 10.7 MB native WebKit SSB creator with zero telemetry and userscripts, but dated UX and
+    legacy WebKit struggle on heavy SaaS.
+  summaryZh: 10.7 MB 超轻原生 WebKit 独立应用生成器，免登零遥测支持脚本，但交互老旧且现代重网页兼容弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: native-ssb-chromium
+    resource-discipline: bloated-or-basic
+    workspace-workflow: basic-shell-ui
+    web-extensibility: custom-url-scripts
+    autonomy-privacy: local-clean

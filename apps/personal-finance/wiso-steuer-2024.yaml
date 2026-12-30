@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: false
   multi_currency: false
+expert:
+  summary: 1.39 GB Qt German tax suite for 2024 with ELSTER VaSt pre-fill and bank import; bloated annual bundle
+    with proprietary lock-in.
+  summaryZh: 1.39 GB Qt 德国 2024 报税套件，支持 ELSTER 自动预填；单年体积庞大且格式专有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    ledger-engine: tax-market-tool
+    financial-depth: core-finance
+    workflow-automation: rules-guided
+    interoperability: limited-export
+    data-sovereignty: gated-or-telemetry

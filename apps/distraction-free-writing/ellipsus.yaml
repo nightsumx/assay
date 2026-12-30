@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Anti-AI collaborative fiction platform with draft branching in a 286 MB Electron shell, gated by a
+    mandatory cloud-first account.
+  summaryZh: 反 AI 协作小说平台，支持分支草稿与合并审校，但采用 286 MB Electron 壳且强绑定云端账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: web-or-helper
+    manuscript-scale: chapter-or-formatted
+    writing-workflow: focused-drafting
+    publishing-interop: standard-doc-export
+    local-ownership: account-cloud-wall

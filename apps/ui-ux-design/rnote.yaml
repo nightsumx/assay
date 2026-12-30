@@ -13,3 +13,18 @@ capabilities:
   interactive_proto: true
   css_inspect: false
   offline_edit: true
+expert:
+  summary: Clean 116 MB Rust vector handwriting and PDF annotation canvas with open local files; off-domain
+    outlier lacking UI layout or components.
+  summaryZh: 116MB Rust 矢量手写笔记与批注画布，纯本地开放格式零遥测，但属跨品类无 UI 组件原型能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: off-domain-engine
+    design-system-scale: no-ui-model
+    workflow-automation: non-ui-workflow
+    format-interop: basic-export-silo
+    data-autonomy: local-clean-offline

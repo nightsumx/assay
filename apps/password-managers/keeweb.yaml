@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: true
   open_audit: true
+expert:
+  summary: Open-source local KDBX client with WebDAV/cloud file sync, now held back by stalled maintenance, an
+    aging Electron runtime, and no passkeys.
+  summaryZh: 支持本地 KDBX 与多网盘同步的开源客户端，但长期停滞维护、Electron 底座陈旧且无通行密钥。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-vault-arch: opaque-or-stalled
+    autofill-auth-fidelity: legacy-autofill
+    dev-power-workflow: quick-access-cli
+    standards-interop: open-vault-standard
+    vault-sovereignty: local-first-zero-tel

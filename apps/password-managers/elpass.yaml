@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: 38 MB native macOS vault with passkeys and BYO iCloud/Dropbox sync, undermined by closed proprietary
+    storage and bundled Bugsnag SDK.
+  summaryZh: 38 MB 原生客户端支持通行密钥与自带云同步，但闭源专有格式且内置 Bugsnag 遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: opaque-or-stalled
+    autofill-auth-fidelity: full-native-passkeys
+    dev-power-workflow: gui-vault-only
+    standards-interop: ecosystem-walled
+    vault-sovereignty: telemetry-or-locked

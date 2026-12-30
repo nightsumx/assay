@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: 1.36 GB Electron AI prompt editor with local SSD media and built-in MCP; core editing depends on
+    cloud AI and account login.
+  summaryZh: 1.36 GB Electron 架构 AI 对话剪辑器，支持本地素材与 MCP，但核心剪辑依赖账号和云端模型。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-pipeline: managed-web-wrapper
+    timeline-scale: basic-demo-export
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: account-or-hybrid-cloud

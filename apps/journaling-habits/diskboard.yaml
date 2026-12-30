@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: Off-domain 6.5 MB native Swift SSD/HDD S.M.A.R.T. health and speed benchmark utility; not a
+    journaling or habit-tracking app.
+  summaryZh: 错配分类的 6.5 MB 原生 Swift 磁盘 SMART 健康与测速工具，非日记或习惯软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: non-journal-tool
+    archive-scale: no-journal-indexing
+    capture-workflow: no-capture-workflow
+    format-interop: no-journal-interop
+    privacy-autonomy: local-offline-clean

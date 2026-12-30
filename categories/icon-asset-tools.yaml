@@ -1,6 +1,7 @@
 id: icon-asset-tools
 name: Icons & Mockups
 domain: Photo & Design
+deepBenchmarked: true
 tagline: Icon libraries, macOS app icon generators, and device mockup tools.
 capabilities:
   - id: svg_copy
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Filter latency across 10k vectors
+expertDimensions:
+  - id: asset-engine
+    label: Asset & Render Engine
+    shortLabel: Asset Engine
+    labelZh: 渲染与引擎
+    description: Underlying pipeline for vector icons, .icns/.car compilation, or 3D GPU mockups.
+    descriptionZh: 底层图标矢量渲染、.icns/.car 编解码或 3D GPU 样机管线架构。
+    options:
+      - value: native-graphics-pipeline
+        label: Native GPU / Asset Pipeline
+        shortLabel: Native GPU
+        labelZh: 原生 GPU 与资产管线
+        shortLabelZh: 原生图形管线
+        score: 3
+      - value: vector-catalog-engine
+        label: Dedicated SVG / Icon Catalog
+        shortLabel: SVG Catalog
+        labelZh: 专用 SVG 矢量图标库引擎
+        shortLabelZh: 矢量图标引擎
+        score: 2
+      - value: os-icon-wrapper
+        label: OS Icon Swapper / Picker
+        shortLabel: Icon Swapper
+        labelZh: 系统图标替换或符号选择器
+        shortLabelZh: 图标替换器
+        score: 1
+      - value: non-asset-utility
+        label: Off-Domain / Non-Asset App
+        shortLabel: Off-Domain
+        labelZh: 非图标与样机类通用工具
+        shortLabelZh: 非本类工具
+        score: 0
+  - id: output-fidelity
+    label: Fidelity & Scale
+    shortLabel: Fidelity
+    labelZh: 画质与规模
+    description: Vector precision, Retina/3D rendering quality, and indexing scale across large asset sets.
+    descriptionZh: 矢量保真度、Retina/3D 渲染精度与大规模图标库的检索承载上限。
+    options:
+      - value: pro-vector-3d
+        label: Lossless Vector / 4K Retina
+        shortLabel: Lossless 4K
+        labelZh: 无损矢量与 4K/多外观精度
+        shortLabelZh: 无损高精度
+        score: 3
+      - value: fast-svg-multi-res
+        label: Clean SVG / Multi-Res Sets
+        shortLabel: SVG/Multi-Res
+        labelZh: 标准 SVG 与多分辨率套件
+        shortLabelZh: 多分辨率矢量
+        score: 2
+      - value: bitmap-slot-basic
+        label: Single-Icon / Unicode Scope
+        shortLabel: Single / Basic
+        labelZh: 单图标替换或基础符号级
+        shortLabelZh: 基础单图标
+        score: 1
+      - value: no-asset-output
+        label: No Icon or Mockup Output
+        shortLabel: No Asset Out
+        labelZh: 无图标或样机资产输出能力
+        shortLabelZh: 无资产输出
+        score: 0
+  - id: asset-workflow
+    label: Workflow & Batch Speed
+    shortLabel: Workflow
+    labelZh: 工作流效率
+    description: Keyboard search, 1-click code/drag copy, batch export, or automated icon persistence.
+    descriptionZh: 键盘快搜、一键复制代码/拖入设计工具、批量导出或自动持久恢复效率。
+    options:
+      - value: pro-batch-pipeline
+        label: Batch / Code-Copy / Pipeline
+        shortLabel: Batch & Code
+        labelZh: 批量导出/一键代码/管线联动
+        shortLabelZh: 批量联动
+        score: 3
+      - value: fast-drag-auto
+        label: Fast Drag-Drop / Auto-Restore
+        shortLabel: Drag / Restore
+        labelZh: 快捷拖拽或自动恢复工作流
+        shortLabelZh: 快捷拖拽
+        score: 2
+      - value: manual-single-step
+        label: Manual / Single-Item Utility
+        shortLabel: Manual Single
+        labelZh: 手动逐项操作或单一弹窗
+        shortLabelZh: 手动单步
+        score: 1
+      - value: unrelated-workflow
+        label: Unrelated / Non-Asset Flow
+        shortLabel: Off-Domain
+        labelZh: 非图标与样机工作流场景
+        shortLabelZh: 非相关流
+        score: 0
+  - id: format-interop
+    label: Format & Tool Interop
+    shortLabel: Formats
+    labelZh: 格式与生态
+    description: Support for standard SVG, .icns/.iconset, Xcode/Figma interop, and clean multi-format export.
+    descriptionZh: 对标准 SVG、.icns/.iconset、Xcode/Figma 互通与多格式导出的支持广度。
+    options:
+      - value: open-multi-format
+        label: SVG / .icns / Multi-Target
+        shortLabel: Multi-Format
+        labelZh: 多标准矢量/图标集与设计互通
+        shortLabelZh: 多格式互通
+        score: 3
+      - value: apple-or-cloud-std
+        label: Apple Bundle / Standard Export
+        shortLabel: Platform Std
+        labelZh: 苹果标准包或主流格式导出
+        shortLabelZh: 平台标准格式
+        score: 2
+      - value: macos-icon-only
+        label: macOS Icon / Unicode Only
+        shortLabel: macOS Only
+        labelZh: 仅限系统图标或符号输出
+        shortLabelZh: 仅系统图标
+        score: 1
+      - value: no-asset-formats
+        label: No Icon / Mockup Formats
+        shortLabel: No Formats
+        labelZh: 不支持图标或样机标准格式
+        shortLabelZh: 无图标格式
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Offline/Priv
+    labelZh: 离线与隐私
+    description: Fully offline local-file operation, account independence, and absence of bundled telemetry SDKs.
+    descriptionZh: 纯本地离线可用性、免账号独立运行及静态扫描遥测 SDK 洁净度。
+    options:
+      - value: pure-offline-zero-tel
+        label: 100% Offline, Zero Telemetry
+        shortLabel: Offline Clean
+        labelZh: 纯本地离线且零遥测 SDK
+        shortLabelZh: 纯离线零遥测
+        score: 3
+      - value: local-with-telemetry
+        label: Offline Local + Telemetry SDK
+        shortLabel: Local + Tel
+        labelZh: 本地离线但内置遥测 SDK
+        shortLabelZh: 本地含遥测
+        score: 2
+      - value: cloud-assisted-hybrid
+        label: Local App, Cloud API Core
+        shortLabel: Cloud API
+        labelZh: 本地壳依赖云端 API 核心
+        shortLabelZh: 依赖云接口
+        score: 1
+      - value: cloud-account-walled
+        label: Cloud-First, Account + Tel
+        shortLabel: Cloud Walled
+        labelZh: 云端主导且需账号与遥测
+        shortLabelZh: 云端需账号
+        score: 0

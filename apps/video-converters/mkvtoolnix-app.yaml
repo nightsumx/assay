@@ -13,3 +13,18 @@ capabilities:
   batch_queue: true
   lossless_remux: false
   subs_burn: false
+expert:
+  summary: 81 MB open-source gold standard for bit-exact Matroska remuxing, track splitting, and mkvmerge CLI
+    scripts; never re-encodes video.
+  summaryZh: 81MB开源Matroska无损封装标杆，支持轨道提取与mkvmerge命令行生成，定位明确不做重编码。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-engine: full-pro-core
+    fidelity-throughput: reference-grade
+    batch-automation: cli-and-batch-pro
+    format-breadth: domain-standard
+    offline-autonomy: pure-offline-local

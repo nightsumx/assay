@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: true
   offline_view: true
+expert:
+  summary: 10 MB native Swift menu bar world clock with EventKit next-meeting peek, but not a scheduler and
+    bundles Firebase plus TelemetryDeck.
+  summaryZh: 10MB原生菜单栏世界时钟，可读取EventKit下场会议，但无排程功能且捆绑Firebase与TelemetryDeck。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    cal-engine: eventkit-companion
+    scheduling-depth: clock-or-tracker-only
+    power-workflow: standard-gui-shortcuts
+    protocol-interop: major-cloud-limited
+    data-privacy: direct-local-telem

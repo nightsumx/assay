@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 0.5 MB GPL-3.0 utility hooking private MultitouchSupport for 3-finger middle click; near-zero
+    footprint, Apple touch devices only.
+  summaryZh: 0.5MB极简GPL开源工具，挂载私有触控框架实现三指中键，开销近乎为零但仅限苹果触控板与妙控鼠标。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: single-purpose-utility
+    hardware-standards: apple-touch-or-narrow
+    privacy-config-ownership: zero-tel-auditable

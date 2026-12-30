@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: 496 MB Electron flashcard app (formerly AnkiApp) using proprietary SRS and cloud sync, unrelated to
+    open-source Anki.
+  summaryZh: 原 AnkiApp 改名的 496 MB Electron 闪卡工具，采用私有算法与云端绑定，并非开源 Anki。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: light-text-basic
+    workflow-ergonomics: gui-driven-basic
+    standards-ecosystem: walled-garden
+    local-autonomy: cloud-account-locked

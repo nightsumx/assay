@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: 55.6 MB byte-verified duplicate finder with auto-select rules and folder merge; zero telemetry, Pro
+    tools gated behind freemium.
+  summaryZh: 55.6MB字节级查重工具，支持自定义勾选规则与相似目录合并；零遥测但高级功能需付费解锁。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: exact-transparent
+    power-workflow: pro-drilldown
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: heavy-or-upsell

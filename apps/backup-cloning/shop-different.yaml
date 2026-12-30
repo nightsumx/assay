@@ -13,3 +13,18 @@ capabilities:
   apfs_snap: true
   verify_restore: false
   multi_dest: false
+expert:
+  summary: Off-domain 1.6 GB interactive 3D museum of historic Apple Retail Stores; misclassified by name with
+    zero backup features.
+  summaryZh: 1.6 GB 历史 Apple Store 3D 虚拟博物馆，因名称含 Time Machine 被误收，无任何备份功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    backup-engine: cloud-or-nonbackup
+    integrity-recovery: unverified-or-none
+    automation-cli: no-workflow
+    destinations-format: proprietary-locked
+    ownership-privacy: cloud-locked-other

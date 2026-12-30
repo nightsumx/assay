@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: 16.8 MB native Amazon S3 Glacier cold-archival uploader with AppCenter telemetry; built for cloud
+    vaults, not LAN sharing.
+  summaryZh: 16.8 MB 原生 AWS Glacier 冷归档上传客户端，含 AppCenter 遥测，面向云端冷备而非局域网直传。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: relay-or-cloud
+    throughput-scale: throttled-or-capped
+    transfer-workflow: manual-friction
+    cross-os-interop: proprietary-single-eco
+    offline-privacy: telemetry-or-relay

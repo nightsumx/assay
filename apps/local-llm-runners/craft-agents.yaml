@@ -13,3 +13,18 @@ capabilities:
   openai_api: true
   gguf_import: true
   airgap: true
+expert:
+  summary: Apache-2.0 multi-session agent workspace with MCP, permission modes, and Ollama support, weighed down
+    by an 878 MB Electron shell.
+  summaryZh: 开源多会话 Agent 工作台，支持 MCP、权限分级与 Ollama，但 878 MB Electron 体积偏重且无内置引擎。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: external-local-client
+    workload-scale: basic-or-heavy-local
+    workflow-craft: daemon-or-mcp-suite
+    protocol-ecosystem: open-client-mcp
+    offline-privacy: airgap-zero-telemetry

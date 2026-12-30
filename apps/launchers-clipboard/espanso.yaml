@@ -16,3 +16,18 @@ capabilities:
   snippets: true
   offline-local: true
   extensions: true
+expert:
+  summary: 37.7 MB GPL-3.0 Rust text expander with sub-ms triggers, plain YAML configs, and shell hooks; no app
+    launcher or clipboard UI.
+  summaryZh: 37.7 MB 开源 Rust 文本扩展引擎，纯 YAML 与脚本能力极强且零遥测；专注片段无启动器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: keyboard-composable
+    extensibility: rich-open-ecosystem
+    privacy-autonomy: zero-tel-open-local

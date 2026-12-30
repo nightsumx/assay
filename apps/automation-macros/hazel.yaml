@@ -13,3 +13,18 @@ capabilities:
   text_expand: true
   scripting: false
   offline_local: true
+expert:
+  summary: 44.4 MB native macOS folder-watcher benchmark combining FSEvents rules, Spotlight metadata, and
+    Shell/AppleScript with zero telemetry.
+  summaryZh: 44.4MB原生文件夹规则引擎标杆，FSEvents配合脚本自动整理文件且零遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    trigger-engine: native-daemon-hooks
+    trigger-depth: multi-event-instant
+    scripting-power: full-code-and-flow
+    interop-standards: exportable-integrations
+    local-autonomy: pure-local-clean

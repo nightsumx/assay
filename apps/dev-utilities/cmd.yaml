@@ -13,3 +13,17 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: Apache-2.0 native Swift AI coding side-panel for Xcode; bundles Sentry and depends on external LLM APIs.
+  summaryZh: Apache-2.0开源Xcode原生AI侧栏助手，内置Sentry遥测且核心能力依赖外部大模型API。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    processing-engine: webview-managed-toolbox
+    scale-fidelity: mid-payload-ram-bound
+    automation-workflow: keyboard-smart-ux
+    format-ecosystem: narrow-ecosystem-bound
+    offline-privacy: telemetry-or-cloud-api

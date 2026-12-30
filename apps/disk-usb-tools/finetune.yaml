@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: true
   offline_local: true
+expert:
+  summary: Off-domain 10.1 MB GPL-3.0 CoreAudio per-app volume mixer, audio router, and 10-band EQ; clean
+    open-source app with zero disk/USB storage role.
+  summaryZh: 非存储类工具：10.1MB开源CoreAudio分应用混音与均衡器，零遥测但与磁盘或USB刷写无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: oss-or-builtin-clean

@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: false
   multi_track: false
   no_watermark: false
+expert:
+  summary: Veteran 858 MB native macOS tutorial NLE with rich callouts and cursor FX; steep commercial pricing
+    and proprietary project bundles.
+  summaryZh: 老牌原生录屏教学剪辑器，标注与模板完善，但 858 MB 体积偏重且私有工程与商业订阅昂贵。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-pipeline: native-screen-pipeline
+    timeline-scale: mid-timeline-hw
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: proprietary-clean-export
+    offline-autonomy: local-paid-or-light-tel

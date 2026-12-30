@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 40 MB native SwiftUI Android-to-Mac LAN bridge for wireless ADB mirroring, notifications, and
+    clipboard; requires companion APK.
+  summaryZh: 40 MB 原生 SwiftUI 安卓无线互联工具，支持局域网加密剪贴板、通知与 ADB 投屏，需装手机伴侣端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: hybrid-bridge-wrapper
+    debug-perf-ceiling: basic-consumer-tier
+    dev-workflow: point-and-click-basic
+    standards-interop: domain-standard
+    offline-autonomy: clean-local-oss

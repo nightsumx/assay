@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: true
   extensions: true
+expert:
+  summary: 2.8 GB JetBrains JS/TS IDE with unrivaled PSI refactoring and test tooling, offset by heavy JVM RAM
+    and JetBrains account login.
+  summaryZh: 2.8 GB JetBrains 前端 IDE，PSI 重构与调试极强，但 JVM 内存占用高且需账号授权。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    text-engine: jvm-psi-ide
+    scale-latency: heavy-ram-indexing
+    keyboard-craft: palette-pro
+    lsp-ecosystem: full-lsp-ecosystem
+    autonomy-privacy: account-license-gated

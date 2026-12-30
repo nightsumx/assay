@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: Free 57 MB native HEIC-to-JPEG/PNG and HEVC-to-MP4 converter; narrow scope without WebP/AVIF or CLI,
+    bundles Sentry.
+  summaryZh: 免费原生 HEIC 转 JPG/PNG 及 HEVC 转 MP4 小工具，不支持 WebP/AVIF 压缩优化且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: single-format-utility
+    fidelity-and-scale: light-batch-limited
+    automation-workflow: manual-drag-drop-only
+    codec-breadth: narrow-format-subset
+    offline-privacy: local-crash-telemetry

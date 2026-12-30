@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 13.2 MB GPL-2.0 sandboxed crash-log symbolicator for macOS developers; off-domain utility with zero
+    math or calculator engine.
+  summaryZh: 13.2 MB 开源沙盒崩溃日志符号化工具，仅用于解析 .crash/.dSYM，属错分入库且无数学功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: non-compute-utility
+    precision-scale: no-numeric-compute
+    power-workflow: limited-or-offdomain
+    standards-interop: vendor-locked-or-none
+    offline-autonomy: pure-offline-clean

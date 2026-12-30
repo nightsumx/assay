@@ -15,3 +15,18 @@ capabilities:
   git-gui: false
   db-client: true
   offline-local: true
+expert:
+  summary: Apache-licensed JVM database workbench supporting 100+ JDBC engines offline, trading crisp native UX
+    for clunky Eclipse menus.
+  summaryZh: 开源全能 JVM 数据库工具，凭 JDBC 通吃百余种引擎且纯离线，但 Eclipse 界面繁琐笨重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    engine-architecture: jvm-protocol-runtime
+    scale-performance: solid-daily-scale
+    power-workflow: strong-gui-craft
+    protocol-interop: broad-open-standards
+    local-autonomy: pure-local-clean

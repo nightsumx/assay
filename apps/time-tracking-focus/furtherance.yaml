@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: true
+expert:
+  summary: Lean 40 MB GPL Rust manual and Pomodoro timer with local SQLite, CSV export, and zero telemetry; no
+    automatic window tracking.
+  summaryZh: 40MB开源Rust本地计时与番茄钟，支持SQLite和CSV且零遥测，但不做自动窗口行为采集。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tracking-engine: manual-timer
+    precision-efficiency: high-precision-native
+    workflow-automation: rich-workflow
+    interoperability: pm-and-csv-interop
+    data-sovereignty: local-zero-telemetry

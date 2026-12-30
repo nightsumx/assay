@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: true
   offline_local: true
+expert:
+  summary: Open-source Xray-core proxy GUI supporting VLESS/Trojan/Hysteria2 routing and latency checks, though
+    bulky at 375 MB on Qt.
+  summaryZh: 基于 Xray 核心的开源代理路由客户端，支持多协议与节点延迟测速，但 375 MB Qt 包体偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: netext-protocol-node
+    diagnostic-depth: realtime-metering
+    pro-workflow: solid-gui-automation
+    standards-interop: open-pcap-protocols
+    offline-privacy: local-external-probes

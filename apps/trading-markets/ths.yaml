@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: Compact 113 MB sandboxed native macOS A-share terminal connecting dozens of Chinese brokers, with
+    proprietary formulas and cloud sync.
+  summaryZh: 113MB 原生沙盒 macOS 同花顺，支持几十家A股券商委托，但指标公式封闭且偏重云端同步。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: cloud-clean

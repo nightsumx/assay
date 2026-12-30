@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Off-domain 14.1 MB cloud-linked companion app for Flic Bluetooth smart buttons requiring vendor
+    hardware and account; zero disk utility role.
+  summaryZh: 非存储类工具：14.1MB Flic蓝牙智能按钮配套软件，绑定硬件与账号，不具备任何磁盘管理能力。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    disk-io-engine: non-storage-tool
+    write-integrity: no-storage-integrity
+    power-workflow: off-domain-workflow
+    format-fs-breadth: hardware-or-offdomain
+    privacy-autonomy: network-ads-or-cloud

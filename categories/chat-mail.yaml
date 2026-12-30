@@ -1,5 +1,7 @@
 id: chat-mail
 name: Chat & Mail
+domain: Communication & Work
+deepBenchmarked: true
 tagline: Daily messaging and email clients exposed for resident RAM tax and telemetry.
 capabilities:
   - id: im-chat
@@ -20,4 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory consumed while sitting in background.
-domain: Communication & Work
+expertDimensions:
+  - id: sync-engine
+    label: Client & Sync Engine
+    shortLabel: Sync Engine
+    labelZh: 客户端引擎
+    description: Native macOS UI and direct protocol sync versus embedded browser wrappers.
+    descriptionZh: 评估原生界面与直连协议同步架构，对比内嵌浏览器壳的资源开销。
+    options:
+      - value: native-protocol
+        label: Native UI + Direct Protocol
+        shortLabel: Native Direct
+        labelZh: 原生界面直连协议引擎
+        shortLabelZh: 原生直连
+        score: 3
+      - value: hybrid-core
+        label: Heavy Native or Hybrid Core
+        shortLabel: Hybrid Core
+        labelZh: 重型原生或混合核心架构
+        shortLabelZh: 混合核心
+        score: 2
+      - value: electron-app
+        label: Dedicated Electron App Shell
+        shortLabel: Electron App
+        labelZh: Electron应用外壳
+        shortLabelZh: 浏览器壳
+        score: 1
+      - value: webview-wrapper
+        label: Multi-Tab Webview / Off-Domain
+        shortLabel: Webview Shell
+        labelZh: 多网页标签壳或非本域工具
+        shortLabelZh: 网页套壳
+        score: 0
+  - id: scale-speed
+    label: Archive Scale & Speed
+    shortLabel: Scale & Speed
+    labelZh: 海量检索性能
+    description: Full-text search speed on large histories and resident memory discipline.
+    descriptionZh: 评估十万级历史消息检索速度与多账号常驻内存体积控制。
+    options:
+      - value: fast-lean
+        label: Sub-Second Search & Lean RAM
+        shortLabel: Fast & Lean
+        labelZh: 秒级检索且低常驻开销
+        shortLabelZh: 秒搜低占用
+        score: 3
+      - value: solid-scale
+        label: Solid Archive, Moderate Overhead
+        shortLabel: Solid Scale
+        labelZh: 大归档可用但有体积开销
+        shortLabelZh: 大归档可用
+        score: 2
+      - value: heavy-sluggish
+        label: Multi-GB Bloat or Sluggish Sync
+        shortLabel: Heavy / Slow
+        labelZh: GB级体积膨胀或同步卡顿
+        shortLabelZh: 臃肿或卡顿
+        score: 1
+      - value: no-local-index
+        label: Unindexed Webviews / Off-Domain
+        shortLabel: No Local Index
+        labelZh: 无统一本地索引或非本域
+        shortLabelZh: 无本地索引
+        score: 0
+  - id: power-workflow
+    label: Triage & Shortcuts
+    shortLabel: Shortcuts
+    labelZh: 高效操控流
+    description: Keyboard-first triage, command palettes, smart filters, and scripting automation.
+    descriptionZh: 评估纯键盘分流、命令面板、智能筛选规则与脚本自动化能力。
+    options:
+      - value: keyboard-mastery
+        label: Keyboard-First + Rules/Scripting
+        shortLabel: Pro Keyboard
+        labelZh: 纯键盘流与规则脚本自动化
+        shortLabelZh: 专业键盘流
+        score: 3
+      - value: good-shortcuts
+        label: Good Shortcuts + Filters/Bots
+        shortLabel: Good Shortcuts
+        labelZh: 常用快捷键与筛选或机器人
+        shortLabelZh: 实用快捷键
+        score: 2
+      - value: basic-workflow
+        label: Mouse-Centric / Basic Filters
+        shortLabel: Basic Workflow
+        labelZh: 偏鼠标操作与基础筛选
+        shortLabelZh: 基础交互
+        score: 1
+      - value: rigid-workflow
+        label: Rigid Consumer UX / Off-Domain
+        shortLabel: Rigid / Niche
+        labelZh: 受限消费级交互或非本域
+        shortLabelZh: 受限交互
+        score: 0
+  - id: protocol-interop
+    label: Protocols & Interop
+    shortLabel: Protocols
+    labelZh: 协议开放度
+    description: Support for open federated protocols (IMAP/JMAP/Matrix/PGP) versus closed silos.
+    descriptionZh: 评估对 IMAP、JMAP、Matrix、PGP 等开放联邦协议的支持度与互通性。
+    options:
+      - value: open-federated
+        label: Open Federated (IMAP/Matrix/PGP)
+        shortLabel: Open Protocols
+        labelZh: 开放联邦协议与通用标准
+        shortLabelZh: 开放协议
+        score: 3
+      - value: bridged-api
+        label: Multi-Network Bridge / Rich API
+        shortLabel: Bridge / API
+        labelZh: 多网桥接或丰富开放接口
+        shortLabelZh: 桥接/接口
+        score: 2
+      - value: provider-bound
+        label: Single-Provider API Only
+        shortLabel: Provider-Bound
+        labelZh: 仅限单一云服务商接口
+        shortLabelZh: 绑定单服务
+        score: 1
+      - value: closed-silo
+        label: Closed Silo, No Interop
+        shortLabel: Closed Silo
+        labelZh: 封闭网络孤岛无互通能力
+        shortLabelZh: 封闭孤岛
+        score: 0
+  - id: privacy-ownership
+    label: Privacy & Data Control
+    shortLabel: Data Control
+    labelZh: 隐私与主权
+    description: Local-first portable storage, E2EE/zero telemetry, and freedom from vendor walls.
+    descriptionZh: 评估本地可迁移存储、端到端加密、无遥测及免厂商账号绑定程度。
+    options:
+      - value: sovereign-e2ee
+        label: Local Open Files or Audited E2EE
+        shortLabel: High Control
+        labelZh: 本地开放存储或开源端到端
+        shortLabelZh: 高隐私主权
+        score: 3
+      - value: partial-privacy
+        label: Local Cache / E2EE w/ Caveats
+        shortLabel: Partial Priv.
+        labelZh: 本地缓存或有条件端到端
+        shortLabelZh: 中等隐私
+        score: 2
+      - value: cloud-exportable
+        label: Cloud-First, Account Required
+        shortLabel: Cloud + Acct
+        labelZh: 云端优先需账号但可迁移
+        shortLabelZh: 云端可迁
+        score: 1
+      - value: locked-opaque-silo
+        label: Locked Silo, No E2EE or Exit
+        shortLabel: Locked Silo
+        labelZh: 封闭锁死且无端到端与导出
+        shortLabelZh: 锁死无加密
+        score: 0

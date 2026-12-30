@@ -13,3 +13,18 @@ capabilities:
   timeline_sync: true
   no_algo: true
   keyboard_nav: true
+expert:
+  summary: Miscategorized 13.2 MB Swift GPL-3.0 runner that sideloads iOS .ipa apps with keymapping on Apple
+    Silicon, not a social client.
+  summaryZh: 归类错位：实为 13.2 MB Apple Silicon 原生 iOS .ipa 侧载运行器，与社交客户端无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    client-engine: non-social-runtime
+    feed-throughput: no-social-feed
+    power-workflow: no-social-workflow
+    protocol-openness: unrelated-domain
+    data-sovereignty: locked-or-off-domain

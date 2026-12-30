@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: true
+expert:
+  summary: Fast MPL-2.0 Qt local Markdown notes app with SQLite storage and zero tracking, but off-domain here
+    with no real project or Kanban engine.
+  summaryZh: 开源 Qt 本地 Markdown 笔记软件，零追踪且离线可控，但并非真正的项目排期或看板工具。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    scheduling-engine: non-scheduler
+    scale-responsiveness: no-project-scale
+    power-workflow: basic-shortcuts
+    interoperability: limited-connectors
+    data-ownership: local-first-autonomous

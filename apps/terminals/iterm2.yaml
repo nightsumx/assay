@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: 273 MB GPL Metal macOS classic with unmatched triggers, tmux -CC, Sixel/iTerm2 images, and Python
+    API, heavier than Rust/Zig peers.
+  summaryZh: 273 MB 老牌 Metal 终端，触发器、tmux -CC 与 Python API 极强，体积与延迟略重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: fast-with-overhead
+    workflow-power: programmable-power
+    protocol-standards: full-modern-vt
+    local-autonomy: plain-zero-tel

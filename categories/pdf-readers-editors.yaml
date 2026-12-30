@@ -1,6 +1,7 @@
 id: pdf-readers-editors
 name: PDF Readers & Editors
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Fast PDF viewers, annotators, form fillers, and page editors.
 capabilities:
   - id: fast_render
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to render page 1 of 500p PDF
+expertDimensions:
+  - id: pdf-engine
+    label: PDF Engine
+    shortLabel: Engine
+    labelZh: 渲染内核
+    description: Underlying PDF rendering, parsing, and object manipulation architecture.
+    descriptionZh: 底层 PDF 解析、渲染与文档对象处理引擎架构。
+    options:
+      - value: custom-native
+        label: Custom native PDF engine
+        shortLabel: Custom Native
+        labelZh: 自研原生 PDF 引擎
+        shortLabelZh: 自研原生
+        score: 3
+      - value: apple-pdfkit
+        label: Apple Quartz / PDFKit native
+        shortLabel: PDFKit Native
+        labelZh: 系统PDFKit原生
+        shortLabelZh: 系统内核
+        score: 2
+      - value: jvm-qt-pipeline
+        label: Cross-platform JVM / Qt stack
+        shortLabel: JVM/Qt Stack
+        labelZh: 跨平台JVM或Qt引擎
+        shortLabelZh: JVM/Qt
+        score: 1
+      - value: narrow-shim
+        label: Narrow wrapper or capture shim
+        shortLabel: Narrow Shim
+        labelZh: 单一任务封装或采集驱动
+        shortLabelZh: 单一封装
+        score: 0
+  - id: fidelity-depth
+    label: Edit & OCR Fidelity
+    shortLabel: Edit Depth
+    labelZh: 编辑与保真
+    description: Depth of in-place text/object editing, OCR accuracy, forms, and large-PDF fidelity.
+    descriptionZh: 正文与矢量原地编辑、OCR 精度、表单签章及超大文档保真能力。
+    options:
+      - value: full-pro-edit
+        label: Full text, OCR, forms & redact
+        shortLabel: Full Pro Edit
+        labelZh: 全文编辑、OCR与表单
+        shortLabelZh: 全能专业
+        score: 3
+      - value: view-annotate-org
+        label: Solid viewer, markup & pages
+        shortLabel: View & Markup
+        labelZh: 高保真阅读批注与页管理
+        shortLabelZh: 阅读批注
+        score: 2
+      - value: single-domain
+        label: Focused single-task processor
+        shortLabel: Single-Domain
+        labelZh: 单一专精处理工具
+        shortLabelZh: 单点专精
+        score: 1
+      - value: minimal-util
+        label: Basic print, impose or scan
+        shortLabel: Basic Utility
+        labelZh: 仅打印拼版或基础合并
+        shortLabelZh: 基础工具
+        score: 0
+  - id: batch-automation
+    label: Batch & Automation
+    shortLabel: Automation
+    labelZh: 批处理自动化
+    description: Batch throughput, watch folders, CLI/API/script support, and daily UI friction.
+    descriptionZh: 批量处理、监视文件夹、CLI/API/脚本自动化及日常交互流畅度。
+    options:
+      - value: scriptable-batch
+        label: CLI/API, scripts or hot folders
+        shortLabel: CLI/Auto/Batch
+        labelZh: API/脚本或热文件夹批量
+        shortLabelZh: 脚本批处理
+        score: 3
+      - value: fast-gui-batch
+        label: Fast UI or solid GUI batching
+        shortLabel: Fast GUI/Batch
+        labelZh: 高效交互或图形化批处理
+        shortLabelZh: 高效批处理
+        score: 2
+      - value: gui-manual
+        label: Manual GUI, minimal automation
+        shortLabel: Manual GUI
+        labelZh: 手动图形界面自动化弱
+        shortLabelZh: 手动界面
+        score: 1
+      - value: upsell-friction
+        label: Heavy paywall & AI upsell UI
+        shortLabel: Upsell Heavy
+        labelZh: 弹窗推销与订阅门槛重
+        shortLabelZh: 推销繁琐
+        score: 0
+  - id: standards-interop
+    label: Standards & Interop
+    shortLabel: Standards
+    labelZh: 标准与兼容
+    description: Adherence to ISO PDF specs, PDF/A archival, AcroForms/XFA, and lossless interop.
+    descriptionZh: 对 ISO PDF 规范、PDF/A 归档、表单签章及跨软件无损互通的支持度。
+    options:
+      - value: iso-full-spec
+        label: ISO PDF, PDF/A, forms & certs
+        shortLabel: Full ISO Spec
+        labelZh: 完整ISO标准表单与签章
+        shortLabelZh: 全标准兼容
+        score: 3
+      - value: standard-pdf
+        label: Standard PDF & lossless markup
+        shortLabel: Standard PDF
+        labelZh: 标准PDF与无损批注互通
+        shortLabelZh: 标准互通
+        score: 2
+      - value: narrow-io
+        label: Limited format or subset I/O
+        shortLabel: Subset I/O
+        labelZh: 仅支持局部格式或子集输出
+        shortLabelZh: 子集兼容
+        score: 1
+      - value: read-only-io
+        label: Read-only wrapper, no PDF edit
+        shortLabel: Read-Only IO
+        labelZh: 仅解析问答不写回标准PDF
+        shortLabelZh: 只读不写回
+        score: 0
+  - id: privacy-autonomy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Pure local execution, zero telemetry SDKs, and freedom from account or cloud walls.
+    descriptionZh: 纯本地离线执行、零遥测 SDK 以及免账号/无云端强绑定的数据主权。
+    options:
+      - value: airgap-clean
+        label: 100% local, zero telemetry
+        shortLabel: Airgap Clean
+        labelZh: 纯本地离线且零遥测
+        shortLabelZh: 零遥测离线
+        score: 3
+      - value: local-light-tel
+        label: Local files, single tracker
+        shortLabel: Light Tracker
+        labelZh: 本地处理含单个遥测SDK
+        shortLabelZh: 轻量遥测
+        score: 2
+      - value: multi-tel-cloud
+        label: Multi-tracker or cloud AI send
+        shortLabel: Track/CloudAI
+        labelZh: 多遥测SDK或云端AI发送
+        shortLabelZh: 遥测/云AI
+        score: 1
+      - value: account-tracked
+        label: Telemetry + account/cloud wall
+        shortLabel: Account+Track
+        labelZh: 含遥测且强绑定账号云
+        shortLabelZh: 账号+遥测
+        score: 0

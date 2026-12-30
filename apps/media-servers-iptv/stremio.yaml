@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: true
   local_lan: true
+expert:
+  summary: 259MB Rust+libmpv streaming aggregator with open HTTP addons, 4K HDR playback, and zero telemetry,
+    though sync relies on Stremio cloud.
+  summaryZh: 259MB原生Rust+libmpv流媒体聚合器，开放HTTP插件生态与4K HDR直播极强，但跨端同步依赖官方云。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: hw-ffmpeg-mpv
+    playback-fidelity: remux-hdr-hw
+    theater-workflow: capable-daily-ui
+    protocol-interop: open-multi-protocol
+    local-sovereignty: telemetry-or-soft-cloud

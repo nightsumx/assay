@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: Official PostgreSQL admin suite wrapping a Python web server in 556 MB Electron; deep DBA coverage
+    with sluggish web-form UX.
+  summaryZh: PostgreSQL 官方管理套件，556 MB Electron 套 Python 后端，功能全但交互迟钝。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: basic-buffer
+    sql-workflow: solid-workbench
+    engine-breadth: single-specialist
+    local-autonomy: pure-local

@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: Lightweight 31 MB native ARK streamer routing per-app Mac audio to AirPlay, Bluetooth, and Chromecast
+    speakers with 10-band EQ.
+  summaryZh: 轻量 31 MB 原生 ARK 串流工具，支持按应用推送至 AirPlay/蓝牙音箱并带 10 段 EQ。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: user-space-per-app
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: menubar-presets
+    audio-interop: standard-device-eq
+    offline-privacy: offline-open-clean

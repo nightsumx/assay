@@ -13,3 +13,18 @@ capabilities:
   screen_share: true
   noise_cancel: true
   no_daemon: true
+expert:
+  summary: Legacy Apache-2.0 JVM softphone supporting open SIP, XMPP, and ZRTP without vendor lock-in, but dated
+    UI and media stack.
+  summaryZh: 开源JVM多协议SIP/XMPP软电话，支持ZRTP加密且零厂商锁定，但界面与音视频栈已明显老化。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    media-pipeline: native-audio-cap
+    av-fidelity-load: heavy-or-basic
+    meeting-workflow: dated-friction
+    protocol-interop: open-standards
+    privacy-autonomy: local-selfhost

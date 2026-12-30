@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Native 117.4 MB C++/Qt OpenGL comic reader and SQLite library manager with ComicVine metadata and
+    streaming server, scoped to comics.
+  summaryZh: 117.4 MB 原生 C++/Qt OpenGL 漫画阅读与书库套件，含 ComicVine 刮削与局域网推流，专注漫画。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: native-standards-engine
+    scale-fidelity: high-scale-accurate
+    power-workflow: pro-library-automation
+    format-interop: broad-open-ecosystem
+    data-ownership: local-zero-telemetry

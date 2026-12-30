@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Local-first Go/Tauri K8s IDE pairing resource canvas, PromQL/Grype, and BYOK/Ollama AI triage; very
+    early community maturity.
+  summaryZh: 本地优先的 Go/Tauri K8s IDE，集成拓扑、PromQL 与本地 Ollama 排障，但社区尚处极早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: native-vz-or-compiled
+    resource-scale: solid-medium-load
+    operator-workflow: solid-focused-workflow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: oss-local-clean

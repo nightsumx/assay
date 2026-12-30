@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: false
   no_logs: false
+expert:
+  summary: Lightweight 25.5 MB native free VPN funded by Bright Data web-indexing proxy monetization; no BYO
+    configs or privacy audits.
+  summaryZh: 25.5 MB 轻量原生免费 VPN，以共享设备流量换取 Bright Data 代理变现，无隐私审计。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    tunnel-engine: p2p-proxy-or-admin
+    perf-footprint: bloated-or-proxy-lag
+    power-workflow: minimal-or-nonclient
+    open-standards: p2p-proxy-network
+    privacy-autonomy: proxy-peer-risk

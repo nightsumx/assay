@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Fast Rust-cored offline API client by Insomnia's creator with REST/gRPC/GraphQL/WS, YAML Git sync,
+    plugins, and zero telemetry; no MITM proxy.
+  summaryZh: Insomnia 原作者打造的 Rust 内核离线多协议客户端，支持 YAML 目录同步 Git 与零遥测，仅缺 MITM 抓包。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: native-net-core
+    traffic-scale: high-throughput-lean
+    debug-workflow: solid-script-workflow
+    protocol-interop: multi-proto-open-std
+    local-autonomy: git-plain-zero-tel

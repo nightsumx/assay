@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Community MIT fork of OpenLens delivering full multi-cluster K8s IDE workflows without Lens ID login;
+    heavy 586 MB Electron app.
+  summaryZh: 社区 MIT 开源的 OpenLens 续作，免登录完整 K8s IDE 体验，但 586 MB Electron 较吃内存。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: solid-medium-load
+    operator-workflow: full-pro-workflow
+    standards-ecosystem: open-standards-extensible
+    autonomy-privacy: oss-local-clean

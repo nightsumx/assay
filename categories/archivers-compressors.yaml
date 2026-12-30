@@ -1,6 +1,7 @@
 id: archivers-compressors
 name: Archivers & Zip
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Archive extractors, ZIP/7z/RAR compressors, and archive browsers.
 capabilities:
   - id: extract_all
@@ -21,3 +22,159 @@ metrics:
     unit: MB/s
     direction: higher-is-better
     description: Sequential extraction speed on 1 GB archive
+expertDimensions:
+  - id: codec-engine
+    label: Codec Engine
+    shortLabel: Engine
+    labelZh: 压缩内核
+    description: Underlying native compression, extraction, and archive-parsing engine architecture.
+    descriptionZh: 底层原生压缩解压与归档解析引擎架构。
+    options:
+      - value: native-multi-codec
+        label: Native multi-codec engine
+        shortLabel: Native multi
+        labelZh: 原生多编码器内核
+        shortLabelZh: 原生多引擎
+        score: 3
+      - value: native-scoped
+        label: Native scoped/extract engine
+        shortLabel: Native scoped
+        labelZh: 原生专用或基础内核
+        shortLabelZh: 原生专用
+        score: 2
+      - value: web-runtime-wrapped
+        label: Web-wrapped or helper shim
+        shortLabel: Web / shim
+        labelZh: 重型前端壳或辅助桥接
+        shortLabelZh: 重壳/桥接
+        score: 1
+      - value: non-archiver
+        label: No archive engine (off-domain)
+        shortLabel: Off-domain
+        labelZh: 无归档引擎（偏离领域）
+        shortLabelZh: 非归档工具
+        score: 0
+  - id: scale-throughput
+    label: Scale & Throughput
+    shortLabel: Throughput
+    labelZh: 大包吞吐
+    description: Multi-threaded large-archive throughput, streaming memory discipline, split volumes, and AES-256.
+    descriptionZh: 多核大包压缩解压吞吐、流式内存控制、分卷与 AES-256 加密能力。
+    options:
+      - value: multicore-aes-split
+        label: Multi-core, split & AES-256
+        shortLabel: Multi+AES
+        labelZh: 多核大包分卷与AES
+        shortLabelZh: 多核高吞吐
+        score: 3
+      - value: solid-streaming
+        label: Solid streaming or AES support
+        shortLabel: Solid scale
+        labelZh: 稳健大包流式或加密
+        shortLabelZh: 稳健流式
+        score: 2
+      - value: basic-or-heavy
+        label: Basic limits or high overhead
+        shortLabel: Limited/heavy
+        labelZh: 功能受限或高内存开销
+        shortLabelZh: 受限/高开销
+        score: 1
+      - value: no-archive-scale
+        label: Not applicable to archives
+        shortLabel: N/A
+        labelZh: 无归档处理吞吐能力
+        shortLabelZh: 不适用
+        score: 0
+  - id: workflow-ergonomics
+    label: Workflow & CLI
+    shortLabel: Workflow
+    labelZh: 效率与CLI
+    description: Interactive archive browsing, Quick Look, Finder actions, batch presets, and CLI/script automation.
+    descriptionZh: 免解压预览、Quick Look、访达集成、批量预设与 CLI/脚本自动化。
+    options:
+      - value: browse-ql-cli
+        label: Browse, Quick Look & CLI
+        shortLabel: Browse+CLI
+        labelZh: 免解压预览与CLI自动化
+        shortLabelZh: 预览+CLI
+        score: 3
+      - value: cli-or-browse
+        label: Interactive browse or CLI batch
+        shortLabel: Browse / CLI
+        labelZh: 支持交互预览或CLI批处理
+        shortLabelZh: 预览或CLI
+        score: 2
+      - value: basic-gui-only
+        label: Extract-only or basic drag-drop
+        shortLabel: Basic GUI
+        labelZh: 仅基础拖放、解压或辅助
+        shortLabelZh: 基础交互
+        score: 1
+      - value: no-archive-workflow
+        label: Unrelated non-archive workflow
+        shortLabel: Off-domain
+        labelZh: 非归档工作流（偏离领域）
+        shortLabelZh: 非本领域
+        score: 0
+  - id: format-standards
+    label: Formats & Standards
+    shortLabel: Formats
+    labelZh: 格式兼容
+    description: Breadth of modern (ZSTD/7z/Brotli) and legacy (RAR/TAR/DMG/PKG) archive format read/write support.
+    descriptionZh: 对现代格式（ZSTD/7z/Brotli）与传统归档格式（RAR/TAR/DMG/PKG）的读写兼容广度。
+    options:
+      - value: full-modern-rw
+        label: 30+ formats incl. ZSTD/7z/RAR
+        shortLabel: Full modern
+        labelZh: 含ZSTD/7z全格式读写
+        shortLabelZh: 全格式读写
+        score: 3
+      - value: common-or-read-only
+        label: Mainstream R/W or broad extract
+        shortLabel: Broad/common
+        labelZh: 主流读写或广泛只读解压
+        shortLabelZh: 主流/广解压
+        score: 2
+      - value: single-container
+        label: Single container (DMG/PKG/img)
+        shortLabel: Single format
+        labelZh: 仅限DMG/PKG或图片格式
+        shortLabelZh: 单一容器
+        score: 1
+      - value: no-archive-formats
+        label: No standard archive formats
+        shortLabel: None
+        labelZh: 不支持通用归档压缩格式
+        shortLabelZh: 无归档格式
+        score: 0
+  - id: offline-privacy
+    label: Privacy & Autonomy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Offline execution, zero telemetry SDKs, source auditability, and freedom from vendor accounts.
+    descriptionZh: 纯离线运行、零遥测 SDK、源码可审计性与无账号绑定程度。
+    options:
+      - value: oss-zero-telemetry
+        label: OSS, offline, zero telemetry
+        shortLabel: OSS clean
+        labelZh: 开源纯离线且零遥测SDK
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-zero-telemetry
+        label: Closed-source, offline, no SDK
+        shortLabel: Offline clean
+        labelZh: 闭源纯离线且零遥测SDK
+        shortLabelZh: 闭源零遥测
+        score: 2
+      - value: telemetry-sdk
+        label: Offline with telemetry SDKs
+        shortLabel: Has telemetry
+        labelZh: 本地运行但含第三方遥测
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: account-gated
+        label: Account-gated / vendor-coupled
+        shortLabel: Account lock
+        labelZh: 强依赖厂商账号或云端库
+        shortLabelZh: 账号绑定
+        score: 0

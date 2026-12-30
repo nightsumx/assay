@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: false
+expert:
+  summary: Tiny 14.1 MB offline NCH flowchart utility with basic SVG/PDF export, held back by proprietary .ccd
+    files and dated UI.
+  summaryZh: 仅 14.1 MB 的离线基础流程图工具，支持基础导出，但 .ccd 格式专有且交互陈旧。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: freeform-whiteboard
+    scale-fluidity: small-board-lag
+    power-workflow: mouse-heavy-basic
+    format-interop: walled-raster-pdf
+    offline-ownership: offline-closed-nudge

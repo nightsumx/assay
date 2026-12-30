@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Off-domain 1.8 MB sandboxed Swift CI/CD build status menu bar monitor with zero telemetry; not a
+    display management tool.
+  summaryZh: 非显示工具：1.8MB原生沙盒CI构建状态菜单栏监控器，零遥测但无任何显示器控制功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: non-display-scope
+    display-footprint: lean-native-daemon
+    workflow-automation: manual-gui-only
+    hardware-standards: no-display-interop
+    offline-privacy: oss-zero-telemetry

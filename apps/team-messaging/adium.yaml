@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: false
   low_ram: false
+expert:
+  summary: Lean 57 MB native Cocoa libpurple client with local XML logs and OTR, but long-stalled without OMEMO
+    or modern threading.
+  summaryZh: 57MB 原生 Cocoa 多协议老牌客户端，本地 XML 日志零锁定，但长期停更缺现代加密与话题串。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: tls-team-chat
+    client-scale: heavy-or-limited
+    workflow-craft: basic-mobile-port
+    open-protocol: open-federated
+    data-autonomy: local-sovereign

@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Massive 919 MB Chromium-CEF theological research suite with deep lexical indexing, locked behind
+    mandatory accounts and DRM books.
+  summaryZh: 919 MB 重型 Chromium 圣经与神学研究套件，词典索引深厚，但强账号登录且书库完全 DRM 锁死。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: walled-garden
+    local-autonomy: cloud-account-locked

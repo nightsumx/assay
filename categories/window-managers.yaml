@@ -1,5 +1,7 @@
 id: window-managers
 name: Window & System Utils
+domain: Capture & Desktop
+deepBenchmarked: true
 tagline: Background macOS window managers, menu bar utilities, and system monitors.
 capabilities:
   - id: window-snap
@@ -20,4 +22,147 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Resident background memory tax.
-domain: Capture & Desktop
+expertDimensions:
+  - id: system-api-depth
+    label: macOS System Engine
+    shortLabel: System API
+    labelZh: 底层系统引擎
+    description: Depth of macOS subsystem hooks (SMC/DDC/display pipeline/auto-tiling vs AX snapping or file scanners).
+    descriptionZh: 接入 macOS 底层子系统（SMC/DDC/显示管线/自动平铺/AX）的深度与技术壁垒。
+    options:
+      - value: deep-subsystem-api
+        label: Deep Subsystem / Hardware API
+        shortLabel: Deep Sys/HW
+        labelZh: 深度硬件与底层子系统接入
+        shortLabelZh: 底层硬件级
+        score: 3
+      - value: ax-cgs-window-api
+        label: Rich AX / Window / Bar API
+        shortLabel: Rich AX/Bar
+        labelZh: 成熟AX窗口与菜单栏控制
+        shortLabelZh: 成熟AX层
+        score: 2
+      - value: basic-ui-file-hook
+        label: Basic Snap / Spacer / Scanner
+        shortLabel: Basic Hook
+        labelZh: 基础吸附、占位或文件扫描
+        shortLabelZh: 基础界面层
+        score: 1
+  - id: daemon-efficiency
+    label: Daemon Efficiency
+    shortLabel: Efficiency
+    labelZh: 性能与轻量化
+    description: Measured bundle discipline, idle daemon overhead, and multi-display or notch reliability.
+    descriptionZh: 实测包体积控制、后台常驻资源开销及多屏/刘海屏下的运行稳健度。
+    options:
+      - value: ultra-lean-solid
+        label: Ultra-Lean & Multi-Display Solid
+        shortLabel: Lean & Solid
+        labelZh: 极致轻巧且多屏稳健
+        shortLabelZh: 轻巧稳健
+        score: 3
+      - value: moderate-capable
+        label: Moderate Footprint & Steady
+        shortLabel: Moderate
+        labelZh: 中等体量且运行稳健
+        shortLabelZh: 中等稳健
+        score: 2
+      - value: heavy-or-quirky
+        label: Heavy (>80 MB) or Notch Quirks
+        shortLabel: Heavy/Quirky
+        labelZh: 体量偏重或刘海屏适配短板
+        shortLabelZh: 偏重/有瑕疵
+        score: 1
+      - value: monolithic-bloat
+        label: Monolithic (>200 MB) Footprint
+        shortLabel: Heavy >200MB
+        labelZh: 巨型单体常驻(>200MB)
+        shortLabelZh: 臃肿常驻
+        score: 0
+  - id: power-ergonomics
+    label: Power-User Ergonomics
+    shortLabel: Workflow
+    labelZh: 操控与自动化
+    description: Keyboard/gesture craft, custom rules or layouts, and CLI, AppleScript, or Shortcuts automation.
+    descriptionZh: 键盘/手势操控效率、自定义布局规则以及 CLI/脚本/快捷指令自动化能力。
+    options:
+      - value: scriptable-pro
+        label: Programmable / CLI / Rules
+        shortLabel: Scriptable
+        labelZh: 支持CLI、脚本与可编程规则
+        shortLabelZh: 可编程CLI
+        score: 3
+      - value: rich-customizable
+        label: Rich Hotkeys / Custom Actions
+        shortLabel: Rich Controls
+        labelZh: 丰富快捷键与自定义规则
+        shortLabelZh: 丰富自定义
+        score: 2
+      - value: simple-presets
+        label: Basic Presets / Single Flow
+        shortLabel: Basic Presets
+        labelZh: 基础预设与单一交互流
+        shortLabelZh: 基础预设
+        score: 1
+      - value: minimal-toggle
+        label: Single Toggle / Minimal UI
+        shortLabel: Single Toggle
+        labelZh: 单一开关与极简界面
+        shortLabelZh: 单一开关
+        score: 0
+  - id: config-interop
+    label: Config & Interop
+    shortLabel: Interop
+    labelZh: 配置与生态
+    description: Dotfile/JSON config portability, open hardware or CLI protocols, and macOS automation interop.
+    descriptionZh: 配置文件可迁移性（JSON/Dotfiles）、开放硬件协议（DDC）及系统生态联动能力。
+    options:
+      - value: portable-open-eco
+        label: Dotfiles / CLI / Open Protocols
+        shortLabel: Open & CLI
+        labelZh: 支持CLI导出与开放协议
+        shortLabelZh: 开放可迁移
+        score: 3
+      - value: standard-plist-export
+        label: Standard Export / Hardware Spec
+        shortLabel: Std Export
+        labelZh: 标准配置导出或硬件协议
+        shortLabelZh: 标准导出
+        score: 2
+      - value: gui-plist-only
+        label: GUI Preferences Only
+        shortLabel: GUI Only
+        labelZh: 仅图形界面与本地偏好
+        shortLabelZh: 仅界面配置
+        score: 1
+  - id: privacy-auditability
+    label: Privacy & Auditability
+    shortLabel: Privacy
+    labelZh: 隐私与审计
+    description: Source auditability, measured static telemetry SDKs, offline autonomy, and high-privilege trust.
+    descriptionZh: 开源可审计性、实测遥测 SDK 残留、纯离线自治及高权限信任度。
+    options:
+      - value: oss-zero-telemetry
+        label: Open Source & Zero Telemetry
+        shortLabel: OSS Zero-Tel
+        labelZh: 开源可审计且零遥测SDK
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-zero-telemetry
+        label: Closed Binary, Zero Telemetry
+        shortLabel: Closed Clean
+        labelZh: 闭源离线但零遥测SDK
+        shortLabelZh: 闭源零遥测
+        score: 2
+      - value: telemetry-sdk-present
+        label: Ships Crash/Telemetry SDK
+        shortLabel: Has Tel SDK
+        labelZh: 内置崩溃或遥测SDK
+        shortLabelZh: 含遥测SDK
+        score: 1
+      - value: trust-ownership-risk
+        label: Closed + High-Priv Trust Risk
+        shortLabel: Trust Risk
+        labelZh: 闭源高权限且存易主风险
+        shortLabelZh: 信任风险
+        score: 0

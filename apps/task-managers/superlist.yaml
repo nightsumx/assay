@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: VC-backed 236.9 MB Flutter collaborative doc-and-list app bundling Sentry; polished team aesthetics
+    but cloud-locked with weak data exit.
+  summaryZh: VC 驱动的 236.9 MB Flutter 协作清单应用，含 Sentry，界面精致但强云端绑定且导出迁移受限。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    data-model: native-list-model
+    scale-footprint: constrained-scale
+    keyboard-workflow: basic-capture-ui
+    interoperability: siloed-integrations
+    ownership-privacy: cloud-locked-walled

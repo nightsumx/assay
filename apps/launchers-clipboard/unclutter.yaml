@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 39.8 MB zero-telemetry sandboxed top-edge drawer uniting plain-file notes, file shelf, and clipboard;
+    pointer-centric workflow.
+  summaryZh: 39.8 MB 零遥测沙盒顶部抽屉，融合纯文本笔记、暂存区与剪贴板，偏触控板/鼠标流。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: rich-ui-native
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: pointer-or-menu
+    extensibility: basic-hooks-rules
+    privacy-autonomy: zero-tel-open-local

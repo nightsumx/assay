@@ -13,3 +13,18 @@ capabilities:
   apfs_ntfs: true
   smart_health: false
   offline_local: true
+expert:
+  summary: Tiny 1.3 MB native hdiutil wrapper that silently mounts .dmg/.iso images instantly by skipping
+    checksum verification, EULAs, and animations.
+  summaryZh: 1.3MB极致轻量原生hdiutil封装，跳过校验与协议弹窗秒挂DMG/ISO，以牺牲完整性校验换极速。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    disk-io-engine: mount-or-image-engine
+    write-integrity: unverified-or-risky
+    power-workflow: pro-scriptable-fast
+    format-fs-breadth: focused-open-format
+    privacy-autonomy: closed-local-clean

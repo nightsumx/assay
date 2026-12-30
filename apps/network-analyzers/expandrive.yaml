@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: 50 MB native sandboxed network filesystem mounter for SFTP, SMB, WebDAV, and S3 in Finder; storage
+    connector, not a packet analyzer.
+  summaryZh: 50 MB 原生沙盒网络磁盘挂载工具，支持 SFTP/SMB/S3 映射至访达，属存储工具而非诊断器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: netext-protocol-node
+    diagnostic-depth: basic-status
+    pro-workflow: solid-gui-automation
+    standards-interop: standard-exports-mounts
+    offline-privacy: local-external-probes

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: Off-domain 2.3 MB sandboxed MIT menu-bar widget showing GitHub contribution streaks, unrelated to
+    webcams or live broadcasting.
+  summaryZh: 跨类误入的 2.3 MB 沙盒 MIT 菜单栏 GitHub 绿格子小组件，与流媒体无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: local-telemetry-or-cloud

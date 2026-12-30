@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: false
   offline_local: true
+expert:
+  summary: 6.7 MB minimalist icon hider with zero telemetry, but its legacy divider hack struggles with MacBook
+    notches and gates hotkeys to Pro.
+  summaryZh: 6.7 MB 极简菜单栏隐藏工具，零遥测但传统分隔符方案刘海适配吃力，热键与自动隐藏需付费。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    os-architecture: native-hook-webview
+    resident-footprint: micro-agent
+    workflow-control: mouse-configurable
+    ecosystem-interop: narrow-scope
+    privacy-autonomy: local-zero-telemetry

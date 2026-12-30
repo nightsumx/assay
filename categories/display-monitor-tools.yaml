@@ -1,6 +1,7 @@
 id: display-monitor-tools
 name: Displays & Wallpapers
 domain: Capture & Desktop
+deepBenchmarked: true
 tagline: External display brightness, HiDPI scaling, color temperature, and wallpapers.
 capabilities:
   - id: ddc_control
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: Idle GPU utilization
+expertDimensions:
+  - id: display-pipeline
+    label: Display Engine
+    shortLabel: Engine
+    labelZh: 显示控制内核
+    description: How deeply the tool interfaces with macOS display hardware, CoreDisplay, DDC/CI, or GPU rendering.
+    descriptionZh: 工具调用 macOS 显示硬件、DDC/CI、虚拟屏或 GPU 渲染管线的深度。
+    options:
+      - value: hardware-ddc-hidpi
+        label: Hardware DDC / HiDPI / Virtual
+        shortLabel: DDC / HiDPI
+        labelZh: 硬件DDC与虚拟屏内核
+        shortLabelZh: 硬件直控
+        score: 3
+      - value: gpu-video-overlay
+        label: Native GPU / Color / Video
+        shortLabel: GPU / Color
+        labelZh: 原生GPU色彩视频管线
+        shortLabelZh: 原生渲染
+        score: 2
+      - value: system-toggle-hook
+        label: OS Event / System Hook
+        shortLabel: OS Hook
+        labelZh: 外观合盖指针事件钩子
+        shortLabelZh: 系统钩子
+        score: 1
+      - value: non-display-scope
+        label: Outside Display Domain
+        shortLabel: Off-Domain
+        labelZh: 非显示硬件与桌面渲染工具
+        shortLabelZh: 非显示类
+        score: 0
+  - id: display-footprint
+    label: Fidelity & Footprint
+    shortLabel: Footprint
+    labelZh: 性能与开销
+    description: Runtime efficiency, multi-display fidelity, and memory discipline for an always-on utility.
+    descriptionZh: 常驻显示工具的多屏保真度、响应延迟与体积内存纪律。
+    options:
+      - value: lean-native-daemon
+        label: Lean Native (<25 MB Daemon)
+        shortLabel: Lean Native
+        labelZh: 轻量原生常驻(<25MB)
+        shortLabelZh: 轻量原生
+        score: 3
+      - value: moderate-native
+        label: Moderate Native / Qt (25-80 MB)
+        shortLabel: Mid Native/Qt
+        labelZh: 中等体积原生或Qt/Tauri
+        shortLabelZh: 中等体积
+        score: 2
+      - value: heavy-gpu-or-runtime
+        label: Heavy Media or Medium Runtime
+        shortLabel: Heavy Media
+        labelZh: 持续视频解码或中型跨端
+        shortLabelZh: 较高开销
+        score: 1
+      - value: bloated-electron
+        label: Bloated Web Runtime (>300 MB)
+        shortLabel: Electron >300M
+        labelZh: 重型跨端套壳(>300M)
+        shortLabelZh: 重型套壳
+        score: 0
+  - id: workflow-automation
+    label: Profiles & Automation
+    shortLabel: Automation
+    labelZh: 预设与自动化
+    description: Support for display presets, CLI/AppleScript/Shortcuts automation, and per-app rules.
+    descriptionZh: 对多屏预设方案、CLI/Shortcuts/AppleScript 自动化及按应用联动规则的支持。
+    options:
+      - value: cli-presets-rules
+        label: Presets + CLI / Script / Rules
+        shortLabel: CLI & Presets
+        labelZh: 预设方案与脚本自动化
+        shortLabelZh: 脚本+预设
+        score: 3
+      - value: hotkeys-and-triggers
+        label: Rules / Hotkeys / Smart Triggers
+        shortLabel: Smart Rules
+        labelZh: 快捷键、定时或智能触发
+        shortLabelZh: 智能触发
+        score: 2
+      - value: manual-gui-only
+        label: Manual GUI / Single Toggle
+        shortLabel: Manual GUI
+        labelZh: 纯手动界面或单一开关
+        shortLabelZh: 手动操作
+        score: 1
+      - value: web-cloud-console
+        label: Cloud Console / No Display Flow
+        shortLabel: Cloud Only
+        labelZh: 云端控制台，无显示工作流
+        shortLabelZh: 云端控制台
+        score: 0
+  - id: hardware-standards
+    label: Display Standards
+    shortLabel: Standards
+    labelZh: 硬件与标准
+    description: Adherence to open display standards (DDC/CI, EDID, ICC, HDR) and broad monitor hardware compatibility.
+    descriptionZh: 对 DDC/CI、EDID、ICC、HDR 等开放显示标准及多品牌显示器的兼容广度。
+    options:
+      - value: open-display-standards
+        label: Open VESA / DDC / EDID Support
+        shortLabel: VESA / DDC
+        labelZh: 开放VESA/DDC标准
+        shortLabelZh: 开放标准
+        score: 3
+      - value: macos-media-apis
+        label: Standard macOS / Media Formats
+        shortLabel: macOS APIs
+        labelZh: 标准macOS与通用媒体格式
+        shortLabelZh: 系统标准
+        score: 2
+      - value: vendor-or-narrow-hw
+        label: Vendor Hardware or Narrow Scope
+        shortLabel: Narrow HW
+        labelZh: 限定特定硬件或单一机型
+        shortLabelZh: 硬件受限
+        score: 1
+      - value: no-display-interop
+        label: No Display Standards Support
+        shortLabel: None
+        labelZh: 无显示协议或显示器兼容
+        shortLabelZh: 无显示标准
+        score: 0
+  - id: offline-privacy
+    label: Offline & Telemetry
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Pure local offline execution, telemetry SDK hygiene, and freedom from cloud accounts.
+    descriptionZh: 纯本地离线运行能力、零遥测 SDK 洁净度及免账号依赖程度。
+    options:
+      - value: oss-zero-telemetry
+        label: OSS + Offline + Zero Telemetry
+        shortLabel: OSS Clean
+        labelZh: 开源纯离线且零遥测
+        shortLabelZh: 开源零遥测
+        score: 3
+      - value: closed-zero-telemetry
+        label: Closed Offline, Zero Telemetry
+        shortLabel: Closed Clean
+        labelZh: 闭源纯离线且零遥测
+        shortLabelZh: 闭源零遥测
+        score: 2
+      - value: telemetry-sdk-bundled
+        label: Local App w/ Telemetry or Cloud
+        shortLabel: Has Telemetry
+        labelZh: 含遥测SDK或依赖云接口
+        shortLabelZh: 含遥测/联网
+        score: 1
+      - value: analytics-and-cloud
+        label: Analytics SDKs & Cloud Lock-In
+        shortLabel: Track + Cloud
+        labelZh: 多重遥测追踪或强绑云端
+        shortLabelZh: 追踪+云端
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Tiny 5.6 MB sandboxed DoH/DoT DNS client that encrypts DNS queries via NextDNS cloud, off-domain for
+    file vaults or 2FA.
+  summaryZh: 5.6 MB 沙盒原生加密 DNS 客户端，仅加密域名解析并依赖 NextDNS 云端，非本地加密或 2FA。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-engine: transport-or-offdomain
+    scale-efficiency: capable-midweight
+    power-workflow: minimal-or-mismatch
+    crypto-standards: walled-or-offdomain
+    privacy-autonomy: cloud-locked-acct

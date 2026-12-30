@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Cross-OS 6-digit-key transfer by Rakuten spanning mobile and web, penalized by a 578 MB Electron
+    shell, ads, and relay dependency.
+  summaryZh: 乐天旗下全平台 6 位口令快传，支持网页但 578 MB Electron 臃肿、含广告且强依赖云端信令中继。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    transfer-engine: relay-or-cloud
+    throughput-scale: throttled-or-capped
+    transfer-workflow: manual-friction
+    cross-os-interop: standard-partial-os
+    offline-privacy: telemetry-or-relay

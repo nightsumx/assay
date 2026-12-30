@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Pro procedural 2D motion engine with data rigging, JS scripting, and Lottie/ProRes output; 897 MB Qt
+    bundle needs login + Sentry.
+  summaryZh: 专业程序化 2D 动效引擎，支持数据驱动与 Lottie，但 897 MB 需登录且含 Sentry。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: procedural-vector-gpu
+    render-fidelity: studio-realtime-hdr
+    timeline-workflow: procedural-script-cli
+    format-interop: broad-open-pipeline
+    local-autonomy: account-or-cloud-gated

@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: true
   preview_gcode: true
+expert:
+  summary: Canonical AGPL C++ slicer (343.9 MB) with Arachne, organic supports, STEP import, MSLA, and full CLI;
+    fewer calibrations than Orca.
+  summaryZh: 正统 C++ 切片器（343.9 MB），支持有机支撑、STEP、光固化与 CLI，内置校准少于 Orca。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: upstream-cpp-kernel
+    toolpath-fidelity: pro-grade-fidelity
+    pro-workflow: power-automation
+    hardware-ecosystem: open-multi-vendor
+    offline-autonomy: pure-local-clean

@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: Ultra-lean 6.7 MB sandboxed native GPL-3.0 voxel editor with clean glTF/OBJ/.vox export and zero
+    telemetry, strictly scoped to grid-based voxel art.
+  summaryZh: 6.7 MB 原生沙盒开源体素编辑器，零遥测且支持 glTF/.vox 导出，但仅限体素网格创作。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: specialized-or-cloud
+    modeling-scale: lightweight-or-capped
+    parametric-scripting: manual-gui-basic
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

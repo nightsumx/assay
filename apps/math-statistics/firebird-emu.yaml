@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 42.4 MB Qt GPL-3.0 TI-Nspire ARM/CAS emulator with full OS fidelity, gated by user-dumped TI Boot1
+    and Flash ROM images.
+  summaryZh: 42.4 MB 开源 Qt 版 TI-Nspire CAS 仿真器，可跑完整掌机符号系统，但需自备专有 ROM 与固件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: extended-prec-matrix
+    power-workflow: gui-interactive
+    standards-interop: legacy-calc-formats
+    offline-autonomy: offline-minor-caveat

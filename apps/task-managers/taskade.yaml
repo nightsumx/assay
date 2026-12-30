@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Heavy 538 MB Electron wrapper over a VC-backed cloud AI outliner and agent workspace; rich multi-view
+    templates but mandatory cloud lock-in.
+  summaryZh: 538 MB 重型 Electron 云端 AI 协作空间，主打多视图与自动化代理，强绑定云账号且离线与迁移弱。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    data-model: native-list-model
+    scale-footprint: constrained-scale
+    keyboard-workflow: basic-capture-ui
+    interoperability: siloed-integrations
+    ownership-privacy: cloud-locked-walled

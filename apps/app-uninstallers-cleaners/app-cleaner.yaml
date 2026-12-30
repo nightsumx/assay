@@ -13,3 +13,18 @@ capabilities:
   disk_map: true
   safe_preview: false
   offline_local: true
+expert:
+  summary: Thorough uninstaller catching ~/Library leftovers, extensions, and launch agents; hefty 103.5 MB
+    freemium bundle with suite upsells.
+  summaryZh: 深挖~/Library残留、扩展与启动项的专业卸载器；无遥测但103.5MB偏重且带套件促购。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    cleanup-engine: full-user-hash
+    accuracy-safety: verifiable-preview
+    power-workflow: structured-batch
+    ecosystem-scope: standard-mac-eco
+    privacy-autonomy: heavy-or-upsell

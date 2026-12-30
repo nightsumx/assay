@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Miscategorized native Metal terminal emulator for AI coding agents (55.1 MB), not a retro game or
+    console emulator.
+  summaryZh: 误归类的原生Metal AI终端模拟器（55.1MB），并非复古游戏主机模拟器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    emulation-engine: off-domain-app
+    fidelity-latency: no-emulation-target
+    power-workflow: no-emu-workflow
+    standards-ecosystem: unrelated-ecosystem
+    offline-sovereignty: local-source-avail

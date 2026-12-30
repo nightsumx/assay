@@ -13,3 +13,18 @@ capabilities:
   tablet_pressure: true
   gpu_canvas: false
   offline_local: true
+expert:
+  summary: Lean 86 MB native macOS vector illustrator with pressure strokes and SVG/PDF export, trading plugins
+    and scripting for simplicity.
+  summaryZh: 86MB原生macOS矢量绘图工具，压感笔刷与SVG导出扎实、零遥测，短板在于缺乏插件与脚本生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    canvas-engine: gpu-native-vector
+    precision-scale: pro-artboard-scale
+    pro-workflow: solid-artist-craft
+    format-interop: clean-io-limited-ext
+    local-autonomy: local-zero-telemetry

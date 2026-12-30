@@ -15,3 +15,18 @@ capabilities:
   email: false
   e2ee: false
   native-notify: true
+expert:
+  summary: 779 MB Tencent NTQQ client on a heavy cross-platform runtime; handles large consumer groups but lacks
+    E2EE and clean history export.
+  summaryZh: 779MB腾讯NTQQ跨平台客户端，群聊与文件传输完善，但常驻偏重、无端到端加密且记录锁死。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    sync-engine: electron-app
+    scale-speed: heavy-sluggish
+    power-workflow: basic-workflow
+    protocol-interop: closed-silo
+    privacy-ownership: locked-opaque-silo

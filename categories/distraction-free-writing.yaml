@@ -1,6 +1,7 @@
 id: distraction-free-writing
 name: Long-Form Writing
 domain: Writing & Knowledge
+deepBenchmarked: true
 tagline: Focused writing environments for essays, books, and screenplays.
 capabilities:
   - id: focus_mode
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Input latency on 50k-word manuscript
+expertDimensions:
+  - id: text-engine
+    label: Text & Layout Engine
+    shortLabel: Text Engine
+    labelZh: 排版内核
+    description: Underlying native typesetting, manuscript buffer, or web-wrapped editor architecture.
+    descriptionZh: 底层文档排版、长文缓冲区或浏览器壳编辑架构。
+    options:
+      - value: native-manuscript
+        label: Native Manuscript Engine
+        shortLabel: Native Book
+        labelZh: 原生专业长文排版内核
+        shortLabelZh: 原生专业核
+        score: 3
+      - value: native-single-editor
+        label: Native Focused / Niche Editor
+        shortLabel: Native Editor
+        labelZh: 原生轻量或专向编辑器
+        shortLabelZh: 原生轻量核
+        score: 2
+      - value: web-or-helper
+        label: Web Shell / Writing Assistant
+        shortLabel: Web / Helper
+        labelZh: 浏览器壳或文本辅助工具
+        shortLabelZh: 网页壳/辅助
+        score: 1
+      - value: no-writing-engine
+        label: Non-Authoring / Utility App
+        shortLabel: Non-Editor
+        labelZh: 非长文写作编辑器应用
+        shortLabelZh: 非写作内核
+        score: 0
+  - id: manuscript-scale
+    label: Manuscript Scale
+    shortLabel: Book Scale
+    labelZh: 长文规模
+    description: Structural stability and responsiveness across book-length manuscripts, chapters, and footnotes.
+    descriptionZh: 十万字书稿、多章节结构、脚注排版与长文编辑流畅度。
+    options:
+      - value: book-length-pro
+        label: Book-Length & Multi-Chapter
+        shortLabel: Full Book
+        labelZh: 十万字多章节书稿级
+        shortLabelZh: 书稿级承载
+        score: 3
+      - value: chapter-or-formatted
+        label: Multi-Section / Course Drafts
+        shortLabel: Multi-Section
+        labelZh: 多章节草稿或成书排版
+        shortLabelZh: 多节书稿
+        score: 2
+      - value: short-to-essay
+        label: Single-Doc Essay / Short Text
+        shortLabel: Essay Scale
+        labelZh: 单文档随笔或短文段落
+        shortLabelZh: 单篇短文
+        score: 1
+      - value: no-manuscript-scale
+        label: Not Built for Drafting
+        shortLabel: Not Drafting
+        labelZh: 无长文稿件承载能力
+        shortLabelZh: 非稿件工具
+        score: 0
+  - id: writing-workflow
+    label: Authoring Workflow
+    shortLabel: Workflow
+    labelZh: 写作流效
+    description: Focus mode, outlining, revision snapshots, targets, and keyboard-driven drafting ergonomics.
+    descriptionZh: 专注模式、大纲编排、版本快照、字数目标与键盘写作流效率。
+    options:
+      - value: full-studio
+        label: Outline, Snapshots & Focus
+        shortLabel: Full Studio
+        labelZh: 大纲快照目标与专注流
+        shortLabelZh: 完整工作台
+        score: 3
+      - value: focused-drafting
+        label: Typewriter / Draft Branching
+        shortLabel: Focused Flow
+        labelZh: 打字机专注或分支草稿
+        shortLabelZh: 专注写作流
+        score: 2
+      - value: auxiliary-workflow
+        label: Layout / Polish / Block Flow
+        shortLabel: Aux Flow
+        labelZh: 排版润色或块状编辑流
+        shortLabelZh: 辅助编辑流
+        score: 1
+      - value: no-writing-workflow
+        label: No Authoring Workflow
+        shortLabel: None
+        labelZh: 无长文写作工作流
+        shortLabelZh: 无写作流
+        score: 0
+  - id: publishing-interop
+    label: Publishing & Formats
+    shortLabel: Publishing
+    labelZh: 出版兼容
+    description: Publication-grade multi-format export (EPUB, PDF, DOCX, LaTeX) and open format interoperability.
+    descriptionZh: EPUB/PDF/DOCX/LaTeX 出版级导出能力与开放格式互操作性。
+    options:
+      - value: press-ready-multi
+        label: Press-Ready Multi-Format
+        shortLabel: Press-Ready
+        labelZh: 出版级多格式编译导出
+        shortLabelZh: 出版级导出
+        score: 3
+      - value: standard-doc-export
+        label: Standard MD / DOCX / PDF
+        shortLabel: Standard Docs
+        labelZh: 常规标准文档格式导出
+        shortLabelZh: 标准文档
+        score: 2
+      - value: niche-or-inline
+        label: Niche Format / Inline Helper
+        shortLabel: Niche / Inline
+        labelZh: 专有格式或行内改写交互
+        shortLabelZh: 专向/行内
+        score: 1
+      - value: no-publishing-interop
+        label: No Manuscript Export
+        shortLabel: No Export
+        labelZh: 无文稿出版与格式导出
+        shortLabelZh: 无导出能力
+        score: 0
+  - id: local-ownership
+    label: Local & Privacy
+    shortLabel: Ownership
+    labelZh: 数据主权
+    description: Plain-file local storage, full offline autonomy, zero telemetry SDKs, and account-free access.
+    descriptionZh: 本地纯文件存储、完全离线自治、零遥测 SDK 与免账号退出自由。
+    options:
+      - value: plain-local-clean
+        label: Plain Local Files, No Telemetry
+        shortLabel: Plain Local
+        labelZh: 本地纯文件且零遥测离线
+        shortLabelZh: 纯本地无遥测
+        score: 3
+      - value: local-pkg-offline
+        label: Offline Local Package / Store
+        shortLabel: Local Package
+        labelZh: 离线本地封装包或本地库
+        shortLabelZh: 离线本地包
+        score: 2
+      - value: analytics-or-cloud-api
+        label: Analytics SDK / Cloud-Assisted
+        shortLabel: Analytics/API
+        labelZh: 含行为分析或依赖云端接口
+        shortLabelZh: 含分析/云辅
+        score: 1
+      - value: account-cloud-wall
+        label: Account Wall & Cloud-First
+        shortLabel: Account Wall
+        labelZh: 强制账号登录且云端托管
+        shortLabelZh: 强制云账号
+        score: 0

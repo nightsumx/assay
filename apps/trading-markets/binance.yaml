@@ -13,3 +13,18 @@ capabilities:
   portfolio_xirr: true
   multi_monitor: false
   offline_history: true
+expert:
+  summary: 692 MB Electron crypto spot/futures terminal with fast orderbooks and API access, but locked to
+    Binance cloud custody.
+  summaryZh: 692MB Electron 币安现货合约桌面端，盘口与API完善，但重度绑定单一交易所云端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    market-engine: broker-terminal
+    analytics-scale: active-retail
+    pro-workflow: custom-workspace
+    ecosystem-interop: multi-broker-api
+    data-sovereignty: cloud-clean

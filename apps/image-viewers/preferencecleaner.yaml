@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Off-domain 8.8 MB native utility for deleting leftover macOS app preference plist files; clean local
+    tool with zero image-viewing features.
+  summaryZh: 8.8MB 原生应用残留 plist 清理小工具，纯本地零遥测但属于误入本品类的系统工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   keyboard_cmd: true
   offline_queue: true
   git_sync: false
+expert:
+  summary: Mature multi-view cloud PM and Kanban suite with strong rules, weighed down by a 407 MB Electron
+    shell, cloud lock-in, and Sentry SDK.
+  summaryZh: 多视图与云端规则成熟的看板协作平台，但 407 MB Electron 包体强绑定云端且内置 Sentry 追踪。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    scheduling-engine: relational-board
+    scale-responsiveness: cloud-enterprise-scale
+    power-workflow: palette-cloud-rules
+    interoperability: rich-dev-ecosystem
+    data-ownership: cloud-tracked-lockin

@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: Minimalist MIT single-day progress-bar checklist with local storage and zero telemetry, crippled by a
+    338 MB Electron shell and zero sync or export.
+  summaryZh: 极简 MIT 单日进度条待办，本地免账号零遥测，但用 338 MB Electron 装小工具且无同步与导出。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    data-model: flat-or-capture-list
+    scale-footprint: constrained-scale
+    keyboard-workflow: basic-capture-ui
+    interoperability: isolated-island
+    ownership-privacy: local-with-tradeoff

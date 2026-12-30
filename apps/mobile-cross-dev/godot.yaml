@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 127 MB native C++ engine with zero-telemetry MIT core, one-click Android/iOS deploy, and plain-text
+    scenes; AAA 3D lags Unity.
+  summaryZh: 127 MB 原生引擎，MIT 开源零遥测、纯文本场景且一键部署移动真机；重度 3D 生态仍弱于商业引擎。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: full-native-pipeline
+    debug-perf-ceiling: pro-grade-fidelity
+    dev-workflow: cli-automation-first
+    standards-interop: open-multi-target
+    offline-autonomy: clean-local-oss

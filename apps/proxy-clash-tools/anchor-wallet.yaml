@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Miscategorized 320.6 MB Electron EOSIO/Antelope crypto wallet (MIT, zero telemetry); provides no
+    proxy capabilities.
+  summaryZh: 被误归类的 320.6 MB Electron 链上加密货币钱包（MIT，零遥测），无任何代理功能。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: no-proxy-engine
+    routing-ceiling: no-traffic-routing
+    automation-craft: no-proxy-workflow
+    protocol-interop: no-proxy-protocols
+    privacy-auditability: oss-zero-telemetry

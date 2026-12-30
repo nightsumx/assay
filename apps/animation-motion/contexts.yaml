@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: false
   offline_local: true
+expert:
+  summary: Misclassified macOS window switcher (20 MB native) bundling AppCenter and Mixpanel telemetry; no
+    animation capabilities.
+  summaryZh: 被误归类的窗口切换器，原生 20 MB 但含 AppCenter/Mixpanel 遥测，无动画功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: local-with-telemetry

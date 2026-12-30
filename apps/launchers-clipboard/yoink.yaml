@@ -16,3 +16,18 @@ capabilities:
   snippets: false
   offline-local: true
   extensions: false
+expert:
+  summary: 34.4 MB zero-telemetry sandboxed edge shelf excelling at drag-and-drop staging with basic clipboard
+    history; no plugin system.
+  summaryZh: 34.4 MB 零遥测沙盒侧边拖放暂存架，文件暂存极顺手，剪贴板偏辅助且无插件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: rich-ui-native
+    scale-fidelity: solid-focused-scope
+    power-ergonomics: pointer-or-menu
+    extensibility: basic-hooks-rules
+    privacy-autonomy: local-closed-or-crash

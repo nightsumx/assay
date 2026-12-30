@@ -14,3 +14,18 @@ capabilities:
   speed_trim: true
   opml: true
   menubar_ctrl: true
+expert:
+  summary: Built-in 86 MB Catalyst podcast player with synced transcripts and custom RSS, but lacks silence trim
+    and native OPML export.
+  summaryZh: 内置 86 MB Catalyst 播客客户端，带实时字幕和自定义 RSS，但缺静音跳过与原生 OPML 导出。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    audio-engine: native-or-local-runtime
+    audio-fidelity: clean-playback-dsp
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: hybrid-rss-or-drm-free
+    offline-privacy: local-files-auth

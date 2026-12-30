@@ -1,6 +1,7 @@
 id: web-apps-wrappers
 name: Web App Wrappers
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Site-specific browsers, multi-account workspaces, and PWA wrappers.
 capabilities:
   - id: isolated_cookies
@@ -21,3 +22,159 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Marginal memory per active web app
+expertDimensions:
+  - id: wrapper-engine
+    label: Wrapper Architecture
+    shortLabel: Engine
+    labelZh: 封装架构
+    description: Rendering engine and multi-site isolation model for desktop web apps.
+    descriptionZh: 将网页封装为桌面应用或工作区的渲染内核与隔离架构。
+    options:
+      - value: native-ssb-chromium
+        label: Native SSB / Full Chromium
+        shortLabel: Native/Blink
+        labelZh: 原生轻壳或完整内核
+        shortLabelZh: 原生/全内核
+        score: 3
+      - value: electron-multi-app
+        label: Multi-App Electron Wrapper
+        shortLabel: Electron Multi
+        labelZh: 多应用桌面容器封装
+        shortLabelZh: 多应用容器
+        score: 2
+      - value: single-site-wrapper
+        label: Single-Service Web Wrapper
+        shortLabel: Single-Site
+        labelZh: 单一服务固定网页壳
+        shortLabelZh: 单一套壳
+        score: 1
+      - value: non-wrapper-app
+        label: Not a General Web Wrapper
+        shortLabel: Non-Wrapper
+        labelZh: 非通用网页封装工具
+        shortLabelZh: 非网页封装
+        score: 0
+  - id: resource-discipline
+    label: Memory & Session Scale
+    shortLabel: Scale & RAM
+    labelZh: 内存与多开
+    description: Tab hibernation, disk footprint discipline, and isolated multi-account scale.
+    descriptionZh: 休眠省内存能力、磁盘体积控制与多账号并发隔离上限。
+    options:
+      - value: lean-hibernating
+        label: Lean Footprint or Active Sleep
+        shortLabel: Lean/Sleep
+        labelZh: 轻量体积或主动休眠
+        shortLabelZh: 轻量/休眠
+        score: 3
+      - value: heavy-isolated
+        label: Isolated but Heavy RAM/Disk
+        shortLabel: Heavy Multi
+        labelZh: 支持多开隔离但偏重
+        shortLabelZh: 偏重多开
+        score: 2
+      - value: bloated-or-basic
+        label: Bloated or Single-Session Only
+        shortLabel: Bloat/Single
+        labelZh: 体积臃肿或仅单会话
+        shortLabelZh: 臃肿/单开
+        score: 1
+      - value: no-web-scale
+        label: No Multi-Web Session Model
+        shortLabel: No Web Scale
+        labelZh: 无多网页会话管理
+        shortLabelZh: 无网页多开
+        score: 0
+  - id: workspace-workflow
+    label: Power-User Workflow
+    shortLabel: Workflow
+    labelZh: 效率与交互
+    description: Keyboard switching, link routing, Dock badges, and macOS window modes.
+    descriptionZh: 快捷切换、链接路由、角标通知与菜单栏等桌面效率。
+    options:
+      - value: pro-workspace-craft
+        label: Pro Routing, Palettes & Badges
+        shortLabel: Pro Craft
+        labelZh: 链接路由与全能效率
+        shortLabelZh: 全能效率
+        score: 3
+      - value: solid-workspace
+        label: Workspaces, Badges & Shortcuts
+        shortLabel: Solid UX
+        labelZh: 多工作区与基础快捷
+        shortLabelZh: 主流交互
+        score: 2
+      - value: basic-shell-ui
+        label: Basic Single-Window Shell
+        shortLabel: Basic Shell
+        labelZh: 基础单窗口简陋封装
+        shortLabelZh: 基础壳
+        score: 1
+      - value: off-domain-ux
+        label: Not a Web Workspace UI
+        shortLabel: Off-Domain
+        labelZh: 非网页工作区交互
+        shortLabelZh: 非本类交互
+        score: 0
+  - id: web-extensibility
+    label: Extensions & Web Open
+    shortLabel: Extensions
+    labelZh: 扩展与开放性
+    description: Support for browser extensions, arbitrary URLs, and custom CSS/JS injection.
+    descriptionZh: 对浏览器扩展、任意网址封装与自定义脚本注入的支持度。
+    options:
+      - value: full-chrome-ext
+        label: Chrome Extensions & Any URL
+        shortLabel: Chrome Ext
+        labelZh: 完整浏览器扩展+任意站
+        shortLabelZh: 全扩展支持
+        score: 3
+      - value: custom-url-scripts
+        label: Any URL + CSS/JS (No Ext Store)
+        shortLabel: URL+CSS/JS
+        labelZh: 任意网址+脚本无扩展
+        shortLabelZh: 脚本无扩展
+        score: 2
+      - value: catalog-or-fixed
+        label: Fixed Catalog or Single Vendor
+        shortLabel: Fixed Sites
+        labelZh: 限定服务目录或单站点
+        shortLabelZh: 限定站点
+        score: 1
+      - value: no-web-ecosystem
+        label: Not a Web Wrapper Ecosystem
+        shortLabel: No Web Ext
+        labelZh: 无网页封装扩展生态
+        shortLabelZh: 无网页扩展
+        score: 0
+  - id: autonomy-privacy
+    label: Privacy & Account-Free
+    shortLabel: Privacy
+    labelZh: 隐私与免登录
+    description: Account-free local execution, clean telemetry posture, and config ownership.
+    descriptionZh: 是否免账号本地运行、无遥测 SDK 以及本地配置自主度。
+    options:
+      - value: local-clean
+        label: No Account & Zero Telemetry
+        shortLabel: Local & Clean
+        labelZh: 免账号运行且零遥测
+        shortLabelZh: 免登零遥测
+        score: 3
+      - value: local-with-telemetry
+        label: Account-Free with SDKs/Caps
+        shortLabel: Local / Caps
+        labelZh: 免强登但含遥测或限额
+        shortLabelZh: 免登有遥测
+        score: 2
+      - value: wrapper-account-wall
+        label: Mandatory Wrapper Account
+        shortLabel: Account Wall
+        labelZh: 强绑定外壳账号或订阅
+        shortLabelZh: 外壳账号墙
+        score: 1
+      - value: cloud-locked-service
+        label: Cloud-Locked Vendor Account
+        shortLabel: Cloud Locked
+        labelZh: 强绑定单一云服务账号
+        shortLabelZh: 云端锁死
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   rosetta_wine: true
   offline_play: true
   low_idle_ram: false
+expert:
+  summary: Official 359 MB Epic Store & Unreal launcher with freebies, but sluggish Mac UI, sparse library
+    tools, and strict account DRM.
+  summaryZh: 359MB Epic 官方商店与虚幻引擎启动器，但 Mac 端界面迟缓、进阶工具少且强绑账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    runtime-engine: single-local-runner
+    memory-launch-perf: heavy-daemon-cef
+    power-workflow: basic-launch-only
+    ecosystem-interop: walled-single-vendor
+    offline-ownership: drm-vendor-wall

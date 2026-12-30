@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Native 116 MB Bible study suite with ultra-fast indexed original-language search, locked behind
+    proprietary DRM book modules.
+  summaryZh: 116 MB 原生圣经语料研读工具，原文检索极快且零遥测，但核心书库为私有 DRM 模块。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: pro-scale-media
+    workflow-ergonomics: fast-hotkeys-batch
+    standards-ecosystem: partial-interop
+    local-autonomy: offline-sdk-or-gated

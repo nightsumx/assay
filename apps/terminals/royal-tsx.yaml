@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 230 MB .NET enterprise connection manager for SSH, RDP, and VNC with scriptable folders, locked into
+    closed .rtsz documents.
+  summaryZh: 230 MB .NET 企业级 SSH/RDP/VNC 管理台，零遥测离线买断，但文档格式闭源且无连字。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: cpu-modest
+    workflow-power: programmable-power
+    protocol-standards: modern-vt-or-ext
+    local-autonomy: telemetry-or-closed

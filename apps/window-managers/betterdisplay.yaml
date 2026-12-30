@@ -15,3 +15,18 @@ capabilities:
   menubar-util: true
   daemon-light: true
   offline-local: true
+expert:
+  summary: Flagship macOS display engine for virtual HiDPI screens, EDID overrides, DDC/CI, and CLI control;
+    closed source with Sentry SDK.
+  summaryZh: macOS 显示控制天花板，支持虚拟 HiDPI、EDID 覆写、DDC 与 CLI；闭源且含 Sentry SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    system-api-depth: deep-subsystem-api
+    daemon-efficiency: moderate-capable
+    power-ergonomics: scriptable-pro
+    config-interop: portable-open-eco
+    privacy-auditability: telemetry-sdk-present

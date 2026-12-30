@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: true
   offline_local: true
+expert:
+  summary: Cross-platform Qt C++ GUI over native GnuPG/GPGME with smartcard support and air-gapped OpenPGP
+    parity, sans macOS native polish.
+  summaryZh: 基于原生 GnuPG/GPGME 的开源 Qt 界面，完整支持 OpenPGP 与智能卡且纯离线零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    crypto-engine: hw-enclave-audited
+    scale-efficiency: lean-high-scale
+    power-workflow: system-cli-pro
+    crypto-standards: open-rfc-interop
+    privacy-autonomy: airgap-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: true
   native_ui: true
+expert:
+  summary: MIT offline Swiss-army toolbox with Smart Detection, CLI, and NuGet plugins; 140 MB .NET/WebView
+    payload ceiling.
+  summaryZh: MIT开源离线瑞士军刀，支持剪贴板智能识别、CLI与插件扩展，但.NET/WebView体积与性能偏重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    processing-engine: webview-managed-toolbox
+    scale-fidelity: mid-payload-ram-bound
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: open-templates-plugins
+    offline-privacy: airgap-open-local

@@ -13,3 +13,18 @@ capabilities:
   p2p_selfhost: true
   e2ee_sync: true
   selective_sync: true
+expert:
+  summary: 582 MB open-source Electron desktop client for Nextcloud chat and video calls—self-hostable, but not
+    the Nextcloud file sync client.
+  summaryZh: 582 MB 开源 Nextcloud 聊天视频客户端，支持自托管，但并非网盘文件同步端。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    sync-engine: no-sync-engine
+    scale-throughput: throttled-or-na
+    power-controls: no-sync-controls
+    protocol-interop: vendor-api-eco
+    privacy-sovereignty: e2ee-or-byo-cloud

@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: Fast 43.4 MB native Swift waterfall image and video browser for large local folders, but performs
+    zero AI inference or upscaling.
+  summaryZh: 43.4 MB 原生 Swift 瀑布流看图工具，极速浏览本地大图库且零遥测，但不含任何 AI 超分或生成功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: visual-adjacent
+    batch-workflow: single-item-manual
+    model-ecosystem: fixed-vendor-models
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Full OBS-forked multi-scene RTMP/SRT studio with alerts and virtual cam, dragged down by a 1.64 GB
+    Electron wrapper and Streamlabs Cloud upsells.
+  summaryZh: 基于 libobs 的全功能多场景 RTMP/SRT 直播软件，但 1.64 GB Electron 笨重且强推云端订阅。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    av-pipeline: hybrid-or-single-media
+    stream-fidelity: solid-hw-or-dsp
+    studio-workflow: full-live-director
+    broadcast-interop: open-protocols-any-gear
+    local-privacy: account-or-cloud-push

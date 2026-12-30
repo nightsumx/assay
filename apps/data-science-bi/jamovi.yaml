@@ -13,3 +13,18 @@ capabilities:
   large_csv: true
   visual_charts: false
   offline_local: true
+expert:
+  summary: Open spreadsheet-style statistics GUI backed by embedded R and Rj syntax editor; strong SPSS
+    replacement for modest datasets.
+  summaryZh: 内嵌 R 引擎与 Rj 语法模式的开源统计表界面，替代 SPSS 顺手，但主要面向中小型学术数据。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    compute-engine: visual-stats-engine
+    data-scale: in-memory-hundreds-k
+    repro-automation: hybrid-script-gui
+    standards-interop: open-formats-focused
+    local-sovereignty: offline-plain-files

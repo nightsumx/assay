@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: 5.1 MB GPL-3.0 native virtual display streamer pushing 60fps Retina video over USB/Wi-Fi with zero
+    accounts; display-only, not a webcam studio.
+  summaryZh: 5.1 MB GPL-3.0 原生 60fps 虚拟扩展屏串流发送端，USB/Wi-Fi 直连零账号，非摄像头导播台。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: hybrid-or-single-media
+    stream-fidelity: solid-hw-or-dsp
+    studio-workflow: single-panel-basic
+    broadcast-interop: standard-vcam-or-lan
+    local-privacy: offline-zero-telemetry

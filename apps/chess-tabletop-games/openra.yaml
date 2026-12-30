@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: true
   controller_kb: true
+expert:
+  summary: 196.5 MB GPL-3.0 .NET RTS engine modernizing Red Alert and Dune 2000 with replays, lockstep netplay,
+    and a rich mod SDK.
+  summaryZh: 196.5 MB 开源 .NET 即时战略引擎，重塑红警/沙丘经典，具锁定同步联机、录像与模组生态。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: managed-toolkit
+    sim-scale: deep-efficient
+    controls-craft: pro-controls
+    mod-standards: rich-open-eco
+    offline-ownership: foss-zero-tel

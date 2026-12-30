@@ -13,3 +13,18 @@ capabilities:
   global_hotkey: true
   system_audio: false
   offline_local: true
+expert:
+  summary: Polished context-aware dictation and voice editing, weighed down by a 620 MB Electron app, mandatory
+    cloud streaming, and Sentry.
+  summaryZh: 上下文润色与语音编辑体验顶尖，但 620 MB Electron 偏重，强制音频上云订阅且含 Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    asr-engine: cloud-bot-only
+    capture-scale: heavy-or-basic-dictation
+    workflow-craft: context-modes-vocab
+    open-interop: closed-walled-garden
+    privacy-autonomy: cloud-locked-audio

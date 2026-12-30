@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Open-source Gecko browser bringing Arc-like workspaces, split view, and MV2 freedom without account
+    walls, with heavier UI overhead.
+  summaryZh: 开源Gecko分支，无账号墙复刻Arc级工作区与分屏并享MV2自由，仅界面动效开销偏高。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: heavy-overhead
+    tab-workspace-ux: power-workspace
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: privacy-first

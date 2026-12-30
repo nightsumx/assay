@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: GPL-3.0 menu bar controller for Docker and Compose containers with zero telemetry, undermined by a
+    heavy 175.8 MB Electron stack.
+  summaryZh: GPL-3.0 开源菜单栏 Docker/Compose 管理器，零遥测但套壳 Electron 体积高达 175.8 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: electron-runtime
+    resident-footprint: bloated-runtime
+    workflow-control: mouse-configurable
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: oss-zero-telemetry

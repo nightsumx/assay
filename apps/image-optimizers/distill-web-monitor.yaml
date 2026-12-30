@@ -13,3 +13,18 @@ capabilities:
   batch_drop: true
   strip_meta: false
   offline_local: true
+expert:
+  summary: 427 MB Electron webpage-change monitor with cloud sync and Sentry; miscategorized here with no image
+    optimization tools.
+  summaryZh: 427MB Electron 网页变动监控客户端，依赖云端账号同步并含 Sentry，非图片优化工具。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    compression-engine: non-optimizer
+    fidelity-and-scale: no-image-batch
+    automation-workflow: unrelated-workflow
+    codec-breadth: no-image-codec-role
+    offline-privacy: cloud-synced-telemetry

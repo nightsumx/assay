@@ -1,6 +1,7 @@
 id: news-podcasts
 name: Podcasts & Radio
 domain: Browsers & Web
+deepBenchmarked: true
 tagline: Podcast players, internet radio tuners, and audio news apps.
 capabilities:
   - id: offline_dl
@@ -21,3 +22,159 @@ metrics:
     unit: "%"
     direction: lower-is-better
     description: CPU usage during audio playback
+expertDimensions:
+  - id: audio-engine
+    label: Audio Pipeline
+    shortLabel: Audio Engine
+    labelZh: 音频引擎
+    description: Native CoreAudio/AVFoundation audio pipeline vs cross-platform runtime or web player wrapper.
+    descriptionZh: 原生 CoreAudio/AVFoundation 音频管线对比跨平台运行时或网页套壳播放器。
+    options:
+      - value: native-audio-dsp
+        label: Native CoreAudio / DSP
+        shortLabel: CoreAudio DSP
+        labelZh: 原生音频与本地编解码
+        shortLabelZh: 原生音频引擎
+        score: 3
+      - value: native-or-local-runtime
+        label: Catalyst / Local Runtime
+        shortLabel: Local Runtime
+        labelZh: 原生跨端或本地音频内核
+        shortLabelZh: 本地跨端内核
+        score: 2
+      - value: web-shell-player
+        label: Web / Electron Streaming Shell
+        shortLabel: Web Wrapper
+        labelZh: 网页套壳流媒体客户端
+        shortLabelZh: 网页流媒体壳
+        score: 1
+      - value: non-audio-client
+        label: Non-Audio / Unrelated App
+        shortLabel: Non-Audio App
+        labelZh: 非音频类无关应用
+        shortLabelZh: 非音频应用
+        score: 0
+  - id: audio-fidelity
+    label: Audio Fidelity & DSP
+    shortLabel: Audio & DSP
+    labelZh: 音质与处理
+    description: Codec fidelity, loudness/chapter/silence DSP, and high-res or lossless audio accuracy.
+    descriptionZh: 编解码保真度、响度与章节处理能力，以及无损或静音跳过精度。
+    options:
+      - value: pro-dsp-or-hires
+        label: Hi-Res / Pro Mastering DSP
+        shortLabel: Hi-Res / DSP
+        labelZh: 无损高解析或专业音频处理
+        shortLabelZh: 专业无损级
+        score: 3
+      - value: clean-playback-dsp
+        label: Smart Playback & Clean Codecs
+        shortLabel: Clean Audio
+        labelZh: 高清流媒体或智能播客增强
+        shortLabelZh: 高清/增强
+        score: 2
+      - value: lossy-basic-playback
+        label: Lossy / Basic Stream Playback
+        shortLabel: Lossy / Basic
+        labelZh: 有损压缩或基础播放转换
+        shortLabelZh: 基础有损
+        score: 1
+      - value: no-audio-capability
+        label: No Audio Playback / Processing
+        shortLabel: No Audio
+        labelZh: 无音频播放或处理能力
+        shortLabelZh: 无音频功能
+        score: 0
+  - id: workflow-ergonomics
+    label: Workflow & Ergonomics
+    shortLabel: Workflow
+    labelZh: 操控与效率
+    description: Menu bar controls, keyboard/CLI automation, queue craft, and zero-friction macOS ergonomics.
+    descriptionZh: 菜单栏常驻控制、快捷键或 CLI 批量自动化与低摩擦桌面体验。
+    options:
+      - value: menubar-cli-or-pro
+        label: Menu Bar / CLI / Pro Batch
+        shortLabel: Pro / CLI
+        labelZh: 菜单栏常驻或CLI批量流
+        shortLabelZh: 菜单栏/CLI
+        score: 3
+      - value: solid-desktop-ux
+        label: Polished Queue / Batch GUI
+        shortLabel: Solid GUI
+        labelZh: 成熟播放队列或批量界面
+        shortLabelZh: 成熟桌面流
+        score: 2
+      - value: basic-or-cluttered
+        label: Single-Task / Cluttered Shell
+        shortLabel: Basic / Heavy
+        labelZh: 单一工具或臃肿网页界面
+        shortLabelZh: 单一/臃肿
+        score: 1
+      - value: off-domain-workflow
+        label: Off-Domain Workflow
+        shortLabel: Off-Domain
+        labelZh: 非本品类工作流
+        shortLabelZh: 非本品类
+        score: 0
+  - id: open-standards
+    label: Open Standards & Feeds
+    shortLabel: Standards
+    labelZh: 开放标准
+    description: Support for open RSS/OPML feeds, Icecast/HLS streams, or lossless standard audio formats.
+    descriptionZh: 对开放 RSS/OPML 订阅、通用电台流或标准无锁音视频格式的支持度。
+    options:
+      - value: open-rss-opml-standard
+        label: Open RSS / OPML / Standard Out
+        shortLabel: Open RSS/Std
+        labelZh: 开放RSS/OPML与标准格式
+        shortLabelZh: 开放标准
+        score: 3
+      - value: hybrid-rss-or-drm-free
+        label: Hybrid Feed / DRM-Free Option
+        shortLabel: Hybrid Std
+        labelZh: 混合开放源或含无锁标准导出
+        shortLabelZh: 混合标准
+        score: 2
+      - value: closed-streaming-silo
+        label: Closed Catalog (No RSS/OPML)
+        shortLabel: Closed Silo
+        labelZh: 封闭流媒体曲库无开放订阅
+        shortLabelZh: 封闭曲库
+        score: 1
+      - value: incompatible-domain
+        label: No Audio Standards Support
+        shortLabel: None
+        labelZh: 无音频或播客标准支持
+        shortLabelZh: 无音频标准
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Local/Priv
+    labelZh: 离线与隐私
+    description: Local-first offline operation, account-free usage, clean file ownership, and telemetry hygiene.
+    descriptionZh: 免账号纯本地离线运行能力、文件完全掌控与遥测纯净度。
+    options:
+      - value: local-first-zero-acct
+        label: 100% Local & Account-Free
+        shortLabel: Local / Clean
+        labelZh: 纯本地免账号零遥测
+        shortLabelZh: 纯本地免登
+        score: 3
+      - value: local-files-auth
+        label: Local Files / Optional Auth
+        shortLabel: Local Output
+        labelZh: 本地文件或免登可用
+        shortLabelZh: 本地产出
+        score: 2
+      - value: account-cloud-sync
+        label: Account-Gated / Cloud Sync
+        shortLabel: Cloud Sync
+        labelZh: 云端同步或广告流媒体
+        shortLabelZh: 云端同步
+        score: 1
+      - value: cloud-drm-lockin
+        label: Cloud/DRM Lock-In & Telemetry
+        shortLabel: Cloud/DRM
+        labelZh: 云端DRM锁死或含遥测
+        shortLabelZh: 云端锁死
+        score: 0

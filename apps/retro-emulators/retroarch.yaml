@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: false
   shaders: false
+expert:
+  summary: Multi-system Metal/MoltenVK libretro frontend (170.9 MB) with Run-Ahead, slang CRT shaders, and RA;
+    steep menu UX.
+  summaryZh: 全平台Metal/libretro前端（170.9MB），预读降延迟、CRT着色器与成就拉满，菜单繁杂。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: reference-fidelity
+    power-workflow: pro-workbench
+    standards-ecosystem: full-open-ecosystem
+    offline-sovereignty: pure-oss-offline

@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: 30.3 MB native C++ 3D tank arena game from 1993 with self-hosted servers and custom BZW maps, showing
+    aged visuals and small lobbies.
+  summaryZh: 30.3 MB 经典开源 C++ 3D 坦克对战，支持自建服与 BZW 地图，但画面陈旧且在线人数稀少。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    game-engine: native-cpp-engine
+    sim-scale: heavy-or-classic
+    controls-craft: solid-controls
+    mod-standards: standard-formats
+    offline-ownership: foss-zero-tel

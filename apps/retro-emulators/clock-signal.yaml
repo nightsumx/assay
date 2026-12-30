@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Cycle-accurate native Metal multi-computer emulator (19.7 MB, sandboxed); zero-config UX skips
+    shaders and rewind.
+  summaryZh: 19.7MB沙盒化原生Metal多机种周期精度模拟器，免配置低延迟但无着色器与倒带。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: modern-metal-vulkan
+    fidelity-latency: reference-fidelity
+    power-workflow: minimal-or-gated
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: pure-oss-offline

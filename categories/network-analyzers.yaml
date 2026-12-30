@@ -1,6 +1,7 @@
 id: network-analyzers
 name: Network & Wi-Fi Tools
 domain: Security & Network
+deepBenchmarked: true
 tagline: Packet analyzers, Wi-Fi scanners, LAN discovery, and speed/ping tools.
 capabilities:
   - id: packet_cap
@@ -21,3 +22,159 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Time to discover active LAN hosts
+expertDimensions:
+  - id: capture-engine
+    label: Inspection Engine
+    shortLabel: Engine
+    labelZh: 探测引擎
+    description: Low-level macOS network APIs, capture drivers, or protocol stack driving inspection.
+    descriptionZh: 底层抓包、射频扫描或网络状态监测所依赖的系统接口与协议引擎。
+    options:
+      - value: bpf-corewlan-deep
+        label: BPF / CoreWLAN / Virtual Links
+        shortLabel: BPF/CoreWLAN
+        labelZh: BPF抓包或射频扫描
+        shortLabelZh: 底层抓包射频
+        score: 3
+      - value: netext-protocol-node
+        label: NetworkExtension / Protocol Core
+        shortLabel: NetExt/Core
+        labelZh: 系统网络扩展或独立协议栈
+        shortLabelZh: 协议核/扩展
+        score: 2
+      - value: probe-utility
+        label: Lightweight Ping / HTTP Probes
+        shortLabel: Ping/HTTP
+        labelZh: 轻量连通性探测或挂载工具
+        shortLabelZh: 轻量探测
+        score: 1
+      - value: off-domain-client
+        label: No Network Diagnostic Engine
+        shortLabel: Non-Diagnostic
+        labelZh: 非网络诊断类的客户端应用
+        shortLabelZh: 非网络诊断
+        score: 0
+  - id: diagnostic-depth
+    label: Diagnostic Fidelity
+    shortLabel: Fidelity
+    labelZh: 诊断深度
+    description: Depth of packet dissection, RF channel telemetry, traffic metrics, and scale handling.
+    descriptionZh: 抓包解码粒度、射频信道指标、流量统计精度与大规模负载表现。
+    options:
+      - value: deep-telemetry
+        label: Full Packet / 802.11 / Lab Scale
+        shortLabel: Deep Packet/RF
+        labelZh: 全协议解码/射频图谱/仿真
+        shortLabelZh: 全量深度解码
+        score: 3
+      - value: realtime-metering
+        label: Live Throughput / Routing Stats
+        shortLabel: Live Metering
+        labelZh: 实时流量计量/节点路由统计
+        shortLabelZh: 实时流量统计
+        score: 2
+      - value: basic-status
+        label: Reachability / Basic Link Util
+        shortLabel: Basic Status
+        labelZh: 基础通断提示或单点网络辅助
+        shortLabelZh: 基础通断辅助
+        score: 1
+      - value: no-telemetry
+        label: Zero Network Diagnostic Output
+        shortLabel: No Diagnostics
+        labelZh: 无网络诊断数据或无关应用
+        shortLabelZh: 无诊断能力
+        score: 0
+  - id: pro-workflow
+    label: Pro Workflow & Craft
+    shortLabel: Workflow
+    labelZh: 专家工作流
+    description: Display filters, automation, profiles, zero-friction daily control, and footprint discipline.
+    descriptionZh: 过滤器、配置档、脚本与自动化能力、日常交互效率及资源占用克制度。
+    options:
+      - value: filters-profiles-fast
+        label: Rich Filters, Profiles & Lean UI
+        shortLabel: Filters+Lean
+        labelZh: 强过滤/多配置档与原生交互
+        shortLabelZh: 强过滤高效率
+        score: 3
+      - value: solid-gui-automation
+        label: Capable GUI, Rules or CLI Hooks
+        shortLabel: Rules/Scripts
+        labelZh: 完整图形操作/规则或轻量触发
+        shortLabelZh: 规则与快捷流
+        score: 2
+      - value: basic-or-heavy
+        label: Basic UI or Heavy Runtime Tax
+        shortLabel: Basic/Heavy
+        labelZh: 功能单一或高开销重型桌面壳
+        shortLabelZh: 简单或重壳
+        score: 1
+      - value: unrelated-or-bloated
+        label: No Network Workflow / Heavy App
+        shortLabel: No Net Flow
+        labelZh: 无网络诊断流程或臃肿无关壳
+        shortLabelZh: 无网络工作流
+        score: 0
+  - id: standards-interop
+    label: Standards & Formats
+    shortLabel: Standards
+    labelZh: 标准与互通
+    description: Support for open packet/report formats (pcap, CSV, JSON) and cross-tool network protocols.
+    descriptionZh: 对 pcap/CSV/JSON 等开放标准格式、通用网络协议及跨工具生态的兼容度。
+    options:
+      - value: open-pcap-protocols
+        label: pcap/pcapng, Open Protocols, API
+        shortLabel: pcap/Open Std
+        labelZh: pcap与开放协议及生态互通
+        shortLabelZh: 开放标准生态
+        score: 3
+      - value: standard-exports-mounts
+        label: CSV/PDF Reports or Std Protocols
+        shortLabel: CSV/Std Proto
+        labelZh: 标准报表导出或通用网络协议
+        shortLabelZh: 标准协议导出
+        score: 2
+      - value: minimal-interop
+        label: Self-Contained / Minimal Export
+        shortLabel: Minimal Export
+        labelZh: 封闭实用工具、导出接口有限
+        shortLabelZh: 导出有限
+        score: 1
+      - value: proprietary-silo
+        label: Proprietary / Non-Net Ecosystem
+        shortLabel: Closed/Non-Net
+        labelZh: 厂商私有封闭或非网络生态
+        shortLabelZh: 封闭/非网络
+        score: 0
+  - id: offline-privacy
+    label: Offline & Privacy
+    shortLabel: Privacy
+    labelZh: 离线与隐私
+    description: Offline local execution, absence of telemetry SDKs, and zero mandatory vendor accounts.
+    descriptionZh: 纯本地离线运行能力、零遥测 SDK 洁净度以及是否无强制云端账号墙。
+    options:
+      - value: offline-zero-telemetry
+        label: 100% Local, Zero SDKs, No Login
+        shortLabel: Local+Clean
+        labelZh: 纯本地离线、零遥测且免登录
+        shortLabelZh: 纯本地零遥测
+        score: 3
+      - value: local-external-probes
+        label: No Login, Clean, External Nodes
+        shortLabel: No Login/Net
+        labelZh: 免账号无遥测但依赖外部节点
+        shortLabelZh: 免登录需外网
+        score: 2
+      - value: telemetry-or-license
+        label: Local Tool + Telemetry / Account
+        shortLabel: Has Telemetry
+        labelZh: 含遥测SDK或需绑定授权账号
+        shortLabelZh: 含遥测/需授权
+        score: 1
+      - value: cloud-account-wall
+        label: Mandatory Cloud Account & Lock
+        shortLabel: Cloud Wall
+        labelZh: 强制厂商云账号与数据锁死
+        shortLabelZh: 强制云账号
+        score: 0

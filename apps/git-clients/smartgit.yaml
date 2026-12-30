@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Battle-tested 233 MB JVM/SWT power Git client with deep rebase, 3-way merge, Git-SVN, and zero
+    telemetry; non-native UI feel.
+  summaryZh: 久经考验的 233 MB JVM 全能 Git 专家客户端，变基/三方合并/Git-SVN 极全且零遥测，仅界面偏非原生。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    vcs-engine: cross-platform-core
+    scale-and-diff: monorepo-pro-diff
+    git-workflow: full-power-git
+    interop-standards: full-git-cli-interop
+    local-autonomy: local-zero-telemetry

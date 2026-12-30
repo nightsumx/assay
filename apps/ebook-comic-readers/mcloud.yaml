@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: false
   offline_local: true
+expert:
+  summary: Off-domain 388.7 MB Electron China Mobile 139 Cloud Drive client requiring carrier login; not an
+    e-book or comic reader.
+  summaryZh: 跨类误入的 388.7 MB Electron 中国移动云盘客户端，强制账号云端存储，并非阅读软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    render-engine: no-reading-engine
+    scale-fidelity: unsuitable-off-domain
+    power-workflow: non-reading-workflow
+    format-interop: no-book-formats
+    data-ownership: account-cloud-gated

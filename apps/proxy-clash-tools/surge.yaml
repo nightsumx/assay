@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: false
   low_overhead: false
+expert:
+  summary: Pro native proxy with Enhanced TUN, L7 MITM, and JS/CLI automation; penalized by proprietary .conf
+    and 3 telemetry SDKs.
+  summaryZh: 专业原生代理与 L7 MITM 调试标杆，支持脚本与 CLI，但闭源且内置 3 款遥测 SDK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    proxy-kernel: full-tun-kernel
+    routing-ceiling: l7-mitm-rules
+    automation-craft: script-cli-api
+    protocol-interop: broad-prop-config
+    privacy-auditability: multi-tel-or-cloud-wall

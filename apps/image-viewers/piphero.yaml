@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: true
   keyboard_cull: true
+expert:
+  summary: Off-domain 225.9 MB open-source Electron utility pinning any macOS app window as a Picture-in-Picture
+    overlay; not an image viewer.
+  summaryZh: 225.9MB 开源 Electron 任意窗口画中画置顶工具，虽无遥测但属跨界归类，并非看图软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: non-viewer-utility
+    color-and-scale: no-image-pipeline
+    culling-workflow: irrelevant-workflow
+    format-interop: no-image-interop
+    local-privacy: plain-folder-zero-tel

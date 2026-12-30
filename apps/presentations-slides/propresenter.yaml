@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: Broadcast-grade native live stage engine (923.9 MB, zero telSDKs) with SDI/NDI/Syphon and MIDI cues,
+    using proprietary .pro libraries.
+  summaryZh: 923.9 MB 原生播控级多屏舞台引擎，支持 SDI/NDI/Syphon 与 MIDI 宏且零遥测，但采用专有库格式。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-with-telemetry-or-db

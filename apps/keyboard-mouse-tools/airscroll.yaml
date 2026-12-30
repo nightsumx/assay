@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: false
   offline_local: true
+expert:
+  summary: 9.4 MB native CGEventTap smooth scroller with 120Hz momentum and per-app rules, but closed-source
+    paid and bundles Sentry SDK.
+  summaryZh: 9.4MB原生平滑滚轮工具，支持120Hz高刷惯性与分应用规则，但闭源收费且内嵌Sentry遥测。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: moderate-native
+    workflow-control: per-app-or-layers
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: crash-telemetry-sdk

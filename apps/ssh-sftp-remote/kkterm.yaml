@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: true
   multi_session: true
+expert:
+  summary: 104 MB native open-source local-first ops workbench unifying SSH, SFTP, Serial, RDP, VNC, tmux, and
+    batch runs with 0 SDKs.
+  summaryZh: 104 MB 原生开源本地运维工作台，一站整合 SSH/SFTP/串口/RDP/VNC 与批量执行，零遥测。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: solid-daily-perf
+    ops-workflow: pro-ops-automation
+    protocol-standards: multi-open-standards
+    autonomy-privacy: direct-zero-telemetry

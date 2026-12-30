@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: true
   export_csv: true
+expert:
+  summary: 337 MB Tauri desktop and VS Code client covering 100+ DBs with a built-in MCP server, but bundles
+    PostHog telemetry.
+  summaryZh: 337 MB Tauri 桌面兼编辑器客户端，支持百余数据库与内置 MCP，但打包了 PostHog 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    driver-arch: js-web-runtime
+    grid-scale: paged-heavy
+    sql-workflow: solid-workbench
+    engine-breadth: polyglot-pro
+    local-autonomy: telemetry-or-cloud-acct

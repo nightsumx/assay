@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Commercial 386.9 MB Electron Readmoo bookstore client with Sentry SDK, requiring an account and
+    locking store books in proprietary DRM.
+  summaryZh: 386.9 MB Electron 读墨客户端，含 Sentry 遥测，强绑定账号且书城正版受专有 DRM 锁死。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    render-engine: storefront-drm-viewer
+    scale-fidelity: heavy-or-basic-ceiling
+    power-workflow: basic-or-paywalled
+    format-interop: walled-drm-ecosystem
+    data-ownership: drm-cloud-locked

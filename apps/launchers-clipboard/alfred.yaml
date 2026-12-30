@@ -16,3 +16,18 @@ capabilities:
   snippets: true
   offline-local: true
   extensions: true
+expert:
+  summary: 18 MB native launcher with instant search, rich clipboard, and polyglot workflows; zero telemetry,
+    Powerpack requires £34 buyout.
+  summaryZh: 18 MB 纯原生零遥测启动器，瞬时索引与多语言工作流极成熟；剪贴板和工作流需买断。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-engine: lean-native-core
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: keyboard-composable
+    extensibility: rich-open-ecosystem
+    privacy-autonomy: zero-tel-open-local

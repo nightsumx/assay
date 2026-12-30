@@ -13,3 +13,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: false
   open_data: false
+expert:
+  summary: 4.26 GB OSGeo C++/Qt GIS benchmark with GDAL/PROJ, PyQGIS, and 1,000+ plugins; massive install
+    footprint for unmatched depth.
+  summaryZh: 4.26 GB 开源 GIS 标杆，集 GDAL/PROJ、PyQGIS 与千余插件，体量庞大但空间分析能力无出其右。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    spatial-engine: full-gis-ephemeris
+    scale-fidelity: massive-dataset-pro
+    pro-workflow: scriptable-batch-pro
+    open-standards: broad-open-ecosystem
+    offline-autonomy: full-offline-local

@@ -13,3 +13,18 @@ capabilities:
   git_deploy: true
   offline_edit: true
   media_opt: false
+expert:
+  summary: Chromium-CEF HTML5 timeline animator tailored for interactive Google Ads; emits HTML5, but unsuited
+    to multi-page sites or blogs.
+  summaryZh: Google 出品的 CEF HTML5 交互广告时间轴工具，导出标准 HTML5，但不适合常规博客与多页建站。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    authoring-engine: local-stack-or-canvas
+    output-fidelity: solid-with-overhead
+    power-workflow: visual-plus-code
+    standards-interop: walled-or-proprietary
+    data-ownership: local-proprietary-proj

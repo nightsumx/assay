@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Excellent 38 MB OSS Apple Virtualization GUI for macOS/Linux desktop VMs, but off-domain here with
+    zero OCI or K8s support.
+  summaryZh: 优秀的 38 MB 开源原生 macOS/Linux 虚拟机工具，但在本类目属跨界，无容器与 K8s 能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: non-container-vm
+    resource-scale: full-vm-overhead
+    operator-workflow: no-container-workflow
+    standards-ecosystem: non-oci-isolated
+    autonomy-privacy: oss-local-clean

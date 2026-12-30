@@ -13,3 +13,18 @@ capabilities:
   wcag_check: true
   font_activate: false
   offline_local: true
+expert:
+  summary: 82.6 MB sandboxed indie font editor exporting TTF/EOT/SVG with zero telemetry; trails pro tools on
+    OpenType and variable fonts.
+  summaryZh: 82.6MB 沙盒入门级独立字体编辑器，零遥测可导出 TTF/SVG，但 OpenType 与可变字体弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    color-type-engine: cross-platform-pro
+    precision-scale: basic-utility
+    workflow-automation: manual-basic
+    format-interop: narrow-format
+    local-privacy: pure-local-zero-tel

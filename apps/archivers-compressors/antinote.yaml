@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: Off-domain 24.6 MB native Swift scratchpad app miscategorized here; zero archive extraction or
+    compression capability.
+  summaryZh: 被误归入本类的 24.6 MB 原生临时便签工具，无任何压缩或解压归档功能。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: non-archiver
+    scale-throughput: no-archive-scale
+    workflow-ergonomics: no-archive-workflow
+    format-standards: no-archive-formats
+    offline-privacy: closed-zero-telemetry

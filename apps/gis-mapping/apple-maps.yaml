@@ -14,3 +14,18 @@ capabilities:
   gpx_geojson: true
   gpu_render: true
   open_data: true
+expert:
+  summary: Built-in 89.7 MB Catalyst/Metal 3D consumer map with offline regions; lacks GPX/GeoJSON authoring and
+    locks Guides to iCloud.
+  summaryZh: 内置 Metal 三维消费级地图，流畅支持离线区域，但无 GPX/GIS 编辑且收藏锁在 iCloud。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    spatial-engine: dedicated-geo-viewer
+    scale-fidelity: mid-scale-gpu
+    pro-workflow: basic-gui-viewer
+    open-standards: proprietary-walled
+    offline-autonomy: vendor-walled-offline

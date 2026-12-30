@@ -15,3 +15,18 @@ capabilities:
   local-llm: true
   mcp-tools: false
   offline-local: true
+expert:
+  summary: MIT open-source 730 MB native Swift app + Go/MLX/llama.cpp daemon setting the local CLI/API standard,
+    without cloud BYOK or MCP.
+  summaryZh: 730 MB MIT 开源原生客户端与本地推理守护进程，CLI/API 生态标杆且零遥测，但不支持云端 BYOK。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    inference-arch: embedded-llm-engine
+    scale-ceiling: deep-engine-rag
+    power-workflow: cli-automation
+    protocol-interop: open-api-no-mcp
+    privacy-autonomy: offline-zero-sdk

@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 74.7 MB native GMP/MPFR/Arb calculator offering arbitrary-precision interval math, bit inspection,
+    and LaTeX export, GUI-only.
+  summaryZh: 74.7 MB 原生任意精度计算器，基于 GMP/MPFR/Arb 支持区间算术、浮点位检视与 LaTeX 导出。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: scientific-rpn-emu
+    precision-scale: exact-arbitrary-scale
+    power-workflow: keyboard-rpn-automation
+    standards-interop: portable-math-plugins
+    offline-autonomy: pure-offline-clean

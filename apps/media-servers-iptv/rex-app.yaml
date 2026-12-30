@@ -13,3 +13,18 @@ capabilities:
   direct_play: true
   remote_ctrl: false
   local_lan: true
+expert:
+  summary: Off-domain miscategorized libghostty terminal multiplexer by Superlogical with zero telemetry; not a
+    media server or TV app.
+  summaryZh: 错分到此品类的libghostty原生终端复用器（零遥测），并非影音服务器或电视流媒体应用。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: non-media-engine
+    playback-fidelity: no-media-playback
+    theater-workflow: non-media-workflow
+    protocol-interop: no-media-protocol
+    local-sovereignty: local-commercial-or-sdk

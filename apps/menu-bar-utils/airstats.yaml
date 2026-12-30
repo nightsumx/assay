@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 7.9 MB MIT-licensed Swift monitor reading Mach/IOKit/CoreWLAN directly with zero helper daemons;
+    requires Apple Silicon macOS 14+.
+  summaryZh: 7.9 MB 开源监控工具，直调 Mach/IOKit 且无守护进程，仅限苹果芯片 macOS 14+。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: mouse-configurable
+    ecosystem-interop: broad-mac-utility
+    privacy-autonomy: oss-zero-telemetry

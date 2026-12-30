@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: true
   tls_encrypt: true
+expert:
+  summary: 14.7 MB GPL-3.0 sandboxed native utility for spoofing iOS GPS locations over USB/Wi-Fi; clean offline
+    OSS, off-domain for transfers.
+  summaryZh: 14.7 MB GPL 开源沙盒化 iOS 虚拟定位工具，离线零遥测但非文件传输软件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    transfer-engine: non-transfer
+    throughput-scale: no-bulk-transfer
+    transfer-workflow: off-domain-ux
+    cross-os-interop: no-transfer-interop
+    offline-privacy: oss-offline-clean

@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Off-domain 46 MB native macOS wallpaper, Focus-mode, and app-theme profile switcher; not a video
+    compositor or webcam tool.
+  summaryZh: 跨类误入的 46 MB 原生桌面壁纸与主题方案切换器，并非视频合成或摄像头软件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: offline-zero-telemetry

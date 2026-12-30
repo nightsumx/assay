@@ -16,3 +16,18 @@ capabilities:
   ligatures: true
   image-proto: true
   ssh-manager: false
+expert:
+  summary: 42.5 MB Rust wgpu/Metal terminal delivering fast rendering, splits, ligatures, and Sixel/iTerm2
+    images with zero telemetry.
+  summaryZh: 42.5 MB Rust wgpu/Metal 轻量终端，兼顾分屏、连字、Sixel 图像与零遥测 TOML 配置。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: metal-wgpu
+    perf-ceiling: low-latency-fast
+    workflow-power: rich-multiplex-ops
+    protocol-standards: full-modern-vt
+    local-autonomy: plain-zero-tel

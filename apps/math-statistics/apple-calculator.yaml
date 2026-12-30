@@ -14,3 +14,18 @@ capabilities:
   graphing: true
   programmer: true
   offline_local: true
+expert:
+  summary: 4.3 MB sandboxed macOS built-in calculator with Scientific, Programmer, and Math Notes modes, but no
+    CLI or batch scripting.
+  summaryZh: 4.3 MB 系统自带沙盒计算器，含科学、程序员与数学笔记模式，但无命令行与批处理脚本能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    compute-engine: notepad-basic-parser
+    precision-scale: standard-float-handheld
+    power-workflow: gui-interactive
+    standards-interop: legacy-calc-formats
+    offline-autonomy: pure-offline-clean

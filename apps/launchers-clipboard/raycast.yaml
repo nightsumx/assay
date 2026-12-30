@@ -16,3 +16,18 @@ capabilities:
   snippets: true
   offline-local: true
   extensions: true
+expert:
+  summary: 133.3 MB VC-backed launcher pairing Swift UI with 1,500+ Node/React extensions; unmatched ecosystem,
+    but heavy with PostHog.
+  summaryZh: 133.3 MB Swift+Node 启动器，1500+ 插件与全键盘体验顶流，但包体最大且含 PostHog。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    core-engine: hybrid-js-runtime
+    scale-fidelity: instant-pro-scale
+    power-ergonomics: keyboard-composable
+    extensibility: rich-open-ecosystem
+    privacy-autonomy: local-with-analytics

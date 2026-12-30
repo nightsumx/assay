@@ -15,3 +15,18 @@ capabilities:
   audio-play: false
   transcode-cut: false
   offline-local: true
+expert:
+  summary: 124 MB native dual-engine (FFmpeg/QuickTime) video player with 4K HDR tone-mapping and dual
+    subtitles, but closed-source with no CLI.
+  summaryZh: 124 MB原生双引擎播放器，支持4K HDR色调映射与双语字幕，但闭源且缺少mpv级CLI与脚本扩展。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    media-engine: native-hw-core
+    fidelity-ceiling: pro-hdr-lossless
+    power-workflow: pro-gui-controls
+    format-interop: broad-domain-std
+    offline-autonomy: pure-local-zero-tel

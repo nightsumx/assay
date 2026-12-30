@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: false
   offline_local: true
+expert:
+  summary: Native 110 MB libpcap/BPF packet analyzer with lossless pcap/pcapng support, deep protocol
+    dissectors, and zero telemetry SDKs.
+  summaryZh: 110 MB 原生 libpcap/BPF 抓包分析器，无损兼容 pcap/pcapng 与深层协议解码，纯本地零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: bpf-corewlan-deep
+    diagnostic-depth: deep-telemetry
+    pro-workflow: filters-profiles-fast
+    standards-interop: open-pcap-protocols
+    offline-privacy: offline-zero-telemetry

@@ -13,3 +13,18 @@ capabilities:
   md_export: true
   media_attach: false
   offline_local: true
+expert:
+  summary: 49.3 MB native archive with open Finder files, Spotlight search, AppleScript, and AES encrypted
+    libraries, minus habit tools.
+  summaryZh: 49.3 MB 原生归档库，以开放 Finder 文件配 AES 加密镜像与 AppleScript，缺习惯追踪。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    journal-engine: general-notes-pkm
+    archive-scale: instant-indexed-light
+    capture-workflow: keyboard-automation-pro
+    format-interop: open-md-fs-interop
+    privacy-autonomy: local-e2ee-zero-tel

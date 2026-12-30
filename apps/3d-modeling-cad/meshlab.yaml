@@ -13,3 +13,18 @@ capabilities:
   step_stl_gltf: true
   parametric: true
   offline_local: true
+expert:
+  summary: 104 MB Qt/VCGlib GPL-3.0 mesh-repair and remeshing workhorse with PyMeshLab batch scripts and zero
+    telemetry, lacking B-Rep CAD solids or modern UI polish.
+  summaryZh: 104 MB 开源三角网格修复与重拓扑老牌工具，支持 PyMeshLab 批处理且零遥测，但无 B-Rep 实体建模。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    geometry-kernel: mesh-point-sci
+    modeling-scale: mid-production
+    parametric-scripting: parametric-or-batch
+    cad-interop: domain-standard-io
+    offline-sovereignty: pure-local-oss

@@ -13,3 +13,18 @@ capabilities:
   notch_ui: true
   low_overhead: true
   offline_local: true
+expert:
+  summary: 6.8 MB MIT sandboxed wrapper around macOS caffeinate with battery thresholds, URL-scheme automation,
+    and zero telemetry.
+  summaryZh: 6.8 MB 开源沙盒防休眠标杆，封装原生 caffeinate 并支持低电保护与 URL 自动化，零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    os-architecture: native-direct-api
+    resident-footprint: micro-agent
+    workflow-control: scriptable-cli
+    ecosystem-interop: open-interop
+    privacy-autonomy: oss-zero-telemetry

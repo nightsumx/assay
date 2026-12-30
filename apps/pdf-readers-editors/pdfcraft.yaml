@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: true
   ocr_text: true
+expert:
+  summary: Apache-2.0 Rust-built offline PDF workbench with crisp CJK/complex-script rendering and zero
+    telemetry, though 463.6 MB and light on OCR/XFA.
+  summaryZh: Apache-2.0 开源 Rust 渲染与整理工作台，中日韩与复杂排版还原出色且零遥测，但包体 463.6 MB 且缺重度 OCR/表单。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    pdf-engine: custom-native
+    fidelity-depth: view-annotate-org
+    batch-automation: fast-gui-batch
+    standards-interop: standard-pdf
+    privacy-autonomy: airgap-clean

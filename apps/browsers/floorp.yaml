@@ -16,3 +16,18 @@ capabilities:
   vertical-tabs: true
   profiles: true
   devtools: true
+expert:
+  summary: Feature-packed open-source Gecko fork adding workspaces, split view, and sidebar panels with
+    telemetry stripped, at 576 MB.
+  summaryZh: 高定制开源Gecko分支，内置工作区、分屏与侧边栏并剥离遥测，体积576MB略重。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: independent-gecko
+    resource-discipline: balanced-footprint
+    tab-workspace-ux: power-workspace
+    web-ext-ecosystem: full-mv2-ecosystem
+    privacy-telemetry: privacy-first

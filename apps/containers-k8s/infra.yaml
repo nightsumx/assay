@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: false
   cli_compat: false
+expert:
+  summary: Minimalist 362 MB Electron K8s viewer from Kitematic's creators with clean logs and metrics;
+    closed-source with basic scope.
+  summaryZh: Kitematic 原班团队打造的极简 K8s 浏览器，日志与指标清晰但功能较浅且闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    core-engine: managed-vm-or-js-core
+    resource-scale: heavy-footprint
+    operator-workflow: minimal-single-flow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: local-proprietary-or-tel

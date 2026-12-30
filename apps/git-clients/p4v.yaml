@@ -13,3 +13,18 @@ capabilities:
   hunk_stage: true
   three_way_merge: false
   large_repo: false
+expert:
+  summary: Enterprise 693 MB Qt client for Perforce Helix Core built for huge binary depots; requires central
+    server login and is non-Git.
+  summaryZh: 693 MB Qt 企业级 Perforce 客户端，擅长 TB 级二进制大仓，但强依赖集中服务器登录且非 Git 体系。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    vcs-engine: non-git-vcs
+    scale-and-diff: monorepo-pro-diff
+    git-workflow: non-git-workflow
+    interop-standards: proprietary-silo
+    local-autonomy: central-server-bound

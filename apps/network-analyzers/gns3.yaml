@@ -13,3 +13,18 @@ capabilities:
   lan_scan: true
   live_graph: true
   offline_local: true
+expert:
+  summary: GPL-3.0 network topology emulator (369 MB) with QEMU/Docker nodes, live link pcap capture via
+    Wireshark, and zero telemetry.
+  summaryZh: GPL 开源网络拓扑仿真标杆（369 MB），支持虚拟链路实时抓包对接 Wireshark，零遥测纯本地。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    capture-engine: bpf-corewlan-deep
+    diagnostic-depth: deep-telemetry
+    pro-workflow: filters-profiles-fast
+    standards-interop: open-pcap-protocols
+    offline-privacy: offline-zero-telemetry

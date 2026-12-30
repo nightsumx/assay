@@ -13,3 +13,18 @@ capabilities:
   charge_limit: true
   menubar_live: true
   low_overhead: true
+expert:
+  summary: MIT Apple Silicon 80% SMC charge limiter with a handy CLI, severely weighed down by a 225.1 MB
+    Electron shell for one toggle.
+  summaryZh: MIT 开源 80% 充电限制工具，带实用 CLI 且零遥测，但 225.1 MB Electron 壳过于臃肿。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    sensor-engine: basic-or-wrapper
+    sampling-efficiency: bloated-or-offdomain
+    workflow-control: rich-live-hud
+    interoperability: csv-or-cli-interchange
+    privacy-autonomy: oss-zero-telemetry

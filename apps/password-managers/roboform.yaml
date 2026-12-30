@@ -13,3 +13,18 @@ capabilities:
   local_vault: true
   touch_id: false
   open_audit: false
+expert:
+  summary: 59 MB native macOS form-filler with solid autofill and passkeys, severely penalized for bundling
+    Firebase Analytics and Segment telemetry SDKs.
+  summaryZh: 59 MB 原生表单填充老牌工具，但密码库客户端竟内置 Firebase 与 Segment 双重商业遥测 SDK。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    crypto-vault-arch: opaque-or-stalled
+    autofill-auth-fidelity: browser-passkeys
+    dev-power-workflow: gui-vault-only
+    standards-interop: custom-broad-interop
+    vault-sovereignty: telemetry-or-locked

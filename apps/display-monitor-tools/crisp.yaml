@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: 17 MB MIT native powerhouse uniting DDC/CI brightness, HiDPI scaling, virtual displays, presets, and
+    crispctl CLI with zero telemetry.
+  summaryZh: 17MB开源原生全能工具，集DDC控光、HiDPI、虚拟屏、预设与CLI于一体且零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: hardware-ddc-hidpi
+    display-footprint: lean-native-daemon
+    workflow-automation: cli-presets-rules
+    hardware-standards: open-display-standards
+    offline-privacy: oss-zero-telemetry

@@ -16,3 +16,18 @@ capabilities:
   git-builtin: true
   terminal-builtin: false
   extensions: false
+expert:
+  summary: 73.5 MB sandboxed native text powerhouse built for multi-GB files and grep, but lacks plugins and a
+    built-in terminal.
+  summaryZh: 73.5 MB 原生沙盒老牌编辑器，百兆大文件与正则极快，但无第三方插件生态与内置终端。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: native-textkit-c
+    scale-latency: instant-huge
+    keyboard-craft: palette-pro
+    lsp-ecosystem: partial-or-legacy
+    autonomy-privacy: local-zero-telemetry

@@ -15,3 +15,18 @@ capabilities:
   git-gui: true
   db-client: false
   offline-local: true
+expert:
+  summary: Free native Git and Mercurial client from Atlassian, held back by sluggish large-repo refreshes,
+    aging UI, and account prompts.
+  summaryZh: 免费原生 Git/Hg 客户端，但大仓库刷新易卡顿、界面陈旧且首次配置常推 Atlassian 账号。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    engine-architecture: native-driver-engine
+    scale-performance: medium-workload-lag
+    power-workflow: streamlined-basic
+    protocol-interop: standard-core-interop
+    local-autonomy: local-account-push

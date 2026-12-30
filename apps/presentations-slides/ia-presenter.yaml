@@ -13,3 +13,18 @@ capabilities:
   presenter_view: true
   pdf_export: false
   offline_local: true
+expert:
+  summary: 105.8 MB sandboxed native Markdown presentation app with responsive HTML/CSS themes, live speaker
+    cues, and zero telemetry.
+  summaryZh: 105.8 MB 沙盒原生 Markdown 演示工具，响应式排版与演讲者提词极佳，纯本地离线零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    presentation-engine: dedicated-slide-stage
+    stage-fidelity: broadcast-multi-out
+    workflow-craft: text-cli-or-cue-pro
+    format-interop: open-std-or-broadcast
+    offline-autonomy: local-zero-telemetry

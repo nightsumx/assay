@@ -13,3 +13,18 @@ capabilities:
   offline_search: true
   keyboard_triage: false
   pgp_smime: false
+expert:
+  summary: 1,068 MB Chromium-CEF unified inbox ported from Windows with Mixpanel telemetry; extreme disk bloat
+    for basic IMAP features.
+  summaryZh: 高达 1.07 GB 的 Chromium-CEF 跨端移植版，内嵌 Mixpanel 遥测，体量极度臃肿而功能平庸。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: direct-shell-client
+    mailbox-scale: online-or-bloated
+    triage-workflow: basic-or-single-use
+    protocol-interop: multi-provider-capped
+    privacy-ownership: cloud-relay-or-tracked

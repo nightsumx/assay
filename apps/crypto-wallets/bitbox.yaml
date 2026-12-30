@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: Open-source 682 MB Qt companion for BitBox02 hardware with Tor, coin control, and own-node support,
+    but single-vendor locked.
+  summaryZh: 682 MB 开源 Qt 伴侣端，支持 Tor、币控与自建节点，但仅限 BitBox02 单品牌硬件。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: vc-backed
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: manual-coin-control
+    power-workflow: consumer-companion
+    hw-standards: single-vendor-hw
+    privacy-autonomy: foss-tor-zero-tel

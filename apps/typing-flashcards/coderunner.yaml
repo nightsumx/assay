@@ -13,3 +13,18 @@ capabilities:
   offline_study: true
   media_cards: false
   open_decks: false
+expert:
+  summary: Fast 311 MB native multi-language code runner for 25+ languages on plain local files, strong for
+    coding drills without SRS.
+  summaryZh: 311 MB 原生多语言代码运行器，纯本地文件即写即跑 25+ 语言，适合编程练习但不含记忆调度。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    learning-engine: domain-learning-engine
+    scale-fidelity: solid-rich-media
+    workflow-ergonomics: keyboard-scriptable
+    standards-ecosystem: open-format-niche-eco
+    local-autonomy: pure-local-clean

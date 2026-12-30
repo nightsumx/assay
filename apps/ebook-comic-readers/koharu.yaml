@@ -13,3 +13,18 @@ capabilities:
   library_meta: true
   notes_export: true
   offline_local: true
+expert:
+  summary: Local AI manga translation studio (455.8 MB CEF/WebGPU, Apache-2.0) doing on-device OCR, inpainting,
+    and CBZ/PSD export; not a reader.
+  summaryZh: 455.8 MB 本地 AI 漫画翻译嵌字工作室，离线 OCR 修图并导出 CBZ/PSD，专攻汉化而非阅读。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: web-or-studio-canvas
+    scale-fidelity: solid-everyday-scale
+    power-workflow: pro-library-automation
+    format-interop: open-standard-subset
+    data-ownership: local-zero-telemetry

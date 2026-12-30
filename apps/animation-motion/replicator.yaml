@@ -13,3 +13,18 @@ capabilities:
   lottie_svg: true
   onion_skin: true
   offline_local: true
+expert:
+  summary: Misclassified 7.9 MB Jamf Pro MDM server migration tool with TelemetryDeck; completely outside
+    animation and motion design.
+  summaryZh: 被误归类的 7.9 MB Jamf Pro 企业设备管理迁移工具，含 TelemetryDeck 遥测，非动画软件。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    motion-engine: no-animation-engine
+    render-fidelity: no-render-pipeline
+    timeline-workflow: no-motion-workflow
+    format-interop: no-motion-formats
+    local-autonomy: local-with-telemetry

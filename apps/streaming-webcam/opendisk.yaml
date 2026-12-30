@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: true
   uvc_ctrl: true
+expert:
+  summary: Off-domain 11.3 MB sandboxed MIT native sunburst disk-space analyzer and duplicate finder, completely
+    unrelated to media streaming.
+  summaryZh: 跨类误入的 11.3 MB 沙盒 MIT 原生磁盘空间旭日图分析工具，与直播无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    av-pipeline: no-av-pipeline
+    stream-fidelity: no-av-capability
+    studio-workflow: no-studio-workflow
+    broadcast-interop: no-media-interop
+    local-privacy: offline-zero-telemetry

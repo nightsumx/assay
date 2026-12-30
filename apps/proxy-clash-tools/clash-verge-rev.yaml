@@ -13,3 +13,18 @@ capabilities:
   rule_engine: true
   multi_proto: true
   low_overhead: true
+expert:
+  summary: Flagship GPL-3.0 Mihomo GUI with TUN service mode, JS/YAML merge hooks, and zero telemetry; lacks L7
+    MITM body inspection.
+  summaryZh: 旗舰开源 Mihomo 客户端，支持服务级 TUN、JS 合并钩子且零遥测，仅缺 L7 MITM 抓包。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    proxy-kernel: full-tun-kernel
+    routing-ceiling: ruleset-engine
+    automation-craft: script-cli-api
+    protocol-interop: open-multi-proto
+    privacy-auditability: oss-zero-telemetry

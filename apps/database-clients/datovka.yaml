@@ -13,3 +13,18 @@ capabilities:
   ssh_tunnel: true
   inline_edit: false
   export_csv: false
+expert:
+  summary: "Off-domain entry: CZ.NIC Qt client for Czech government ISDS Data Box messaging (SQLite-backed), not
+    a DB GUI."
+  summaryZh: 误入品类：CZ.NIC 开发的捷克政务数据箱 Qt 客户端，并非通用数据库管理工具。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: true
+    fundingModel: oss-community
+  rubric:
+    driver-arch: server-or-nonclient
+    grid-scale: unsuited-client
+    sql-workflow: none-or-offdomain
+    engine-breadth: locked-or-na
+    local-autonomy: mandatory-external

@@ -13,3 +13,18 @@ capabilities:
   own_node: true
   open_source: true
   coin_control: true
+expert:
+  summary: 69 MB BSD-3 C++/Qt Monero power wallet with Tor-by-default, output freezing, Ledger/Trezor support,
+    and local or remote nodes.
+  summaryZh: 69 MB 开源 C++/Qt 门罗专业钱包，默认走 Tor、支持输出冻结与硬件签名，轻量零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    node-engine: custom-spv-rpc
+    tx-privacy-control: protocol-privacy-lab
+    power-workflow: cli-psbt-pro
+    hw-standards: open-std-usb-hw
+    privacy-autonomy: foss-tor-zero-tel

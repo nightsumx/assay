@@ -13,3 +13,18 @@ capabilities:
   lossless_cut: true
   multi_track: true
   no_watermark: true
+expert:
+  summary: 26.9 MB MIT-licensed native Apple Silicon NLE with optional AI agent hooks; ultra-lean and offline,
+    though still early in pro depth.
+  summaryZh: 26.9 MB 开源原生剪辑器，纯本地零遥测且支持 Agent 接入，但高阶功能尚处早期。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-pipeline: native-gpu-nle
+    timeline-scale: mid-timeline-hw
+    editing-craft: capable-timeline-or-mcp
+    interchange-ecosystem: open-files-std-codecs
+    offline-autonomy: oss-local-zero-tel

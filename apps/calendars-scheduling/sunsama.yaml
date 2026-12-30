@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 304 MB Electron guided daily planner unifying Google/Outlook and Jira/Linear/Slack with zero measured
+    telemetry, but no CalDAV and cloud-only subscription.
+  summaryZh: 304MB Electron每日时间块规划器，多SaaS任务聚合与零三方遥测出色，但无CalDAV且纯云订阅。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: focused-planner
+    power-workflow: fast-capture-command
+    protocol-interop: eventkit-or-multi-eco
+    data-privacy: cloud-account-clean

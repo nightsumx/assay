@@ -1,6 +1,7 @@
 id: 3d-modeling-cad
 name: 3D Modeling & CAD
 domain: Photo & Design
+deepBenchmarked: true
 tagline: 3D modeling, sculpting, rendering, and parametric mechanical CAD.
 capabilities:
   - id: metal_render
@@ -21,3 +22,164 @@ metrics:
     unit: fps
     direction: higher-is-better
     description: Orbit FPS on 1M-triangle mesh
+expertDimensions:
+  - id: geometry-kernel
+    label: Geometry Kernel
+    shortLabel: Kernel
+    labelZh: 几何内核
+    description: "Underlying mathematical geometry engine: exact B-Rep/NURBS solids, mesh/point-cloud/2D engines,
+      viewer/cloud kernels, or off-domain apps."
+    descriptionZh: 底层数学几何引擎：精确 B-Rep/NURBS 实体内核、网格/点云/2D 内核、查看器/云内核或非建模工具。
+    options:
+      - value: pro-brep-nurbs
+        label: Exact B-Rep / NURBS Kernel
+        shortLabel: B-Rep / NURBS
+        labelZh: 精确B-Rep实体内核
+        shortLabelZh: 实体内核
+        score: 3
+      - value: mesh-point-sci
+        label: Mesh / Point-Cloud / 2D CAD
+        shortLabel: Mesh / 2D CAD
+        labelZh: 网格点云或2D工程内核
+        shortLabelZh: 网格/2D核
+        score: 2
+      - value: specialized-or-cloud
+        label: Voxel / Viewer / Cloud Kernel
+        shortLabel: Viewer / Cloud
+        labelZh: 体素查看器或云端内核
+        shortLabelZh: 轻量/云内核
+        score: 1
+      - value: non-modeling-tool
+        label: Non-Modeling / Off-Domain App
+        shortLabel: Off-Domain
+        labelZh: 非三维建模或跨类工具
+        shortLabelZh: 非建模工具
+        score: 0
+  - id: modeling-scale
+    label: Scale & Precision
+    shortLabel: Scale
+    labelZh: 精度与体量
+    description: Ability to sustain heavy mechanical assemblies, 10M+ point clouds/meshes, or Class-A surfaces
+      without viewport or boolean collapse.
+    descriptionZh: 处理复杂装配体、千万级点云网格或高阶曲面时的精度上限与视口稳定性。
+    options:
+      - value: heavy-production
+        label: Heavy Assemblies / 10M+ Mesh
+        shortLabel: Heavy / 10M+
+        labelZh: 重型装配或千万级点云
+        shortLabelZh: 重型/千万级
+        score: 3
+      - value: mid-production
+        label: Mid-Scale Parts & Datasets
+        shortLabel: Mid-Scale
+        labelZh: 中型零件与常规数据集
+        shortLabelZh: 中型工程级
+        score: 2
+      - value: lightweight-or-capped
+        label: Small Models / Viewer / Capped
+        shortLabel: Light / Capped
+        labelZh: 轻量零件查看器或受限
+        shortLabelZh: 轻量/受限
+        score: 1
+      - value: no-3d-workload
+        label: No Interactive 3D Modeling
+        shortLabel: No 3D Editing
+        labelZh: 无交互式三维建模能力
+        shortLabelZh: 无建模能力
+        score: 0
+  - id: parametric-scripting
+    label: Parametric & Script
+    shortLabel: Workflow
+    labelZh: 参数与脚本
+    description: Parametric history/constraints, keyboard ergonomics, and programmable automation (Python,
+      Grasshopper, CLI, KCL, or MCP).
+    descriptionZh: 参数化历史树与约束、快捷键操控效率，以及 Python/Grasshopper/CLI/KCL/MCP 自动化能力。
+    options:
+      - value: full-parametric-scriptable
+        label: Parametric + Deep Scripting
+        shortLabel: Param+Script
+        labelZh: 全参数化且支持深度脚本
+        shortLabelZh: 参数+脚本
+        score: 3
+      - value: parametric-or-batch
+        label: Parametric UI or Batch CLI
+        shortLabel: Param / Batch
+        labelZh: 参数化界面或命令行批处理
+        shortLabelZh: 参数/批处理
+        score: 2
+      - value: manual-gui-basic
+        label: Manual GUI / Limited Auto
+        shortLabel: Manual GUI
+        labelZh: 纯手动界面或轻量自动化
+        shortLabelZh: 手动界面
+        score: 1
+      - value: not-cad-workflow
+        label: Not a 3D/CAD Workflow
+        shortLabel: Non-CAD
+        labelZh: 非三维设计工作流
+        shortLabelZh: 非设计流
+        score: 0
+  - id: cad-interop
+    label: Format Interop
+    shortLabel: Interop
+    labelZh: 格式互通
+    description: Unrestricted import/export across open CAD/3D standards (STEP, IGES, DXF, glTF, STL, 3MF) and
+      plugin ecosystem breadth.
+    descriptionZh: 对 STEP/IGES/DXF/glTF/STL/3MF 等开放工业标准的无门槛互通与插件生态广度。
+    options:
+      - value: full-open-interop
+        label: Full STEP/DXF/Mesh + Plugins
+        shortLabel: Full CAD I/O
+        labelZh: 全工业格式无门槛互通
+        shortLabelZh: 全格式互通
+        score: 3
+      - value: domain-standard-io
+        label: Strong Domain Formats
+        shortLabel: Domain Std
+        labelZh: 细分领域标准格式完备
+        shortLabelZh: 领域标准
+        score: 2
+      - value: paywalled-or-narrow
+        label: Paywalled / Narrow Export
+        shortLabel: Paywalled I/O
+        labelZh: 标准格式导出付费或受限
+        shortLabelZh: 导出受限
+        score: 1
+      - value: no-cad-interop
+        label: No 3D/CAD File Interchange
+        shortLabel: No 3D I/O
+        labelZh: 无三维标准格式互通
+        shortLabelZh: 无三维互通
+        score: 0
+  - id: offline-sovereignty
+    label: Offline Sovereignty
+    shortLabel: Offline
+    labelZh: 离线自主
+    description: True local-first offline execution, zero mandatory vendor account, zero telemetry SDKs, and clean
+      exit portability.
+    descriptionZh: 纯本地离线运行、零强制厂商账号、零遥测 SDK 以及项目文件的无锁死退出自由度。
+    options:
+      - value: pure-local-oss
+        label: 100% Offline, No Acct, 0 Tel
+        shortLabel: Pure Local
+        labelZh: 纯本地零账号零遥测
+        shortLabelZh: 纯本地离线
+        score: 3
+      - value: local-with-caveats
+        label: Local Core, License/Cloud Opt
+        shortLabel: Local + Lic
+        labelZh: 本地运行但含授权或云联动
+        shortLabelZh: 本地+授权
+        score: 2
+      - value: account-or-telemetry
+        label: Mandatory Account / Telemetry
+        shortLabel: Acct / Tel
+        labelZh: 强制账号订阅或含遥测SDK
+        shortLabelZh: 账号/遥测
+        score: 1
+      - value: cloud-dependent
+        label: Cloud Kernel / Cloud-First
+        shortLabel: Cloud-Locked
+        labelZh: 云端内核或强云端依赖锁死
+        shortLabelZh: 云端依赖
+        score: 0

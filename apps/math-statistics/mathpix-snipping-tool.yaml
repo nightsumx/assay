@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 58.2 MB native equation-to-LaTeX OCR capture utility, but requires a Mathpix account, cloud
+    inference, and Firebase analytics.
+  summaryZh: 58.2 MB 原生公式截图转 LaTeX 工具，无本地计算内核，强制登录云端识别且内置 Firebase 遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    compute-engine: non-compute-utility
+    precision-scale: no-numeric-compute
+    power-workflow: gui-interactive
+    standards-interop: portable-math-plugins
+    offline-autonomy: cloud-mandatory-tel

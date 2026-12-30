@@ -13,3 +13,18 @@ capabilities:
   gapless: true
   eq_dsp: false
   local_lib: true
+expert:
+  summary: 400.7 MB .NET headless RAAT audio endpoint delivering bit-perfect CoreAudio Hog/DSD output, but
+    unusable without an account-gated Roon Server.
+  summaryZh: 400.7MB 无界面 .NET RAAT 音频接收端，可独占直出 DSD，但必须依附付费 Roon Server 无法独立使用。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-pipeline: bit-perfect-hog
+    dsp-scale: basic-no-dsp
+    library-workflow: headless-or-offdomain
+    formats-protocols: narrow-or-walled
+    offline-autonomy: vendor-account-gated

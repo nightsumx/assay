@@ -13,3 +13,18 @@ capabilities:
   large_files: true
   clipboard_detect: false
   native_ui: false
+expert:
+  summary: Fast 69 MB native Mach-O/ELF disassembler and decompiler with Python scripting and CLI; uses
+    proprietary .hop DB.
+  summaryZh: 69MB原生Mach-O/ELF反汇编与反编译工具，支持Python与CLI且零遥测，但工程文件.hop专有。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    processing-engine: streaming-binary-il
+    scale-fidelity: large-binary-fast
+    automation-workflow: cli-plus-scripting
+    format-ecosystem: standard-formats-interop
+    offline-privacy: offline-closed-db

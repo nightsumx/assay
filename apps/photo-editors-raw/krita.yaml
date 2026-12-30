@@ -13,3 +13,18 @@ capabilities:
   layers_masks: true
   metal_gpu: true
   no_sub: true
+expert:
+  summary: 936 MB Qt open-source 32-bit float OCIO/ICC painting and retouching powerhouse with filter layers,
+    but minimal camera RAW tools.
+  summaryZh: 936MB Qt开源32位OCIO色彩管理绘画与修图套件，滤镜图层完备但相机RAW开发能力薄弱。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    imaging-pipeline: raster-filter-engine
+    color-scale: pro-32bit-color
+    workflow-batch: pro-batch-layers
+    standards-interop: open-pro-standards
+    local-autonomy: local-zero-telemetry

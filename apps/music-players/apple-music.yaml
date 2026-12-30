@@ -14,3 +14,18 @@ capabilities:
   gapless: true
   eq_dsp: true
   local_lib: true
+expert:
+  summary: Built-in native ALAC player with smart playlists and AppleScript, but refuses FLAC/DSD and resamples
+    hi-res through macOS shared mixer.
+  summaryZh: 系统内置原生 ALAC 播放器，智能歌单成熟，但拒不支持 FLAC/DSD 且无法自动切换采样率。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    audio-pipeline: native-shared-mixer
+    dsp-scale: solid-eq-lossless
+    library-workflow: polished-daily
+    formats-protocols: narrow-or-walled
+    offline-autonomy: cloud-upsell-or-ecosystem

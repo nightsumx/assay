@@ -13,3 +13,18 @@ capabilities:
   live_debug: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 541 MB GPL-3.0 Eclipse RCP IDE for GIS agent-based simulations in GAML; solid academic modeling,
+    off-domain for mobile/embedded.
+  summaryZh: 541 MB 开源多智能体空间仿真 IDE，专注学术 GAML 建模，不含移动或嵌入式开发能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    target-architecture: legacy-or-off-domain
+    debug-perf-ceiling: bottlenecked-or-na
+    dev-workflow: point-and-click-basic
+    standards-interop: siloed-or-niche
+    offline-autonomy: clean-local-oss

@@ -13,3 +13,18 @@ capabilities:
   ofx_csv: true
   reports: true
   multi_currency: true
+expert:
+  summary: 70.2 MB GPL-2.0 finance suite on open AES-256 SQLite with multi-currency, stocks, and SQL reports;
+    dated UI and no live bank feeds.
+  summaryZh: 70.2 MB GPL-2.0 本地开源账本，开放 SQLite 加多币种股票报表；界面老旧且无银行直连。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    ledger-engine: full-ledger
+    financial-depth: multi-asset-pro
+    workflow-automation: rules-guided
+    interoperability: open-std-extensible
+    data-sovereignty: local-open-offline

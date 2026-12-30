@@ -13,3 +13,18 @@ capabilities:
   backlinks: true
   outlining: true
   offline_first: true
+expert:
+  summary: Local plain-Markdown vault with unmatched 2,000+ plugin ecosystem and Vim/palette ergonomics, trading
+    native block transclusion and 504 MB Electron weight.
+  summaryZh: 纯本地 Markdown 仓库加最强插件生态与键盘流，零账号锁死，短板是 504 MB Electron 且非原生块大纲。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    knowledge-model: doc-graph-rich-outline
+    scale-performance: fast-large-vault
+    power-workflow: scriptable-kbd-master
+    standards-ecosystem: open-std-rich-eco
+    data-ownership: local-plain-sovereign

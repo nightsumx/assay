@@ -13,3 +13,18 @@ capabilities:
   system_eq: true
   virtual_bus: false
   menubar_ui: false
+expert:
+  summary: 96 MB native HAL driver app offering 31-band EQ and consumer 3D surround, but locks effects to a
+    closed engine with no AU host.
+  summaryZh: 96 MB 原生虚拟声卡调音软件，提供 31 段 EQ 与 3D 环绕，但音效封闭且不支持 AU 插件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    capture-engine: system-hal-driver
+    dsp-routing-depth: band-eq-single-bus
+    workflow-ergonomics: menubar-presets
+    audio-interop: closed-fx-or-single
+    offline-privacy: local-telemetry-or-upsell

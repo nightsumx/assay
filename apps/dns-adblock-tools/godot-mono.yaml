@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 210.4 MB MIT-licensed 2D/3D game engine (.NET build) with zero telemetry; completely off-domain for
+    DNS, hosts, or ad blocking.
+  summaryZh: 210.4MB MIT开源2D/3D游戏引擎(.NET版)，零遥测；与DNS、Hosts及广告拦截完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: no-dns-adblock-engine
+    filtering-scale: no-filtering-scale
+    power-workflow: off-domain-workflow
+    standards-interop: no-domain-standards
+    privacy-autonomy: oss-offline-zero-tel

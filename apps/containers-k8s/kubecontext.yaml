@@ -13,3 +13,18 @@ capabilities:
   low_idle_cpu: true
   k8s_dash: true
   cli_compat: true
+expert:
+  summary: Tiny 3.3 MB sandboxed native Swift menu-bar utility for instant kubeconfig context switching;
+    strictly single-purpose.
+  summaryZh: 仅 3.3 MB 的原生菜单栏工具，一键切换本地 kubeconfig 上下文，零遥测但功能极单一。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-engine: narrow-k8s-utility
+    resource-scale: solid-medium-load
+    operator-workflow: minimal-single-flow
+    standards-ecosystem: standard-interop
+    autonomy-privacy: oss-local-clean

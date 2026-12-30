@@ -13,3 +13,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: false
+expert:
+  summary: Keyboard-only Vim-style GTD engine with sub-50ms palette and zero telemetry SDKs, weighed down by a
+    726 MB Electron shell and cloud subscription.
+  summaryZh: 极致纯键盘 Vim 流 GTD 与毫秒级指令面板，无遥测 SDK，但 726 MB Electron 包体最臃肿且需订阅云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    data-model: full-gtd-engine
+    scale-footprint: responsive-heavy
+    keyboard-workflow: keyboard-nlp-pro
+    interoperability: siloed-integrations
+    ownership-privacy: cloud-or-telemetry

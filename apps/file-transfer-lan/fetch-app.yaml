@@ -13,3 +13,18 @@ capabilities:
   lan_direct: true
   no_account: false
   tls_encrypt: false
+expert:
+  summary: Veteran 20 MB native SFTP/FTPS client with droplets and AppleScript, but needs a server, lacks phone
+    AirDrop, and embeds AppCenter.
+  summaryZh: 老牌 20 MB 原生 SFTP/FTPS 客户端，支持拖拽微件与 AppleScript，但无局域网发现且内置 AppCenter。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: device-ssh-direct
+    throughput-scale: solid-lan-usb
+    transfer-workflow: smooth-gui-drop
+    cross-os-interop: standard-partial-os
+    offline-privacy: telemetry-or-relay

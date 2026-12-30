@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 8.5 MB native mouse engine combining CGEventTap with direct Logitech HID++ DPI/thumbwheel control and
+    zero telemetry, though closed-source.
+  summaryZh: 8.5MB原生鼠标神器，支持罗技HID++直连调DPI与分应用组合键，零遥测极轻量但核心闭源。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    input-hook-engine: hid-or-os-native
+    latency-footprint: lean-native-or-zero-daemon
+    workflow-control: deep-programmable-rules
+    hardware-standards: universal-hid-or-std
+    privacy-config-ownership: zero-tel-closed-local

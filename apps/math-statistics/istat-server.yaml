@@ -13,3 +13,18 @@ capabilities:
   graphing: true
   programmer: false
   offline_local: true
+expert:
+  summary: 9.5 MB Bjango LAN system-monitoring daemon for iStat iOS; miscategorized here with zero math or
+    statistical compute features.
+  summaryZh: 9.5 MB Bjango 系统监控局域网服务端（配合 iOS iStat），属错分入库，无任何数学或统计计算功能。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    compute-engine: non-compute-utility
+    precision-scale: no-numeric-compute
+    power-workflow: limited-or-offdomain
+    standards-interop: vendor-locked-or-none
+    offline-autonomy: account-or-tether-gate

@@ -13,3 +13,18 @@ capabilities:
   encrypt_aes: true
   preview_inside: false
   offline_local: true
+expert:
+  summary: 73 MB native image/PDF optimizer (WebP/AVIF/HEIC) with Mixpanel SDK; media compressor only, not a
+    ZIP/7z file archiver.
+  summaryZh: 73 MB 原生图片与 PDF 压缩工具（支持 WebP/AVIF），内置 Mixpanel，并非通用文件归档器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: web-runtime-wrapped
+    scale-throughput: basic-or-heavy
+    workflow-ergonomics: basic-gui-only
+    format-standards: single-container
+    offline-privacy: telemetry-sdk

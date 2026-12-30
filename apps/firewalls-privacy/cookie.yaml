@@ -13,3 +13,18 @@ capabilities:
   ne_extension: true
   zero_cloud: false
   live_log: false
+expert:
+  summary: Sandboxed 14 MB native macOS utility automating browser cookie and tracker cleanup; local-only but
+    offers no network blocking.
+  summaryZh: 14 MB 沙盒原生浏览器 Cookie 与追踪器定时清理工具，纯本地运行但不提供网络层防火墙拦截。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    interception-layer: app-scope-tool
+    enforcement-depth: narrow-surface
+    ops-workflow: lean-native-gui
+    open-standards: partial-interop
+    local-autonomy: local-closed

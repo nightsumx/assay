@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Electron/WebGL resin slicer (575.2 MB) with strong support sculpting; enforces login, Sentry
+    telemetry, paywalls, and 20s free ads.
+  summaryZh: Electron 光固化切片器（575.2 MB），支撑好用但强制登录、含 Sentry 遥测且免费版插广告。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: solid-mainstream
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: multi-brand-proprietary
+    offline-autonomy: account-gated

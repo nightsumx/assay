@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 28 MB native Swift billable time-tracker rather than a calendar scheduler; cloud-first SaaS account
+    required with Firebase and Segment SDKs.
+  summaryZh: 28MB原生工时计时器而非日程排程工具，强依赖云端账号且捆绑Firebase与Segment遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    cal-engine: wrapper-or-offdomain
+    scheduling-depth: clock-or-tracker-only
+    power-workflow: mouse-heavy-limited
+    protocol-interop: no-cal-protocol
+    data-privacy: cloud-walled-tracked

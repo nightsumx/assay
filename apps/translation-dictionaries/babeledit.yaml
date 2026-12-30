@@ -13,3 +13,18 @@ capabilities:
   offline_dict: true
   ocr_capture: false
   menubar_agent: false
+expert:
+  summary: 183.8 MB Qt i18n editor for JSON/YAML/ARB/PO files with zero telemetry and MT API hooks; built for
+    devs, not system popup lookup.
+  summaryZh: 183.8 MB Qt 开发的 i18n 多语言文件编辑器，零遥测直改 JSON/PO，但不支持划词查词。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    lookup-engine: dedicated-core
+    linguistic-fidelity: solid-everyday
+    capture-workflow: window-project-bound
+    format-interop: open-standards-extensible
+    offline-privacy: offline-hybrid-tel

@@ -13,3 +13,18 @@ capabilities:
   multi_workspace: true
   threads_search: true
   low_ram: true
+expert:
+  summary: Onion-routed Oxen E2EE messenger requiring zero phone or email, weighed down by a 413 MB Electron
+    client, no export, and basic team UX.
+  summaryZh: 免手机邮箱的 Oxen 洋葱路由匿名加密聊天，抗元数据极强，但 413MB Electron 偏重且无导出与话题流。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: locked
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-crypto: zero-meta-e2ee
+    client-scale: heavy-or-limited
+    workflow-craft: basic-mobile-port
+    open-protocol: single-network-api
+    data-autonomy: self-host-anon

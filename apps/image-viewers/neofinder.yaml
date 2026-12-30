@@ -13,3 +13,18 @@ capabilities:
   modern_formats: true
   color_managed: false
   keyboard_cull: false
+expert:
+  summary: Veteran 152.8 MB native DAM indexing millions of offline-drive RAW/photo assets with deep XMP/IPTC,
+    stored in proprietary local catalog DBs.
+  summaryZh: 152.8MB 老牌原生离线资产编目器，百万级 RAW/XMP 检索极强，但索引库为专有二进制格式。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    render-engine: native-gpu-pipeline
+    color-and-scale: pro-icc-and-scale
+    culling-workflow: pro-cull-and-batch
+    format-interop: encyclopedic-open-meta
+    local-privacy: local-catalog-or-tel

@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Mature 36 MB native background tracker with productivity scoring and Focus Sessions; streams all
+    activity to cloud plus Sentry.
+  summaryZh: 36MB原生老牌自动追踪与专注工具，分类与提醒成熟，但全量活动强制上云且含Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: rich-workflow
+    interoperability: pm-and-csv-interop
+    data-sovereignty: cloud-account-saas

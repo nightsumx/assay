@@ -13,3 +13,18 @@ capabilities:
   hw_stream: true
   scenes: false
   uvc_ctrl: false
+expert:
+  summary: Lean 24 MB native CoreAudio broadcaster for Icecast, SHOUTcast, and WebRTC with EQ/DSP and CLI
+    control, strictly audio-only without video.
+  summaryZh: 24 MB 原生 CoreAudio 音频推流利器，支持 Icecast/WebRTC 与 DSP 命令行，但无视频能力。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    av-pipeline: hybrid-or-single-media
+    stream-fidelity: solid-hw-or-dsp
+    studio-workflow: presets-and-automation
+    broadcast-interop: open-protocols-any-gear
+    local-privacy: offline-zero-telemetry

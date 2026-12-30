@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: false
   multi_session: false
+expert:
+  summary: 8.5 MB sandboxed native floating webcam overlay and screen ring-light utility; completely off-domain
+    with zero remote features.
+  summaryZh: 8.5 MB 沙盒原生悬浮摄像头与补光工具，隐私干净但完全不属于远程或文件传输领域。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    protocol-engine: off-domain-engine
+    throughput-latency: no-remote-workload
+    ops-workflow: unrelated-workflow
+    protocol-standards: hardware-or-off-domain
+    autonomy-privacy: direct-zero-telemetry

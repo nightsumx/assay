@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Ultra-light 7.1 MB native Cocoa SNES emulator with rewind, MSU-1, and cheats; non-commercial license,
+    not cycle-exact.
+  summaryZh: 7.1MB超轻原生Cocoa SNES模拟器，支持倒带与MSU-1，非商用协议且非周期级精准。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: mature-opengl-core
+    fidelity-latency: high-compat
+    power-workflow: solid-tools
+    standards-ecosystem: open-media-standards
+    offline-sovereignty: local-source-avail

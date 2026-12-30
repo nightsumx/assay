@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: false
   offline_local: true
+expert:
+  summary: Native 108 MB macOS activity monitor and thermal sensor utility with local history; misclassified and
+    unrelated to writing.
+  summaryZh: 108 MB 原生 macOS 进程与温度监控工具，本地记录零遥测，属于跨类误归且无写作功能。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    text-engine: no-writing-engine
+    manuscript-scale: no-manuscript-scale
+    writing-workflow: no-writing-workflow
+    publishing-interop: no-publishing-interop
+    local-ownership: local-pkg-offline

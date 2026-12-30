@@ -13,3 +13,18 @@ capabilities:
   speed_trim: true
   opml: false
   menubar_ctrl: false
+expert:
+  summary: 437 MB Chromium CEF music and podcast platform with slick Connect handoff, but lossy DRM-locked
+    streams and no custom RSS or OPML.
+  summaryZh: 437 MB CEF 流媒体巨头，跨设备接力顺滑，但音质有损、DRM 锁死且不支持自定义 RSS 与 OPML。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    audio-engine: web-shell-player
+    audio-fidelity: lossy-basic-playback
+    workflow-ergonomics: solid-desktop-ux
+    open-standards: closed-streaming-silo
+    offline-privacy: cloud-drm-lockin

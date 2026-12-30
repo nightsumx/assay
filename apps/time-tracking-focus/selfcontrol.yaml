@@ -13,3 +13,18 @@ capabilities:
   pomodoro: true
   local_privacy: true
   csv_export: false
+expert:
+  summary: Native 20 MB unbypassable site blocker using /etc/hosts and pf firewall rules; no scheduling or
+    analytics, bundles Sentry.
+  summaryZh: 20MB原生硬核屏蔽器，靠hosts与pf防火墙实现重启也无法绕过的锁定，无排程且含Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tracking-engine: os-deep-engine
+    precision-efficiency: high-precision-native
+    workflow-automation: basic-controls
+    interoperability: limited-interop
+    data-sovereignty: local-with-sdk

@@ -1,6 +1,7 @@
 id: game-launchers
 name: Game Launchers & Mods
 domain: System & Lifestyle
+deepBenchmarked: true
 tagline: Game libraries, stores, Minecraft launchers, and mod managers.
 capabilities:
   - id: multi_store
@@ -21,3 +22,161 @@ metrics:
     unit: MB
     direction: lower-is-better
     description: Memory held while game is running
+expertDimensions:
+  - id: runtime-engine
+    label: Execution & Runtime
+    shortLabel: Runtime
+    labelZh: 运行与兼容
+    description: How games execute on macOS, from GPTK/Wine translation or isolated runtimes to remote streaming.
+    descriptionZh: 评估 macOS 上的游戏执行架构，涵盖 GPTK/Wine 转译、隔离多运行时与远程串流。
+    options:
+      - value: multi-runtime-bridge
+        label: Native + GPTK/Wine or Multi-RT
+        shortLabel: GPTK/Multi-RT
+        labelZh: 原生+转译或隔离多运行时
+        shortLabelZh: 转译/隔离
+        score: 3
+      - value: single-local-runner
+        label: Single-Platform Local Runner
+        shortLabel: Local Runner
+        labelZh: 单平台本地游戏启动内核
+        shortLabelZh: 单平台本地
+        score: 2
+      - value: remote-video-stream
+        label: Cloud / LAN Video Stream Only
+        shortLabel: Stream Only
+        labelZh: 仅云端或局域网视频串流
+        shortLabelZh: 远程串流
+        score: 1
+      - value: non-launcher-utility
+        label: Non-Launcher / Authoring Tool
+        shortLabel: Non-Launcher
+        labelZh: 非游戏启动器或仅限创作工具
+        shortLabelZh: 非启动器
+        score: 0
+  - id: memory-launch-perf
+    label: Footprint & Overhead
+    shortLabel: Overhead
+    labelZh: 体积与开销
+    description: Measured app footprint, memory discipline, and whether background store daemons tax gaming performance.
+    descriptionZh: 衡量安装包体积、内存克制以及是否存在常驻后台商店进程拖累游戏性能。
+    options:
+      - value: lean-clean-exit
+        label: Lean Native (<160MB, Clean Exit)
+        shortLabel: Lean Native
+        labelZh: 轻量原生且退出零后台残留
+        shortLabelZh: 轻量无驻留
+        score: 3
+      - value: moderate-electron
+        label: Electron / Moderate (200-400MB)
+        shortLabel: Moderate RAM
+        labelZh: 中等桌面框架体积且可干净退出
+        shortLabelZh: 中等开销
+        score: 2
+      - value: heavy-daemon-cef
+        label: Heavy CEF / Background Store
+        shortLabel: Heavy Store
+        labelZh: 重型框架或常驻后台商店进程
+        shortLabelZh: 重型后台
+        score: 1
+      - value: ad-bloated-or-unfit
+        label: Ad-Heavy Shell / Off-Domain
+        shortLabel: Ad-Heavy/Unfit
+        labelZh: 广告重型壳或非游戏启动负载
+        shortLabelZh: 臃肿/不适
+        score: 0
+  - id: power-workflow
+    label: Mod & Power Workflow
+    shortLabel: Workflow
+    labelZh: 进阶与模组
+    description: Control over isolated instances, mod dependency automation, launch arguments, and
+      controller/bottle tweaks.
+    descriptionZh: 衡量多实例隔离、模组依赖管理、自定义启动参数与容器/手柄调优能力。
+    options:
+      - value: full-instance-control
+        label: Isolated Instances & Full Tweaks
+        shortLabel: Full Control
+        labelZh: 多实例隔离与完整参数调优
+        shortLabelZh: 深度可调
+        score: 3
+      - value: guided-presets
+        label: Managed Mods or Bottle Config
+        shortLabel: Managed Config
+        labelZh: 托管模组包或容器化基础配置
+        shortLabelZh: 托管配置
+        score: 2
+      - value: basic-launch-only
+        label: Basic Launch / Stream Settings
+        shortLabel: Basic Controls
+        labelZh: 仅基础启动或串流画质调节
+        shortLabelZh: 基础启动
+        score: 1
+      - value: locked-or-irrelevant
+        label: Locked Classroom / Non-Gaming
+        shortLabel: Locked/Unfit
+        labelZh: 封闭教学模式或非游戏工作流
+        shortLabelZh: 封闭/不适
+        score: 0
+  - id: ecosystem-interop
+    label: Store & Mod Interop
+    shortLabel: Ecosystem
+    labelZh: 生态互通
+    description: Support for unified multi-store libraries, multi-source mod hubs, and open modpack formats vs
+      walled gardens.
+    descriptionZh: 评估跨商店统一游戏库、全源模组聚合与开放模组包标准，对比单一封闭生态。
+    options:
+      - value: multi-store-open-std
+        label: Multi-Store or Multi-Mod Hub
+        shortLabel: Multi-Source
+        labelZh: 跨商店聚合或全源模组标准
+        shortLabelZh: 跨平台全源
+        score: 3
+      - value: broad-single-open
+        label: Broad Catalog or Open Format
+        shortLabel: Broad / Open
+        labelZh: 海量游戏库或支持开放标准
+        shortLabelZh: 大生态/开放
+        score: 2
+      - value: walled-single-vendor
+        label: Single-Vendor Walled Ecosystem
+        shortLabel: Single Vendor
+        labelZh: 单一厂商封闭生态或单一游戏
+        shortLabelZh: 单一封闭
+        score: 1
+      - value: strictly-closed-or-none
+        label: Institutional Lock / No Games
+        shortLabel: Closed / None
+        labelZh: 机构授权封闭或无游戏生态
+        shortLabelZh: 封闭/无生态
+        score: 0
+  - id: offline-ownership
+    label: Offline & Data Freedom
+    shortLabel: Ownership
+    labelZh: 离线与隐私
+    description: Ability to launch installed games offline without vendor account walls, telemetry SDKs, or cloud lock-in.
+    descriptionZh: 衡量本地离线启动能力、是否强绑定厂商账号、是否内置遥测 SDK 与云端锁死风险。
+    options:
+      - value: local-offline-clean
+        label: Offline Local Play, Zero Tel
+        shortLabel: Offline Clean
+        labelZh: 本地离线运行且零遥测零锁死
+        shortLabelZh: 离线零遥测
+        score: 3
+      - value: local-account-or-tel
+        label: Local Play, Account or Telemetry
+        shortLabel: Local + Acct
+        labelZh: 支持本地运行但需账号或含遥测
+        shortLabelZh: 本地/需账号
+        score: 2
+      - value: drm-vendor-wall
+        label: Vendor Account Wall / DRM / Ads
+        shortLabel: Account / DRM
+        labelZh: 强绑定厂商账号、DRM或遥测
+        shortLabelZh: 强账号/DRM
+        score: 1
+      - value: no-offline-play
+        label: Cloud-Only / No Offline Play
+        shortLabel: No Offline
+        labelZh: 纯云端强制联网或无法离线游玩
+        shortLabelZh: 无法离线玩
+        score: 0

@@ -13,3 +13,18 @@ capabilities:
   resume: true
   magnet_bt: false
   speed_limit: false
+expert:
+  summary: 7.3 MB native Cocoa HTTP/FTP queue manager with AppleScript and URL destination rules, trading
+    BitTorrent and heavy scaling for simplicity.
+  summaryZh: 7.3 MB 极简原生 HTTP/FTP 队列工具，支持 AppleScript 与规则归档，无 BT 且非高并发取向。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    transfer-engine: dedicated-custom-core
+    throughput-scale: basic-single-or-stream
+    workflow-automation: browser-and-rules
+    protocol-breadth: single-open-protocol
+    privacy-autonomy: closed-local-clean

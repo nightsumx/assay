@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Legacy desktop controller required for frozen Sonos S1 speakers, burdened by mandatory Sonos account
+    sign-in and Sentry telemetry.
+  summaryZh: 旧代Sonos S1音箱官方桌面控制器，生态冻结割裂且强绑定Sonos账号并内置Sentry遥测。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: locked
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    hardware-bus: legacy-cloud-bridge
+    control-depth: rich-hardware-cfg
+    automation-ergonomics: gui-click-manual
+    hardware-breadth: legacy-walled-or-none
+    local-privacy: cloud-account-telemetry

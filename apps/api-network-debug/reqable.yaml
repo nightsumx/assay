@@ -13,3 +13,18 @@ capabilities:
   grpc_ws: true
   tls_mitm: true
   no_login: true
+expert:
+  summary: Compact 97 MB dual-engine MITM proxy and API client with Python scripting, HAR/Postman/Charles
+    interop, and zero telemetry; closed local DB.
+  summaryZh: 97 MB 集 MITM 抓包与 API 调试于一体的双引擎利器，支持 Python 脚本与主流格式互通零遥测，本地库非纯文本。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    network-engine: native-net-core
+    traffic-scale: high-throughput-lean
+    debug-workflow: full-pro-automation
+    protocol-interop: multi-proto-open-std
+    local-autonomy: local-db-or-light-tel

@@ -15,3 +15,18 @@ capabilities:
   audio-play: true
   transcode-cut: false
   offline-local: false
+expert:
+  summary: 615 MB Qt WebEngine + mpv client with solid direct play, but mandates a Plex cloud account, ad feeds,
+    and Plex Pass for HW transcode.
+  summaryZh: 615 MB Qt+mpv重型客户端，直连播控成熟，但强绑Plex云账号、内置广告流且硬解转码须付费。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    media-engine: web-hybrid-or-system
+    fidelity-ceiling: solid-hd-multitrack
+    power-workflow: casual-gui-only
+    format-interop: narrow-or-vendor-hub
+    offline-autonomy: online-dependent

@@ -13,3 +13,18 @@ capabilities:
   battery_status: true
   firmware_cfg: false
   low_overhead: false
+expert:
+  summary: Offline podcast mixer for Focusrite Vocaster interfaces with Auto Gain and loopback, limited to one
+    hardware line at 108.4 MB.
+  summaryZh: Focusrite Vocaster播客声卡离线混音台，提供自动增益与内录且零遥测，体积108.4MB仅限单系硬件。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    hardware-bus: native-bt-vendor
+    control-depth: rich-hardware-cfg
+    automation-ergonomics: gui-click-manual
+    hardware-breadth: single-vendor-line
+    local-privacy: local-vendor-offline

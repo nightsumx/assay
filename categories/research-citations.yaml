@@ -1,6 +1,7 @@
 id: research-citations
 name: Research & LaTeX
 domain: AI & Data
+deepBenchmarked: true
 tagline: Reference managers, BibTeX libraries, and native LaTeX editors.
 capabilities:
   - id: bibtex_sync
@@ -21,3 +22,160 @@ metrics:
     unit: ms
     direction: lower-is-better
     description: Full-text query across 10k PDFs
+expertDimensions:
+  - id: core-architecture
+    label: Core Research Engine
+    shortLabel: Core Engine
+    labelZh: 核心引擎
+    description: Underlying typesetting compiler, local PDF/citation database engine, or cloud-tethered web shell
+      architecture.
+    descriptionZh: 底层排版编译引擎、本地文献/PDF 数据库引擎或云端套壳架构。
+    options:
+      - value: native-local-engine
+        label: Native TeX / Corpus Engine
+        shortLabel: Native Core
+        labelZh: 原生排版或高速本地文献引擎
+        shortLabelZh: 原生核心
+        score: 3
+      - value: cross-platform-local
+        label: Heavy Runtime + Local Engine
+        shortLabel: Heavy Local
+        labelZh: 重型运行时驱动本地引擎
+        shortLabelZh: 重型运行时
+        score: 2
+      - value: cloud-electron-shell
+        label: Cloud-Tethered Electron Shell
+        shortLabel: Cloud Shell
+        labelZh: 云端强绑定套壳客户端
+        shortLabelZh: 云端套壳
+        score: 1
+      - value: unrelated-domain-app
+        label: Non-Research / Off-Domain App
+        shortLabel: Off-Domain
+        labelZh: 非科研文献或排版工具
+        shortLabelZh: 非本领域
+        score: 0
+  - id: scale-fidelity
+    label: Corpus & Build Scale
+    shortLabel: Scale/Build
+    labelZh: 规模与保真
+    description: Throughput and fidelity on 10k+ PDF/citation corpora or large multi-file LaTeX/SyncTeX builds.
+    descriptionZh: 处理万级文献库或百页多文件 LaTeX/SyncTeX 项目的性能与保真度。
+    options:
+      - value: pro-thesis-corpus
+        label: 10k+ Corpus / Large Multi-File
+        shortLabel: Pro Scale
+        labelZh: 万级文献或大型多文件项目
+        shortLabelZh: 大型项目流畅
+        score: 3
+      - value: medium-project-scale
+        label: Standard Papers / Mid Libraries
+        shortLabel: Mid Scale
+        labelZh: 常规论文或中等文献库稳定
+        shortLabelZh: 常规论文够用
+        score: 2
+      - value: snippet-or-throttled
+        label: Snippets Only / Sluggish Shell
+        shortLabel: Limited/Slow
+        labelZh: 仅限片段编辑或大型库卡顿
+        shortLabelZh: 片段或偏慢
+        score: 1
+      - value: no-research-workload
+        label: No Citation or Typeset Support
+        shortLabel: None
+        labelZh: 不支持文献管理或学术排版
+        shortLabelZh: 不支持科研
+        score: 0
+  - id: academic-workflow
+    label: Authoring & CLI Flow
+    shortLabel: Workflow
+    labelZh: 科研工作流
+    description: Keyboard speed, SyncTeX and cite-as-you-write depth, scripting/CLI/Git automation, and batch triage.
+    descriptionZh: 快捷键效率、SyncTeX 与边写边引深度、脚本/CLI/Git 自动化与批量处理。
+    options:
+      - value: deep-automation-flow
+        label: Scriptable / SyncTeX / Batch Pro
+        shortLabel: Power Pro
+        labelZh: 深度脚本与专业科研工作流
+        shortLabelZh: 专业自动化
+        score: 3
+      - value: focused-daily-flow
+        label: Solid Daily Authoring / Triage
+        shortLabel: Solid Daily
+        labelZh: 日常写作或文献整理顺手
+        shortLabelZh: 日常顺手
+        score: 2
+      - value: basic-manual-flow
+        label: Single-Step Helper / Manual
+        shortLabel: Basic/Manual
+        labelZh: 单一操作辅助或缺乏自动化
+        shortLabelZh: 基础手动
+        score: 1
+      - value: non-research-flow
+        label: Unrelated Non-Research Workflow
+        shortLabel: Off-Domain
+        labelZh: 与文献或论文写作无关
+        shortLabelZh: 非科研流程
+        score: 0
+  - id: standards-interop
+    label: Standards & Ecosystem
+    shortLabel: Standards
+    labelZh: 开放标准生态
+    description: Native support for BibTeX/BibLaTeX, CSL, SyncTeX, plain TeX/Typst, and cross-tool plugin ecosystems.
+    descriptionZh: 对 BibTeX/BibLaTeX、CSL、SyncTeX、纯文本 TeX/Typst 及跨工具生态的支持度。
+    options:
+      - value: open-standards-hub
+        label: Full BibTeX/CSL/TeX Ecosystem
+        shortLabel: Open Hub
+        labelZh: 完整开放学术标准与插件生态
+        shortLabelZh: 完整开放生态
+        score: 3
+      - value: good-format-interop
+        label: Standard Files / Select Bridges
+        shortLabel: Good Interop
+        labelZh: 兼容标准格式但生态桥接有限
+        shortLabelZh: 标准兼容
+        score: 2
+      - value: walled-or-partial-interop
+        label: Proprietary Silo / Partial Sync
+        shortLabel: Walled/Partial
+        labelZh: 偏封闭生态或标准互操作受限
+        shortLabelZh: 生态偏封闭
+        score: 1
+      - value: no-academic-standards
+        label: No Academic Format Standards
+        shortLabel: None
+        labelZh: 不涉及任何学术文献或排版标准
+        shortLabelZh: 无学术标准
+        score: 0
+  - id: local-ownership
+    label: Offline & Ownership
+    shortLabel: Ownership
+    labelZh: 离线与主权
+    description: Local-first plain or open-DB storage, offline execution without login, zero telemetry, and lossless exit.
+    descriptionZh: 纯本地开放存储、免登录完全离线运行、零遥测 SDK 与无损迁移能力。
+    options:
+      - value: plain-offline-zero-tel
+        label: Local Plain/Open DB, Zero Login
+        shortLabel: Full Local
+        labelZh: 纯本地开放格式、免登录零遥测
+        shortLabelZh: 纯本地无锁
+        score: 3
+      - value: local-proprietary-db
+        label: Local Proprietary DB, Offline
+        shortLabel: Local DB
+        labelZh: 离线可用但依赖私有本地库
+        shortLabelZh: 私有本地库
+        score: 2
+      - value: local-with-telemetry
+        label: Local Proprietary + Analytics
+        shortLabel: Local + Track
+        labelZh: 私有本地库且内置商业遥测
+        shortLabelZh: 私有含遥测
+        score: 1
+      - value: cloud-account-lock
+        label: Mandatory Account / Cloud Wall
+        shortLabel: Cloud Wall
+        labelZh: 强制账号登录与云端强绑定
+        shortLabelZh: 云端强制登录
+        score: 0

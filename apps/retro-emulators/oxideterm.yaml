@@ -13,3 +13,18 @@ capabilities:
   save_states: true
   controller_plug: true
   shaders: true
+expert:
+  summary: Miscategorized 273.4 MB GPL-3.0 Rust/GPUI SSH and terminal workspace, not a retro console or arcade
+    emulator.
+  summaryZh: 误归类的273.4MB开源Rust/GPUI终端与SSH工作台，并非复古主机模拟器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    emulation-engine: off-domain-app
+    fidelity-latency: no-emulation-target
+    power-workflow: no-emu-workflow
+    standards-ecosystem: unrelated-ecosystem
+    offline-sovereignty: pure-oss-offline

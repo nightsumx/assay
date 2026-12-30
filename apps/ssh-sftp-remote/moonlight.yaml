@@ -13,3 +13,18 @@ capabilities:
   rdp_vnc: true
   key_auth: true
   multi_session: true
+expert:
+  summary: GPL-3.0 217.8 MB Qt client delivering 4K 120fps+ HDR VideoToolbox streaming over Sunshine with zero
+    cloud, accounts, or SDKs.
+  summaryZh: GPL 开源 217.8 MB Qt 串流端，配 Sunshine 硬件解码达 4K 120fps 低延迟，零账号零遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    protocol-engine: native-hw-pipeline
+    throughput-latency: high-throughput-low-lat
+    ops-workflow: pro-remote-control
+    protocol-standards: single-open-standard
+    autonomy-privacy: direct-zero-telemetry

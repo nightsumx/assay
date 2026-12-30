@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: true
   custom_css: true
+expert:
+  summary: Open-source 66 MB .NET local HTTP bridge linking browsers to Bitcoin hardware wallets with zero
+    telemetry; off-domain for web wrappers.
+  summaryZh: 开源 66 MB .NET 比特币硬件钱包本地桥接工具，零遥测纯本地运行，但并非网页应用封装器。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    wrapper-engine: non-wrapper-app
+    resource-discipline: no-web-scale
+    workspace-workflow: off-domain-ux
+    web-extensibility: no-web-ecosystem
+    autonomy-privacy: local-clean

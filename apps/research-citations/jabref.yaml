@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: true
   offline_local: true
+expert:
+  summary: MIT open-source BibTeX/BibLaTeX manager editing plain .bib files with CLI batching; carries a bulky
+    338.8 MB JVM footprint.
+  summaryZh: 开源 BibTeX/BibLaTeX 利器，直改 .bib 且支持 CLI 批处理，但 338.8 MB JVM 较重。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    core-architecture: cross-platform-local
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: open-standards-hub
+    local-ownership: plain-offline-zero-tel

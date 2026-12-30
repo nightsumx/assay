@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: false
   offline_local: true
+expert:
+  summary: 277 MB Electron launcher for Dataiku's commercial enterprise data-science suite; built for tabular ML
+    workflows, not visual AI media.
+  summaryZh: Dataiku 商业企业级数据科学平台 Electron 启动器，面向表格与数据管线而非视觉 AI 创作。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: no-ai-engine
+    fidelity-scale: unrelated-domain
+    batch-workflow: no-media-workflow
+    model-ecosystem: fixed-vendor-models
+    offline-privacy: byok-cloud-hybrid

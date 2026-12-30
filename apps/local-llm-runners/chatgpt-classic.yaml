@@ -13,3 +13,18 @@ capabilities:
   openai_api: false
   gguf_import: false
   airgap: true
+expert:
+  summary: Lean 161 MB native Swift OpenAI client with quick launcher, but 100% cloud-only with mandatory
+    account and zero local weight support.
+  summaryZh: 161 MB 原生 Swift 客户端，交互轻快但纯云端推理且强制登录 OpenAI 账号，完全不支持本地权重。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    inference-engine: cloud-only-wrapper
+    workload-scale: no-local-scaling
+    workflow-craft: basic-local-or-quick
+    protocol-ecosystem: vendor-walled-garden
+    offline-privacy: cloud-account-exportable

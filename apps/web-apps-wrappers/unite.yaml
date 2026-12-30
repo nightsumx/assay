@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Polished 56 MB native WKWebView SSB builder with menu bar mode, Dock badges, and custom CSS/JS; lacks
+    Chrome extensions and bundles Sentry.
+  summaryZh: 56 MB 原生 WKWebView 独立应用生成器，菜单栏/角标/脚本打磨顶级，但无 Chrome 扩展且含 Sentry。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: native-ssb-chromium
+    resource-discipline: lean-hibernating
+    workspace-workflow: pro-workspace-craft
+    web-extensibility: custom-url-scripts
+    autonomy-privacy: local-with-telemetry

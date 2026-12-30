@@ -13,3 +13,18 @@ capabilities:
   custom_lists: true
   hosts_switch: true
   low_overhead: true
+expert:
+  summary: 22.9 MB OSS local HTTPS MITM proxy blocking ads and trackers system-wide via EasyList/scriptlets;
+    requires trusting a local root CA.
+  summaryZh: 22.9MB开源系统级本地HTTPS代理拦截器，支持EasyList与脚本过滤，需信任本地根证书。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    interception-layer: system-dns-proxy
+    filtering-scale: full-lean-filtering
+    power-workflow: profiles-and-live-rules
+    standards-interop: open-filter-standards
+    privacy-autonomy: oss-offline-zero-tel

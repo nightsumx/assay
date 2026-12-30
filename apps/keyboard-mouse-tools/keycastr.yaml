@@ -13,3 +13,18 @@ capabilities:
   per_app: true
   apple_silicon: true
   offline_local: true
+expert:
+  summary: 5.8 MB BSD-3-Clause CGEventTap keystroke visualizer with pluggable themes for demos and screencasts;
+    zero telemetry, display-only.
+  summaryZh: 5.8MB BSD开源按键可视化覆层，支持插件主题且零遥测，专注录屏演示不改键。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    input-hook-engine: cgeventtap-multitouch
+    latency-footprint: moderate-native
+    workflow-control: single-purpose-utility
+    hardware-standards: broad-macos-devices
+    privacy-config-ownership: zero-tel-auditable

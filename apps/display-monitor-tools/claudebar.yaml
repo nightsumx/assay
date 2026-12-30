@@ -13,3 +13,18 @@ capabilities:
   hidpi: true
   menubar_ui: true
   offline_local: true
+expert:
+  summary: Off-domain 43.5 MB Apache-2.0 Swift menu bar monitor for AI coding usage quotas with zero telemetry;
+    not a display utility.
+  summaryZh: 非显示工具：43.5MB开源Swift菜单栏AI额度监控器，零遥测但需联网轮询且非显示工具。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    display-pipeline: non-display-scope
+    display-footprint: moderate-native
+    workflow-automation: manual-gui-only
+    hardware-standards: no-display-interop
+    offline-privacy: telemetry-sdk-bundled

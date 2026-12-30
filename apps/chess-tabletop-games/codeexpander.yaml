@@ -13,3 +13,18 @@ capabilities:
   offline_play: true
   open_source: false
   controller_kb: false
+expert:
+  summary: Miscategorized 100.5 MB closed-source developer snippet and text expander utility—not a game despite
+    sitting in the game catalog.
+  summaryZh: 误入分类的 100.5 MB 闭源开发者代码片段与文本扩展工具，并非游戏品类。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    game-engine: non-game-util
+    sim-scale: no-game-loop
+    controls-craft: off-domain-ux
+    mod-standards: unrelated-eco
+    offline-ownership: closed-offline

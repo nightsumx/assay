@@ -13,3 +13,18 @@ capabilities:
   menubar_next: true
   natural_input: false
   offline_view: true
+expert:
+  summary: 310 MB Electron executive calendar with blazing Vim shortcuts, Maestro booking slots, and multi-tz
+    UX, but Google/O365-only, cloud-first, and Sentry-tracked.
+  summaryZh: 310MB Electron高管日历，Vim快捷键与多时区约会体验顶尖，但仅限谷歌/微软且强云端含Sentry。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: vc-backed
+  rubric:
+    cal-engine: cloud-proxy-electron
+    scheduling-depth: full-pro-scheduler
+    power-workflow: keyboard-nlp-mastery
+    protocol-interop: major-cloud-limited
+    data-privacy: cloud-walled-tracked

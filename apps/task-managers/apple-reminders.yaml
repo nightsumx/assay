@@ -14,3 +14,18 @@ capabilities:
   recurring: true
   offline_first: true
   keyboard_nav: true
+expert:
+  summary: 20.4 MB native sandboxed EventKit manager with Smart Lists and zero telemetry, traded against
+    Apple-locked iCloud sync and weak export.
+  summaryZh: 20.4 MB 原生沙盒系统待办，零遥测且支持智能列表，但跨平台依赖 iCloud 且导出偏弱。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    data-model: native-list-model
+    scale-footprint: instant-scalable
+    keyboard-workflow: solid-quick-capture
+    interoperability: os-or-calendar-sync
+    ownership-privacy: local-with-tradeoff

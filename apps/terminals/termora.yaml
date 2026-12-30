@@ -16,3 +16,18 @@ capabilities:
   ligatures: false
   image-proto: false
   ssh-manager: true
+expert:
+  summary: 87 MB open-source JVM SSH/SFTP client with tabs, splits, and snippets, compromised by Mixpanel
+    telemetry and basic VT support.
+  summaryZh: 87 MB 开源 JVM SSH/SFTP 终端，远程功能齐备，但捆绑 Mixpanel 遥测且不支持连字图像。
+  lockIn:
+    storageFormat: local-db-open
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    render-engine: cpu-toolkit
+    perf-ceiling: cpu-modest
+    workflow-power: rich-multiplex-ops
+    protocol-standards: basic-vt
+    local-autonomy: telemetry-or-closed

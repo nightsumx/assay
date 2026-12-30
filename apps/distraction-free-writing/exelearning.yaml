@@ -13,3 +13,18 @@ capabilities:
   export_epub: true
   word_goals: true
   offline_local: true
+expert:
+  summary: Open-source AGPL educational courseware author exporting SCORM and EPUB3, burdened by a 526 MB
+    Electron shell and form-heavy UI.
+  summaryZh: AGPL 开源教学课件编著工具，支持 EPUB3/SCORM 本地导出，但 526 MB Electron 偏重且非专注写作界面。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    text-engine: web-or-helper
+    manuscript-scale: chapter-or-formatted
+    writing-workflow: auxiliary-workflow
+    publishing-interop: standard-doc-export
+    local-ownership: plain-local-clean

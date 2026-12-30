@@ -13,3 +13,18 @@ capabilities:
   kill_switch: true
   split_tunnel: true
   no_logs: true
+expert:
+  summary: Lean 39.6 MB GPL-3.0 OpenConnect GUI for GlobalProtect with SAML/MFA and zero telemetry; limited to
+    corporate SSL/ESP gateways.
+  summaryZh: 39.6 MB 零遥测开源 GlobalProtect 客户端，支持 SAML，限于企业 SSL 网关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    tunnel-engine: legacy-ssl-ovpn
+    perf-footprint: mid-native-or-ovpn
+    power-workflow: managed-profiles
+    open-standards: byo-open-configs
+    privacy-autonomy: oss-zero-telemetry

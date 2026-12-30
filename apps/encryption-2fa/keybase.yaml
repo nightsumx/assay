@@ -13,3 +13,18 @@ capabilities:
   secure_enclave: true
   cross_plat: false
   offline_local: true
+expert:
+  summary: Zoom-acquired E2EE chat, PGP, and KBFS suite stuck in maintenance mode with a bloated 466 MB Electron
+    shell and cloud account lock.
+  summaryZh: 被 Zoom 收购后长期停滞的 PGP 与加密文件系统套件，466 MB Electron 臃肿且强绑定云账号。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: public-corp
+  rubric:
+    crypto-engine: basic-utility-crypto
+    scale-efficiency: bloated-narrow
+    power-workflow: basic-gui-only
+    crypto-standards: custom-format-export
+    privacy-autonomy: cloud-locked-acct

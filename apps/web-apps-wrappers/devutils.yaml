@@ -13,3 +13,18 @@ capabilities:
   hibernation: true
   badges: false
   custom_css: false
+expert:
+  summary: Native 50 MB offline developer utility suite (JSON, JWT, Regex) bundling AppCenter; entirely
+    off-domain for web app wrappers.
+  summaryZh: 50 MB 原生离线开发者工具箱（含 AppCenter 遥测），与网页应用封装分类完全无关。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    wrapper-engine: non-wrapper-app
+    resource-discipline: no-web-scale
+    workspace-workflow: off-domain-ux
+    web-extensibility: no-web-ecosystem
+    autonomy-privacy: local-with-telemetry

@@ -13,3 +13,18 @@ capabilities:
   musicxml: true
   realtime_dsp: true
   offline_local: true
+expert:
+  summary: Gold-standard GPL-3.0 real-time DSP server and sclang platform with OSC/MIDI/Quarks; steep learning
+    curve and 551.4 MB.
+  summaryZh: GPL-3.0实时音频合成与算法作曲标杆，scsynth+sclang上限极高，但上手陡峭且占551.4 MB。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    audio-midi-engine: rt-dsp-pro
+    timing-scale: stage-grade
+    power-workflow: scriptable-pro
+    protocol-interop: multi-protocol
+    offline-autonomy: open-zero-tel

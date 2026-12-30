@@ -13,3 +13,18 @@ capabilities:
   step_import: true
   lan_print: false
   preview_gcode: false
+expert:
+  summary: Frozen legacy Cura fork (233.7 MB, Bosch-signed) locked to discontinued Dremel classroom printers
+    with stripped-down controls.
+  summaryZh: 博世签名的冻结旧版 Cura 分支（233.7 MB），仅适配老款 Dremel 教学机，参数受限且长期停更。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    slicing-engine: legacy-or-web-wrapper
+    toolpath-fidelity: dated-or-basic
+    pro-workflow: constrained-or-gated
+    hardware-ecosystem: single-vendor-open-out
+    offline-autonomy: pure-local-clean

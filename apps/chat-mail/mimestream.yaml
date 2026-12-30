@@ -15,3 +15,18 @@ capabilities:
   email: true
   e2ee: false
   native-notify: true
+expert:
+  summary: 31 MB native Swift/AppKit client built directly on Gmail's REST API with instant search and
+    shortcuts, locked strictly to Gmail.
+  summaryZh: 31MB纯原生Swift直连Gmail API，搜索与快捷键极快，但不支持通用IMAP且需年费。
+  lockIn:
+    storageFormat: cloud-first
+    exportPortability: partial-export
+    accountRequired: true
+    fundingModel: indie-bootstrapped
+  rubric:
+    sync-engine: native-protocol
+    scale-speed: fast-lean
+    power-workflow: keyboard-mastery
+    protocol-interop: provider-bound
+    privacy-ownership: cloud-exportable

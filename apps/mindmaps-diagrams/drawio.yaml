@@ -13,3 +13,18 @@ capabilities:
   vector_export: true
   local_files: true
   keyboard_fast: true
+expert:
+  summary: Open-source mxGraph diagrammer with lossless XML/SVG, Visio/Mermaid import, and CLI export; trades a
+    348 MB Electron shell.
+  summaryZh: 开源 mxGraph 标杆，开放 XML/SVG 且支持 Visio/CLI，唯一妥协是 348 MB Electron 体积。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    canvas-engine: semantic-graph-vector
+    scale-fluidity: solid-mid-scale
+    power-workflow: keyboard-cli-script
+    format-interop: open-standards-rich
+    offline-ownership: local-first-open

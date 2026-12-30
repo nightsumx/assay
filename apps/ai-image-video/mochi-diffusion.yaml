@@ -13,3 +13,18 @@ capabilities:
   batch_upscale: true
   custom_models: true
   offline_local: true
+expert:
+  summary: Ultra-lean 23.2 MB GPL-3.0 native Swift Stable Diffusion app on Core ML/ANE with ControlNet and EXIF;
+    requires Core ML model conversion.
+  summaryZh: 23.2 MB 极简原生 Core ML/ANE 离线生图工具，支持 ControlNet 与 EXIF，但仅限静图且需转换 Core ML 模型。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    inference-engine: native-metal-ane
+    fidelity-scale: focused-image-ai
+    batch-workflow: gui-batch-presets
+    model-ecosystem: single-format-custom
+    offline-privacy: pure-offline-zero-tel

@@ -13,3 +13,18 @@ capabilities:
   annotate_sign: true
   merge_split: false
   ocr_text: false
+expert:
+  summary: 55.1 MB zero-telemetry legacy Wondershare Mac viewer/annotator; lighter than flagship PDFelement but
+    lacks OCR, batching, and PDF/A.
+  summaryZh: 55.1 MB 零遥测轻量旧版万兴阅读批注器，比旗舰版克制许多，但缺失 OCR、批处理与完整 PDF/A 支持。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    pdf-engine: apple-pdfkit
+    fidelity-depth: view-annotate-org
+    batch-automation: gui-manual
+    standards-interop: narrow-io
+    privacy-autonomy: airgap-clean

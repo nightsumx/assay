@@ -13,3 +13,18 @@ capabilities:
   pdf_annotate: true
   live_preview: false
   offline_local: true
+expert:
+  summary: Native macOS reference manager with floating citations, AppleScript, and deep Word/LaTeX hooks; uses
+    proprietary Valentina DB.
+  summaryZh: 原生文献管理器，悬浮引用与多编辑器集成极强，但依赖私有 Valentina 本地库。
+  lockIn:
+    storageFormat: local-db-proprietary
+    exportPortability: partial-export
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    core-architecture: native-local-engine
+    scale-fidelity: pro-thesis-corpus
+    academic-workflow: deep-automation-flow
+    standards-interop: open-standards-hub
+    local-ownership: local-proprietary-db

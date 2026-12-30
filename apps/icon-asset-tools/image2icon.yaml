@@ -13,3 +13,18 @@ capabilities:
   icns_export: true
   search_fast: false
   offline_local: true
+expert:
+  summary: 58.1 MB native sandboxed drag-and-drop converter for .icns, .ico, .iconset, and Finder folders; Pro
+    paywall and AppCenter telemetry.
+  summaryZh: 58.1 MB 原生沙盒图标转换器，拖拽生成 .icns/.ico/.iconset 与文件夹图标，高级格式收费且含 AppCenter 遥测。
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    asset-engine: native-graphics-pipeline
+    output-fidelity: fast-svg-multi-res
+    asset-workflow: fast-drag-auto
+    format-interop: open-multi-format
+    offline-privacy: local-with-telemetry
