@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "flameshot",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:57.072Z",
+  "measuredAt": "2026-12-30T17:57:14.020Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Flameshot.app (cask:flameshot)",
     "bundleId": "org.flameshot.Flameshot",
@@ -48,18 +48,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 848,
+    "idleFootprintBytes": 19958528,
+    "idleRssBytes": 82608128,
+    "idleCpuPercent": 0.01,
+    "idleWakeupsPerSec": 0.2,
+    "outboundDomains": [],
+    "sampleDurationSec": 12
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "hotkey-to-overlay-ms": 340.1,
+    "clip-10s-mp4-kb": null,
+    "shot-png-kb": 1311.6,
+    "shot-ratio-x": 17.7,
+    "shot-ssim": 0.9999,
+    "shot-speed-ms": 2207.3
   }
 }

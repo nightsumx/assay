@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "betterzip",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:51.845Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/BetterZip.app (cask:betterzip)",
     "bundleId": "com.macitbetter.betterzip",
@@ -40,17 +40,28 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 909,
+    "idleFootprintBytes": 17598784,
+    "idleRssBytes": 54657024,
+    "idleCpuPercent": 0.07,
+    "idleWakeupsPerSec": 0.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "peak-ram-mb": 224.9,
+    "zip-extract-mbps": 222.8,
+    "7z-extract-mbps": 185.6,
+    "zip-compress-mbps": 132.2,
+    "zip-ratio-x": 3.07,
+    "7z-compress-mbps": 23.2,
+    "7z-ratio-x": 3.12,
+    "dmg-pkg-mbps": 26.1,
+    "gbk-cjk-ok": 0,
+    "tarbomb-safe": 1,
+    "split-vol-ok": 1,
+    "clean-pack": 0
   }
 }

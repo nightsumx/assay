@@ -1,22 +1,25 @@
 id: maczip
 category: archivers-compressors
 name: MacZip
-developer: Ezip
+developer: eZip
 website: https://ezip.awehunt.com/
-pricing: freemium
-priceNote: Free / Commercial
+pricing: free-closed
+priceNote: "Free"
 openSource: false
 install:
   brewCask: maczip
 capabilities:
-  extract_all: true
+  create_zip: true
+  extract_zip: true
+  create_7z: true
+  extract_7z: true
   encrypt_aes: true
-  preview_inside: false
+  preview_inside: true
+  container_dmg_pkg: false
   offline_local: true
 expert:
-  summary: 33.2 MB sandboxed native archive browser/compressor with Quick Look, AES-256, and 20+ formats;
-    closed-source, no CLI.
-  summaryZh: 33.2 MB 沙盒原生归档管理器，免解压预览流畅、支持 20+ 格式与 AES-256，闭源且缺 CLI。
+  summary: "Free native macOS archive browser supporting ZIP/7z/RAR/TAR preview, selective extraction, and AES encryption."
+  summaryZh: "免费原生 macOS 压缩管理器，支持 ZIP/7z/RAR 免解压浏览、按需拖出与密码加密。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "appId": "the-archive-browser",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-02T05:25:01.589Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/The Archive Browser.app (cask:the-archive-browser)",
+    "bundleId": "cx.c3.thearchivebrowser",
+    "version": "111",
+    "shortVersion": "1.11.2",
+    "minMacOS": "10.6",
+    "isAgentDaemon": false,
+    "logicalBytes": 9705428,
+    "physicalBytes": 10457088,
+    "fileCount": 323,
+    "arch": "x86_64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Dag Agren (M9KXCWYWYR)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [
+      "Sparkle"
+    ],
+    "embeddedFrameworks": [
+      "Paddle.framework",
+      "Sparkle.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 292,
+    "idleFootprintBytes": 24963776,
+    "idleRssBytes": 32153600,
+    "idleCpuPercent": 0.26,
+    "idleWakeupsPerSec": 0.7,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {
+    "zip-extract-mbps": 140.9,
+    "peak-ram-mb": 104.7,
+    "7z-extract-mbps": 64.4,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 1,
+    "split-vol-ok": 1
+  }
+}

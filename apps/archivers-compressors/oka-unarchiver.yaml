@@ -1,0 +1,33 @@
+id: oka-unarchiver
+category: archivers-compressors
+name: Oka Unarchiver
+developer: Oka Apps
+website: https://okaapps.com/product/1441507725
+pricing: freemium
+priceNote: "Free / Pro"
+openSource: false
+install:
+  brewCask: oka-unarchiver
+capabilities:
+  create_zip: true
+  extract_zip: true
+  create_7z: false
+  extract_7z: true
+  encrypt_aes: true
+  preview_inside: true
+  container_dmg_pkg: false
+  offline_local: true
+expert:
+  summary: "Native macOS unarchiver and archive previewer supporting ZIP, 7z, RAR, and TAR extraction plus basic ZIP creation."
+  summaryZh: "原生免费解压与预览工具，支持 ZIP/7z/RAR/TAR 预览解压及基础 ZIP 打包。"
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: solid-streaming
+    workflow-ergonomics: cli-or-browse
+    format-standards: common-or-read-only
+    offline-privacy: telemetry-sdk

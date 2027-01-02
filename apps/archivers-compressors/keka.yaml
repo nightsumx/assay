@@ -1,22 +1,25 @@
 id: keka
 category: archivers-compressors
 name: Keka
-developer: Keka
+developer: aONe
 website: https://www.keka.io/
 pricing: free-oss
-priceNote: Free / OSS
+priceNote: "Free / OSS"
 openSource: true
 install:
   brewCask: keka
 capabilities:
-  extract_all: true
+  create_zip: true
+  extract_zip: true
+  create_7z: true
+  extract_7z: true
   encrypt_aes: true
-  preview_inside: true
+  preview_inside: false
+  container_dmg_pkg: true
   offline_local: true
 expert:
-  summary: 50.6 MB open-source gold standard wrapping multi-core 7z/ZSTD/Brotli, AES-256, splits, and CLI; lacks
-    interactive browser.
-  summaryZh: 50.6 MB 开源标杆，集成多核 7z/ZSTD/Brotli、AES-256、分卷与 CLI，唯一短板是缺交互式浏览。
+  summary: "Open-source native macOS gold standard bundling multi-core p7zip, zstd, brotli, AES-256, splits, and full CLI; no interactive archive browser."
+  summaryZh: "开源原生 macOS 标杆，内置多核 7z/ZSTD/Brotli、AES-256 加密、分卷与完整 CLI，唯一短板是不支持免解压浏览。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

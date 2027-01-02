@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "dropdmg",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:48.470Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/DropDMG.app (cask:dropdmg)",
     "bundleId": "com.c-command.DropDMG",
@@ -14,7 +14,7 @@
     "minMacOS": "10.13",
     "isAgentDaemon": false,
     "logicalBytes": 41722928,
-    "physicalBytes": 42979328,
+    "physicalBytes": 43753472,
     "fileCount": 597,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
@@ -36,17 +36,21 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 737,
+    "idleFootprintBytes": 32737792,
+    "idleRssBytes": 92618752,
+    "idleCpuPercent": 0.06,
+    "idleWakeupsPerSec": 0.7,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "peak-ram-mb": 86.4,
+    "dmg-pkg-mbps": 20.9,
+    "zip-compress-mbps": 73.3,
+    "zip-ratio-x": 3.08,
+    "clean-pack": 0
   }
 }

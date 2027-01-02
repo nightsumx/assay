@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "appId": "kekaexternalhelper",
+  "appId": "apple-archive-utility",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:50.674Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
+  "hostMacOS": "15.7.3",
   "mode": "local-static",
   "bundle": {
-    "appPath": "/Applications/Keka External Helper.app (cask:kekaexternalhelper)",
-    "bundleId": "com.aone.KekaExternalHelper",
-    "version": "15",
-    "shortVersion": "1.2.0",
-    "minMacOS": "10.9",
+    "appPath": "/System/Library/CoreServices/Applications/Archive Utility.app",
+    "bundleId": "com.apple.archiveutility",
+    "version": "165.1.1",
+    "shortVersion": "10.15",
+    "minMacOS": "15.7",
     "isAgentDaemon": false,
-    "logicalBytes": 375990,
-    "physicalBytes": 397312,
-    "fileCount": 9,
+    "logicalBytes": 2660934,
+    "physicalBytes": 1683456,
+    "fileCount": 35,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
       "AppKit"
     ],
     "codeSigned": true,
-    "hardenedRuntime": true,
-    "sandboxed": false,
-    "signerAuthority": "Developer ID Application: Jorge Garcia Armero (4FG648TM2A)",
+    "hardenedRuntime": false,
+    "sandboxed": true,
+    "signerAuthority": "Software Signing",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
     "embeddedFrameworks": [],
@@ -43,6 +43,15 @@
     "sampleDurationSec": null
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "zip-extract-mbps": 87.8,
+    "zip-compress-mbps": 71.5,
+    "zip-ratio-x": 3.07,
+    "peak-ram-mb": 19.6,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 1,
+    "clean-pack": 0
+  },
+  "benchmarkBlocked": {
+    "runtime": "builtin"
   }
 }

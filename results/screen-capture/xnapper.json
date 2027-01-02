@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "xnapper",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:59.696Z",
+  "measuredAt": "2026-12-30T18:10:29.035Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Xnapper.app (cask:xnapper)",
     "bundleId": "com.devuap.beautyshotapp",
@@ -39,18 +39,21 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 11571,
+    "idleFootprintBytes": 85347008,
+    "idleRssBytes": 147472384,
+    "idleCpuPercent": 144.84,
+    "idleWakeupsPerSec": 34.6,
+    "outboundDomains": [],
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "shot-png-kb": 2844.3,
+    "shot-ratio-x": 10.7,
+    "shot-ssim": 0.6956,
+    "shot-speed-ms": 1723.5,
+    "hotkey-to-overlay-ms": 110.1
   }
 }

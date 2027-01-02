@@ -1,22 +1,25 @@
 id: pacifist
 category: archivers-compressors
 name: Pacifist
-developer: Charlessoft
+developer: CharlesSoft
 website: https://www.charlessoft.com/
-pricing: freemium
-priceNote: Free / Commercial
+pricing: one-time-buyout
+priceNote: "$20 / Shareware"
 openSource: false
 install:
   brewCask: pacifist
 capabilities:
-  extract_all: true
-  encrypt_aes: true
-  preview_inside: false
+  create_zip: false
+  extract_zip: true
+  create_7z: false
+  extract_7z: false
+  encrypt_aes: false
+  preview_inside: true
+  container_dmg_pkg: true
   offline_local: true
 expert:
-  summary: 57.6 MB sandboxed native macOS PKG/DMG/XIP inspector for selective payload extraction and receipt
-    checks; extract-only.
-  summaryZh: 57.6 MB 沙盒原生 PKG/DMG/XIP 深度解包器，擅长按需提取安装包内容与校验回执，不支持压缩。
+  summary: "Native macOS PKG, DMG, XAR, and ZIP inspector/extractor that unpacks individual installer payloads without running scripts."
+  summaryZh: "老牌原生 PKG/DMG/ZIP 拆包器，免运行安装脚本即可直接浏览并提取 macOS 安装包内任意文件。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

@@ -84,9 +84,19 @@ export interface CapabilityDef {
 export interface CategoryMetricDef {
   id: string;
   label: string;
+  shortLabel?: string;
+  labelZh?: string;
+  shortLabelZh?: string;
   unit: string;
   direction: 'lower-is-better' | 'higher-is-better';
   description: string;
+  descriptionZh?: string;
+  /** Show directly as a column in the main horizontal table when at least one app has a measured value. */
+  primary?: boolean;
+  /** Optional fixed fractional digits when formatting numeric values. */
+  decimals?: number;
+  /** Optional category capability ID required for this metric; apps lacking it render as N/A instead of unmeasured. */
+  requiresCap?: string;
 }
 
 export interface CategorySpec {
@@ -156,6 +166,8 @@ export interface RuntimeAudit {
   sampleDurationSec: number | null;
 }
 
+export type BenchmarkGateReason = 'license' | 'login' | 'builtin' | 'hw-gpu' | 'mic-tcc' | 'gif-only' | 'not-supported';
+
 export interface AssayReport {
   schemaVersion: 1;
   appId: string;
@@ -167,6 +179,7 @@ export interface AssayReport {
   bundle: StaticBundleAudit;
   runtime: RuntimeAudit;
   categoryMetrics: Record<string, number | null>;
+  benchmarkBlocked?: Record<string, BenchmarkGateReason>;
 }
 
 export type MaintenanceStatus =

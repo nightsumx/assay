@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "cap",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:57.748Z",
+  "measuredAt": "2026-12-30T17:24:53.478Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Cap.app (cask:cap)",
     "bundleId": "so.cap.desktop",
@@ -35,18 +35,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 348,
+    "idleFootprintBytes": 184962112,
+    "idleRssBytes": 312672256,
+    "idleCpuPercent": 0.74,
+    "idleWakeupsPerSec": 1.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 12
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": 31923.2,
+    "rec-fps": 60.4,
+    "rec-bitrate-kbps": 26152,
+    "rec-cpu-pct": 341.5,
+    "clip-10s-gif-kb": 36047.1
   }
 }

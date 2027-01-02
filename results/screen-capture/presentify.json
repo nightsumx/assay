@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "presentify",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:24:27.136Z",
+  "measuredAt": "2026-12-30T17:24:53.475Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -40,13 +40,13 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 107,
-    "idleFootprintBytes": 42991616,
-    "idleRssBytes": 88014848,
-    "idleCpuPercent": 0,
-    "idleWakeupsPerSec": null,
+    "coldStartMs": 1871,
+    "idleFootprintBytes": 42781312,
+    "idleRssBytes": 88080384,
+    "idleCpuPercent": 6.06,
+    "idleWakeupsPerSec": 2.3,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,

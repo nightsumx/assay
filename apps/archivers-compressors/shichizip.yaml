@@ -1,0 +1,33 @@
+id: shichizip
+category: archivers-compressors
+name: ShichiZip
+developer: ShichiZip
+website: https://github.com/tatsuyuki/ShichiZip
+pricing: free-oss
+priceNote: "Free / OSS"
+openSource: true
+install:
+  brewCask: shichizip
+capabilities:
+  create_zip: true
+  extract_zip: true
+  create_7z: true
+  extract_7z: true
+  encrypt_aes: true
+  preview_inside: true
+  container_dmg_pkg: false
+  offline_local: true
+expert:
+  summary: "Lightweight open-source native SwiftUI frontend over official 7-Zip (7zz) with full 7z/ZIP read-write and AES-256."
+  summaryZh: "轻量开源原生 7-Zip GUI，直调官方 7zz 核心，支持 7z/ZIP 读写、列表浏览与 AES-256 加密。"
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: native-multi-codec
+    scale-throughput: multicore-aes-split
+    workflow-ergonomics: cli-or-browse
+    format-standards: full-modern-rw
+    offline-privacy: oss-zero-telemetry

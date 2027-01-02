@@ -1,0 +1,33 @@
+id: the-archive-browser
+category: archivers-compressors
+name: The Archive Browser
+developer: MacPaw
+website: https://theunarchiver.com/archive-browser
+pricing: one-time-buyout
+priceNote: "$3.99 / Paid"
+openSource: false
+install:
+  brewCask: the-archive-browser
+capabilities:
+  create_zip: false
+  extract_zip: true
+  create_7z: false
+  extract_7z: true
+  encrypt_aes: false
+  preview_inside: true
+  container_dmg_pkg: false
+  offline_local: true
+expert:
+  summary: "MacPaw companion archive inspector powered by XADMaster engine for browsing and selectively extracting ZIP/7z/RAR archives."
+  summaryZh: "The Unarchiver 同源的只读归档浏览器，基于 XADMaster 引擎实现免解压浏览与单文件拖出。"
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: indie-bootstrapped
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: solid-streaming
+    workflow-ergonomics: cli-or-browse
+    format-standards: common-or-read-only
+    offline-privacy: closed-zero-telemetry

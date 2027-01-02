@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "snipaste",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:21:06.208Z",
+  "measuredAt": "2026-12-30T17:41:15.882Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Snipaste.app (cask:snipaste)",
     "bundleId": "com.Snipaste",
@@ -47,18 +47,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 260,
+    "idleFootprintBytes": 31525824,
+    "idleRssBytes": 102105088,
+    "idleCpuPercent": 0.01,
+    "idleWakeupsPerSec": 0.7,
+    "outboundDomains": [],
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "hotkey-to-overlay-ms": 194.9,
+    "clip-10s-mp4-kb": null,
+    "shot-png-kb": 1449.2,
+    "shot-ratio-x": 16,
+    "shot-ssim": 0.9999,
+    "shot-speed-ms": 881.2
   }
 }

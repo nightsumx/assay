@@ -2,19 +2,19 @@
   "schemaVersion": 1,
   "appId": "flick",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:23:07.804Z",
+  "measuredAt": "2026-12-31T13:15:14.496Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
   "bundle": {
-    "appPath": "/Users/sum/Developer/flick/build/Flick.app",
+    "appPath": "/Applications/Flick.app",
     "bundleId": "app.flick.mac",
     "version": "1",
-    "shortVersion": "0.1.0",
+    "shortVersion": "0.1.7",
     "minMacOS": "15.0",
     "isAgentDaemon": true,
-    "logicalBytes": 4047712,
-    "physicalBytes": 4055040,
+    "logicalBytes": 4472240,
+    "physicalBytes": 4481024,
     "fileCount": 4,
     "arch": "arm64",
     "runtimeStack": "native-swift-objc",
@@ -26,7 +26,7 @@
     "codeSigned": true,
     "hardenedRuntime": false,
     "sandboxed": false,
-    "signerAuthority": "Flick Dev",
+    "signerAuthority": "Apple Development: 245237019@qq.com (ZGJA72NPHC)",
     "staticTelemetrySdks": [],
     "autoUpdaters": [],
     "embeddedFrameworks": [],
@@ -36,16 +36,23 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 94,
-    "idleFootprintBytes": 13631488,
-    "idleRssBytes": 37011456,
-    "idleCpuPercent": 0,
-    "idleWakeupsPerSec": null,
+    "coldStartMs": 529.2,
+    "idleFootprintBytes": 13158400,
+    "idleRssBytes": 55721984,
+    "idleCpuPercent": 0.01,
+    "idleWakeupsPerSec": 0.5,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 12
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "hotkey-to-overlay-ms": 37.2,
+    "clip-10s-mp4-kb": null,
+    "shot-png-kb": 304.3,
+    "shot-ratio-x": 76.3,
+    "shot-ssim": 0.9964,
+    "shot-speed-ms": 192.6
+  },
+  "benchmarkBlocked": {
+    "screen-recording": "hw-gpu"
   }
 }

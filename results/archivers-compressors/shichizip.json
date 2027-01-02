@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "appId": "shichizip",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-02T05:25:01.589Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/ShichiZip.app (cask:shichizip)",
+    "bundleId": "ee.dawn.ShichiZip",
+    "version": "540",
+    "shortVersion": "0.4.0",
+    "minMacOS": "14.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 13274048,
+    "physicalBytes": 13582336,
+    "fileCount": 150,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: XIAOLONG MA (VNM753Y3JX)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "ShichiZipArchiveCore.framework",
+      "ShichiZipLocalization.framework",
+      "ShichiZipQuickActionCore.framework"
+    ],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 575,
+    "idleFootprintBytes": 85772928,
+    "idleRssBytes": 137592832,
+    "idleCpuPercent": 0.05,
+    "idleWakeupsPerSec": 1,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {
+    "peak-ram-mb": 220.6,
+    "zip-extract-mbps": 107.1,
+    "7z-extract-mbps": 132.9,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 0.5,
+    "split-vol-ok": 1
+  }
+}

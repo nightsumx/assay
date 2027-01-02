@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "maczip",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T16:42:22.697Z",
+  "measuredAt": "2027-01-02T05:25:01.589Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.3",
-  "mode": "local-static",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/MacZip.app (cask:maczip)",
     "bundleId": "com.jinghaoshe.ezip",
@@ -38,17 +38,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 528,
+    "idleFootprintBytes": 17844800,
+    "idleRssBytes": 52969472,
+    "idleCpuPercent": 0.03,
+    "idleWakeupsPerSec": 0.7,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "zip-extract-mbps": 479.9,
+    "7z-extract-mbps": 332.5,
+    "peak-ram-mb": 69.4,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 1,
+    "split-vol-ok": 1
   }
 }

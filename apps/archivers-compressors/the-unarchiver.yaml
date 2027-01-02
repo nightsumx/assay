@@ -1,22 +1,25 @@
 id: the-unarchiver
 category: archivers-compressors
 name: The Unarchiver
-developer: Theunarchiver
+developer: MacPaw
 website: https://theunarchiver.com/
-pricing: freemium
-priceNote: Free / Commercial
+pricing: free-closed
+priceNote: "Free"
 openSource: false
 install:
   brewCask: the-unarchiver
 capabilities:
-  extract_all: true
-  encrypt_aes: true
+  create_zip: false
+  extract_zip: true
+  create_7z: false
+  extract_7z: true
+  encrypt_aes: false
   preview_inside: false
+  container_dmg_pkg: false
   offline_local: true
 expert:
-  summary: 46.9 MB XADMaster extractor prized for legacy formats and CJK encodings, but extract-only and ships
-    Segment + Sentry SDKs.
-  summaryZh: 46.9 MB 老牌 XADMaster 解压器，冷门格式与中文编码识别极强，但不能压缩且内置 Segment+Sentry。
+  summary: "Classic extraction-only native macOS tool with legacy filename encoding detection and 40+ archive formats; ships analytics SDKs."
+  summaryZh: "经典免费解压专精工具，擅长老旧中文/日文文件名编码与 40+ 格式解压，但只解压不压缩且含遥测 SDK。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

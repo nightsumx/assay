@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "pacifist",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:56.666Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Pacifist.app (cask:pacifist)",
     "bundleId": "com.charlessoft.pacifist",
@@ -14,7 +14,7 @@
     "minMacOS": "12.0",
     "isAgentDaemon": false,
     "logicalBytes": 60398912,
-    "physicalBytes": 61644800,
+    "physicalBytes": 62337024,
     "fileCount": 574,
     "arch": "universal",
     "runtimeStack": "native-swift-objc",
@@ -45,17 +45,21 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 275,
+    "idleFootprintBytes": 33475904,
+    "idleRssBytes": 79953920,
+    "idleCpuPercent": 0.24,
+    "idleWakeupsPerSec": 2.2,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "dmg-pkg-mbps": 53.4,
+    "zip-extract-mbps": 73.1,
+    "peak-ram-mb": 163.1,
+    "gbk-cjk-ok": 0,
+    "tarbomb-safe": 0.5
   }
 }

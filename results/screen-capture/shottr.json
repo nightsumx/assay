@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "shottr",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:24:17.342Z",
+  "measuredAt": "2026-12-30T18:13:09.125Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -37,16 +37,19 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 152,
-    "idleFootprintBytes": 55574528,
-    "idleRssBytes": 238469120,
-    "idleCpuPercent": 0,
-    "idleWakeupsPerSec": null,
+    "coldStartMs": 377,
+    "idleFootprintBytes": 59116288,
+    "idleRssBytes": 237928448,
+    "idleCpuPercent": 42.05,
+    "idleWakeupsPerSec": 13.7,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "hotkey-to-overlay-ms": 86.5,
+    "shot-png-kb": 2246.5,
+    "shot-ratio-x": 10.3,
+    "shot-ssim": 0.8839,
+    "shot-speed-ms": 132.6
   }
 }

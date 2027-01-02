@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "screen-studio",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:23:17.995Z",
+  "measuredAt": "2026-12-30T17:24:53.476Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -45,15 +45,18 @@
     "measuredInVm": true,
     "vmImage": "mac-test",
     "coldStartMs": 111,
-    "idleFootprintBytes": 285545472,
-    "idleRssBytes": 605028352,
-    "idleCpuPercent": 9,
-    "idleWakeupsPerSec": null,
+    "idleFootprintBytes": 496056832,
+    "idleRssBytes": 796114944,
+    "idleCpuPercent": 109.28,
+    "idleWakeupsPerSec": 174.8,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
     "clip-10s-mp4-kb": null
+  },
+  "benchmarkBlocked": {
+    "screen-recording": "hw-gpu"
   }
 }

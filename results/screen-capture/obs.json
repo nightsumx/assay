@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "obs",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:58.807Z",
+  "measuredAt": "2026-12-30T18:07:08.546Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/OBS Studio.app (cask:obs)",
     "bundleId": "com.obsproject.obs-studio",
@@ -45,18 +45,23 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 79,
+    "idleFootprintBytes": 30985152,
+    "idleRssBytes": 104677376,
+    "idleCpuPercent": 0.83,
+    "idleWakeupsPerSec": 0.2,
+    "outboundDomains": [],
+    "sampleDurationSec": 12
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": 543.3,
+    "rec-fps": 60.4,
+    "rec-bitrate-kbps": 445,
+    "rec-cpu-pct": 152
+  },
+  "benchmarkBlocked": {
+    "clip-10s-gif-kb": "not-supported"
   }
 }

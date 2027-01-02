@@ -1,22 +1,25 @@
 id: izip
 category: archivers-compressors
 name: iZip
-developer: Izip
+developer: CodeWell Software
 website: https://www.izip.com/
 pricing: freemium
-priceNote: Free / Commercial
+priceNote: "Free / Pro"
 openSource: false
 install:
   brewCask: izip
 capabilities:
-  extract_all: true
+  create_zip: true
+  extract_zip: true
+  create_7z: false
+  extract_7z: true
   encrypt_aes: true
-  preview_inside: false
+  preview_inside: true
+  container_dmg_pkg: false
   offline_local: true
 expert:
-  summary: 12.9 MB lightweight native ZIP/RAR/7z browser with zero telemetry, but gates pro features and lacks
-    ZSTD or CLI support.
-  summaryZh: 12.9 MB 轻量原生 ZIP/RAR/7z 浏览器，零遥测但进阶功能付费锁死，缺少 ZSTD 与 CLI 支持。
+  summary: "Lightweight native ZIP/ZIPX/RAR/7z archive manager with virtual disk mounting and AES encryption."
+  summaryZh: "轻量原生 ZIP/RAR/7z 管理器，支持把压缩包挂载为只读磁盘浏览，高级格式需 Pro。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard
@@ -25,6 +28,6 @@ expert:
   rubric:
     codec-engine: native-scoped
     scale-throughput: basic-or-heavy
-    workflow-ergonomics: basic-gui-only
+    workflow-ergonomics: cli-or-browse
     format-standards: common-or-read-only
     offline-privacy: closed-zero-telemetry

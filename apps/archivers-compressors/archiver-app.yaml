@@ -1,22 +1,25 @@
 id: archiver-app
 category: archivers-compressors
 name: Archiver
-developer: Archiverapp
+developer: Incredible Bee
 website: https://archiverapp.com/
-pricing: free-oss
-priceNote: Free / OSS
-openSource: true
+pricing: one-time-buyout
+priceNote: "$19.99 / Paid"
+openSource: false
 install:
   brewCask: archiver-app
 capabilities:
-  extract_all: true
+  create_zip: true
+  extract_zip: true
+  create_7z: true
+  extract_7z: true
   encrypt_aes: true
   preview_inside: true
+  container_dmg_pkg: false
   offline_local: true
 expert:
-  summary: Offline archiver supporting preview, conversion, and AES-256, but bloated into a 547.3 MB Electron
-    shell with no CLI.
-  summaryZh: 支持免解压预览与 AES-256 加密的离线归档器，但 547.3 MB Electron 体积臃肿且缺 CLI。
+  summary: "547 MB Electron-wrapped archiver with drag-drop compression, archive preview, and file splitting; heavy runtime overhead."
+  summaryZh: "547 MB Electron 套壳压缩软件，支持拖放压缩、预览与分卷，包体与内存开销显著高于原生方案。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard
@@ -25,6 +28,6 @@ expert:
   rubric:
     codec-engine: web-runtime-wrapped
     scale-throughput: basic-or-heavy
-    workflow-ergonomics: basic-gui-only
+    workflow-ergonomics: cli-or-browse
     format-standards: common-or-read-only
-    offline-privacy: oss-zero-telemetry
+    offline-privacy: closed-zero-telemetry

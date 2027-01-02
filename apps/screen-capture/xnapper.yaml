@@ -26,7 +26,7 @@ expert:
     accountRequired: false
     fundingModel: indie-bootstrapped
   rubric:
-    capture-engine: native-avfoundation
+    capture-engine: native-sck-metal
     compression-rdo: standard-codec
     workflow-friction: hud-balanced
     annotation-depth: full-markup-ocr

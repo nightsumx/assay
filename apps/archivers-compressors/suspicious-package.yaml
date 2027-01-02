@@ -1,22 +1,25 @@
 id: suspicious-package
 category: archivers-compressors
 name: Suspicious Package
-developer: Mothersruin
+developer: Mothers Ruin Software
 website: https://www.mothersruin.com/software/SuspiciousPackage/
-pricing: freemium
-priceNote: Free / Commercial
+pricing: free-closed
+priceNote: "Free"
 openSource: false
 install:
   brewCask: suspicious-package
 capabilities:
-  extract_all: true
-  encrypt_aes: true
-  preview_inside: false
+  create_zip: false
+  extract_zip: false
+  create_7z: false
+  extract_7z: false
+  encrypt_aes: false
+  preview_inside: true
+  container_dmg_pkg: true
   offline_local: true
 expert:
-  summary: 17.4 MB zero-telemetry PKG security inspector with Quick Look, script audit, and spkg CLI; strictly
-    macOS PKG read-only.
-  summaryZh: 17.4 MB 零遥测 PKG 安全审计神器，含 Quick Look、脚本检查与 spkg CLI，但仅限只读 PKG。
+  summary: "Free native macOS PKG security auditor with Quick Look, script inspection, signature audit, CLI (spkg), and file export."
+  summaryZh: "免费原生 macOS PKG 安全审计与拆包工具，支持安装脚本审查、签名核验、Quick Look 与 spkg CLI。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

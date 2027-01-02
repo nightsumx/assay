@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "archiver-app",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:54.297Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Archiver.app (cask:archiver-app)",
     "bundleId": "com.incrediblebee.Archiver",
@@ -14,7 +14,7 @@
     "minMacOS": "26.0",
     "isAgentDaemon": false,
     "logicalBytes": 573891758,
-    "physicalBytes": 583467008,
+    "physicalBytes": 574984192,
     "fileCount": 352,
     "arch": "universal",
     "runtimeStack": "electron",
@@ -40,17 +40,26 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 529,
+    "idleFootprintBytes": 158923392,
+    "idleRssBytes": 158923392,
     "idleCpuPercent": null,
     "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "outboundDomains": [],
+    "sampleDurationSec": 5
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "zip-compress-mbps": 355.2,
+    "zip-ratio-x": 3.07,
+    "zip-extract-mbps": 639.7,
+    "7z-compress-mbps": 105.3,
+    "7z-ratio-x": 3.16,
+    "7z-extract-mbps": 703,
+    "peak-ram-mb": 661.1,
+    "gbk-cjk-ok": 0,
+    "split-vol-ok": 1,
+    "clean-pack": 0
   }
 }

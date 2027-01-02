@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "dmg-canvas",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:47.050Z",
+  "measuredAt": "2027-01-01T16:26:14.128Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/DMG Canvas.app (cask:dmg-canvas)",
     "bundleId": "com.araelium.dmgcanvas",
@@ -37,17 +37,15 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 222,
+    "idleFootprintBytes": 62311168,
+    "idleRssBytes": 128827392,
+    "idleCpuPercent": 0.11,
+    "idleWakeupsPerSec": 0.7,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
-  "categoryMetrics": {
-    "extract_speed_mbps": null
-  }
+  "categoryMetrics": {}
 }

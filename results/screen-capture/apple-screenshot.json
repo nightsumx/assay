@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "apple-screenshot",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:22:58.012Z",
+  "measuredAt": "2026-12-30T17:24:53.477Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -44,6 +44,18 @@
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": 22996.7,
+    "shot-png-kb": 1905.5,
+    "shot-ratio-x": 12.2,
+    "shot-ssim": 0.9999,
+    "shot-speed-ms": 207.1,
+    "rec-fps": 13.4,
+    "rec-bitrate-kbps": 18839,
+    "rec-cpu-pct": 36.6
+  },
+  "benchmarkBlocked": {
+    "runtime": "builtin",
+    "hotkey-to-overlay-ms": "builtin",
+    "clip-10s-gif-kb": "not-supported"
   }
 }

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "appId": "oka-unarchiver",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-02T05:25:01.589Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/Oka Unarchiver.app (cask:oka-unarchiver)",
+    "bundleId": "com.chenhaowu.mac.utility.website.zip",
+    "version": "2022111801",
+    "shortVersion": "2.1.6",
+    "minMacOS": "10.13",
+    "isAgentDaemon": false,
+    "logicalBytes": 64316134,
+    "physicalBytes": 64966656,
+    "fileCount": 281,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": true,
+    "signerAuthority": "Developer ID Application: Chenghao Wu (UFC6W2DD6Z)",
+    "staticTelemetrySdks": [
+      "AppCenter / Visual Studio"
+    ],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [
+      "MZUnarchiveLib.framework",
+      "UniversalDetector.framework",
+      "XADMaster.framework"
+    ],
+    "loginItems": [
+      "FileZipHelper Website.app"
+    ],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 339,
+    "idleFootprintBytes": 39750272,
+    "idleRssBytes": 105005056,
+    "idleCpuPercent": 0.04,
+    "idleWakeupsPerSec": 1,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {
+    "zip-extract-mbps": 336.1,
+    "7z-extract-mbps": 343.4,
+    "peak-ram-mb": 87.3,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 1,
+    "split-vol-ok": 1
+  },
+  "benchmarkBlocked": {
+    "create_zip": "license",
+    "create_7z": "license"
+  }
+}

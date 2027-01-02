@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "appId": "macwinzipper",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-01T16:25:42.052Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/MacWinZipper.app (cask:macwinzipper)",
+    "bundleId": "bz.tida.MacWinZipper",
+    "version": "37",
+    "shortVersion": "2.8",
+    "minMacOS": "12.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 2912868,
+    "physicalBytes": 2998272,
+    "fileCount": 33,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tida Inc. (8WPFKEMAD5)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 819,
+    "idleFootprintBytes": 18352768,
+    "idleRssBytes": 67846144,
+    "idleCpuPercent": 0.02,
+    "idleWakeupsPerSec": 0.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {},
+  "benchmarkBlocked": {
+    "all": "license"
+  }
+}

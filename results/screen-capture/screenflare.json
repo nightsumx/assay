@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "screenflare",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:23:27.782Z",
+  "measuredAt": "2026-12-31T12:51:33.983Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -39,16 +39,22 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 93,
-    "idleFootprintBytes": 20971520,
-    "idleRssBytes": 80871424,
-    "idleCpuPercent": 0,
-    "idleWakeupsPerSec": null,
+    "coldStartMs": 629,
+    "idleFootprintBytes": 29116928,
+    "idleRssBytes": 82477056,
+    "idleCpuPercent": 19.07,
+    "idleWakeupsPerSec": 1.5,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": 4124.2,
+    "rec-fps": 5.5,
+    "rec-bitrate-kbps": 3379,
+    "rec-cpu-pct": 3.7
+  },
+  "benchmarkBlocked": {
+    "clip-10s-gif-kb": "not-supported"
   }
 }

@@ -1,0 +1,33 @@
+id: winzip
+category: archivers-compressors
+name: WinZip
+developer: Alludo / Corel
+website: https://www.winzip.com/en/product/winzip/mac/
+pricing: subscription
+priceNote: "Paid / Trial"
+openSource: false
+install:
+  brewCask: winzip
+capabilities:
+  create_zip: true
+  extract_zip: true
+  create_7z: false
+  extract_7z: true
+  encrypt_aes: true
+  preview_inside: true
+  container_dmg_pkg: false
+  offline_local: true
+expert:
+  summary: "Legacy commercial ZIP/ZIPX archiver with AES-256 encryption, cloud connectors, and enterprise compliance features."
+  summaryZh: "老牌商业压缩软件，主打 ZIP/ZIPX 压缩、AES-256 加密与网盘集成，商业授权门槛较高。"
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: public-corp
+  rubric:
+    codec-engine: native-scoped
+    scale-throughput: solid-streaming
+    workflow-ergonomics: cli-or-browse
+    format-standards: common-or-read-only
+    offline-privacy: closed-zero-telemetry

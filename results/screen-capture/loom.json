@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "loom",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:59.940Z",
+  "measuredAt": "2026-12-30T17:24:53.476Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Loom.app (cask:loom)",
     "bundleId": "com.loom.desktop",
@@ -40,18 +40,29 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 112,
+    "idleFootprintBytes": 2351343808,
+    "idleRssBytes": 2376859648,
+    "idleCpuPercent": 228.65,
+    "idleWakeupsPerSec": 243.7,
+    "outboundDomains": [
+      "198.18.14.14",
+      "198.18.47.85",
+      "198.18.47.86",
+      "198.18.47.87",
+      "198.18.47.88",
+      "198.18.47.89",
+      "198.18.7.102"
+    ],
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
     "clip-10s-mp4-kb": null
+  },
+  "benchmarkBlocked": {
+    "all": "login"
   }
 }

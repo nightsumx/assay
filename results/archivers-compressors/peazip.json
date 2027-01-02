@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "appId": "peazip",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/PeaZip.app (url)",
+    "bundleId": "com.peazip.peazip",
+    "version": "1",
+    "shortVersion": "11.5.0",
+    "minMacOS": null,
+    "isAgentDaemon": false,
+    "logicalBytes": 64520226,
+    "physicalBytes": 65957888,
+    "fileCount": 474,
+    "arch": "arm64",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": false,
+    "sandboxed": false,
+    "signerAuthority": null,
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 142,
+    "idleFootprintBytes": 74517184,
+    "idleRssBytes": 131186688,
+    "idleCpuPercent": 0.79,
+    "idleWakeupsPerSec": 115.1,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {
+    "zip-compress-mbps": 165.4,
+    "zip-ratio-x": 3.07,
+    "zip-extract-mbps": 347,
+    "7z-compress-mbps": 43.5,
+    "7z-ratio-x": 3.16,
+    "peak-ram-mb": 378.8,
+    "7z-extract-mbps": 577.8,
+    "gbk-cjk-ok": 0,
+    "split-vol-ok": 1,
+    "clean-pack": 0
+  }
+}

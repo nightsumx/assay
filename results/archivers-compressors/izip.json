@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "izip",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:49.711Z",
+  "measuredAt": "2027-01-01T17:52:12.700Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/iZip.app (cask:izip)",
     "bundleId": "com.codeius.izip",
@@ -37,17 +37,15 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 315,
+    "idleFootprintBytes": 52939264,
+    "idleRssBytes": 99041280,
+    "idleCpuPercent": 0.03,
+    "idleWakeupsPerSec": 1,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
-  "categoryMetrics": {
-    "extract_speed_mbps": null
-  }
+  "categoryMetrics": {}
 }

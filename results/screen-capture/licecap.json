@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "licecap",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T03:24:07.440Z",
+  "measuredAt": "2026-12-30T18:07:08.547Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -34,16 +34,22 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 155,
-    "idleFootprintBytes": 23068672,
-    "idleRssBytes": 65929216,
-    "idleCpuPercent": 0.1,
-    "idleWakeupsPerSec": null,
+    "coldStartMs": 3105,
+    "idleFootprintBytes": 22809216,
+    "idleRssBytes": 67452928,
+    "idleCpuPercent": 37.27,
+    "idleWakeupsPerSec": 0.2,
     "outboundDomains": [],
-    "sampleDurationSec": 8
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": null,
+    "clip-10s-gif-kb": 14509,
+    "rec-fps": 18.2,
+    "rec-cpu-pct": 35.6
+  },
+  "benchmarkBlocked": {
+    "clip-10s-mp4-kb": "gif-only"
   }
 }

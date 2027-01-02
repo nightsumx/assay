@@ -26,16 +26,126 @@ capabilities:
     label: Clip Trim
     description: Built-in trim before sharing.
 metrics:
-  - id: hotkey-to-overlay-ms
-    label: Hotkey Latency
-    unit: ms
-    direction: lower-is-better
-    description: Hotkey trigger to selection overlay first frame.
-  - id: clip-10s-mp4-kb
-    label: 10s UI Clip Size
+  - id: shot-png-kb
+    label: 3K Retina PNG Size
+    shortLabel: Shot PNG
+    labelZh: 3K 截图体积
+    shortLabelZh: 截图体积
     unit: KB
     direction: lower-is-better
-    description: Encoded MP4 size for a 10s 1080p UI workflow.
+    primary: true
+    decimals: 0
+    requiresCap: region-screenshot
+    description: Encoded PNG file size on identical 3024×1964 Retina mixed-content fixture (raw RGBA = 23,756 KB).
+    descriptionZh: 同一 3024×1964 Retina 混合内容基准页（原始 RGBA 23,756 KB）实测 PNG 输出体积。
+  - id: shot-ratio-x
+    label: PNG Compression Ratio
+    shortLabel: Ratio
+    labelZh: 截图压缩比
+    shortLabelZh: 压缩比
+    unit: ×
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: region-screenshot
+    description: Compression ratio vs raw 3024×1964 RGBA framebuffer (23,756 KB / output KB).
+    descriptionZh: 相对原始 3024×1964 RGBA 帧缓冲（23,756 KB）的真实压缩倍率，越高越省空间。
+  - id: shot-speed-ms
+    label: Capture Speed
+    shortLabel: Capture
+    labelZh: 截图编码耗时
+    shortLabelZh: 截图耗时
+    unit: ms
+    direction: lower-is-better
+    primary: true
+    decimals: 0
+    requiresCap: region-screenshot
+    description: End-to-end latency from trigger to encoded 3024×1964 PNG written to clipboard or disk.
+    descriptionZh: 从触发到 3024×1964 PNG 编码落盘/入剪贴板的端到端耗时。
+  - id: hotkey-to-overlay-ms
+    label: Hotkey to Overlay
+    shortLabel: Overlay
+    labelZh: 呼出框选延迟
+    shortLabelZh: 呼出延迟
+    unit: ms
+    direction: lower-is-better
+    primary: true
+    decimals: 0
+    requiresCap: region-screenshot
+    description: Trigger to first selection overlay window visible in CGWindowList (1ms poll in Tart VM).
+    descriptionZh: 触发截图到选区遮罩首帧出现在系统窗口列表的实测耗时（Tart VM 1ms 采样）。
+  - id: clip-10s-mp4-kb
+    label: 10s 60fps MP4 Size
+    shortLabel: 10s MP4
+    labelZh: 10秒录屏体积
+    shortLabelZh: 10s 录屏
+    unit: KB
+    direction: lower-is-better
+    primary: true
+    decimals: 0
+    requiresCap: screen-recording
+    description: Normalized 10-second MP4 file size recording a deterministic 60fps animated UI fixture.
+    descriptionZh: 录制标准 60fps 动效 UI 基准页折算 10 秒 MP4 输出体积。
+  - id: rec-fps
+    label: Effective Record FPS
+    shortLabel: Rec FPS
+    labelZh: 实测录屏帧率
+    shortLabelZh: 录屏帧率
+    unit: fps
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: screen-recording
+    description: Actual decoded video frames per second counted via AVAssetReader on the 10s animated UI clip.
+    descriptionZh: 通过 AVAssetReader 逐帧解码统计的 10 秒录屏真实有效帧率。
+  - id: shot-ssim
+    label: Visual Fidelity (SSIM)
+    shortLabel: SSIM
+    labelZh: 图像保真度 (SSIM)
+    shortLabelZh: 保真 SSIM
+    unit: ''
+    direction: higher-is-better
+    primary: false
+    decimals: 4
+    requiresCap: region-screenshot
+    description: 8×8 window luminance SSIM comparing captured PNG against pixel-exact reference fixture (1.0000 = lossless).
+    descriptionZh: 截图输出与基准真值像素对比的 8×8 亮度 SSIM（1.0000 为完全无损）。
+  - id: rec-bitrate-kbps
+    label: Record Bitrate
+    shortLabel: Bitrate
+    labelZh: 录屏平均码率
+    shortLabelZh: 录屏码率
+    unit: kbps
+    direction: lower-is-better
+    primary: false
+    decimals: 0
+    requiresCap: screen-recording
+    description: Average encoded video bitrate across the 10s animated UI recording.
+    descriptionZh: 10 秒动效 UI 录屏的平均视频码率。
+  - id: rec-cpu-pct
+    label: Recording CPU
+    shortLabel: Rec CPU
+    labelZh: 录屏 CPU 占用
+    shortLabelZh: 录屏 CPU
+    unit: '%'
+    direction: lower-is-better
+    primary: true
+    decimals: 1
+    requiresCap: screen-recording
+    description: Measured process CPU% (proc_pid_rusage) during the 10s active screen recording window.
+    descriptionZh: 10 秒录屏期间内核级 proc_pid_rusage 实测进程 CPU 占用率。
+  - id: clip-10s-gif-kb
+    label: 10s GIF Export Size
+    shortLabel: 10s GIF
+    labelZh: 10秒 GIF 体积
+    shortLabelZh: 10s GIF
+    unit: KB
+    direction: lower-is-better
+    primary: true
+    decimals: 0
+    requiresCap: screen-recording
+    description: Normalized 10-second animated GIF export size on the same UI animation fixture.
+    descriptionZh: 同一 10 秒动效 UI 基准页导出的 GIF 文件体积。
 expertDimensions:
   - id: capture-engine
     label: Capture Pipeline

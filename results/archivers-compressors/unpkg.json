@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "appId": "unpkg",
+  "category": "archivers-compressors",
+  "measuredAt": "2027-01-01T16:51:04.103Z",
+  "hostArch": "arm64",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
+  "bundle": {
+    "appPath": "/Applications/unpkg.app (cask:unpkg)",
+    "bundleId": "org.timdoug.unpkg",
+    "version": "1",
+    "shortVersion": "5.0",
+    "minMacOS": "11.0",
+    "isAgentDaemon": false,
+    "logicalBytes": 1584956,
+    "physicalBytes": 1593344,
+    "fileCount": 5,
+    "arch": "universal",
+    "runtimeStack": "native-swift-objc",
+    "stackEvidence": [
+      "SwiftUI",
+      "AppKit"
+    ],
+    "codeSigned": true,
+    "hardenedRuntime": true,
+    "sandboxed": false,
+    "signerAuthority": "Developer ID Application: Tim Douglas (ZTAV2XBG74)",
+    "staticTelemetrySdks": [],
+    "autoUpdaters": [],
+    "embeddedFrameworks": [],
+    "loginItems": [],
+    "privilegedHelpers": []
+  },
+  "runtime": {
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 370,
+    "idleFootprintBytes": 19237184,
+    "idleRssBytes": 61980672,
+    "idleCpuPercent": 0.09,
+    "idleWakeupsPerSec": 0.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
+  },
+  "categoryMetrics": {
+    "dmg-pkg-mbps": 78.5,
+    "peak-ram-mb": 29.8
+  }
+}

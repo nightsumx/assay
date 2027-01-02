@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "snagit",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:20:05.939Z",
+  "measuredAt": "2026-12-30T17:24:53.476Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Snagit.app (cask:snagit)",
     "bundleId": "com.TechSmith.Snagit",
@@ -70,18 +70,21 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 402,
+    "idleFootprintBytes": 119016768,
+    "idleRssBytes": 342065152,
+    "idleCpuPercent": 0.05,
+    "idleWakeupsPerSec": 2,
+    "outboundDomains": [],
+    "sampleDurationSec": 11
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
     "clip-10s-mp4-kb": null
+  },
+  "benchmarkBlocked": {
+    "all": "license"
   }
 }

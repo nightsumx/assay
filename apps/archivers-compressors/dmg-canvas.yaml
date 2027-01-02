@@ -1,22 +1,25 @@
 id: dmg-canvas
 category: archivers-compressors
 name: DMG Canvas
-developer: Araelium
+developer: Araelium Group
 website: https://www.araelium.com/dmgcanvas
-pricing: freemium
-priceNote: Free / Commercial
+pricing: one-time-buyout
+priceNote: "$19.99 / Trial"
 openSource: false
 install:
   brewCask: dmg-canvas
 capabilities:
-  extract_all: true
-  encrypt_aes: true
+  create_zip: false
+  extract_zip: false
+  create_7z: false
+  extract_7z: false
+  encrypt_aes: false
   preview_inside: false
+  container_dmg_pkg: true
   offline_local: true
 expert:
-  summary: 27.5 MB native visual DMG layout builder with CLI and signing/notarization; single-purpose DMG
-    publisher, not general zip.
-  summaryZh: 27.5 MB 原生 DMG 可视化打包工具，支持 CLI 与公证签名，但仅限 DMG 制作而非通用压缩。
+  summary: "Native macOS visual DMG designer and CLI builder for release disk images with Retina layouts and codesigning."
+  summaryZh: "原生 DMG 可视化设计与 CLI 构建工具，专注发版磁盘镜像排版、签名与公证。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

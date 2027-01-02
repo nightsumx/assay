@@ -13,6 +13,7 @@ import type {
   AppSpec,
   AssayReport,
   BornSource,
+  CategoryMetricDef,
   CategorySpec,
   LockInRiskLevel,
   MaintenanceStatus,
@@ -36,6 +37,7 @@ export interface SiteIndexCategory {
     description: string;
     options: Array<{ value: string; label: string; score: number }>;
   }>;
+  metrics?: CategoryMetricDef[];
   caps?: Array<{ id: string; label: string; description: string }>;
   measured: number;
   total: number;
@@ -58,6 +60,11 @@ export interface SiteIndexRow {
   tel: string[];
   net: number | null;
   ram: number | null;
+  cold?: number | null;
+  cpu?: number | null;
+  wk?: number | null;
+  bm?: Record<string, number>;
+  blk?: Record<string, string>;
   caps: number;
   capsTotal: number;
   pareto: boolean;
@@ -225,92 +232,92 @@ function buildHtmlShell(meta: {
   :root[data-theme="light"] {
     color-scheme: light;
     --bg-main: #ffffff;
-    --bg-side: #f6f7f9;
-    --surface: #ffffff;
-    --surface-2: #f8f9fb;
-    --fill: #f3f4f7;
-    --fill-hover: #e9ecf2;
-    --hover: #f5f7fb;
-    --inset: #f8f9fc;
+    --bg-side: #f5f5f7;
+    --surface: #f5f5f7;
+    --surface-2: #fafafa;
+    --fill: #f0f1f4;
+    --fill-hover: #e5e7ec;
+    --hover: #f7f8fa;
+    --inset: #f6f7f9;
     --seg-active: #ffffff;
-    --seg-shadow: 0 1px 3px rgba(0, 0, 0, 0.09), 0 0 0 0.5px rgba(0, 0, 0, 0.05);
-    --sep: #e6e8ee;
-    --line: #e4e7ee;
+    --seg-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 0 0 0.5px rgba(0, 0, 0, 0.04);
+    --sep: #eceef2;
+    --line: #e8eaef;
     --field-border: #d0d4de;
     --float-shadow: 0 6px 20px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04);
-    --fg: #14161a;
-    --fg-2: #343842;
-    --muted: #646b7a;
-    --comment: #858d9e;
+    --fg: #18191c;
+    --fg-2: #3d4049;
+    --muted: #6c707c;
+    --comment: #8a8f9c;
     --accent: #0071e3;
     --accent-hover: #0066cc;
     --accent-text: #0066cc;
-    --accent-bg: rgba(0, 113, 227, 0.10);
-    --good: #1f8a4c;
-    --good-bg: rgba(31, 138, 76, 0.10);
-    --sky: #1677c8;
-    --sky-bg: rgba(22, 119, 200, 0.10);
-    --warn: #b46514;
-    --warn-bg: rgba(180, 101, 20, 0.10);
-    --danger: #c83e37;
-    --danger-bg: rgba(200, 62, 55, 0.10);
+    --accent-bg: rgba(0, 113, 227, 0.09);
+    --good: #23864e;
+    --good-bg: rgba(35, 134, 78, 0.09);
+    --sky: #1e73be;
+    --sky-bg: rgba(30, 115, 190, 0.09);
+    --warn: #b36b18;
+    --warn-bg: rgba(179, 107, 24, 0.10);
+    --danger: #c4433c;
+    --danger-bg: rgba(196, 67, 60, 0.09);
     --violet: #6d55c7;
-    --bar-good: #22b56e;
-    --bar-sky: #2896e4;
-    --bar-warn: #e59a24;
-    --bar-danger: #df5c6b;
+    --bar-good: #2aa66a;
+    --bar-sky: #348fd6;
+    --bar-warn: #db9327;
+    --bar-danger: #d45b67;
     --bar-violet: #8b74e8;
     --bar-muted: #9aa0ad;
-    --grid: #e2e5ec;
+    --grid: #e4e6ec;
     --scrollbar: rgba(0, 0, 0, 0.16);
     --scrollbar-hover: rgba(0, 0, 0, 0.28);
-    --mark-bg: #131a28;
+    --mark-bg: #18191c;
     --mark-fg: #f3f4f6;
   }
   :root[data-theme="dark"] {
     color-scheme: dark;
-    --bg-main: #0b0c10;
-    --bg-side: #07080b;
-    --surface: #111319;
-    --surface-2: #161922;
-    --fill: #141720;
-    --fill-hover: #1d2230;
-    --hover: #171b25;
-    --inset: #090b0f;
-    --seg-active: #1f2433;
-    --seg-shadow: 0 0 0 1px #2d3347, 0 1px 2px rgba(0, 0, 0, 0.45);
-    --sep: #1f2330;
-    --line: #1c202d;
-    --field-border: #2e3448;
-    --float-shadow: 0 14px 40px rgba(0, 0, 0, 0.65), 0 2px 8px rgba(0, 0, 0, 0.4);
-    --fg: #f2f4f8;
-    --fg-2: #cfd5e2;
-    --muted: #8c95aa;
-    --comment: #6e778c;
-    --accent: #3b82f6;
-    --accent-hover: #4f90fa;
-    --accent-text: #6ea8ff;
-    --accent-bg: rgba(59, 130, 246, 0.16);
-    --good: #34d399;
-    --good-bg: rgba(16, 185, 129, 0.14);
-    --sky: #38bdf8;
-    --sky-bg: rgba(14, 165, 233, 0.14);
-    --warn: #fbbf24;
-    --warn-bg: rgba(245, 158, 11, 0.14);
-    --danger: #fb7185;
-    --danger-bg: rgba(244, 63, 94, 0.14);
-    --violet: #a78bfa;
-    --bar-good: #34d399;
-    --bar-sky: #38bdf8;
-    --bar-warn: #fbbf24;
-    --bar-danger: #fb7185;
-    --bar-violet: #a78bfa;
-    --bar-muted: #64748b;
-    --grid: #1f2330;
-    --scrollbar: rgba(255, 255, 255, 0.14);
-    --scrollbar-hover: rgba(255, 255, 255, 0.26);
-    --mark-bg: #171c28;
-    --mark-fg: #f2f4f8;
+    --bg-main: #18191c;
+    --bg-side: #131416;
+    --surface: #202126;
+    --surface-2: #1c1d21;
+    --fill: #232429;
+    --fill-hover: #2c2e35;
+    --hover: #1e2024;
+    --inset: #131417;
+    --seg-active: #2c2e35;
+    --seg-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --sep: rgba(255, 255, 255, 0.055);
+    --line: rgba(255, 255, 255, 0.05);
+    --field-border: rgba(255, 255, 255, 0.14);
+    --float-shadow: 0 14px 40px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.35);
+    --fg: #eceef0;
+    --fg-2: #b4b8c0;
+    --muted: #7e838e;
+    --comment: #646974;
+    --accent: #3170d6;
+    --accent-hover: #3e7ee6;
+    --accent-text: #74a6f7;
+    --accent-bg: rgba(59, 123, 230, 0.14);
+    --good: #5cb88a;
+    --good-bg: rgba(92, 184, 138, 0.11);
+    --sky: #6ba8d8;
+    --sky-bg: rgba(107, 168, 216, 0.11);
+    --warn: #d4a14c;
+    --warn-bg: rgba(212, 161, 76, 0.11);
+    --danger: #d46a73;
+    --danger-bg: rgba(212, 106, 115, 0.12);
+    --violet: #9e8bd6;
+    --bar-good: #4aa879;
+    --bar-sky: #5593c7;
+    --bar-warn: #cc943d;
+    --bar-danger: #c9616b;
+    --bar-violet: #8c78c8;
+    --bar-muted: #5b606c;
+    --grid: rgba(255, 255, 255, 0.07);
+    --scrollbar: rgba(255, 255, 255, 0.13);
+    --scrollbar-hover: rgba(255, 255, 255, 0.24);
+    --mark-bg: #25272d;
+    --mark-fg: #eceef0;
   }
   * { box-sizing: border-box; }
   html, body {
@@ -419,14 +426,12 @@ function buildHtmlShell(meta: {
   .rail-foot a { color: var(--comment); text-decoration: none; }
   .rail-foot a:hover { color: var(--fg); }
 
-  /* Main Content Canvas: flush-left beside sidebar so wide viewports never leave a gulf */
   .main { flex: 1; min-width: 0; background: var(--bg-main); }
-  .main-in { max-width: 1680px; margin: 0; padding: 20px 24px 64px 20px; }
+  .main-in { max-width: none; margin: 0; padding: 18px 24px 56px 24px; }
 
-  /* Page Header (Filo SettingsPage header + aside controls) */
   .page-head {
     display: flex; align-items: flex-start; justify-content: space-between;
-    gap: 16px; flex-wrap: wrap; padding-bottom: 16px;
+    gap: 16px; flex-wrap: wrap; padding-bottom: 12px;
   }
   .page-head-left { min-width: 0; flex: 1 1 260px; }
   .head-title-row { display: flex; align-items: center; gap: 10px; }
@@ -482,71 +487,67 @@ function buildHtmlShell(meta: {
     font: inherit; font-size: 12.5px; height: 30px; padding: 0 10px; border-radius: 8px; cursor: pointer;
   }
 
-  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 10px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 8px; }
   .stat-card {
     display: flex; flex-direction: column; gap: 2px; min-width: 0;
-    border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: 11px 14px;
+    border-radius: 9px; background: var(--surface); padding: 10px 14px;
   }
-  .stat-lbl { font-size: 12px; color: var(--muted); line-height: 1.3; }
+  .stat-lbl { font-size: 11.5px; color: var(--muted); line-height: 1.3; }
   .stat-val {
-    font-size: 21px; font-weight: 560; line-height: 26px;
+    font-size: 20px; font-weight: 560; line-height: 25px;
     letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--fg);
   }
   .stat-val.good { color: var(--good); }
   .stat-val.sky { color: var(--sky); }
-  .stat-note { font-size: 11.5px; line-height: 16px; color: var(--comment); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .stat-note { font-size: 11.5px; line-height: 15px; color: var(--comment); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
   .stack-strip {
-    border-radius: 10px; background: var(--surface); border: 1px solid var(--line); padding: 9px 14px;
-    margin-bottom: 10px; display: flex; flex-direction: column; gap: 7px;
+    padding: 2px 2px 0; margin-bottom: 11px; display: flex; flex-direction: column; gap: 6px;
   }
   .stack-strip-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
   .stack-legend { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .stack-leg-item {
-    display: inline-flex; align-items: center; gap: 6px;
+    display: inline-flex; align-items: center; gap: 5px;
     font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums;
   }
-  .stack-leg-item b { color: var(--fg); font-weight: 540; }
-  .leg-dot { width: 7px; height: 7px; border-radius: 99px; flex: 0 0 7px; display: inline-block; }
+  .stack-leg-item b { color: var(--fg-2); font-weight: 520; }
+  .leg-dot { width: 6px; height: 6px; border-radius: 99px; flex: 0 0 6px; display: inline-block; }
   .stack-meter {
-    display: flex; height: 5px; width: 100%; gap: 2px;
-    border-radius: 99px; overflow: hidden; background: var(--sep);
+    display: flex; height: 4px; width: 100%; gap: 2px;
+    border-radius: 99px; overflow: hidden; background: var(--surface);
   }
   .stack-seg { height: 100%; transition: width 220ms ease; min-width: 3px; }
 
   .ask-box {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
-    padding: 10px 12px; margin-bottom: 16px;
+    background: var(--surface); border-radius: 10px;
+    padding: 9px 11px; margin-bottom: 14px;
   }
   .ask-row { display: flex; align-items: center; gap: 8px; }
-  .ask-ico { width: 15px; height: 15px; color: var(--accent-text); flex: 0 0 auto; }
+  .ask-ico { width: 14px; height: 14px; color: var(--muted); flex: 0 0 auto; }
   .ask-in {
-    flex: 1; min-width: 0; height: 34px; appearance: none; outline: none;
-    border: 1px solid var(--sep);
-    background: var(--inset); color: var(--fg);
-    padding: 0 12px; border-radius: 8px; font: inherit; font-size: 13px;
-    transition: border-color 110ms ease;
+    flex: 1; min-width: 0; height: 32px; appearance: none; outline: none;
+    border: none; background: var(--inset); color: var(--fg);
+    padding: 0 11px; border-radius: 7px; font: inherit; font-size: 13px;
   }
   .ask-in::placeholder { color: var(--comment); }
-  .ask-in:focus { border-color: var(--field-border); }
   .ask-go {
     appearance: none; border: none; background: var(--accent); color: #fff;
-    font: inherit; font-size: 12.5px; font-weight: 520; height: 34px; padding: 0 14px;
-    border-radius: 8px; cursor: pointer; white-space: nowrap; transition: background 110ms ease;
+    font: inherit; font-size: 12.5px; font-weight: 520; height: 32px; padding: 0 13px;
+    border-radius: 7px; cursor: pointer; white-space: nowrap; transition: background 110ms ease;
   }
   .ask-go:hover { background: var(--accent-hover); }
   .ask-clr {
     appearance: none; border: none; background: transparent; color: var(--muted);
-    font: inherit; font-size: 12.5px; height: 34px; padding: 0 10px; border-radius: 8px; cursor: pointer;
+    font: inherit; font-size: 12.5px; height: 32px; padding: 0 10px; border-radius: 7px; cursor: pointer;
   }
   .ask-clr:hover { background: var(--hover); color: var(--fg); }
-  .ask-presets { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .ask-presets { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
   .ask-preset {
-    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
-    font: inherit; font-size: 11.5px; padding: 3px 9px; border-radius: 6px; cursor: pointer;
-    transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
+    appearance: none; border: none; background: var(--inset); color: var(--muted);
+    font: inherit; font-size: 11.5px; padding: 3px 8px; border-radius: 6px; cursor: pointer;
+    transition: background 100ms ease, color 100ms ease;
   }
-  .ask-preset:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
+  .ask-preset:hover { background: var(--fill-hover); color: var(--fg); }
   .ask-panel { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--sep); }
   .ask-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
   .ask-chips { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -583,36 +584,35 @@ function buildHtmlShell(meta: {
   }
   .llm-out { font-size: 12.5px; color: var(--fg-2); white-space: pre-wrap; line-height: 1.55; margin: 0; }
 
-  /* Filo SectionLabel + Choice Filter Controls */
   .sec-head {
     display: flex; align-items: center; justify-content: space-between;
-    gap: 12px; flex-wrap: wrap; margin-bottom: 10px; padding: 0 2px;
+    gap: 12px; flex-wrap: wrap; margin-bottom: 6px; padding: 0 2px;
   }
   .sec-title-wrap { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
-  .sec-title { margin: 0; font-size: 16px; font-weight: 520; color: var(--fg); letter-spacing: -0.015em; }
-  .sec-sub { font-size: 12.5px; color: var(--comment); }
+  .sec-title { margin: 0; font-size: 15px; font-weight: 540; color: var(--fg); letter-spacing: -0.015em; }
+  .sec-sub { font-size: 12px; color: var(--comment); }
 
-  .toolbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .toolbar { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-bottom: 6px; }
   .flt-btn {
-    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
-    font: inherit; font-size: 12.5px; height: 28px; padding: 0 10px; border-radius: 7px;
-    cursor: pointer; transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
+    appearance: none; border: none; background: transparent; color: var(--muted);
+    font: inherit; font-size: 12.5px; height: 27px; padding: 0 10px; border-radius: 7px;
+    cursor: pointer; transition: background 90ms ease, color 90ms ease;
   }
-  .flt-btn:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
-  .flt-btn.on { background: var(--accent-bg); border-color: color-mix(in srgb, var(--accent) 42%, transparent); color: var(--accent-text); font-weight: 520; }
+  .flt-btn:hover { background: var(--fill); color: var(--fg); }
+  .flt-btn.on { background: var(--fill-hover); color: var(--fg); font-weight: 520; }
 
   .cap-bar {
-    display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 10px;
-    padding: 2px 0;
+    display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-bottom: 8px;
+    padding: 0 2px;
   }
-  .cap-bar-lbl { font-size: 12px; color: var(--comment); margin-right: 2px; }
+  .cap-bar-lbl { font-size: 12px; color: var(--comment); margin-right: 4px; }
   .cap-flt {
-    appearance: none; border: 1px solid var(--sep); background: transparent; color: var(--muted);
-    font: inherit; font-size: 12px; height: 25px; padding: 0 9px; border-radius: 6px; cursor: pointer;
-    transition: background 100ms ease, color 100ms ease, border-color 100ms ease;
+    appearance: none; border: none; background: var(--surface); color: var(--muted);
+    font: inherit; font-size: 11.5px; height: 24px; padding: 0 9px; border-radius: 6px; cursor: pointer;
+    transition: background 90ms ease, color 90ms ease;
   }
-  .cap-flt:hover { background: var(--hover); border-color: var(--field-border); color: var(--fg); }
-  .cap-flt.on { background: var(--accent-bg); border-color: color-mix(in srgb, var(--accent) 42%, transparent); color: var(--accent-text); font-weight: 520; }
+  .cap-flt:hover { background: var(--fill-hover); color: var(--fg); }
+  .cap-flt.on { background: var(--fill-hover); color: var(--fg); font-weight: 520; }
   .cap-clr {
     margin-left: auto; appearance: none; border: none; background: transparent; color: var(--comment);
     font: inherit; font-size: 12px; cursor: pointer; padding: 3px 8px; border-radius: 6px;
@@ -620,25 +620,25 @@ function buildHtmlShell(meta: {
   .cap-clr:hover { color: var(--fg); background: var(--hover); }
 
   [hidden] { display: none !important; }
-  .sheet { background: var(--surface); border: 1px solid var(--line); border-radius: 11px; overflow: hidden; }
-  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--sep) transparent; }
+  .sheet { background: transparent; overflow: visible; }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
   table { width: 100%; border-collapse: separate; border-spacing: 0; }
   thead th {
-    text-align: left; font-weight: 520; font-size: 11.5px; color: var(--muted);
-    padding: 10px 9px; background: var(--surface-2); border-bottom: 1px solid var(--sep);
+    text-align: left; font-weight: 500; font-size: 11.5px; color: var(--comment);
+    padding: 8px 9px; background: var(--bg-main); border-bottom: 1px solid var(--sep);
     user-select: none; white-space: nowrap;
   }
-  thead th:first-child, td:first-child { padding-left: 14px; }
-  thead th:last-child, td:last-child { padding-right: 14px; }
-  thead th:first-child { position: sticky; left: 0; z-index: 3; background: var(--surface-2); box-shadow: 1px 0 0 var(--sep); }
-  tbody .data-row td { background: var(--surface); transition: background 90ms ease; }
+  thead th:first-child, td:first-child { padding-left: 4px; }
+  thead th:last-child, td:last-child { padding-right: 4px; }
+  thead th:first-child { position: sticky; left: 0; z-index: 3; background: var(--bg-main); box-shadow: 1px 0 0 var(--sep); }
+  tbody .data-row td { background: var(--bg-main); transition: background 80ms ease; }
   tbody .data-row td:first-child { position: sticky; left: 0; z-index: 2; box-shadow: 1px 0 0 var(--sep); }
   tbody .data-row:hover td, tbody .data-row:focus td { background: var(--hover); }
-  tbody .data-row.open td { background: var(--fill-hover); }
-  tbody .data-row.ask-hit td { background: color-mix(in srgb, var(--accent-bg) 55%, var(--surface)); }
+  tbody .data-row.open td { background: var(--fill); }
+  tbody .data-row.ask-hit td { background: color-mix(in srgb, var(--accent-bg) 55%, var(--bg-main)); }
   th.sortable { cursor: pointer; transition: color 100ms ease; }
   th.sortable:hover, th.sortable.active { color: var(--fg); }
-  td { padding: 10px 9px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--sep); color: var(--fg-2); }
+  td { padding: 9px 9px; vertical-align: middle; white-space: nowrap; border-bottom: 1px solid var(--sep); color: var(--fg-2); }
   tbody tr:last-child td { border-bottom: none; }
   .num { text-align: right; }
 
@@ -667,6 +667,7 @@ function buildHtmlShell(meta: {
   }
   .app-title { font-weight: 520; color: var(--fg); }
   .ver { font-size: 11.5px; color: var(--comment); }
+  .col-app .ver{margin-left:auto;padding-left:8px}
   .cat-tag {
     font-size: 11px; color: var(--comment); background: var(--hover);
     padding: 1px 7px; border-radius: 5px; margin-left: 2px;
@@ -678,17 +679,31 @@ function buildHtmlShell(meta: {
   .sig-sub { font-size: 11px; color: var(--comment); margin-left: 4px; }
   .pop-cell { display: inline-flex; align-items: baseline; gap: 4px; justify-content: flex-end; }
 
-  /* Sleek Filo ProjectList-style proportional disk bar */
-  .disk-cell { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; color: var(--fg); }
-  .bar-bg { width: 38px; height: 4px; border-radius: 99px; background: var(--sep); overflow: hidden; display: inline-block; }
+  /* Sleek Filo ProjectList-style proportional disk & numeric benchmark bar */
+  .disk-cell, .bm-cell { display: inline-flex; align-items: center; gap: 7px; justify-content: flex-end; color: var(--fg); }
+  .bar-bg { width: 38px; height: 4px; border-radius: 99px; background: var(--sep); overflow: hidden; display: inline-block; flex: 0 0 auto; }
+  .bm-bg { width: 26px; height: 4px; border-radius: 99px; background: var(--sep); overflow: hidden; display: inline-block; flex: 0 0 auto; }
   .bar-fg { height: 100%; border-radius: 99px; display: block; }
   .bar-good { background: var(--bar-good); }
   .bar-sky { background: var(--bar-sky); }
   .bar-warn { background: var(--bar-warn); }
+  .bench-box { background: var(--fill); border-radius: 10px; padding: 12px 15px; margin-bottom: 12px; }
+  .bench-title { font-size: 11px; font-weight: 550; color: var(--muted); margin-bottom: 9px; letter-spacing: 0.01em; }
+  .bench-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 18px; }
+  .bench-val { font-size: 13.5px; font-weight: 540; color: var(--fg); }
+  .cell-na { font-size: 11px; color: var(--comment); opacity: .58; user-select: none; }
+  .cell-blk { display: inline-flex; align-items: center; padding: 1px 6px; border-radius: 5px; font-size: 11px; font-weight: 500; line-height: 1.45; white-space: nowrap; }
+  .blk-warn { background: var(--warn-bg); color: var(--warn); }
+  .blk-sky { background: var(--sky-bg); color: var(--sky); }
+  .blk-muted { background: var(--fill); color: var(--muted); }
+  .ux-pass { display: inline-flex; align-items: center; gap: 3px; font-size: 11.5px; font-weight: 500; white-space: nowrap; }
+  .ux-ok { color: var(--good); }
+  .ux-mid { color: var(--sky); }
+  .ux-bad { color: var(--danger); }
+  .bench-blk-row { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; padding-top: 9px; border-top: 1px solid var(--sep); font-size: 11.5px; color: var(--muted); align-items: center; }
 
-  /* Calm, restrained badges & dot indicators */
   .dim-cell { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; }
-  .dim-dot { width: 6px; height: 6px; border-radius: 50%; flex: 0 0 6px; }
+  .dim-dot { width: 5px; height: 5px; border-radius: 50%; flex: 0 0 5px; }
   .dim-dot.s3 { background: var(--bar-good); }
   .dim-dot.s2 { background: var(--bar-sky); }
   .dim-dot.s1 { background: var(--comment); opacity: 0.55; }
@@ -697,6 +712,11 @@ function buildHtmlShell(meta: {
   .dim-t2 { color: var(--fg-2); }
   .dim-t1 { color: var(--muted); }
   .dim-t0 { color: var(--warn); }
+  .q-tag { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--fg-2); }
+  .q-tag .pill-ico { opacity: 0.85; }
+  .q-good .pill-ico, .q-txt-good { color: var(--good); }
+  .q-sky .pill-ico, .q-txt-sky { color: var(--sky); }
+  .q-muted { color: var(--comment); }
   .stack-sub { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; margin-left: 6px; }
   .stack-sub.good { color: var(--good); }
   .stack-sub.sky { color: var(--sky); }
@@ -768,7 +788,7 @@ function buildHtmlShell(meta: {
     .rail.open { display: flex; }
     .search-wrap { width: 100%; order: 10; }
     .kbd { display: none; }
-    .xray-grid, .expert-rubric, .ask-cards, .llm-inputs { grid-template-columns: 1fr; }
+    .xray-grid, .expert-rubric, .bench-grid, .ask-cards, .llm-inputs { grid-template-columns: 1fr; }
     .xray-grid .span-3 { grid-column: span 1; }
   }
 </style>
@@ -1109,14 +1129,14 @@ function makerCellHtml(r) {
   const isIndie = r.maker === 'indie';
   const lbl = isIndie ? t('mkIndie', 'Indie') : t('mkTeam', 'Team');
   const tip = lbl + (r.makerEnt ? ' · ' + r.makerEnt : '');
-  return '<td title="' + esc(tip) + '"><span class="pill ' + (isIndie ? 'pill-sky' : 'pill-muted') + '">' + esc(lbl) + '</span></td>';
+  return '<td title="' + esc(tip) + '"><span class="' + (isIndie ? 'q-txt-sky' : 'q-muted') + '" style="font-size:12px">' + esc(lbl) + '</span></td>';
 }
 function sourceCellHtml(r) {
   if (r.oss) {
     const lbl = t('srcOss', 'OSS') + (r.lic ? ' · ' + r.lic : '');
-    return '<td title="' + esc(lbl) + '"><span class="pill pill-good">' + esc(lbl) + '</span></td>';
+    return '<td title="' + esc(lbl) + '"><span class="q-txt-good" style="font-size:12px">' + esc(lbl) + '</span></td>';
   }
-  return '<td><span class="pill pill-muted">' + esc(t('srcClosed', 'Closed')) + '</span></td>';
+  return '<td><span class="q-muted" style="font-size:12px">' + esc(t('srcClosed', 'Closed')) + '</span></td>';
 }
 
 function diskBar(mb) {
@@ -1124,6 +1144,68 @@ function diskBar(mb) {
   const cls = mb <= 35 ? 'bar-good' : mb <= 200 ? 'bar-sky' : 'bar-warn';
   return '<span class="bar-bg"><span class="bar-fg ' + cls + '" style="width:' + pct.toFixed(0) + '%"></span></span>';
 }
+function tMetShort(m) { return (isZh() && (m.shortLabelZh || m.labelZh)) || m.shortLabel || m.label; }
+function tMetLabel(m) { return (isZh() && m.labelZh) || m.label; }
+function tMetDesc(m) { return (isZh() && m.descriptionZh) || m.description || m.label; }
+function fmtMetricVal(val, m) {
+  if (val == null) return '—';
+  const u = m.unit || '';
+  if (u === 'KB') return val >= 10240 ? (val / 1024).toFixed(1) + ' MB' : Math.round(val).toLocaleString() + ' KB';
+  if (u === 'ms') return val >= 1000 ? (val / 1000).toFixed(2) + ' s' : Math.round(val).toLocaleString() + ' ms';
+  if (u === 'pass') return val >= 1 ? t('uxPass', 'Pass') : (val > 0 ? t('uxPartial', 'Partial') : t('uxFail', 'Fail'));
+  if (u === '×') return (m.decimals != null ? val.toFixed(m.decimals) : val.toFixed(1)) + '×';
+  if (u === '%') return (m.decimals != null ? val.toFixed(m.decimals) : val.toFixed(1)) + '%';
+  if (u === '') return m.decimals != null ? val.toFixed(m.decimals) : String(val);
+  const num = m.decimals != null ? Number(val).toFixed(m.decimals) : (Number.isInteger(val) ? val.toLocaleString() : val.toFixed(1));
+  return num + ' ' + u;
+}
+function bmBar(val, min, max, dir) {
+  const span = Math.max(1e-9, max - min);
+  const ratio = max > 0 ? Math.min(1, Math.max(0.12, val / max)) : 0.5;
+  const norm = max === min ? 0.5 : (val - min) / span;
+  const good = dir === 'higher-is-better' ? norm : 1 - norm;
+  const cls = good >= 0.66 ? 'bar-good' : good >= 0.33 ? 'bar-sky' : 'bar-warn';
+  return '<span class="bm-bg"><span class="bar-fg ' + cls + '" style="width:' + Math.round(ratio * 100) + '%"></span></span>';
+}
+function gateMeta(g) {
+  if (g === 'license') return [t('gateLicense', 'License'), t('gateLicenseTip', 'Verified in Tart VM: requires paid license activation'), 'warn'];
+  if (g === 'login') return [t('gateLogin', 'Login'), t('gateLoginTip', 'Verified in Tart VM: requires mandatory cloud sign-in'), 'warn'];
+  if (g === 'builtin') return [t('gateBuiltin', 'Built-in'), t('gateBuiltinTip', 'SIP-protected macOS system binary with no standalone process'), 'muted'];
+  if (g === 'hw-gpu') return [t('gateHwGpu', 'HW GPU'), t('gateHwGpuTip', 'Requires hardware MediaEngine encoder unavailable in headless Tart VM'), 'sky'];
+  if (g === 'mic-tcc') return [t('gateMicTcc', 'Mic TCC'), t('gateMicTccTip', 'Requires interactive microphone TCC grant before recording'), 'warn'];
+  if (g === 'gif-only') return [t('gateGifOnly', 'GIF only'), t('gateGifOnlyTip', 'Outputs animated GIF only (no MP4 encoder)'), 'na'];
+  if (g === 'not-supported') return [t('gateNotSupported', 'N/A'), t('gateNotSupportedTip', 'Not supported by this tool'), 'na'];
+  return null;
+}
+function bmCellHtml(r, m, range) {
+  const val = r.bm && r.bm[m.id];
+  if (val == null) {
+    if (m.requiresCap && r.capMap && r.capMap[m.requiresCap] === false) {
+      return '<td class="num"><span class="cell-na" title="' + esc(t('naCapTip', 'Not part of this tool’s feature scope')) + '">' + esc(t('naCap', 'N/A')) + '</span></td>';
+    }
+    const g = r.blk && (r.blk[m.id] || (m.requiresCap && r.blk[m.requiresCap]) || r.blk.all);
+    const gm = g ? gateMeta(g) : null;
+    if (gm) {
+      if (gm[2] === 'na') {
+        return '<td class="num"><span class="cell-na" title="' + esc(gm[1]) + '">' + esc(gm[0]) + '</span></td>';
+      }
+      return '<td class="num"><span class="cell-blk blk-' + gm[2] + '" title="' + esc(gm[1]) + '">' + esc(gm[0]) + '</span></td>';
+    }
+    return '<td class="num mono muted" title="' + esc(t('unmeasuredTip', 'Supported by this tool, not yet benchmarked')) + '">—</td>';
+  }
+  if (m.unit === 'pass') {
+    const cls = val >= 1 ? 'ux-ok' : (val > 0 ? 'ux-mid' : 'ux-bad');
+    const sym = val >= 1 ? '✓' : (val > 0 ? '△' : '✗');
+    const lbl = fmtMetricVal(val, m);
+    return '<td class="num" title="' + esc(tMetLabel(m) + ': ' + lbl + ' — ' + tMetDesc(m)) + '"><span class="ux-pass ' + cls + '">' + sym + ' ' + esc(lbl) + '</span></td>';
+  }
+  const tip = tMetLabel(m) + ': ' + fmtMetricVal(val, m) + (m.unit === 'KB' && val >= 10240 ? ' (' + Math.round(val).toLocaleString() + ' KB)' : '');
+  const bar = range && range.count > 1 ? bmBar(val, range.min, range.max, m.direction) : '';
+  return '<td class="num mono" title="' + esc(tip) + '"><div class="bm-cell">' + bar + '<span>' + esc(fmtMetricVal(val, m)) + '</span></div></td>';
+}
+function fmtCold(ms) { return ms == null ? '—' : (ms >= 1000 ? (ms / 1000).toFixed(2) + ' s' : Math.round(ms) + ' ms'); }
+function fmtWake(wk) { return wk == null ? '—' : (wk >= 10 ? Math.round(wk) + '/s' : wk.toFixed(1) + '/s'); }
+function fmtCpu(cpu) { return cpu == null ? '—' : (cpu >= 10 ? cpu.toFixed(0) + '%' : cpu.toFixed(cpu < 1 ? 2 : 1) + '%'); }
 
 let INDEX = null;
 let ZH = null;
@@ -1611,7 +1693,25 @@ function sortRows(rows, catObj) {
     if (state.sort === 'name') d = a.name.localeCompare(b.name);
     else if (state.sort === 'size') d = a.bytes - b.bytes;
     else if (state.sort === 'tel') d = a.tel.length - b.tel.length || a.bytes - b.bytes;
-    else if (state.sort === 'ram') d = (a.ram ?? 999999) - (b.ram ?? 999999);
+    else if (state.sort === 'ram') {
+      if (a.ram == null && b.ram == null) return a.bytes - b.bytes;
+      if (a.ram == null) return 1;
+      if (b.ram == null) return -1;
+      d = a.ram - b.ram;
+    } else if (state.sort === 'cold' || state.sort === 'wk' || state.sort === 'cpu') {
+      const av = a[state.sort], bv = b[state.sort];
+      if (av == null && bv == null) return a.bytes - b.bytes;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      d = av - bv;
+    } else if (state.sort.startsWith('bm:')) {
+      const mid = state.sort.slice(3);
+      const av = a.bm && a.bm[mid], bv = b.bm && b.bm[mid];
+      if (av == null && bv == null) return a.bytes - b.bytes;
+      if (av == null) return 1;
+      if (bv == null) return -1;
+      d = av - bv;
+    }
     else if (state.sort === 'pop') d = popScore(a) - popScore(b) || b.bytes - a.bytes;
     else if (state.sort === 'rel') d = (a.r1y ?? -1) - (b.r1y ?? -1) || popScore(a) - popScore(b);
     else if (state.sort === 'born') d = (a.born ?? 9999) - (b.born ?? 9999) || popScore(b) - popScore(a);
@@ -1666,7 +1766,7 @@ function renderRail() {
       state.q = '';
       state.openKey = null;
       state.reqCaps = new Set();
-      if (state.sort.startsWith('dim:') || state.sort === 'lockin') state.sort = 'default';
+      if (state.sort.startsWith('dim:') || state.sort.startsWith('bm:') || state.sort === 'lockin' || state.sort === 'cold' || state.sort === 'wk' || state.sort === 'cpu') state.sort = 'default';
       document.getElementById('q').value = '';
       railEl.classList.remove('open');
       syncHash();
@@ -1834,6 +1934,29 @@ function renderXrayHtml(detail, appId, iconKey) {
       + (rubCells ? '<div class="expert-rubric">' + rubCells + '</div>' : '')
       + '</div>';
   }
+  let benchHtml = '';
+  const cmObj = r.categoryMetrics || {};
+  const catMets = (detail.category.metrics || []).filter(m => cmObj[m.id] != null);
+  const blkEntries = Object.entries(r.benchmarkBlocked || {}).map(([k, g]) => [k, gateMeta(g)]).filter(([, gm]) => gm && gm[2] !== 'na');
+  if (catMets.length || blkEntries.length) {
+    const seenReasons = new Set();
+    const blkChips = [];
+    for (const [, gm] of blkEntries) {
+      const sig = gm[0] + '|' + gm[1];
+      if (seenReasons.has(sig)) continue;
+      seenReasons.add(sig);
+      blkChips.push('<span><span class="cell-blk blk-' + gm[2] + '">' + esc(gm[0]) + '</span> ' + esc(gm[1]) + '</span>');
+    }
+    benchHtml = '<div class="bench-box"><div class="bench-title">' + esc(t('xBenchTitle', 'Empirical Benchmarks (Tart macOS VM)')) + '</div>'
+      + (catMets.length
+        ? '<div class="bench-grid">' + catMets.map(m => '<div title="' + esc(tMetDesc(m)) + '"><span class="xk">' + esc(tMetLabel(m)) + '</span><span class="bench-val mono">' + esc(fmtMetricVal(cmObj[m.id], m)) + '</span></div>').join('') + '</div>'
+        : '')
+      + (blkChips.length ? '<div class="bench-blk-row"' + (catMets.length ? '' : ' style="margin-top:0;padding-top:0;border-top:none"') + '>' + blkChips.join('') + '</div>' : '')
+      + '</div>';
+  }
+  const cpuWakeStr = (rt.idleCpuPercent != null || rt.idleWakeupsPerSec != null)
+    ? (rt.idleCpuPercent != null ? fmtCpu(rt.idleCpuPercent) + ' CPU' : '') + (rt.idleCpuPercent != null && rt.idleWakeupsPerSec != null ? ' · ' : '') + (rt.idleWakeupsPerSec != null ? fmtWake(rt.idleWakeupsPerSec) + ' wakeups' : '')
+    : '—';
   return '<div class="xray">'
     + '<div class="xray-head">'
     + headIco
@@ -1843,6 +1966,7 @@ function renderXrayHtml(detail, appId, iconKey) {
     + (p && p.isParetoOptimal ? '<span class="pill pill-good">' + esc(t('paretoPick', '● Pareto pick')) + '</span>' : '')
     + '</div><div class="xray-head-sub">' + esc(a.developer) + ' · ' + esc(tPrice(a.priceNote)) + '</div></div>'
     + '</div>'
+    + benchHtml
     + expertHtml
     + '<div class="xray-grid">'
     + sigCells
@@ -1850,7 +1974,8 @@ function renderXrayHtml(detail, appId, iconKey) {
     + '<div><span class="xk">' + esc(t('xFilesArch', 'Files / Arch / Min macOS')) + '</span><span class="xv mono">' + b.fileCount.toLocaleString() + ' ' + esc(t('xFilesUnit', 'files')) + ' · ' + esc(b.arch) + ' · macOS ' + esc(b.minMacOS || '—') + '</span></div>'
     + '<div><span class="xk">' + esc(t('xSigning', 'Signing & Sandbox')) + '</span><span class="xv">' + esc(b.codeSigned ? t('xSigned', 'Signed') : t('xUnsigned', 'Unsigned')) + ' · ' + esc(t('xHardened', 'hardened')) + '=' + b.hardenedRuntime + ' · ' + esc(t('xSandbox', 'sandbox')) + '=' + b.sandboxed + '</span></div>'
     + '<div><span class="xk">' + esc(t('xIdleRam', 'Idle RAM (VM)')) + '</span><span class="xv mono">' + esc(ramStr) + '</span></div>'
-    + '<div><span class="xk">' + esc(t('xColdStart', 'Cold Start (VM)')) + '</span><span class="xv mono">' + (rt.coldStartMs != null ? rt.coldStartMs + ' ms' : '—') + '</span></div>'
+    + '<div><span class="xk">' + esc(t('xColdStart', 'Cold Start (VM)')) + '</span><span class="xv mono">' + esc(fmtCold(rt.coldStartMs)) + '</span></div>'
+    + '<div><span class="xk">' + esc(t('xIdleCpuWake', 'Idle CPU / Wakeups (VM)')) + '</span><span class="xv mono">' + esc(cpuWakeStr) + '</span></div>'
     + '<div><span class="xk">' + esc(t('xOutbound', 'Outbound Network (VM)')) + '</span><span class="xv mono">' + esc(netStr) + '</span></div>'
     + '<div><span class="xk">' + esc(t('xTelemetry', 'Telemetry SDKs')) + '</span><span class="xv mono">' + (b.staticTelemetrySdks.length ? esc(b.staticTelemetrySdks.join(', ')) : esc(t('xZeroDetected', '0 detected'))) + '</span></div>'
     + '<div><span class="xk">' + esc(t('xUpdater', 'Auto-Updater')) + '</span><span class="xv">' + (b.autoUpdaters.length ? esc(b.autoUpdaters.join(', ')) : esc(t('xNone', 'None'))) + '</span></div>'
@@ -1970,26 +2095,44 @@ function renderTable() {
   renderKpiAndStack(baseScopeRows, catObj, isGlobalSearch);
 
   const dims = hasExpertDims ? catObj.dims : [];
-  const colCount = 12 + (hasExpertDims ? dims.length + 1 : 0);
+  const primaryMetrics = (!isGlobalSearch && catObj && catObj.metrics) ? catObj.metrics.filter(m => m.primary) : [];
+  const hasBench = primaryMetrics.length > 0;
+  const hasVmPerf = !isGlobalSearch && baseScopeRows.some(r => r.wk != null || r.cold != null);
+  const bmRanges = {};
+  for (const m of primaryMetrics) {
+    const vals = baseScopeRows.map(r => r.bm && r.bm[m.id]).filter(v => v != null);
+    bmRanges[m.id] = vals.length ? { min: Math.min(...vals), max: Math.max(...vals), count: vals.length } : null;
+  }
+  const colCount = 12 + primaryMetrics.length + (hasVmPerf ? 3 : 0) + (hasExpertDims ? dims.length + 1 : 0);
   const thead = document.getElementById('thead');
   const thCls = (k, extra) => 'class="' + (extra ? extra + ' ' : '') + 'sortable' + (state.sort === k ? ' active' : '') + '" data-sort="' + esc(k) + '"';
   const sortArrow = (k) => state.sort === k ? (state.asc ? ' ↑' : ' ↓') : '';
+  const benchHead = primaryMetrics.map(m =>
+    '<th ' + thCls('bm:' + m.id, 'num') + ' data-dir="' + esc(m.direction) + '" title="' + esc(tMetDesc(m)) + '">' + esc(tMetShort(m)) + sortArrow('bm:' + m.id) + '</th>'
+  ).join('');
+  const vmHead = '<th ' + thCls('ram', 'num') + '>' + esc(t('thRam', 'RAM')) + sortArrow('ram') + '</th>'
+    + (hasVmPerf
+      ? '<th ' + thCls('cold', 'num') + ' title="Cold launch to first active process in Tart VM">' + esc(t('thCold', 'Cold')) + sortArrow('cold') + '</th>'
+        + '<th ' + thCls('wk', 'num') + ' title="Idle interrupt wakeups/sec (lower = less battery drain)">' + esc(t('thWake', 'Wakeups')) + sortArrow('wk') + '</th>'
+        + '<th ' + thCls('cpu', 'num') + ' title="Steady-state idle CPU% in Tart VM">' + esc(t('thIdleCpu', 'Idle CPU')) + sortArrow('cpu') + '</th>'
+      : '');
   const expertHead = hasExpertDims
     ? dims.map(d => '<th ' + thCls('dim:' + d.id) + ' title="' + esc(tDimDesc(d)) + '">' + esc(tDimShort(d)) + sortArrow('dim:' + d.id) + '</th>').join('')
       + '<th ' + thCls('lockin') + ' title="' + esc(t('lockInTitle', 'Deterministic lock-in & paywall risk')) + '">' + esc(t('thLockIn', 'Lock-in')) + sortArrow('lockin') + '</th>'
     : '';
   thead.innerHTML = '<tr>'
     + '<th ' + thCls('name') + '>' + esc(t('thApp', 'App')) + sortArrow('name') + '</th>'
-    + expertHead
+    + (hasBench ? vmHead + benchHead : expertHead)
     + '<th ' + thCls('size', 'num') + '>' + esc(t('thDisk', 'Disk')) + sortArrow('size') + '</th>'
     + '<th>' + esc(t('thStack', 'Stack')) + '</th>'
     + '<th ' + thCls('tel') + '>' + esc(t('thTel', 'Telemetry')) + sortArrow('tel') + '</th>'
+    + (hasBench ? expertHead : '')
     + '<th ' + thCls('pop', 'num') + ' title="Homebrew 365d installs & GitHub stars">' + esc(t('thUsers', 'Users')) + sortArrow('pop') + '</th>'
     + '<th ' + thCls('rel') + ' title="Releases in past 365 days & last update">' + esc(t('thReleases', 'Releases')) + sortArrow('rel') + '</th>'
     + '<th ' + thCls('born', 'num') + ' title="First released / created year (Wikidata / GitHub / Homebrew Cask)">' + esc(t('thBorn', 'Born')) + sortArrow('born') + '</th>'
     + '<th ' + thCls('maker') + ' title="Team / Company vs Indie developer (Apple Developer ID & GitHub)">' + esc(t('thMaker', 'Maker')) + sortArrow('maker') + '</th>'
     + '<th ' + thCls('oss') + ' title="Open Source (SPDX license) vs Closed Source">' + esc(t('thSource', 'Source')) + sortArrow('oss') + '</th>'
-    + '<th ' + thCls('ram', 'num') + '>' + esc(t('thRam', 'RAM')) + sortArrow('ram') + '</th>'
+    + (hasBench ? '' : vmHead)
     + '<th>' + esc(t('thPricing', 'Pricing')) + '</th>'
     + '<th class="num">' + esc(t('thInstall', 'Install')) + '</th>'
     + '</tr>';
@@ -1997,7 +2140,10 @@ function renderTable() {
     th.addEventListener('click', () => {
       const key = th.dataset.sort;
       if (state.sort === key) state.asc = !state.asc;
-      else { state.sort = key; state.asc = key !== 'caps' && key !== 'pop' && key !== 'rel' && !key.startsWith('dim:'); }
+      else {
+        state.sort = key;
+        state.asc = key.startsWith('bm:') ? th.dataset.dir !== 'higher-is-better' : (key !== 'caps' && key !== 'pop' && key !== 'rel' && !key.startsWith('dim:'));
+      }
       renderTable();
     });
   });
@@ -2021,6 +2167,7 @@ function renderTable() {
       : shown.length + ' of ' + baseScopeRows.length + ' shown · ')
       + esc(t('fltHintClick', 'Click any row for X-Ray'))
       + ' · ' + esc(t('scrollHint', 'Scroll horizontally for all metrics'))
+      + (hasBench ? ' · <span class="cell-na">' + esc(t('naCap', 'N/A')) + '</span> ' + esc(t('legendNa', 'not supported')) + ' · <span class="cell-blk blk-warn">' + esc(t('gateLicense', 'License')) + '</span> <span class="cell-blk blk-sky">' + esc(t('gateHwGpu', 'HW GPU')) + '</span> ' + esc(t('legendBlk', 'blocked')) : '')
       + ' · <span style="color:var(--bar-good)">●</span> ' + esc(t('fltHintPareto', 'Pareto'));
   }
 
@@ -2043,9 +2190,9 @@ function renderTable() {
     const appCell = '<td><div class="col-app">'
       + appIconHtml(r.icon, r.name, r.id, r.pareto, r.dominatedBy)
       + '<span class="app-title">' + esc(r.name) + '</span>'
-      + (r.ver ? '<span class="ver mono">' + esc(r.ver) + '</span>' : '')
       + (r.dep ? '<span class="dep-tag">' + esc(t('depTag', 'Deprecated')) + '</span>' : '')
       + (isGlobalSearch ? '<span class="cat-tag">' + esc(rCatObj ? tCatName(rCatObj) : r.catName) + '</span>' : '')
+      + (r.ver ? '<span class="ver mono">' + esc(r.ver) + '</span>' : '')
       + '</div></td>';
     const actCell = '<td class="num"><div class="act-cell">'
       + (cmd ? '<button class="act-btn" data-copy="' + esc(cmd) + '" title="' + esc(t('copyBrewTitle', 'Copy Homebrew install')) + '">brew</button>' : '')
@@ -2060,28 +2207,43 @@ function renderTable() {
         const sc = opt ? Math.max(0, Math.min(3, opt.score)) : 1;
         const txt = fmtRubricShort(val, opt);
         const tip = tDimLabel(d) + ': ' + fmtRubric(val, opt);
-        return '<td title="' + esc(tip) + '"><span class="dim-cell"><i class="dim-dot s' + sc + '"></i><span class="dim-t' + sc + '">' + esc(txt) + '</span></span></td>';
+        return '<td title="' + esc(tip) + '"><span class="dim-t' + sc + '" style="font-size:12px">' + esc(txt) + '</span></td>';
       }).join('');
       const lk = r.lockIn;
-      const lkTone = lk === 'low' ? 'good' : lk === 'medium' ? 'sky' : lk === 'high' ? 'warn' : 'muted';
       const lkLbl = tLockLevel(lk);
       const lkTip = r.lockFactors && r.lockFactors.length ? r.lockFactors.map(tLockFactor).join(' · ') : '';
-      expertCells = dimCells + '<td><span class="pill pill-' + lkTone + '" title="' + esc(lkTip) + '">' + esc(lkLbl) + '</span></td>';
+      const lkHtml = lk === 'high'
+        ? '<span class="pill pill-warn" title="' + esc(lkTip) + '">' + esc(lkLbl) + '</span>'
+        : '<span class="' + (lk === 'medium' ? 'q-txt-sky' : 'q-muted') + '" style="font-size:12px" title="' + esc(lkTip) + '">' + esc(lkLbl) + '</span>';
+      expertCells = dimCells + '<td>' + lkHtml + '</td>';
     }
     const shortSdk = r.tel.length ? r.tel[0].replace('Firebase / Google Analytics', 'Firebase/GA').replace('AppCenter / Visual Studio', 'AppCenter') : '';
     const telHtml = r.tel.length === 0
-      ? '<span class="pill pill-good">' + TEL_CLEAN_SVG + esc(t('zeroSdk', '0 SDKs')) + '</span>' + (r.net != null ? ' <span class="muted mono">· ' + r.net + ' ' + esc(t('netUnit', 'net')) + '</span>' : '')
+      ? '<span class="q-tag q-good">' + TEL_CLEAN_SVG + '<span class="q-muted">' + esc(t('zeroSdk', '0 SDKs')) + '</span></span>' + (r.net != null ? ' <span class="muted mono" style="font-size:11.5px">· ' + r.net + ' ' + esc(t('netUnit', 'net')) + '</span>' : '')
       : '<span class="pill pill-danger" title="' + esc(r.tel.join(', ')) + '">' + TEL_WARN_SVG + '<span class="pill-txt">' + r.tel.length + ' (' + esc(shortSdk) + (r.tel.length > 1 ? '+' + (r.tel.length - 1) : '') + ')</span></span>';
-    const midCells = expertCells
+    const stackHtml = stTone === 'warn'
+      ? '<span class="pill pill-warn">' + stIcon + esc(stLabel) + '</span>'
+      : '<span class="q-tag ' + (stTone === 'good' ? 'q-good' : stTone === 'sky' ? 'q-sky' : 'q-muted') + '">' + stIcon + esc(stLabel) + '</span>';
+    const benchCells = primaryMetrics.map(m => bmCellHtml(r, m, bmRanges[m.id])).join('');
+    const rtGate = r.blk && r.blk.runtime ? gateMeta(r.blk.runtime) : null;
+    const rtEmpty = rtGate ? '<span class="cell-blk blk-' + rtGate[2] + '" title="' + esc(rtGate[1]) + '">' + esc(rtGate[0]) + '</span>' : '<span class="muted">—</span>';
+    const vmCells = '<td class="num mono">' + (r.ram != null ? fmtMB(r.ram) : rtEmpty) + '</td>'
+      + (hasVmPerf
+        ? '<td class="num mono' + (r.cold == null ? ' muted' : '') + '">' + (r.cold != null ? esc(fmtCold(r.cold)) : rtEmpty) + '</td>'
+          + '<td class="num mono' + (r.wk == null ? ' muted' : r.wk >= 30 ? ' dim-t0' : r.wk <= 5 ? ' q-txt-good' : '') + '">' + (r.wk != null ? esc(fmtWake(r.wk)) : rtEmpty) + '</td>'
+          + '<td class="num mono' + (r.cpu == null ? ' muted' : r.cpu >= 20 ? ' dim-t0' : r.cpu <= 1 ? ' q-txt-good' : '') + '">' + (r.cpu != null ? esc(fmtCpu(r.cpu)) : rtEmpty) + '</td>'
+        : '');
+    const midCells = (hasBench ? vmCells + benchCells : expertCells)
       + '<td class="num mono"><div class="disk-cell">' + diskBar(r.mb) + '<span>' + fmtMB(r.mb) + '</span></div></td>'
-      + '<td><span class="pill pill-' + stTone + '">' + stIcon + esc(stLabel) + '</span></td>'
+      + '<td>' + stackHtml + '</td>'
       + '<td>' + telHtml + '</td>'
+      + (hasBench ? expertCells : '')
       + popCellHtml(r, false)
       + relCellHtml(r)
       + bornCellHtml(r)
       + makerCellHtml(r)
       + sourceCellHtml(r)
-      + '<td class="num mono">' + (r.ram != null ? fmtMB(r.ram) : '<span class="muted">—</span>') + '</td>'
+      + (hasBench ? '' : vmCells)
       + '<td class="muted" title="' + esc(tPrice(r.priceNote)) + '">' + esc(tPrice(r.priceNote)) + '</td>';
 
     return '<tr class="data-row ' + (isOpen ? 'open' : '') + (isHit ? ' ask-hit' : '') + '" tabindex="0" data-key="' + esc(key) + '" data-cat="' + esc(r.cat) + '" data-id="' + esc(r.id) + '" data-icon="' + esc(r.icon || '') + '">'
@@ -2348,6 +2510,12 @@ export async function buildStaticSite(repoRoot: string): Promise<{
         arch: r.bundle.arch,
         vm: r.runtime.measuredInVm,
       };
+      if (r.runtime.coldStartMs != null) row.cold = r.runtime.coldStartMs;
+      if (r.runtime.idleCpuPercent != null) row.cpu = r.runtime.idleCpuPercent;
+      if (r.runtime.idleWakeupsPerSec != null) row.wk = r.runtime.idleWakeupsPerSec;
+      const bmEntries = Object.entries(r.categoryMetrics ?? {}).filter(([, v]) => typeof v === 'number' && Number.isFinite(v)) as Array<[string, number]>;
+      if (bmEntries.length > 0) row.bm = Object.fromEntries(bmEntries);
+      if (r.benchmarkBlocked && Object.keys(r.benchmarkBlocked).length > 0) row.blk = r.benchmarkBlocked;
       if (sig) {
         if (sig.brewInstalls365d != null) row.i365 = sig.brewInstalls365d;
         if (sig.brewInstalls30d != null) row.i30 = sig.brewInstalls30d;
@@ -2377,11 +2545,19 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       catDetailApps[app.id] = { app, report: r, pareto: p, lockIn: lk, signals: sig };
     }
 
+    const measuredMetricIds = new Set<string>();
+    for (const r of reports.values()) {
+      for (const [k, v] of Object.entries(r.categoryMetrics ?? {})) {
+        if (typeof v === 'number' && Number.isFinite(v)) measuredMetricIds.add(k);
+      }
+    }
+    const activeMetrics = (cat.metrics ?? []).filter((m) => measuredMetricIds.has(m.id));
     indexCategories.push({
       id: cat.id,
       name: cat.name,
       domain: cat.domain ?? 'Other',
       tagline: cat.tagline,
+      ...(activeMetrics.length > 0 ? { metrics: activeMetrics } : {}),
       ...(cat.deepBenchmarked
         ? {
             deep: true,
@@ -2430,7 +2606,20 @@ export async function buildStaticSite(repoRoot: string): Promise<{
     defaultCatId: defaultCat?.id ?? 'screen-capture',
     defaultCatName: defaultCat?.name ?? 'Screen Capture',
   });
-  const jsMinifier = new Bun.Transpiler({ loader: 'js', minifyWhitespace: true });
+  const scriptMatch = rawHtml.match(/<script>([\s\S]*?)<\/script>/);
+  let minJs = '';
+  if (scriptMatch) {
+    const built = await Bun.build({
+      entrypoints: ['/virtual/assay.js'],
+      files: { '/virtual/assay.js': scriptMatch[1]! },
+      minify: true,
+      target: 'browser',
+    });
+    if (!built.success || !built.outputs[0]) {
+      throw new Error(`Failed to minify inline site script: ${built.logs.map((l) => l.message).join('; ')}`);
+    }
+    minJs = (await built.outputs[0].text()).trim();
+  }
   const html = rawHtml
     .replace(/<style>([\s\S]*?)<\/style>/, (_, css: string) =>
       '<style>'
@@ -2442,9 +2631,7 @@ export async function buildStaticSite(repoRoot: string): Promise<{
           .trim()
       + '</style>',
     )
-    .replace(/<script>([\s\S]*?)<\/script>/, (_, js: string) =>
-      `<script>${jsMinifier.transformSync(js).trim()}</script>`,
-    )
+    .replace(/<script>[\s\S]*?<\/script>/, () => `<script>${minJs}</script>`)
     .split('\n')
     .map((line) => line.trim())
     .filter(Boolean)
@@ -2477,6 +2664,7 @@ export async function buildStaticSite(repoRoot: string): Promise<{
       name: c.name,
       tagline: c.tagline,
       capabilities: c.capabilities,
+      metrics: c.metrics,
       expertDimensions: c.expertDimensions ?? [],
       apps: indexRows.filter((r) => r.cat === c.id),
     })),

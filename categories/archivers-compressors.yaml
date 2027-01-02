@@ -2,26 +2,172 @@ id: archivers-compressors
 name: Archivers & Zip
 domain: Capture & Desktop
 deepBenchmarked: true
-tagline: Archive extractors, ZIP/7z/RAR compressors, and archive browsers.
+tagline: macOS archive compressors, extractors, and DMG/PKG container tools benchmarked on a deterministic 128 MB mixed corpus.
 capabilities:
-  - id: extract_all
-    label: Multi-Format
-    description: Handles ZIP, 7z, RAR, TAR, ZSTD
+  - id: create_zip
+    label: ZIP Compress
+    description: Creates standard ZIP archives from files and folders.
+  - id: extract_zip
+    label: ZIP Extract
+    description: Extracts standard ZIP archives locally.
+  - id: create_7z
+    label: 7z Compress
+    description: Creates multi-core LZMA2 7z archives.
+  - id: extract_7z
+    label: 7z Extract
+    description: Extracts 7z/LZMA2 archives locally.
   - id: encrypt_aes
     label: AES-256 Encrypt
-    description: Password-protected encrypted archives
+    description: Password-protected AES-256 encrypted archives.
   - id: preview_inside
     label: Archive Preview
-    description: Browse contents without extracting
+    description: Browse and selectively extract contents without unpacking the whole archive.
+  - id: container_dmg_pkg
+    label: DMG / PKG
+    description: Builds, mounts, inspects, or unpacks macOS DMG disk images or PKG installers.
   - id: offline_local
     label: 100% Local
-    description: Zero network required
+    description: Runs completely offline with zero cloud uploads.
 metrics:
-  - id: extract_speed_mbps
-    label: Extract Throughput
+  - id: gbk-cjk-ok
+    label: GBK CJK Auto-Detect
+    shortLabel: GBK CJK
+    labelZh: GBK 中文防乱码
+    shortLabelZh: GBK防乱码
+    unit: pass
+    direction: higher-is-better
+    primary: true
+    requiresCap: extract_zip
+    description: Extracts a Windows-style GBK (non-UTF-8) Chinese ZIP archive with intact UTF-8 filenames and zero mojibake.
+    descriptionZh: 解压 Windows 风格非 UTF-8 编码的 GBK 中文 ZIP 包，校验解压后中文文件名完全无乱码。
+  - id: tarbomb-safe
+    label: Anti-Tarbomb & Smart Folder
+    shortLabel: Smart Folder
+    labelZh: 防炸目录/套娃
+    shortLabelZh: 防炸目录
+    unit: pass
+    direction: higher-is-better
+    primary: true
+    requiresCap: extract_zip
+    description: Pass = auto-wraps 15 loose root files into a folder AND avoids double-nesting single-root archives; Partial = wraps tarbomb safely but double-nests single-root; Fail = dumps loose files directly.
+    descriptionZh: 通过=散文件包自动建目录防炸桌面且单顶层目录不套娃；部分=防炸目录但单目录会套娃；失败=直接把 15 个散文件炸进父目录。
+  - id: clean-pack
+    label: Clean Windows ZIP
+    shortLabel: Clean ZIP
+    labelZh: 干净打包(去垃圾)
+    shortLabelZh: 去.DS_Store
+    unit: pass
+    direction: higher-is-better
+    primary: true
+    requiresCap: create_zip
+    description: Default ZIP compression of a macOS folder strips .DS_Store and __MACOSX/ resource-fork junk automatically.
+    descriptionZh: 默认参数压缩含 .DS_Store 与 xattr 的 macOS 文件夹时，生成的 ZIP 不夹带 .DS_Store 和 __MACOSX/ 垃圾文件。
+  - id: split-vol-ok
+    label: Multi-Volume Split Extract
+    shortLabel: Split .001
+    labelZh: 分卷合并解压
+    shortLabelZh: 分卷解压
+    unit: pass
+    direction: higher-is-better
+    primary: true
+    requiresCap: extract_7z
+    description: Automatically joins and extracts a 3-part multi-volume .7z.001/.002/.003 archive with full SHA-256 verification.
+    descriptionZh: 对三卷分卷包（.7z.001/.002/.003）执行打开解压，自动合并还原并校验完整文件与 SHA-256。
+  - id: zip-compress-mbps
+    label: ZIP Compress Speed
+    shortLabel: ZIP Comp
+    labelZh: ZIP 压缩速度
+    shortLabelZh: ZIP 压缩
     unit: MB/s
     direction: higher-is-better
-    description: Sequential extraction speed on 1 GB archive
+    primary: true
+    decimals: 1
+    requiresCap: create_zip
+    description: Wall-clock throughput (128 MB / sec) compressing the deterministic 128 MB mixed corpus to default ZIP in Tart VM.
+    descriptionZh: 同一 128 MB 混合语料（代码+二进制+不可压缩块）默认参数压成 ZIP 的端到端实测速度。
+  - id: zip-ratio-x
+    label: ZIP Compression Ratio
+    shortLabel: ZIP Ratio
+    labelZh: ZIP 压缩比
+    shortLabelZh: ZIP 压缩比
+    unit: ×
+    direction: higher-is-better
+    primary: true
+    decimals: 2
+    requiresCap: create_zip
+    description: Compression ratio (raw 128 MB / output ZIP bytes) on the identical mixed corpus.
+    descriptionZh: 同一 128 MB 混合语料压成 ZIP 后的真实压缩倍率（原始体积 / 输出体积）。
+  - id: zip-extract-mbps
+    label: ZIP Extract Speed
+    shortLabel: ZIP Ext
+    labelZh: ZIP 解压速度
+    shortLabelZh: ZIP 解压
+    unit: MB/s
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: extract_zip
+    description: Wall-clock throughput (128 MB / sec) extracting the canonical 128 MB mixed ZIP archive with full output verification.
+    descriptionZh: 解压同一标准 128 MB 混合 ZIP 包并校验完整落盘文件的端到端实测吞吐。
+  - id: 7z-compress-mbps
+    label: 7z Compress Speed
+    shortLabel: 7z Comp
+    labelZh: 7z 压缩速度
+    shortLabelZh: 7z 压缩
+    unit: MB/s
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: create_7z
+    description: Wall-clock throughput (128 MB / sec) compressing the 128 MB mixed corpus to default .7z (LZMA2).
+    descriptionZh: 同一 128 MB 混合语料默认参数压成 7z (LZMA2) 的实测吞吐速度。
+  - id: 7z-ratio-x
+    label: 7z Compression Ratio
+    shortLabel: 7z Ratio
+    labelZh: 7z 压缩比
+    shortLabelZh: 7z 压缩比
+    unit: ×
+    direction: higher-is-better
+    primary: true
+    decimals: 2
+    requiresCap: create_7z
+    description: Compression ratio (raw 128 MB / output 7z bytes) on the identical mixed corpus.
+    descriptionZh: 同一 128 MB 混合语料压成 7z 后的真实压缩倍率。
+  - id: 7z-extract-mbps
+    label: 7z Extract Speed
+    shortLabel: 7z Ext
+    labelZh: 7z 解压速度
+    shortLabelZh: 7z 解压
+    unit: MB/s
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: extract_7z
+    description: Wall-clock throughput (128 MB / sec) extracting the canonical 128 MB .7z archive with full verification.
+    descriptionZh: 解压同一标准 128 MB 7z 包并校验完整落盘文件的端到端实测吞吐。
+  - id: dmg-pkg-mbps
+    label: DMG / PKG Throughput
+    shortLabel: DMG/PKG
+    labelZh: DMG/PKG 吞吐
+    shortLabelZh: DMG/PKG
+    unit: MB/s
+    direction: higher-is-better
+    primary: true
+    decimals: 1
+    requiresCap: container_dmg_pkg
+    description: End-to-end throughput creating/mounting the canonical 128 MB DMG or unpacking the canonical 64 MB macOS PKG.
+    descriptionZh: 创建/挂载标准 128 MB DMG 或拆包 64 MB macOS PKG 的端到端实测吞吐速度。
+  - id: peak-ram-mb
+    label: Active Peak RAM
+    shortLabel: Peak RAM
+    labelZh: 作业峰值内存
+    shortLabelZh: 峰值内存
+    unit: MB
+    direction: lower-is-better
+    primary: true
+    decimals: 1
+    description: Peak process-tree physical memory footprint (phys_footprint) measured during active 128 MB compression/extraction.
+    descriptionZh: 128 MB 压缩/解压作业期间内核实测进程树物理内存峰值（phys_footprint）。
 expertDimensions:
   - id: codec-engine
     label: Codec Engine
@@ -45,7 +191,7 @@ expertDimensions:
       - value: web-runtime-wrapped
         label: Web-wrapped or helper shim
         shortLabel: Web / shim
-        labelZh: 重型前端壳或辅助桥接
+        labelZh: 重型前端壳或跨平台桥接
         shortLabelZh: 重壳/桥接
         score: 1
       - value: non-archiver
@@ -138,7 +284,7 @@ expertDimensions:
       - value: single-container
         label: Single container (DMG/PKG/img)
         shortLabel: Single format
-        labelZh: 仅限DMG/PKG或图片格式
+        labelZh: 仅限DMG/PKG容器
         shortLabelZh: 单一容器
         score: 1
       - value: no-archive-formats

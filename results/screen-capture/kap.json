@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "kap",
   "category": "screen-capture",
-  "measuredAt": "2026-12-29T04:19:58.165Z",
+  "measuredAt": "2026-12-31T13:52:26.667Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.7",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Kap.app (cask:kap)",
     "bundleId": "com.wulkano.kap",
@@ -42,18 +42,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 285,
+    "idleFootprintBytes": 63337152,
+    "idleRssBytes": 105431040,
+    "idleCpuPercent": 15.98,
+    "idleWakeupsPerSec": 0.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 12
   },
   "categoryMetrics": {
     "hotkey-to-overlay-ms": null,
-    "clip-10s-mp4-kb": null
+    "clip-10s-mp4-kb": 27207.3,
+    "rec-fps": 12.8,
+    "rec-bitrate-kbps": 22288,
+    "rec-cpu-pct": 33,
+    "clip-10s-gif-kb": 116323.9
   }
 }

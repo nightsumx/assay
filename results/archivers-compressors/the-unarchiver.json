@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "the-unarchiver",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:56.018Z",
+  "measuredAt": "2027-01-02T05:25:01.588Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/The Unarchiver.app (cask:the-unarchiver)",
     "bundleId": "com.macpaw.site.theunarchiver",
@@ -41,17 +41,22 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 327,
+    "idleFootprintBytes": 21105088,
+    "idleRssBytes": 65880064,
+    "idleCpuPercent": 0.03,
+    "idleWakeupsPerSec": 0.2,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "zip-extract-mbps": 150.2,
+    "7z-extract-mbps": 96.7,
+    "peak-ram-mb": 64.1,
+    "gbk-cjk-ok": 1,
+    "tarbomb-safe": 1,
+    "split-vol-ok": 1
   }
 }

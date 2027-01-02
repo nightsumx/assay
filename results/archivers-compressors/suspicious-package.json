@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appId": "suspicious-package",
   "category": "archivers-compressors",
-  "measuredAt": "2026-12-29T04:09:57.376Z",
+  "measuredAt": "2027-01-01T16:51:04.106Z",
   "hostArch": "arm64",
-  "hostMacOS": "15.8.3",
-  "mode": "local-static",
+  "hostMacOS": "15.7.3",
+  "mode": "vm-full",
   "bundle": {
     "appPath": "/Applications/Suspicious Package.app (cask:suspicious-package)",
     "bundleId": "com.mothersruin.SuspiciousPackageApp",
@@ -38,17 +38,18 @@
     "privilegedHelpers": []
   },
   "runtime": {
-    "measuredInVm": false,
-    "vmImage": null,
-    "coldStartMs": null,
-    "idleFootprintBytes": null,
-    "idleRssBytes": null,
-    "idleCpuPercent": null,
-    "idleWakeupsPerSec": null,
-    "outboundDomains": null,
-    "sampleDurationSec": null
+    "measuredInVm": true,
+    "vmImage": "mac-test",
+    "coldStartMs": 762,
+    "idleFootprintBytes": 34687424,
+    "idleRssBytes": 74973184,
+    "idleCpuPercent": 0.03,
+    "idleWakeupsPerSec": 0.5,
+    "outboundDomains": [],
+    "sampleDurationSec": 14
   },
   "categoryMetrics": {
-    "extract_speed_mbps": null
+    "dmg-pkg-mbps": 55.9,
+    "peak-ram-mb": 76.7
   }
 }

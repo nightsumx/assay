@@ -111,11 +111,10 @@ export class EphemeralMacVmSession {
       '-o', 'StrictHostKeyChecking=no',
       '-o', 'UserKnownHostsFile=/dev/null',
       '-o', 'LogLevel=ERROR',
-      '-o', 'ConnectTimeout=20',
+      '-o', 'ConnectTimeout=15',
+      '-o', 'ServerAliveInterval=10',
+      '-o', 'ServerAliveCountMax=3',
       '-o', 'BatchMode=yes',
-      '-o', 'ControlMaster=auto',
-      '-o', `ControlPath=/tmp/assay-ssh-${this.ephemVm}.sock`,
-      '-o', 'ControlPersist=300',
     ];
   }
 
@@ -239,9 +238,6 @@ export class EphemeralMacVmSession {
   }
 
   async close(): Promise<void> {
-    if (this.ip) {
-      await runCmd(['ssh', ...this.sshOpts(), '-O', 'exit', `admin@${this.ip}`], 5_000).catch(() => {});
-    }
     await runCmd(['tart', 'stop', this.ephemVm], 20_000).catch(() => {});
     this.vmProc?.kill();
     await runCmd(['tart', 'delete', this.ephemVm], 30_000).catch(() => {});

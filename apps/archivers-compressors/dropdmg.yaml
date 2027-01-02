@@ -1,22 +1,25 @@
 id: dropdmg
 category: archivers-compressors
 name: DropDMG
-developer: C-command
+developer: C-Command Software
 website: https://c-command.com/dropdmg/
-pricing: freemium
-priceNote: Free / Commercial
+pricing: one-time-buyout
+priceNote: "$29 (30d trial)"
 openSource: false
 install:
   brewCask: dropdmg
 capabilities:
-  extract_all: true
+  create_zip: true
+  extract_zip: false
+  create_7z: false
+  extract_7z: false
   encrypt_aes: true
   preview_inside: false
+  container_dmg_pkg: true
   offline_local: true
 expert:
-  summary: 39.8 MB native pro DMG/ZIP/TAR packager with AES-256, segments, signing, and CLI; built for creation
-    rather than browsing.
-  summaryZh: 39.8 MB 原生专业 DMG/ZIP/TAR 打包工具，支持 AES-256、分卷、签名与 CLI，偏重创建而非浏览。
+  summary: "Native macOS DMG, ZIP, and TAR builder with LZFSE/LZMA/zlib compression, AES-256 encryption, notarization, and CLI."
+  summaryZh: "专业原生 DMG/ZIP/TAR 打包工具，支持 LZFSE/LZMA 压缩、AES-256 加密、背景排版与完整 CLI，带 30 天免费试用。"
   lockIn:
     storageFormat: plain-files
     exportPortability: lossless-standard

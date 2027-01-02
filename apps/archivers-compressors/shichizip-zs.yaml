@@ -1,0 +1,33 @@
+id: shichizip-zs
+category: archivers-compressors
+name: ShichiZip ZS
+developer: ShichiZip
+website: https://github.com/tatsuyuki/ShichiZip
+pricing: free-oss
+priceNote: "Free / OSS"
+openSource: true
+install:
+  brewCask: shichizip-zs
+capabilities:
+  create_zip: true
+  extract_zip: true
+  create_7z: true
+  extract_7z: true
+  encrypt_aes: true
+  preview_inside: true
+  container_dmg_pkg: false
+  offline_local: true
+expert:
+  summary: "Open-source 7-Zip-zstd macOS GUI bundling modern ZSTD, Brotli, LZ4, and LZMA2 multi-threaded codecs."
+  summaryZh: "基于 mcmilk/7-Zip-zstd 的开源原生 GUI，额外支持 ZSTD、Brotli、LZ4 现代高速压缩算法。"
+  lockIn:
+    storageFormat: plain-files
+    exportPortability: lossless-standard
+    accountRequired: false
+    fundingModel: oss-community
+  rubric:
+    codec-engine: native-multi-codec
+    scale-throughput: multicore-aes-split
+    workflow-ergonomics: cli-or-browse
+    format-standards: full-modern-rw
+    offline-privacy: oss-zero-telemetry
