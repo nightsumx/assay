@@ -232,7 +232,7 @@ const NOTES_EXPERTS: Record<string, ExpertProfile> = {
 
 const SCREEN_CAPTURE_EXPERTS: Record<string, ExpertProfile> = {
   flick: {
-    summary: 'Pure native Swift/Metal/Rust 3.9 MB daemon: 2-step zero-chrome capture, scrolling stitch, offline OCR + in-place translate, RDO PNG/GIF/MP4.',
+    summary: 'Pure native Swift/Metal/Rust 3.2 MB daemon: 2-step zero-chrome capture, scrolling stitch, offline OCR + in-place translate, RDO PNG/GIF/MP4.',
     lockIn: { storageFormat: 'plain-files', exportPortability: 'lossless-standard', accountRequired: false, fundingModel: 'indie-bootstrapped' },
     rubric: {
       'capture-engine': 'native-sck-metal',

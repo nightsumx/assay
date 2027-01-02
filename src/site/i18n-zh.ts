@@ -447,7 +447,7 @@ export const ZH_I18N_PACK: ZhI18nPack = {
     'screen-capture:cleanshot-x': '成熟的原生全能截图录屏套件，HUD 精致且支持滚动长图；提供可选 CleanShot Cloud。',
     'screen-capture:dropshare': '原生截图与文件上传工具，支持自接 S3/R2/SCP 存储；主打极速生成分享外链。',
     'screen-capture:flameshot': '开源跨平台 Qt 截图标注工具；纯离线标注可靠，但缺少滚动长图、OCR 与录屏。',
-    'screen-capture:flick': '3.9 MB 纯原生 Swift/Metal/Rust 常驻守护进程：2 步零框截图、滚动长图、离线 OCR+就地翻译、RDO 极小压缩。',
+    'screen-capture:flick': '3.2 MB 纯原生 Swift/Metal/Rust 常驻守护进程：2 步零框截图、滚动长图、离线 OCR+就地翻译、RDO 极小压缩。',
     'screen-capture:gifox': '原生菜单栏 GIF/视频录制工具，带压缩参数调节；内含 2 个静态遥测 SDK。',
     'screen-capture:kap': '开源 Electron GIF/MP4 录屏工具，支持导出插件；323 MB 体积且带遥测 SDK。',
     'screen-capture:licecap': '仅 2.1 MB 的开源极简直录 GIF 工具；极致轻巧但界面古老，不支持截图与 MP4 剪辑。',

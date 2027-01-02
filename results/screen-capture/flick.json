@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "appId": "flick",
   "category": "screen-capture",
-  "measuredAt": "2026-12-31T13:15:14.496Z",
+  "measuredAt": "2027-01-02T10:37:08.000Z",
   "hostArch": "arm64",
   "hostMacOS": "15.7.7",
   "mode": "vm-full",
@@ -10,12 +10,12 @@
     "appPath": "/Applications/Flick.app",
     "bundleId": "app.flick.mac",
     "version": "1",
-    "shortVersion": "0.1.7",
+    "shortVersion": "0.1.16",
     "minMacOS": "15.0",
     "isAgentDaemon": true,
-    "logicalBytes": 4472240,
-    "physicalBytes": 4481024,
-    "fileCount": 4,
+    "logicalBytes": 3386046,
+    "physicalBytes": 3399680,
+    "fileCount": 6,
     "arch": "arm64",
     "runtimeStack": "native-swift-objc",
     "stackEvidence": [
@@ -36,21 +36,21 @@
   "runtime": {
     "measuredInVm": true,
     "vmImage": "mac-test",
-    "coldStartMs": 529.2,
-    "idleFootprintBytes": 13158400,
-    "idleRssBytes": 55721984,
-    "idleCpuPercent": 0.01,
-    "idleWakeupsPerSec": 0.5,
+    "coldStartMs": 46.6,
+    "idleFootprintBytes": 10520064,
+    "idleRssBytes": 27131904,
+    "idleCpuPercent": 0,
+    "idleWakeupsPerSec": 0.2,
     "outboundDomains": [],
     "sampleDurationSec": 12
   },
   "categoryMetrics": {
-    "hotkey-to-overlay-ms": 37.2,
+    "hotkey-to-overlay-ms": 33.3,
     "clip-10s-mp4-kb": null,
-    "shot-png-kb": 304.3,
-    "shot-ratio-x": 76.3,
-    "shot-ssim": 0.9964,
-    "shot-speed-ms": 192.6
+    "shot-png-kb": 303.2,
+    "shot-ratio-x": 76.5,
+    "shot-ssim": 0.9958,
+    "shot-speed-ms": 63.2
   },
   "benchmarkBlocked": {
     "screen-recording": "hw-gpu"
